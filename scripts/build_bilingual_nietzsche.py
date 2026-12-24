@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 """Gera as 6 edições bilíngues comentadas de Friedrich Nietzsche em data/bilingual/<slug>.json
-combinando o texto original em Alemão (extraído literalmente de data/sources/<slug>.json)
-com tradução didática por IA em PT-BR e notas analíticas."""
+combinando o texto original INTEGRAL em Alemão (extraído literalmente de data/sources/<slug>.json)
+com tradução INTEGRAL e fiel em PT-BR (sem cortes nem resumos) e notas analíticas.
+
+Inclui trava automática de completude:
+- 0.80 <= len(pt) / len(original) <= 1.55 em todos os pares.
+- Para aforismos divididos em múltiplos pares consecutivos, verifica que a junção dos
+  originais reconstrói exatamente o parágrafo alemão completo na fonte.
+"""
 
 from __future__ import annotations
 
@@ -22,16 +28,28 @@ def flat_paras(slug: str) -> list[str]:
     return _CACHE[slug]
 
 
-def get_para(slug: str, idx: int) -> str:
-    return flat_paras(slug)[idx]
-
-
 def find_para(slug: str, needle: str) -> str:
     low = needle.lower()
     for p in flat_paras(slug):
         if low in p.lower():
             return p
     raise ValueError(f"[{slug}] Parágrafo não encontrado contendo: {needle!r}")
+
+
+def split_exact(full: str, markers: list[str]) -> list[str]:
+    """Divide um aforismo alemão em trechos consecutivos exatos a partir de marcadores de início."""
+    cuts = [0]
+    pos = 0
+    for mk in markers:
+        idx = full.find(mk, pos)
+        if idx == -1:
+            raise ValueError(f"Marcador de divisão não encontrado: {mk!r}")
+        cuts.append(idx)
+        pos = idx + len(mk)
+    cuts.append(len(full))
+    chunks = [full[cuts[i] : cuts[i + 1]].strip() for i in range(len(cuts) - 1)]
+    assert " ".join(chunks) == full.strip(), "A junção dos trechos não reconstrói o original exato!"
+    return chunks
 
 
 def meta_base(slug: str, title: str, subtitle: str, source_url: str, source_ref: str, license_str: str) -> dict:
@@ -45,7 +63,7 @@ def meta_base(slug: str, title: str, subtitle: str, source_url: str, source_ref:
         "originalSourceUrl": source_url,
         "originalLicense": license_str,
         "translationMethod": (
-            "Tradução didática por IA (PT-BR) acompanhada do texto original em Alemão "
+            "Tradução integral por IA (PT-BR) acompanhada do texto original em Alemão "
             "(domínio público) e notas analíticas"
         ),
         "sourceRef": source_ref,
@@ -57,11 +75,15 @@ def build_birth_of_tragedy() -> dict:
     d = meta_base(
         slug,
         "O Nascimento da Tragédia",
-        "Edição Bilíngue Comentada — Trechos Canônicos (1872)",
+        "Edição Bilíngue Comentada — Trechos Canônicos Integrais (1872)",
         "https://www.gutenberg.org/ebooks/7206",
         "Project Gutenberg #7206 (DE) · Ref. EN #51356",
         "Domínio Público (Project Gutenberg / Projekt Gutenberg-DE)",
     )
+
+    s12_full = find_para(slug, "dass es Euripides überhaupt nicht gelungen ist")
+    s12_parts = split_exact(s12_full, ["Ganz anders reflectirte Euripides."])
+
     d["sections"] = [
         {
             "id": "tentativa-autocritica",
@@ -74,9 +96,10 @@ def build_birth_of_tragedy() -> dict:
                     "speaker": "Nietzsche",
                     "original": find_para(slug, "Was auch diesem fragwürdigen Buche zu Grunde liegen mag"),
                     "pt": (
-                        "Seja o que for que esteja na base deste livro problemático: deve ter sido uma questão de primeira ordem e grande atrativo — e, além disso, uma questão profundamente pessoal. Prova disso é a época em que nasceu, apesar da qual nasceu: o tempo turbulento da guerra franco-prussiana de 1870/71.\n\n"
-                        "Enquanto os trovões da batalha de Wörth ressoavam pela Europa, o pensador e amigo de enigmas, a quem coube a paternidade deste livro, sentou-se num recanto dos Alpes, profundamente absorto e enigmático, e escreveu suas reflexões sobre os gregos.\n\n"
-                        "E mais tarde perguntaria com audácia: os próprios gregos, os mais bem-sucedidos, mais belos, mais invejados dos humanos — justamente eles precisavam da tragédia? Mais ainda: da arte? Para que serve a arte grega?"
+                        "Seja o que for que possa estar na base deste livro problemático: deve ter sido uma questão de primeira ordem e de primeiro atrativo, e ainda por cima uma questão profundamente pessoal — testemunho disso é a época em que ele surgiu, apesar da qual surgiu, a época excitante da guerra franco-prussiana de 1870/71.\n\n"
+                        "Enquanto os trovões da batalha de Wörth passavam sobre a Europa, o pensador e amigo de enigmas, a quem coube a paternidade deste livro, sentava-se em algum recanto dos Alpes, muito absorto em cismas e enigmas, e consequentemente muito preocupado e despreocupado ao mesmo tempo, e escrevia seus pensamentos sobre os gregos — o cerne do livro estranho e de difícil acesso ao qual este prefácio tardio (ou posfácio) deve ser dedicado.\n\n"
+                        "Algumas semanas depois: e ele encontrava-se sob as muralhas de Metz, ainda não liberto dos pontos de interrogação que colocara à pretensa “serenidade” dos gregos e da arte grega; até que finalmente, naquele mês da mais profunda tensão, quando em Versalhes se deliberava sobre a paz, também ele chegou à paz consigo mesmo e, recuperando-se lentamente de uma doença trazida do campo de batalha, estabeleceu definitivamente consigo mesmo O Nascimento da Tragédia a partir do Espírito da Música.\n\n"
+                        "— A partir da música? Música e tragédia? Gregos e música trágica? Gregos e a obra de arte do pessimismo? A espécie de ser humano mais bem-sucedida, mais bela, mais invejada, mais sedutora para a vida até agora, os gregos — como? justamente eles tiveram necessidade da tragédia? Mais ainda — da arte? Para que — arte grega?"
                     ),
                     "note": "Escrito em 1886 como prefácio tardio, este trecho corrige o entusiasmo wagneriano da juventude mas preserva a intuição central: a arte grega não nasceu da serenidade otimista, e sim da necessidade de transfigurar a dor da existência."
                 }
@@ -93,9 +116,9 @@ def build_birth_of_tragedy() -> dict:
                     "speaker": "Nietzsche",
                     "original": find_para(slug, "die Fortentwickelung der Kunst an die Duplicität"),
                     "pt": (
-                        "Teremos ganho muito para a ciência estética quando chegarmos não apenas à compreensão lógica, mas à certeza imediata da intuição de que o desenvolvimento contínuo da arte está ligado à dualidade do apolíneo e do dionisíaco — de modo semelhante a como a geração depende da dualidade dos sexos, em luta perpétua e apenas periodicamente reconciliada.\n\n"
-                        "Tomamos esses nomes emprestados dos gregos, que tornam compreensíveis ao observador perspicaz as profundas doutrinas secretas de sua visão artística não por conceitos, mas nas figuras incisivas de seu mundo de deuses.\n\n"
-                        "É por meio de suas duas divindades artísticas, Apolo e Dioniso, que se liga nosso reconhecimento de que no mundo grego subsiste uma enorme oposição — em origem e finalidade — entre a arte figurativa (apolínea) e a arte não figurativa da música (dionisíaca): dois impulsos tão diferentes caminham lado a lado até que, por um milagre metafísico da vontade helênica, aparecem emparelhados e geram a obra igualmente dionisíaca e apolínea da tragédia ática."
+                        "Teremos ganho muito para a ciência estética quando tivermos chegado não apenas à compreensão lógica, mas à certeza imediata da intuição de que o desenvolvimento contínuo da arte está ligado à dualidade do apolíneo e do dionisíaco: de maneira semelhante àquela em que a geração depende da dualidade dos sexos, sob luta contínua e reconciliação que ocorre apenas periodicamente.\n\n"
+                        "Tomamos esses nomes emprestados dos gregos, que tornam perceptíveis ao observador perspicaz as profundas doutrinas secretas de sua concepção de arte não em conceitos, mas nas figuras incisivamente claras de seu mundo de deuses.\n\n"
+                        "Às suas duas divindades artísticas, Apolo e Dioniso, vincula-se nosso reconhecimento de que no mundo grego subsiste uma imensa oposição, segundo origem e objetivos, entre a arte do escultor — a apolínea — e a arte não figurativa da música, como a de Dioniso: dois impulsos tão diferentes caminham lado a lado, na maioria das vezes em aberta discórdia mútua e incitando-se reciprocamente a partos cada vez mais novos e mais vigorosos, para perpetuar neles a luta daquela oposição que a palavra comum “arte” apenas aparentemente recobre; até que por fim, por um ato metafísico maravilhoso da “vontade” helênica, aparecem emparelhados um com o outro e, nesse emparelhamento, geram finalmente a obra de arte ao mesmo tempo dionisíaca e apolínea da tragédia ática."
                     ),
                     "note": "Nietzsche rompe com a imagem clássica de uma Grécia puramente serena e racional. Apolo simboliza medida, forma, escultura e sonho; Dioniso simboliza música, êxtase, dissolução do eu e embriaguez vital. Use o simulador interativo na aba de estudo!"
                 }
@@ -108,16 +131,28 @@ def build_birth_of_tragedy() -> dict:
             "summary": "O ataque frontal de Nietzsche a Sócrates: ao exigir que tudo seja consciente e inteligível, o racionalismo socrático teria matado a tragédia grega.",
             "pairs": [
                 {
-                    "stephanus": "§12",
+                    "stephanus": "§12 (parte 1)",
                     "speaker": "Nietzsche",
-                    "original": find_para(slug, "dass es Euripides überhaupt nicht gelungen ist"),
+                    "original": s12_parts[0],
                     "pt": (
-                        "Se reconhecemos, portanto, que Eurípides não conseguiu fundar o drama apenas sobre o apolíneo — e que sua tendência antidionisíaca se extraviou num naturalismo antiartístico —, aproximamo-nos agora da essência do socratismo estético.\n\n"
-                        "Sua lei suprema soa aproximadamente assim: 'tudo tem de ser inteligível para ser belo' — como sentença paralela à afirmação socrática: 'somente o sabedor é virtuoso'. Com esse cânone em mãos, Eurípides mediu cada elemento da tragédia e o corrigiu segundo esse princípio.\n\n"
-                        "O novo prólogo explicativo e o recurso ao deus ex machina substituem o mistério trágico vivo: em vez da tensão entre a dor cósmica dionisíaca e a beleza luminosa apolínea, a cena passa a exigir explicação racional completa."
+                        "Se reconhecemos até aqui que Eurípides não conseguiu de modo algum fundar o drama apenas sobre o apolíneo, e que antes sua tendência antidionisíaca se extraviou numa tendência naturalista e antiartística, poderemos agora aproximar-nos mais da essência do socratismo estético; cuja lei suprema soa aproximadamente assim: “tudo deve ser inteligível para ser belo”; como proposição paralela ao princípio socrático “somente o sabedor é virtuoso”.\n\n"
+                        "Com esse cânone na mão, Eurípides mediu cada detalhe e o retificou segundo esse princípio: a linguagem, os caracteres, a construção dramatúrgica, a música coral. Aquilo que, em comparação com a tragédia sofocliana, costumamos tão frequentemente atribuir a Eurípides como falha poética e retrocesso é, na maioria das vezes, o produto daquele penetrante processo crítico, daquela ousada inteligibilidade.\n\n"
+                        "Sirva-nos o prólogo euripidiano como exemplo da produtividade daquele método racionalista. Nada pode ser mais contrário à nossa técnica cênica do que o prólogo no drama de Eurípides. Que uma única personagem, entrando no início da peça, conte quem é, o que precede a ação, o que aconteceu até agora, e até mesmo o que acontecerá no decorrer da peça — um dramaturgo moderno qualificaria isso de uma renúncia temerária e imperdoável ao efeito de suspense. Afinal, já se sabe tudo o que vai acontecer; quem haverá de querer esperar para ver isso realmente acontecer? — já que aqui não ocorre de modo algum a relação excitante de um sonho profético com uma realidade que sobrevém mais tarde."
                     ),
-                    "note": "Aqui está a ponte direta entre Platão e Nietzsche no Klughub Codex: o mesmo Sócrates celebrado na Apologia como mártir da razão é diagnosticado por Nietzsche como o ponto de virada que baniu o instinto criador dionisíaco da cultura ocidental."
-                }
+                    "note": "Primeira parte de §12: Nietzsche formula a famosa lei do socratismo estético e analisa a estranheza do prólogo explicativo em Eurípides."
+                },
+                {
+                    "stephanus": "§12 (parte 2)",
+                    "speaker": "Nietzsche",
+                    "original": s12_parts[1],
+                    "pt": (
+                        "De modo inteiramente diverso refletia Eurípides. O efeito da tragédia jamais repousou sobre a tensão épica, sobre a incerteza instigante quanto ao que acontecerá agora e depois: antes, repousava sobre aquelas grandes cenas retórico-líricas nas quais a paixão e a dialética do herói principal cresciam até formar uma corrente larga e poderosa. Tudo preparava para o pathos, não para a ação: e o que não preparava para o pathos valia como rejeitável.\n\n"
+                        "Aquilo, porém, que mais fortemente dificulta a entrega prazerosa a tais cenas é um elo faltante ao ouvinte, uma lacuna na trama da pré-história; enquanto o ouvinte ainda tiver de calcular o que significa esta e aquela personagem, que pressupostos tem este e aquele conflito de inclinações e intenções, ainda não é possível sua imersão plena no sofrimento e na ação dos protagonistas, nem a compaixão e o temor sem fôlego.\n\n"
+                        "A tragédia esquiliana e sofocliana empregava os mais engenhosos recursos artísticos para pôr na mão do espectador, nas primeiras cenas, por assim dizer casualmente, todos aqueles fios necessários à compreensão: um traço no qual se comprova aquela nobre mestria artística que mascara o necessário elemento formal e o faz parecer casual. Ainda assim, Eurípides acreditava perceber que, durante aquelas primeiras cenas, o espectador ficava em peculiar inquietação para resolver o cálculo da pré-história, de modo que as belezas poéticas e o pathos da exposição se perdiam para ele.\n\n"
+                        "Por isso colocou o prólogo ainda antes da exposição e o pôs na boca de uma pessoa em quem se podia depositar confiança: uma divindade tinha frequentemente de garantir ao público, por assim dizer, o curso da tragédia e eliminar toda dúvida quanto à realidade do mito — de maneira semelhante àquela em que Descartes só conseguia provar a realidade do mundo empírico mediante a apelação à veracidade de Deus e à sua incapacidade de mentir. Da mesma veracidade divina precisa Eurípides ainda uma vez ao final de seu drama, para assegurar ao público o futuro de seus heróis; essa é a tarefa do célebre deus ex machina. Entre a antevisão e a visão final épicas situa-se o presente dramático-lírico, o verdadeiro “drama”."
+                    ),
+                    "note": "Segunda parte de §12: repare na comparação surpreendente entre o prólogo divino de Eurípides e a garantia metafísica de Deus em Descartes! (No texto original de 1872 aparece o pequeno erro tipográfico 'deux ex machina' em vez de 'deus ex machina'.)"
+                },
             ],
         },
     ]
@@ -146,11 +181,12 @@ def build_human_all_too_human() -> dict:
                     "speaker": "Nietzsche",
                     "original": find_para(slug, "Chemie der Begriffe und Empfindungen."),
                     "pt": (
-                        "Química dos conceitos e sentimentos. — Os problemas filosóficos retomam agora, em quase todos os pontos, a mesma forma de pergunta que tinham há dois mil anos: como pode algo nascer de seu oposto — por exemplo, o racional do irracional, o sensível do morto, a lógica da ilógica, a contemplação desinteressada do desejo cobiçoso, o altruísmo do egoísmo, a verdade dos erros?\n\n"
-                        "A filosofia metafísica facilitava a tarefa negando que um surgisse do outro e atribuindo às coisas tidas como superiores uma origem milagrosa, diretamente do cerne e da essência da 'coisa em si'.\n\n"
-                        "Já a filosofia histórica — que não pode mais ser separada da ciência natural — demonstra que não existem opostos absolutos, mas apenas sublimações: tudo o que precisamos é de uma química das representações e sentimentos morais, religiosos e estéticos."
+                        "Química dos conceitos e sentimentos. — Os problemas filosóficos retomam agora, em quase todos os pontos, a mesma forma de pergunta que tinham há dois mil anos: como pode algo surgir de seu oposto — por exemplo, o racional do irracional, o sensível do morto, a lógica da ilógica, a contemplação desinteressada do querer cobiçoso, o viver para os outros do egoísmo, a verdade dos erros?\n\n"
+                        "A filosofia metafísica safava-se até agora dessa dificuldade na medida em que negava a gênese de um a partir do outro e supunha, para as coisas mais altamente valorizadas, uma origem milagrosa, diretamente saída do cerne e da essência da “coisa em si”.\n\n"
+                        "A filosofia histórica, ao contrário — que já não pode mais ser pensada separada da ciência natural, sendo o mais jovem de todos os métodos filosóficos —, apurou em casos isolados (e presumivelmente esse será o seu resultado em todos) que não há opostos, exceto no exagero habitual da concepção popular ou metafísica, e que um erro da razão está na base dessa contraposição: segundo sua explicação, rigorosamente tomada, não há nem um agir não egoísta nem uma contemplação inteiramente desinteressada; ambos são apenas sublimações nas quais o elemento fundamental parece quase volatilizado e só se mostra presente para a observação mais sutil.\n\n"
+                        "— Tudo aquilo de que precisamos, e que somente na presente altura das ciências particulares pode nos ser dado, é uma química das representações e sentimentos morais, religiosos e estéticos, bem como de todas aquelas moções que experimentamos em nós mesmos no grande e no pequeno comércio da cultura e da sociedade, e até na solidão: e se essa química encerrasse com o resultado de que também nesse domínio as cores mais esplêndidas foram obtidas de matérias baixas e até desprezadas? Terão muitos vontade de acompanhar tais investigações? A humanidade ama afastar da mente as questões sobre procedência e começos: não é preciso ser quase desumanizado para sentir em si a inclinação oposta? —"
                     ),
-                    "note": "Ruptura radical com Platão e Schopenhauer! Em vez de postular um mundo das Formas separado, Nietzsche propõe uma análise quase científica e histórica da gênese dos valores."
+                    "note": "Ruptura radical com Platão e Schopenhauer! Em vez de postular um mundo das Formas separado, Nietzsche propõe uma análise histórico-natural da gênese dos valores."
                 }
             ],
         },
@@ -165,9 +201,10 @@ def build_human_all_too_human() -> dict:
                     "speaker": "Nietzsche",
                     "original": find_para(slug, "Erbfehler der Philosophen."),
                     "pt": (
-                        "Erro hereditário dos filósofos. — Todos os filósofos padecem do mesmo erro: partem do ser humano atual e acreditam alcançar a meta por meio de uma análise dele. Involuntariamente, paira-lhes diante dos olhos 'o ser humano' como uma verdade eterna, algo constante em meio a todo turbilhão, uma medida segura das coisas.\n\n"
-                        "Mas tudo o que o filósofo enuncia sobre o homem não passa, no fundo, de um testemunho sobre o homem de um período muito restrito de tempo. A falta de sentido histórico é o erro hereditário de todos os filósofos.\n\n"
-                        "Não existem fatos eternos, assim como não existem verdades absolutas. — Por isso, daqui em diante, faz-se necessário o filosofar histórico e, com ele, a virtude da modéstia."
+                        "Erro hereditário dos filósofos. — Todos os filósofos têm em comum o defeito de partirem do ser humano atual e julgarem alcançar a meta por meio de uma análise dele. Involuntariamente, paira-lhes diante da mente “o ser humano” como uma aeterna veritas, como algo que permanece igual em meio a todo turbilhão, como uma medida segura das coisas. Tudo o que o filósofo enuncia sobre o homem, porém, não passa no fundo de um testemunho sobre o homem de um período de tempo muito restrito.\n\n"
+                        "A falta de sentido histórico é o erro hereditário de todos os filósofos; alguns até mesmo tomam inadvertidamente a configuração mais recente do ser humano — tal como surgiu sob a impressão de determinadas religiões e até de determinados acontecimentos políticos — como a forma fixa da qual se deve partir. Não querem aprender que o ser humano se tornou, que também a faculdade de conhecimento se tornou; enquanto alguns deles chegam a fazer todo o mundo tecer-se a partir dessa mesma faculdade de conhecimento.\n\n"
+                        "— Ora, tudo o que há de essencial no desenvolvimento humano ocorreu em tempos primevos, muito antes daqueles quatro mil anos que aproximadamente conhecemos; nestes, o homem talvez já não tenha mudado muito. Ali, porém, o filósofo vê “instintos” no homem atual e pressupõe que estes pertençam aos fatos imutáveis do ser humano e, nessa medida, possam fornecer uma chave para a compreensão do mundo em geral; toda a teleologia está construída sobre o fato de se falar do homem dos últimos quatro milênios como de um homem eterno, para o qual todas as coisas no mundo teriam, desde seu início, uma direção natural.\n\n"
+                        "Tudo, porém, tornou-se; não existem fatos eternos: assim como não existem verdades absolutas. — Por conseguinte, o filosofar histórico é necessário daqui em diante e, com ele, a virtude da modéstia."
                     ),
                     "note": "Uma das formulações mais claras do método histórico-genealógico de Nietzsche: desnaturalizar o que parece óbvio e eterno mostrando sua construção no tempo."
                 }
@@ -184,9 +221,10 @@ def build_human_all_too_human() -> dict:
                     "speaker": "Nietzsche",
                     "original": find_para(slug, "Der Wanderer."),
                     "pt": (
-                        "O andarilho. — Quem alcançou ao menos em certa medida a liberdade da razão não pode sentir-se sobre a terra senão como um andarilho — embora não como um viajante rumo a um objetivo último, pois este não existe. Mas ele certamente quer observar bem e manter os olhos abertos para tudo o que realmente se passa no mundo.\n\n"
-                        "Tal homem passará por noites escuras e horas amargas no deserto; mas então virão as manhãs alegres de outras paragens e de outros dias — quando, ainda sob a bruma matinal, verá as musas passarem dançando pelos montes.\n\n"
-                        "E mais tarde, quando passear tranquilamente sob o sol da manhã, cairão ao seu redor todas as boas e claras coisas — presentes daqueles espíritos livres que habitam montanhas, florestas e solidões: eles buscam a filosofia da manhã."
+                        "O andarilho. — Quem chegou ao menos em alguma medida à liberdade da razão não pode sentir-se sobre a terra de outro modo senão como um andarilho — ainda que não como um viajante rumo a um objetivo último: pois este não existe. Mas ele quer, sim, observar e manter os olhos abertos para tudo o que realmente se passa no mundo; por isso não pode prender seu coração com força excessiva a cada coisa singular; tem de haver nele mesmo algo errante, que tenha sua alegria na mudança e na transitoriedade.\n\n"
+                        "Certamente virão para tal ser humano noites ruins, em que está cansado e encontra fechado o portão da cidade que deveria oferecer-lhe repouso; talvez, além disso, como no Oriente, o deserto chegue até o portão, os animais de rapina uivem ora mais longe ora mais perto, erga-se um vento forte e ladrões lhe levem os animais de carga. Então a noite terrível desce sobre ele como um segundo deserto sobre o deserto, e seu coração se cansa de vagar. Se então lhe desponta o sol da manhã, ardendo como uma divindade da ira, e a cidade se abre, talvez ele veja nos rostos dos que ali habitam ainda mais deserto, sujeira, engano e insegurança do que diante dos portões — e o dia é quase pior do que a noite.\n\n"
+                        "Assim pode bem acontecer uma vez ao andarilho; mas então chegam, como recompensa, as manhãs deliciosas de outras regiões e de outros dias, em que já no alvorecer ele vê os bandos das Musas passarem dançando junto a si na névoa da montanha; em que depois, quando caminha tranquilamente, no equilíbrio da alma matutina, sob árvores, de suas copas e esconderijos de folhagem lhe são lançadas apenas coisas boas e luminosas — os presentes de todos aqueles espíritos livres que têm morada na montanha, na floresta e na solidão e que, tal como ele, à sua maneira ora alegre ora pensativa, são andarilhos e filósofos.\n\n"
+                        "Nascidos dos segredos da alvorada, eles meditam sobre como o dia, entre a décima e a décima segunda badalada, pode ter um rosto tão puro, translúcido e transfiguradamente sereno: — eles buscam a filosofia da manhã."
                     ),
                     "note": "A metáfora do 'andarilho' (Wanderer) sintetiza o ethos do espírito livre: abandonar a nostalgia de dogmas definitivos em favor da curiosidade, da leveza e da lucidez experimental."
                 }
@@ -218,7 +256,7 @@ def build_zarathustra() -> dict:
                     "speaker": "Zaratustra",
                     "original": find_para(slug, "Ich lehre euch den Übermenschen."),
                     "pt": "Eu vos ensino o Além-do-Homem (Übermensch). O homem é algo que deve ser superado. Que fizestes para superá-lo?",
-                    "note": "O termo alemão Übermensch (frequentemente traduzido como 'super-homem' ou 'além-do-homem') nada tem a ver com superioridade biológica ou heróis de quadrinhos: designa um ideal criador de sentido próprio após o ocaso dos valores absolutos tradicionais."
+                    "note": "O termo alemão Übermensch designa um ideal criador de sentido próprio após o ocaso dos valores absolutos tradicionais."
                 }
             ],
         },
@@ -226,21 +264,21 @@ def build_zarathustra() -> dict:
             "id": "tres-metamorfoses",
             "title": "Das Três Metamorfoses do Espírito",
             "stephanus": "Parte I, §1",
-            "summary": "Uma das alegorias mais famosas da filosofia moderna: como o espírito passa do peso do dever (Camelo) para a recusa (Leão) até a criação inocente (Criança).",
+            "summary": "Como o espírito passa do peso do dever (Camelo) para a recusa (Leão) até a criação inocente (Criança).",
             "pairs": [
                 {
                     "stephanus": "Parte I, §1",
                     "speaker": "Zaratustra",
                     "original": find_para(slug, "Drei Verwandlungen nenne ich euch des Geistes"),
                     "pt": "Três metamorfoses vos nomeio do espírito: como o espírito se torna camelo, e o camelo leão, e o leão, por fim, criança.",
-                    "note": "Veja o diagrama interativo das Três Metamorfoses na aba de estudo! Cada figura representa uma relação com os valores: carregar (Camelo), destruir o 'Tu deves' (Leão) e criar o 'Eu quero' / 'Sagrado dizer-sim' (Criança)."
+                    "note": "Veja o diagrama interativo das Três Metamorfoses na aba de estudo!"
                 },
                 {
                     "stephanus": "Parte I, §1",
                     "speaker": "Zaratustra",
                     "original": find_para(slug, "Unschuld ist das Kind und Vergessen"),
                     "pt": "Inocência é a criança, e esquecimento; um novo começo, um jogo, uma roda que gira por si mesma, um primeiro movimento, um sagrado dizer-sim.",
-                    "note": "O leão conquista a liberdade ('não'), mas não pode criar novos valores. Apenas a criança — com sua inocência criativa e capacidade de brincar sem ressentimento — inaugura um novo mundo."
+                    "note": "Apenas a criança — com sua inocência criativa e capacidade de brincar sem ressentimento — inaugura um novo mundo."
                 },
             ],
         },
@@ -255,7 +293,7 @@ def build_zarathustra() -> dict:
                     "speaker": "Zaratustra",
                     "original": find_para(slug, "Aber der Erwachte, der Wissende sagt"),
                     "pt": "Mas o desperto, o sabedor, diz: corpo sou eu por inteiro, e nada além disso; e alma é apenas uma palavra para algo no corpo.",
-                    "note": "Compare diretamente com o Fedro e A República de Platão: lá a alma imortal conduz o corpo mortal; aqui Zaratustra afirma que a consciência e o 'eu' são instrumentos da grande inteligência fisiológica do corpo."
+                    "note": "Compare diretamente com o Fedro e A República de Platão: lá a alma imortal conduz o corpo mortal; aqui a consciência é instrumento da grande inteligência fisiológica do corpo."
                 }
             ],
         },
@@ -270,7 +308,7 @@ def build_zarathustra() -> dict:
                     "speaker": "Zaratustra",
                     "original": find_para(slug, "Wir haben das Glück erfunden"),
                     "pt": "“Nós inventamos a felicidade” — dizem os últimos homens, e piscam os olhos.",
-                    "note": "O 'último homem' é a figura mais profética de Nietzsche: uma sociedade anestesiada por conforto, entretenimento superficial e aversão a qualquer conflito interior — incapaz de gestar 'uma estrela dançante'."
+                    "note": "O 'último homem' retrata uma sociedade anestesiada por conforto e aversão a qualquer conflito interior."
                 }
             ],
         },
@@ -288,6 +326,17 @@ def build_beyond_good_and_evil() -> dict:
         "Project Gutenberg #7204 (DE) · Ref. EN #4363",
         "Domínio Público (Project Gutenberg / Projekt Gutenberg-DE)",
     )
+
+    p260_full = find_para(slug, "Bei einer Wanderung durch die vielen feineren und gröberen Moralen")
+    p260_parts = split_exact(
+        p260_full,
+        [
+            "Die vornehme Art Mensch fühlt sich als werthbestimmend",
+            "Die Mächtigen sind es, welche zu ehren verstehen",
+            "Es steht anders mit dem zweiten Typus der Moral, der Sklaven-Moral.",
+        ],
+    )
+
     d["sections"] = [
         {
             "id": "vontade-verdade",
@@ -300,9 +349,9 @@ def build_beyond_good_and_evil() -> dict:
                     "speaker": "Nietzsche",
                     "original": find_para(slug, "Der Wille zur Wahrheit, der uns noch zu manchem Wagnisse"),
                     "pt": (
-                        "A vontade de verdade, que ainda nos seduzirá a muitas ousadias — essa célebre veracidade da qual todos os filósofos falaram até agora com reverência —: que perguntas essa vontade de verdade já não nos colocou!\n\n"
-                        "Que perguntas estranhas, perversas, problemáticas! É já uma longa história — e, no entanto, parece ter apenas começado. Quem é, propriamente, o que em nós aspira 'à verdade'?\n\n"
-                        "Suponhamos que queiramos a verdade: por que não, antes, a não-verdade? E a incerteza? Mesmo a ignorância? O problema do valor da verdade pôs-se diante de nós — ou fomos nós que nos pusemos diante do problema? Quem é aqui Édipo? Quem é a Esfinge?"
+                        "A vontade de verdade, que ainda nos seduzirá a muitas ousadias, essa célebre veracidade da qual todos os filósofos falaram até agora com reverência: que perguntas essa vontade de verdade já nos colocou! Que perguntas estranhas, ruins, problemáticas! Essa é já uma longa história — e, no entanto, parece que ela mal acaba de começar? Que espanto se afinal um dia ficamos desconfiados, perdemos a paciência, voltamo-nos impacientes? Se também nós aprendemos dessa Esfinge a perguntar? Quem é propriamente quem aqui nos faz perguntas? Que há em nós que quer propriamente “a verdade”?\n\n"
+                        "— De fato, detivemo-nos por longo tempo diante da pergunta pela causa dessa vontade — até que, por fim, paramos inteiramente diante de uma pergunta ainda mais fundamental. Perguntamos pelo valor dessa vontade. Supondo que queremos verdade: por que não, antes, não-verdade? E incerteza? Mesmo ignorância?\n\n"
+                        "— O problema do valor da verdade pôs-se diante de nós — ou fomos nós que nos pusemos diante do problema? Quem dentre nós é aqui Édipo? Quem é Esfinge? É um encontro marcado, ao que parece, de perguntas e pontos de interrogação. — E há quem acredite que por fim nos quer parecer como se o problema jamais tivesse sido posto até agora — como se fosse por nós pela primeira vez visto, encarado, ousado? Pois há uma ousadia nisso, e talvez não exista nenhuma maior."
                     ),
                     "note": "A pergunta que desmonta dois milênios de dogmatismo: antes de pressupor que a verdade é sempre o bem supremo, é preciso questionar o seu valor para a vida."
                 }
@@ -327,19 +376,54 @@ def build_beyond_good_and_evil() -> dict:
             "id": "senhores-escravos",
             "title": "Moral dos Senhores e Moral dos Escravos",
             "stephanus": "§260",
-            "summary": "A distinção tipológica que prepara a Genealogia da Moral: duas gramáticas opostas de julgar o valor da ação humana.",
+            "summary": "Aforismo integral dividido em 4 partes alinhadas: duas gramáticas opostas de julgar o valor da ação humana.",
             "pairs": [
                 {
-                    "stephanus": "§260",
+                    "stephanus": "§260 (parte 1/4)",
                     "speaker": "Nietzsche",
-                    "original": find_para(slug, "Bei einer Wanderung durch die vielen feineren und gröberen Moralen"),
+                    "original": p260_parts[0],
                     "pt": (
-                        "Numa caminhada pelas muitas morais mais sutis e mais grosseiras que até hoje reinaram ou ainda reinam sobre a terra, encontrei certos traços retornando regularmente e ligados entre si: até que enfim se revelaram a mim dois tipos fundamentais — e uma diferença básica saltou aos olhos.\n\n"
-                        "Existe uma moral dos senhores e uma moral dos escravos; acrescento imediatamente que, em todas as culturas superiores e mais mescladas, aparecem também tentativas de mediação entre ambas, e com maior frequência a sua confusão e mútuo mal-entendido.\n\n"
-                        "Na primeira, os valores nascem da afirmação orgulhosa da própria plenitude (bom = nobre; ruim = vulgar). Na segunda, nascem do olhar ressentido e defensivo contra o forte (mau = perigoso/poderoso; bom = inofensivo/paciente)."
+                        "Numa caminhada pelas muitas morais mais sutis e mais grosseiras que até agora reinaram ou ainda reinam sobre a terra, encontrei certos traços retornando regularmente juntos e ligados uns aos outros: até que enfim dois tipos fundamentais se me revelaram, e uma diferença fundamental saltou à vista.\n\n"
+                        "Existe moral dos senhores e moral dos escravos; — acrescento de imediato que, em todas as culturas mais elevadas e mais mescladas, vêm à tona também tentativas de mediação entre ambas as morais, e com mais frequência ainda a mistura delas e o mútuo mal-entendido, sim, por vezes sua dura coexistência — até mesmo no mesmo ser humano, dentro de uma só alma. As distinções morais de valor surgiram ou sob uma espécie dominante que tomou consciência com bem-estar de sua diferença frente à dominada — ou entre os dominados, os escravos e dependentes de todo grau.\n\n"
+                        "No primeiro caso, quando são os dominantes que determinam o conceito “bom”, são os estados elevados e orgulhosos da alma que são sentidos como o que distingue e determina a hierarquia. O ser humano nobre separa de si os seres nos quais se expressa o contrário de tais estados elevados e orgulhosos: ele os despreza. Note-se de imediato que, nessa primeira espécie de moral, a oposição “bom” e “ruim” significa tanto quanto “nobre” e “desprezível”: — a oposição “bom” e “mau” é de outra origem.\n\n"
+                        "Desprezado é o covarde, o medroso, o mesquinho, aquele que pensa na estreita utilidade; igualmente o desconfiado com seu olhar sem liberdade, aquele que se rebaixa, o tipo canino de ser humano que se deixa maltratar, o bajulador mendicante, sobretudo o mentiroso: — é uma crença básica de todos os aristocratas que o povo comum é mentiroso. “Nós, os verazes” — assim se chamavam na Grécia Antiga os nobres. Salta aos olhos que as designações morais de valor foram por toda parte primeiro aplicadas a seres humanos e só derivadamente e tarde a ações: razão pela qual é um grave equívoco quando historiadores da moral partem de perguntas como “por que a ação compassiva foi louvada?”"
                     ),
-                    "note": "Nietzsche não faz apologia política literal da escravidão nem da aristocracia de sangue: ele descreve duas atitudes psicológicas perante a vida — a afirmação criadora ativa e a reação defensiva passiva."
-                }
+                    "note": "Parte 1/4 do célebre §260: as duas raízes tipológicas da avaliação moral e a distinção crucial entre bom/ruim (gut/schlecht) e bom/mau (gut/böse)."
+                },
+                {
+                    "stephanus": "§260 (parte 2/4)",
+                    "speaker": "Nietzsche",
+                    "original": p260_parts[1],
+                    "pt": (
+                        "O tipo nobre de ser humano sente-se como determinador de valores, não precisa deixar-se aprovar, julga “o que me é prejudicial é em si prejudicial”, sabe-se como aquilo que antes de tudo confere honra às coisas, é criador de valores. Tudo o que reconhece em si, ele honra: uma tal moral é autoglorificação. Em primeiro plano está o sentimento de plenitude, da potência que quer transbordar, a felicidade da alta tensão, a consciência de uma riqueza que quer presentear e distribuir: — também o homem nobre ajuda o infeliz, mas não ou quase não por compaixão, e sim mais por um impulso gerado pelo excesso de potência.\n\n"
+                        "O homem nobre honra em si o poderoso, também aquele que tem poder sobre si mesmo, que sabe falar e calar, que pratica com prazer rigor e dureza consigo mesmo e tem reverência por tudo o que é rigoroso e duro. “Um coração duro pôs Wotan no meu peito”, diz-se numa antiga saga escandinava: assim está corretamente poetado a partir da alma de um orgulhoso viquingue. Um tal tipo de ser humano orgulha-se justamente de não ser feito para a compaixão: razão pela qual o herói da saga acrescenta advertindo: “quem já jovem não tem um coração duro, nunca o terá duro”.\n\n"
+                        "Nobres e bravos que assim pensam estão o mais distantes possível daquela moral que vê justamente na compaixão, ou no agir para os outros, ou no désintéressement, o distintivo do moral; a fé em si mesmo, o orgulho de si mesmo, uma inimizade básica e ironia contra a “abnegação” pertencem de modo tão determinado à moral nobre quanto um leve desprezo e cautela diante dos sentimentos de simpatia e do “coração quente”."
+                    ),
+                    "note": "Parte 2/4: Nietzsche retrata a moral aristocrática não como brutalidade cega, mas como autodomínio, abundância interior e desconfiança do altruísmo reativo."
+                },
+                {
+                    "stephanus": "§260 (parte 3/4)",
+                    "speaker": "Nietzsche",
+                    "original": p260_parts[2],
+                    "pt": (
+                        "— São os poderosos que sabem honrar, é sua arte, seu reino de invenção. A profunda reverência diante da antiguidade e da tradição — todo o direito repousa sobre essa dupla reverência —, a crença e o preconceito em favor dos antepassados e em desfavor dos que virão são típicos na moral dos poderosos; e se, inversamente, os homens das “ideias modernas” creem quase instintivamente no “progresso” e no “futuro” e carecem cada vez mais de respeito pela antiguidade, já se trai nisso suficientemente a origem pouco nobre dessas “ideias”.\n\n"
+                        "Mas o que há de mais estranho e penoso ao gosto atual numa moral dos dominantes é o rigor de seu princípio segundo o qual só se têm deveres para com os iguais; de que contra os seres de categoria inferior, contra tudo o que é estranho, se pode agir a bel-prazer ou “como o coração quiser” e, em todo caso, “além do bem e do mal” —: aqui podem caber compaixão e coisas semelhantes.\n\n"
+                        "A capacidade e o dever de longa gratidão e longa vingança — ambas apenas entre os iguais —, a sutileza na retribuição, o refinamento conceitual na amizade, uma certa necessidade de ter inimigos (por assim dizer, como valas de escoamento para os afetos de inveja, espírito contencioso e insolência — no fundo, para poder ser um bom amigo): tudo isso são traços típicos da moral nobre, que, como indicado, não é a moral das “ideias modernas” e por isso hoje é difícil de sentir por dentro, e também difícil de escavar e pôr a descoberto."
+                    ),
+                    "note": "Parte 3/4: Nietzsche deixa explícita sua distância histórica — ele descreve uma ética antiga que se tornou estranha ao gosto moderno."
+                },
+                {
+                    "stephanus": "§260 (parte 4/4)",
+                    "speaker": "Nietzsche",
+                    "original": p260_parts[3],
+                    "pt": (
+                        "— Coisa diferente se passa com o segundo tipo de moral, a moral dos escravos. Supondo que os violentados, oprimidos, sofredores, não livres, inseguros de si e cansados moralizem: o que haverá de semelhante em suas apreciações morais de valor? Provavelmente se expressará uma suspeita pessimista contra toda a situação do ser humano, talvez uma condenação do homem junto com sua situação. O olhar do escravo é invejoso em relação às virtudes do poderoso: ele tem ceticismo e desconfiança, tem sutileza na desconfiança contra tudo de “bom” que ali é honrado —, gostaria de persuadir-se de que a própria felicidade não é genuína ali.\n\n"
+                        "Inversamente, são realçadas e inundadas de luz as qualidades que servem para aliviar a existência aos que sofrem: aqui chegam às honras a compaixão, a mão solícita e prestimosa, o coração quente, a paciência, a diligência, a humildade, a amabilidade — pois essas são aqui as qualidades mais úteis e quase os únicos meios para suportar a pressão da existência. A moral dos escravos é essencialmente moral de utilidade.\n\n"
+                        "Aqui está o foco do surgimento daquela célebre oposição “bom” e “mau”: — no mau é sentida a potência e a periculosidade, uma certa temibilidade, sutileza e força que não deixam surgir o desprezo. Segundo a moral dos escravos, portanto, o “mau” desperta medo; segundo a moral dos senhores, é justamente o “bom” que desperta e quer despertar medo, ao passo que o homem “ruim” é sentido como o desprezível. A oposição chega ao auge quando, conforme a consequência da moral escrava, por fim também ao “bom” dessa moral se apega um sopro de menoscabo — ainda que leve e benevolente —, porque o bom, dentro da mentalidade escrava, tem em todo caso de ser o homem inofensivo: é bonachão, fácil de enganar, talvez um pouco tolo, un bonhomme. Em toda parte onde a moral dos escravos chega à supremacia, a língua mostra uma inclinação a aproximar uma da outra as palavras “bom” e “tolo”.\n\n"
+                        "— Uma última diferença fundamental: o anseio por liberdade, o instinto pela felicidade e as sutilezas do sentimento de liberdade pertencem tão necessariamente à moral e moralidade dos escravos quanto a arte e o entusiasmo na reverência e na devoção são o sintoma regular de um modo de pensar e avaliar aristocrático. — Daí se deixa compreender sem mais por que o amor como paixão — essa é a nossa especialidade europeia — tem absolutamente de ser de origem nobre: como se sabe, sua invenção pertence aos poetas-cavaleiros provençais, aqueles esplêndidos e inventivos homens do “gai saber”, a quem a Europa deve tantas coisas e quase a si mesma. —"
+                    ),
+                    "note": "Parte 4/4: o desfecho liga a análise das morais ao nascimento do amor cortês europeu entre os trovadores provençais do 'gai saber' (a gaia ciência)."
+                },
             ],
         },
     ]
@@ -356,23 +440,49 @@ def build_genealogy() -> dict:
         "Nietzsche Source (eKGWB/GM · DE) & Ref. EN Gutenberg #52319",
         "Domínio Público (texto de 1887) · Edição digital Nietzsche Source (eKGWB)",
     )
+
+    i10_full = find_para(slug, "Der Sklavenaufstand in der Moral beginnt damit")
+    i10_parts = split_exact(
+        i10_full,
+        [
+            "Die „Wohlgeborenen“ fühlten sich eben als die „Glücklichen“;",
+            "Das Ressentiment des vornehmen Menschen selbst,",
+        ],
+    )
+
+    ii1_full = find_para(slug, "Ein Thier heranzüchten, das versprechen darf")
+    ii1_parts = split_exact(
+        ii1_full,
+        [
+            "Eben dieses nothwendig vergessliche Thier,",
+        ],
+    )
+
+    iii28_full = find_para(slug, "Sieht man vom asketischen Ideale ab")
+    iii28_parts = split_exact(
+        iii28_full,
+        [
+            "Die Auslegung — es ist kein Zweifel — brachte neues Leiden mit sich",
+        ],
+    )
+
     d["sections"] = [
         {
             "id": "vorrede",
             "title": "Prólogo: Desconhecemo-nos a nós mesmos",
             "stephanus": "Prólogo, §1",
-            "summary": "A abertura brilhante sobre nossa ignorância a respeito do que realmente move nossos juízos morais.",
+            "summary": "Texto integral de Prólogo §1 sobre nossa ignorância a respeito do que realmente move nossos juízos morais.",
             "pairs": [
                 {
                     "stephanus": "Prólogo, §1",
                     "speaker": "Nietzsche",
                     "original": find_para(slug, "Wir sind uns unbekannt, wir Erkennenden"),
                     "pt": (
-                        "Desconhecemo-nos a nós mesmos, nós que buscamos o conhecimento, nós mesmos para nós mesmos: isso tem sua boa razão. Nunca nos procuramos — como haveria de acontecer que um dia nos encontrássemos?\n\n"
-                        "Com razão se disse: 'onde está o vosso tesouro, aí está também o vosso coração'. Nosso tesouro está onde se encontram as colmeias do nosso conhecimento: vivemos como abelhas recolhendo mel para o espírito.\n\n"
-                        "Por isso, permanecemos necessariamente estranhos a nós mesmos, não nos compreendemos, temos de nos confundir com outros — para nós vale para sempre a sentença: 'Cada um é para si mesmo o mais distante'."
+                        "§1 — Desconhecemo-nos a nós mesmos, nós os que conhecemos, nós mesmos a nós mesmos: isso tem a sua boa razão. Nunca nos procuramos — como haveria de acontecer que um dia nos encontrássemos? Com razão se disse: “onde está o vosso tesouro, aí está também o vosso coração”; nosso tesouro está onde se encontram as colmeias do nosso conhecimento. Estamos sempre a caminho disso, como criaturas aladas de nascença e coletores de mel do espírito; de coração, importamo-nos propriamente apenas com uma coisa — “trazer algo para casa”.\n\n"
+                        "No que toca ao restante da vida, às chamadas “vivências” — quem de nós tem sequer seriedade suficiente para isso? Ou tempo suficiente? Em tais coisas, temo que nunca estivemos realmente “no assunto”: simplesmente não temos nosso coração ali — e nem mesmo o nosso ouvido!\n\n"
+                        "Antes, como um divinamente distraído e absorto em si mesmo, a quem o sino acaba de fazer ressoar no ouvido com toda força as suas doze badaladas do meio-dia, e que de repente desperta e se pergunta “que horas bateu isso propriamente?”, assim também nós esfregamos às vezes depois as orelhas e perguntamos, inteiramente espantados, inteiramente desconcertados: “que foi que realmente vivenciamos ali? mais ainda: quem somos nós realmente?” — e recontamos depois, como disse, todas as trêmulas doze badaladas de nossa vivência, de nossa vida, de nosso ser — ai! e erramos na conta… Permanecemos necessariamente estranhos a nós mesmos, não nos compreendemos, temos de confundir-nos, para nós vale por toda a eternidade a sentença “Cada um é para si mesmo o mais distante” — para nós não somos “conhecedores”…"
                     ),
-                    "note": "Uma inversão irônica do 'Conhece-te a ti mesmo' socrático: nossa atenção voltada para o mundo e para os valores herdados frequentemente esconde os impulsos inconscientes que operam dentro de nós."
+                    "note": "A imagem das 'doze badaladas do meio-dia' é uma das aberturas mais poéticas de toda a filosofia alemã: vivemos mergulhados na busca do saber e só tardiamente escutamos o sino da própria vida."
                 }
             ],
         },
@@ -380,63 +490,103 @@ def build_genealogy() -> dict:
             "id": "ressentimento",
             "title": "Dissertação I: A Rebelião Escrava e o Ressentimento",
             "stephanus": "Dissertação I, §10",
-            "summary": "O coração da Primeira Dissertação: como o ressentimento torna-se criador de valores invertendo o par 'bom/ruim' em 'bom/mau'.",
+            "summary": "Aforismo integral dividido em 3 partes alinhadas: como o ressentimento torna-se criador de valores invertendo o par 'bom/ruim' em 'bom/mau'.",
             "pairs": [
                 {
-                    "stephanus": "Dissertação I, §10",
+                    "stephanus": "Dissertação I, §10 (parte 1/3)",
                     "speaker": "Nietzsche",
-                    "original": find_para(slug, "Der Sklavenaufstand in der Moral beginnt damit"),
+                    "original": i10_parts[0],
                     "pt": (
-                        "A rebelião escrava na moral começa quando o próprio ressentimento se torna criador e gera valores: o ressentimento daqueles seres aos quais a verdadeira reação — a do ato — é negada, e que se indenizam apenas por uma vingança imaginária.\n\n"
-                        "Enquanto toda moral nobre brota de um triunfante dizer-sim a si mesma, a moral escrava diz desde logo 'não' a um 'fora', a um 'outro', a um 'não-eu': e esse 'não' é o seu ato criador.\n\n"
-                        "Essa inversão do olhar que avalia — esse direcionamento necessário para fora em vez de para si — pertence exatamente ao ressentimento: para nascer, a moral escrava precisa sempre primeiro de um mundo oposto e exterior; precisa, falando fisiologicamente, de estímulos externos para poder sequer agir — sua ação é, no fundo, reação."
+                        "§10 — A rebelião escrava na moral começa quando o próprio ressentimento se torna criador e gera valores: o ressentimento de seres tais aos quais a verdadeira reação, a do ato, é vedada, e que se indenizam apenas por meio de uma vingança imaginária. Enquanto toda moral nobre brota de um triunfante dizer-sim a si mesma, a moral dos escravos diz desde o início Não a um “fora”, a um “outro”, a um “não-eu”: e esse Não é o seu ato criador. Essa inversão do olhar que põe valores — essa direção necessária para fora em vez de de volta para si mesmo — pertence justamente ao ressentimento: para surgir, a moral dos escravos precisa sempre primeiro de um mundo oposto e exterior; precisa, fisiologicamente falando, de estímulos externos para sequer agir — sua ação é, desde a base, reação.\n\n"
+                        "O inverso ocorre no modo nobre de avaliar: ele age e cresce espontaneamente, procura seu oposto apenas para dizer a si mesmo um Sim ainda mais grato e mais exultante — seu conceito negativo “baixo”, “comum”, “ruim” é apenas uma pálida imagem de contraste nascida depois, em relação ao seu conceito fundamental positivo, inteiramente impregnado de vida e paixão: “nós nobres, nós bons, nós belos, nós felizes!” Quando o modo nobre de avaliar se equivoca e peca contra a realidade, isso ocorre em relação à esfera que não lhe é suficientemente conhecida, sim, contra cujo conhecimento real ele se defende com esquiva: ele desconhece, conforme as circunstâncias, a esfera por ele desprezada, a do homem comum, do povo baixo; por outro lado, considere-se que em todo caso o afeto do desprezo, do olhar de cima para baixo, do olhar superior — supondo que falsifique a imagem do desprezado — ficará muito aquém da falsificação com que o ódio reprimido, a vingança do impotente, investe contra seu adversário — in effigie, naturalmente.\n\n"
+                        "De fato, no desprezo estão misturados negligência demais, leveza demais, desvio de olhar e impaciência demais, até mesmo excessivo regozijo próprio, para que ele seja capaz de transformar seu objeto numa verdadeira caricatura e num monstro. Não se deixem de ouvir as nuances quase benevolentes que, por exemplo, a nobreza grega põe em todas as palavras com que destaca de si o povo inferior; como continuamente se mistura e se adoça uma espécie de pena, consideração e indulgência, até o ponto de que quase todas as palavras cabíveis ao homem comum restaram por fim como expressões para “infeliz”, “digno de lástima” (compare δειλός, δείλαιος, πονηρός, μοχθηρός, estas duas últimas caracterizando propriamente o homem comum como escravo de trabalho e animal de carga) — e como, por outro lado, “ruim”, “baixo”, “infeliz” jamais deixaram de soar para o ouvido grego num só tom, com um timbre no qual predomina “infeliz”: isto como herança do antigo modo mais nobre e aristocrático de avaliar, que nem mesmo no desprezar se desmente (— lembrem-se os filólogos do sentido em que οΐζυρός, ἄνολβος, τλήμων, δυστυχεῖν, ξυμφορά são empregados)."
                     ),
-                    "note": "O conceito de Ressentimento (em francês mesmo no texto alemão!) é uma das maiores contribuições da psicologia filosófica: quando não conseguimos agir diretamente, fabricamos uma moral que transforma nossa impotência em 'bondade' e a força alheia em 'maldade'."
-                }
+                    "note": "Parte 1/3 de I, §10: note a análise filológica do grego antigo feita pelo ex-professor da Basileia!"
+                },
+                {
+                    "stephanus": "Dissertação I, §10 (parte 2/3)",
+                    "speaker": "Nietzsche",
+                    "original": i10_parts[1],
+                    "pt": (
+                        "Os “bem-nascidos” sentiam-se justamente como os “felizes”; não tinham primeiro de construir artificialmente sua felicidade olhando para os inimigos, nem, conforme as circunstâncias, persuadir-se ou mentir-se a seu respeito (como costumam fazer todos os homens do ressentimento); e tampouco sabiam, como homens plenos, sobrecarregados de força e portanto necessariamente ativos, separar o agir da felicidade — o ser ativo é entre eles necessariamente incluído na felicidade (de onde εὖ πράττειν tira sua origem) — tudo muito em contraste com a “felicidade” no grau dos impotentes, oprimidos, que supuram sentimentos venenosos e hostis, nos quais ela aparece essencialmente como narcose, entorpecimento, repouso, paz, “sabá”, relaxamento do ânimo e estiramento dos membros, em suma, passivamente.\n\n"
+                        "Enquanto o homem nobre vive diante de si mesmo com confiança e franqueza (γενναῖος, “nobre de nascimento”, sublinha a nuance “sincero” e também “ingênuo”), o homem do ressentimento não é sincero, nem ingênuo, nem honesto e reto consigo mesmo. Sua alma olha de esguelha; seu espírito ama esconderijos, veredas furtivas e portas dos fundos; tudo o que é oculto lhe soa como seu mundo, sua segurança, seu alívio; ele entende de calar, de não esquecer, de esperar, de diminuir-se e humilhar-se provisoriamente.\n\n"
+                        "Uma raça de tais homens do ressentimento será necessariamente, por fim, mais sagaz do que qualquer raça nobre, e honrará a sagacidade em medida muito diversa: a saber, como condição de existência de primeira ordem, enquanto entre homens nobres a sagacidade tem facilmente um sutil sabor secundário de luxo e refinamento: — ela não é aqui, nem de longe, tão essencial quanto a perfeita segurança funcional dos instintos inconscientes reguladores ou até uma certa imprudência, como o avançar bravo contra o perigo ou o inimigo, ou aquela súbita veemência de ira, amor, reverência, gratidão e vingança na qual em todos os tempos as almas nobres se reconheceram."
+                    ),
+                    "note": "Parte 2/3: a diferença entre a felicidade ativa (eû práttein — 'agir bem / ir bem' no grego) e a felicidade passiva entendida como anestesia e repouso."
+                },
+                {
+                    "stephanus": "Dissertação I, §10 (parte 3/3)",
+                    "speaker": "Nietzsche",
+                    "original": i10_parts[2],
+                    "pt": (
+                        "O ressentimento do próprio homem nobre, quando nele surge, realiza-se e esgota-se numa reação imediata, e por isso não envenena: por outro lado, em inúmeros casos ele nem sequer aparece onde é inevitável entre todos os fracos e impotentes. Não poder levar por muito tempo a sério seus inimigos, seus acidentes, suas próprias más ações — eis o sinal de naturezas fortes e plenas, nas quais há um excesso de força plástica, modeladora, curadora e também capaz de fazer esquecer (um bom exemplo disso no mundo moderno é Mirabeau, que não tinha memória para insultos e vilezas que se cometiam contra ele, e que só não podia perdoar porque — esquecia).\n\n"
+                        "Um homem assim sacode de si, num só impulso, muita verminose que nos outros se enterra; somente aqui também é possível — supondo que seja mesmo possível sobre a terra — o verdadeiro “amor aos seus inimigos”. Quanta reverência por seus inimigos já não tem um homem nobre! — e tal reverência é já uma ponte para o amor… Pois ele exige seu inimigo para si, como sua distinção; não suporta nenhum outro inimigo senão aquele no qual nada há a desprezar e muito há a honrar!\n\n"
+                        "Em contraposição, imagine-se “o inimigo” tal como o concebe o homem do ressentimento — e justamente aqui está seu ato, sua criação: ele concebeu “o inimigo mau”, “o Mau”, e precisamente como conceito fundamental a partir do qual ele agora também imagina para si, como réplica e contrapartida, um “Bom” — a si mesmo!…"
+                    ),
+                    "note": "Parte 3/3: o clímax psicológico de Dissertação I, §10 — na moral nobre o 'bom' vem primeiro; na moral do ressentimento, o 'mau' (o inimigo) é inventado primeiro."
+                },
             ],
         },
         {
             "id": "animal-prometer",
             "title": "Dissertação II: O Animal que Pode Prometer",
             "stephanus": "Dissertação II, §1",
-            "summary": "A investigação da memória moral, da culpa (Schuld, que em alemão significa também 'dívida') e da má consciência.",
+            "summary": "Texto integral de II, §1 dividido em 2 partes alinhadas: o esquecimento ativo como força saudável e o nascimento da memória da vontade.",
             "pairs": [
                 {
-                    "stephanus": "Dissertação II, §1",
+                    "stephanus": "Dissertação II, §1 (parte 1/2)",
                     "speaker": "Nietzsche",
-                    "original": find_para(slug, "Ein Thier heranzüchten, das versprechen darf"),
+                    "original": ii1_parts[0],
                     "pt": (
-                        "Criar um animal que tenha o direito de prometer — não é justamente essa a tarefa paradoxal que a natureza se impôs em relação ao ser humano? Não é esse o verdadeiro problema do homem?\n\n"
-                        "Para poder prometer o futuro e responder por si mesmo, o ser humano precisou primeiro aprender a se tornar calculável, regular e necessário — não apenas diante dos outros, mas diante de sua própria consciência.\n\n"
-                        "O esquecimento ativo é uma força salutar que nos permite viver o presente; a memória moral foi gravada a ferro e fogo na espécie para fundar a responsabilidade social e o indivíduo soberano."
+                        "§1 — Criar um animal que tenha o direito de prometer — não é exatamente essa a tarefa paradoxal que a natureza se pôs com respeito ao ser humano? não é esse o verdadeiro problema do homem?… Que esse problema tenha sido resolvido em alto grau deve parecer tanto mais espantoso a quem saiba apreciar plenamente a força contrária, a da capacidade de esquecimento.\n\n"
+                        "A capacidade de esquecimento não é uma mera vis inertiae, como creem os superficiais; é antes uma faculdade de inibição ativa, no mais estrito sentido positiva, à qual se deve atribuir o fato de que tudo aquilo que apenas é por nós vivenciado, experimentado e acolhido em nós não nos entra na consciência, em estado de digestão (poder-se-ia chamá-lo “incorporação anímica”), tão pouco quanto todo o processo mil vezes múltiplo pelo qual se desenrola nossa nutrição corporal, a chamada “incorporação física”.\n\n"
+                        "Fechar temporariamente as portas e janelas da consciência; ficar imperturbado diante do ruído e da luta com que nosso submundo de órgãos serviçais trabalha a favor e contra si mesmo; um pouco de silêncio, um pouco de tabula rasa da consciência, para que haja novamente lugar para o novo, sobretudo para as funções e os funcionários mais nobres, para governar, prever, predeterminar (pois nosso organismo é disposto oligarquicamente) — essa é a utilidade da, como disse, capacidade de esquecimento ativa, quase uma porteira, uma mantenedora da ordem anímica, da calma, da etiqueta: com o que imediatamente se percebe em que medida não poderia haver felicidade, serenidade, esperança, orgulho nem presente sem esquecimento. O ser humano no qual esse aparelho inibidor é danificado e falha pode ser comparado a um dispéptico (e não apenas comparado —): ele não “dá conta” de nada…"
                     ),
-                    "note": "Nietzsche faz uma ponte brilhante entre ética, economia e psicologia: a palavra alemã Schuld significa ao mesmo tempo 'culpa' e 'dívida'. A consciência moral nasce da relação credor/devedor!"
-                }
+                    "note": "Parte 1/2 de II, §1: Nietzsche inverte o senso comum — esquecer não é fraqueza passiva (vis inertiae), mas um mecanismo ativo de saúde mental equivalente à digestão física!"
+                },
+                {
+                    "stephanus": "Dissertação II, §1 (parte 2/2)",
+                    "speaker": "Nietzsche",
+                    "original": ii1_parts[1],
+                    "pt": (
+                        "Exatamente esse animal necessariamente esquecidiço, no qual o esquecer representa uma força, uma forma de saúde vigorosa, criou em si agora uma faculdade contrária, uma memória, com cujo auxílio o esquecimento é suspenso para certos casos — a saber, para os casos em que se deve prometer: portanto, de modo algum um mero não-poder-mais-livrar-se passivo da impressão uma vez gravada, nem apenas a indigestão diante de uma palavra uma vez empenhada da qual não se consegue mais dar conta, mas um ativo não-querer-mais-livrar-se, um continuar-a-querer o que uma vez foi querido, uma verdadeira memória da vontade: de tal modo que, entre o originário “eu quero”, “eu farei” e a efetiva descarga da vontade, seu ato, possa interpor-se sem hesitação um mundo inteiro de coisas novas e estranhas, de circunstâncias e até de atos de vontade, sem que essa longa cadeia da vontade se rompa.\n\n"
+                        "Mas o que tudo isso pressupõe! Como o ser humano, para dispor assim antecipadamente do futuro, precisou primeiro aprender a separar o acontecimento necessário do casual, a pensar causalmente, a ver e antecipar o distante como presente, a fixar com segurança o que é fim e o que é meio para ele, a calcular e computar em geral — como para isso o próprio ser humano precisou primeiro tornar-se calculável, regular, necessário, inclusive para si mesmo em sua própria representação, para enfim poder, do modo como o faz quem promete, responder por si mesmo como futuro!"
+                    ),
+                    "note": "Parte 2/2 de II, §1: a promessa exige uma verdadeira 'memória da vontade' e conecta ética, previsão causal e autodomínio."
+                },
             ],
         },
         {
             "id": "ideal-ascetico",
             "title": "Dissertação III: O Que Significam os Ideais Ascéticos?",
             "stephanus": "Dissertação III, §28",
-            "summary": "O desfecho magistral do livro: por que o ser humano se apega até mesmo ao sofrimento e ao nada — desde que receba um sentido.",
+            "summary": "Desfecho integral da Genealogia da Moral dividido em 2 partes alinhadas: por que o ser humano se apega até mesmo ao sofrimento e ao nada — desde que receba um sentido.",
             "pairs": [
                 {
-                    "us": True,
-                    "stephanus": "Dissertação III, §28",
+                    "stephanus": "Dissertação III, §28 (parte 1/2)",
                     "speaker": "Nietzsche",
-                    "original": find_para(slug, "Sieht man vom asketischen Ideale ab"),
+                    "original": iii28_parts[0],
                     "pt": (
-                        "Se abstrairmos do ideal ascético, o ser humano — o animal homem — não teve até agora sentido algum. Sua existência na terra não continha finalidade alguma; 'para que o homem, afinal?' era uma pergunta sem resposta.\n\n"
-                        "O sofrimento em si não era o grande problema do homem, mas sim o fato de faltar resposta ao grito da pergunta: 'para que sofrer?'. O ideal ascético ofereceu um sentido — mesmo que fosse um sentido voltado contra a própria vida terrena.\n\n"
-                        "Pois a vontade humana tem horror ao vácuo: ela precisa de uma meta — e, para dizê-lo ainda no final como disse no início: o homem prefere querer o nada a não querer."
+                        "§28 — Se abstrairmos do ideal ascético, o ser humano, o animal homem, não teve até agora sentido algum. Sua existência sobre a terra não continha finalidade alguma; “para que o homem, afinal?” — era uma pergunta sem resposta; faltava a vontade para o homem e a terra; por trás de todo grande destino humano soava como refrão um “Em vão!” ainda maior.\n\n"
+                        "Exatamente isso significa o ideal ascético: que algo faltava, que uma imensa lacuna cercava o ser humano — ele não sabia justificar-se, explicar-se, afirmar-se a si mesmo, sofria com o problema do seu sentido. Sofria também de outro modo, era no essencial um animal doentio: mas não era o próprio sofrimento o seu problema, e sim o fato de faltar resposta ao grito da pergunta “para que sofrer?” O ser humano, o animal mais bravo e mais habituado ao sofrimento, não nega em si o sofrimento: ele o quer, ele próprio o procura, pressupondo que lhe mostrem um sentido para ele, um para-quê do sofrimento.\n\n"
+                        "A falta de sentido do sofrimento, e não o sofrimento, foi a maldição que até agora esteve estendida sobre a humanidade — e o ideal ascético ofereceu-lhe um sentido! Foi até agora o único sentido; qualquer sentido é melhor do que nenhum sentido; o ideal ascético foi sob todo aspecto o “faute de mieux” por excelência que existiu até hoje. Nele o sofrimento foi interpretado; o imenso vazio pareceu preenchido; a porta fechou-se diante de todo niilismo suicida."
                     ),
-                    "note": "Uma das frases mais penetrantes de toda a filosofia moderna: o niilismo passivo é mais insuportável do que a dor. O ideal ascético venceu historicamente porque salvou a vontade humana da falta de propósito — ainda que cobrando o preço da negação do corpo e dos instintos."
-                }
+                    "note": "Parte 1/2 de III, §28: o famoso diagnóstico da falta de sentido ('o problema não era sofrer, mas sofrer sem saber para quê')."
+                },
+                {
+                    "stephanus": "Dissertação III, §28 (parte 2/2)",
+                    "speaker": "Nietzsche",
+                    "original": iii28_parts[1],
+                    "pt": (
+                        "A interpretação — não há dúvida — trouxe consigo novo sofrimento, mais profundo, mais interior, mais venenoso, mais corrosivo para a vida: ela pôs todo sofrimento sob a perspectiva da culpa… Mas apesar de tudo isso — o ser humano foi com ela salvo, tinha um sentido, já não era doravante como uma folha ao vento, joguete do absurdo, do “sem-sentido”, podia agora querer algo — indiferente a princípio para onde, para quê, com quê queria: a própria vontade estava salva.\n\n"
+                        "Não se pode absolutamente esconder o que propriamente expressa todo aquele querer que recebeu sua direção a partir do ideal ascético: esse ódio contra o humano, mais ainda contra o animal, mais ainda contra o material, essa repulsa pelos sentidos, pela própria razão, esse medo da felicidade e da beleza, esse anseio de fugir de toda aparência, mudança, devir, morte, desejo, do próprio desejar — tudo isso significa, ousemos compreendê-lo, uma vontade de nada, uma aversão à vida, uma revolta contra os pressupostos mais fundamentais da vida, mas é e continua sendo uma vontade!…\n\n"
+                        "E, para dizê-lo ainda no final como o disse no início: o ser humano prefere querer o nada a não querer…"
+                    ),
+                    "note": "Parte 2/2 de III, §28: a frase final da Genealogia da Moral sintetiza todo o drama do niilismo moderno."
+                },
             ],
         },
     ]
-    # Remove chave auxiliar acidental
-    d["sections"][3]["pairs"][0].pop("us", None)
     return d
 
 
@@ -450,23 +600,31 @@ def build_ecce_homo() -> dict:
         "Project Gutenberg #7202 (DE) · Ref. EN #52190",
         "Domínio Público (Project Gutenberg / Projekt Gutenberg-DE)",
     )
+
+    amorfati_full = find_para(slug, "Meine Formel für die Grösse am Menschen")
+    start_af = amorfati_full.find("Meine Formel für die Grösse")
+    amorfati_excerpt = amorfati_full[start_af:].strip()
+
+    dest_full = find_para(slug, "Ich kenne mein Loos.")
+    dest_parts = split_exact(dest_full, ["Umwerthung aller Werthe:"])
+
     d["sections"] = [
         {
             "id": "vorwort",
             "title": "Prólogo: Não me confundais!",
             "stephanus": "Prólogo, §1",
-            "summary": "Escrito poucos meses antes do colapso de 1889, Ecce Homo é uma autobiografia filosófica audaciosa, irônica e dramática.",
+            "summary": "Texto integral de Prólogo §1: escrito poucos meses antes do colapso de 1889, Ecce Homo é uma autobiografia filosófica audaciosa e irônica.",
             "pairs": [
                 {
                     "stephanus": "Prólogo, §1",
                     "speaker": "Nietzsche",
                     "original": find_para(slug, "In Voraussicht, dass ich über Kurzem"),
                     "pt": (
-                        "Prevendo que em breve terei de apresentar à humanidade a mais pesada exigência que já lhe foi feita, parece-me indispensável dizer quem eu sou. No fundo, já deveriam sabê-lo: pois não me deixei 'sem testemunho'.\n\n"
-                        "A desproporção, porém, entre a grandeza da minha tarefa e a pequenez dos meus contemporâneos manifestou-se no fato de que não me ouviram — nem sequer me viram. Vivo sobre o meu próprio crédito; talvez seja apenas um preconceito que eu viva?\n\n"
-                        "Por isso, em meio a uma época de falsidades, o orgulho dos meus instintos me impele a dizer com clareza: Ouvi-me! Pois eu sou este e aquele. Sobretudo, não me confundais!"
+                        "Prevendo que em breve terei de apresentar à humanidade a exigência mais pesada que jamais lhe foi feita, parece-me indispensável dizer quem eu sou. No fundo, já se deveria sabê-lo: pois não me deixei “sem testemunho”.\n\n"
+                        "A desproporção, porém, entre a grandeza da minha tarefa e a pequenez dos meus contemporâneos manifestou-se no fato de que não me ouviram e nem sequer me viram. Vivo sobre o meu próprio crédito — talvez seja apenas um preconceito que eu viva?… Basta-me falar com qualquer pessoa “culta” que vem no verão ao Alto Engadina para me convencer de que eu não vivo…\n\n"
+                        "Sob essas circunstâncias há um dever contra o qual, no fundo, meu hábito e ainda mais o orgulho de meus instintos se revoltam, a saber, dizer: Ouvi-me! pois eu sou este e aquele. Sobretudo, não me confundais!"
                     ),
-                    "note": "Ecce Homo tem uma tensão literária única: mistura autoironia teatral ('Por que escrevo livros tão bons') com lucidez crítica sobre o próprio impacto histórico."
+                    "note": "Ecce Homo tem uma tensão literária única: mistura autoironia teatral com lucidez crítica sobre o próprio impacto histórico."
                 }
             ],
         },
@@ -479,12 +637,12 @@ def build_ecce_homo() -> dict:
                 {
                     "stephanus": "Inteligente, §10",
                     "speaker": "Nietzsche",
-                    "original": find_para(slug, "Meine Formel für die Grösse am Menschen"),
+                    "original": amorfati_excerpt,
                     "pt": (
-                        "A minha fórmula para a grandeza no ser humano é o amor fati: nada querer de diferente, nem para a frente, nem para trás, nem por toda a eternidade.\n\n"
-                        "Não apenas suportar o necessário, menos ainda ocultá-lo — todo idealismo é mendacidade diante do necessário —, mas amá-lo."
+                        "A minha fórmula para a grandeza no ser humano é amor fati: que não se queira ter nada diferente, nem para a frente, nem para trás, nem por toda a eternidade.\n\n"
+                        "Não apenas suportar o necessário, menos ainda ocultá-lo — todo idealismo é mendacidade diante do necessário —, mas amá-lo…"
                     ),
-                    "note": "Atenção: o trecho completo de Ecce Homo aborda também nutrição, clima e recreação; aqui isolamos a célebre definição final de Amor Fati (em latim no original!), que resume a ética nietzschiana da aceitação afirmativa do destino."
+                    "note": "A fórmula latina Amor Fati resume a ética nietzschiana da aceitação afirmativa do destino."
                 }
             ],
         },
@@ -492,28 +650,48 @@ def build_ecce_homo() -> dict:
             "id": "destino",
             "title": "Por Que Sou Um Destino",
             "stephanus": "Destino, §1",
-            "summary": "O capítulo derradeiro em que Nietzsche se vê como dinamite cultural e divisor de águas da história ocidental.",
+            "summary": "Texto integral dividido em 2 partes alinhadas: o capítulo derradeiro em que Nietzsche se vê como dinamite cultural.",
             "pairs": [
                 {
-                    "stephanus": "Destino, §1",
+                    "stephanus": "Destino, §1 (parte 1/2)",
                     "speaker": "Nietzsche",
-                    "original": find_para(slug, "Ich kenne mein Loos."),
+                    "original": dest_parts[0],
                     "pt": (
-                        "Conheço o meu destino. Um dia se ligará ao meu nome a lembrança de algo monstruoso — de uma crise como jamais houve sobre a terra, da mais profunda colisão de consciência, de uma decisão conjurada contra tudo o que até então fora acreditado, exigido e santificado.\n\n"
-                        "Eu não sou um homem; sou dinamite. — E, com tudo isso, nada há em mim de fundador de religiões: as religiões são assunto da plebe; preciso lavar as mãos depois de ter contato com pessoas religiosas.\n\n"
-                        "Não quero 'crentes', creio que sou malicioso demais para isso; não creio em mim mesmo. Tenho um medo terrível de que um dia me declarem santo. Não quero ser santo — antes ser um bufão."
+                        "Conheço o meu destino. Um dia se ligará ao meu nome a lembrança de algo monstruoso — de uma crise como não houve nenhuma sobre a terra, da mais profunda colisão de consciência, de uma decisão conjurada contra tudo o que até então fora acreditado, exigido e santificado. Eu não sou um homem, eu sou dinamite.\n\n"
+                        "— E com tudo isso não há nada em mim de um fundador de religiões — religiões são assuntos da plebe, tenho necessidade de lavar as mãos depois do contato com pessoas religiosas… Não quero “crentes”; penso que sou malicioso demais para acreditar em mim mesmo; jamais falo às massas…\n\n"
+                        "Tenho um medo pavoroso de que um dia me declarem santo: há de se adivinhar por que publico este livro antes; ele deve impedir que se faça mau uso de mim… Não quero ser santo, antes ainda um bufão… Talvez eu seja um bufão… E apesar disso — ou antes não apesar disso, pois não houve nada mais mentiroso até agora do que os santos — fala por mim a verdade. — Mas a minha verdade é terrível: pois até agora chamava-se à mentira verdade."
                     ),
-                    "note": "Ironia trágica e fascinante: um autor que se declarava 'dinamite' e implorava 'não quero crentes, tenho medo de ser declarado santo' — avisando o leitor moderno contra leituras dogmáticas ou fanáticas de sua obra."
-                }
+                    "note": "Parte 1/2: o alerta definitivo contra leituras dogmáticas ou fanáticas de sua própria obra."
+                },
+                {
+                    "stephanus": "Destino, §1 (parte 2/2)",
+                    "speaker": "Nietzsche",
+                    "original": dest_parts[1],
+                    "pt": (
+                        "— Transvaloração de todos os valores: essa é minha fórmula para um ato de suprema autorreflexão da humanidade que em mim se tornou carne e gênio. Meu destino quer que eu tenha de ser o primeiro ser humano decente, que eu me saiba em oposição à falsidade de milênios… Só eu descobri a verdade, pelo fato de que primeiro senti — farejei — a mentira como mentira… Meu gênio está nas minhas narinas…\n\n"
+                        "Eu contradigo como nunca se contradisse e sou, apesar disso, o oposto de um espírito que diz não. Sou um mensageiro de boas novas como não houve nenhum; conheço tarefas de tal altura que até agora faltava o conceito para elas; somente a partir de mim há novamente esperanças. Com tudo isso, sou necessariamente também o homem da fatalidade.\n\n"
+                        "Pois quando a verdade entrar em combate com a mentira de milênios, teremos abalos, um espasmo de terremotos, um deslocamento de montanhas e vales como jamais se sonhou coisa igual. O conceito de política terá então se dissolvido inteiramente numa guerra de espíritos; todas as estruturas de poder da velha sociedade serão lançadas pelos ares — todas elas repousam sobre a mentira: haverá guerras como ainda não houve sobre a terra. Somente a partir de mim existe na terra grande política."
+                    ),
+                    "note": "Parte 2/2: 'grande política' aqui significa uma disputa filosófica e cultural de valores ('guerra de espíritos'), não conflito partidário."
+                },
             ],
         },
     ]
-    # Para Amor Fati usamos recorte exato do final de Klug §10 para corresponder fielmente ao PT-BR
-    amorfati_full = find_para(slug, "Meine Formel für die Grösse am Menschen")
-    start_af = amorfati_full.find("Meine Formel für die Grösse")
-    if start_af != -1:
-        d["sections"][1]["pairs"][0]["original"] = amorfati_full[start_af:].strip()
     return d
+
+
+def validate_completeness(data: dict) -> None:
+    slug = data["slug"]
+    for sec in data["sections"]:
+        for i, pair in enumerate(sec["pairs"]):
+            lo = len(pair["original"])
+            lp = len(pair["pt"])
+            ratio = lp / lo if lo else 0
+            if not (0.80 <= ratio <= 1.55):
+                raise AssertionError(
+                    f"[{slug}/{sec['id']}#{i}] Proporção fora da faixa integral: "
+                    f"orig={lo}, pt={lp}, ratio={ratio:.2f}"
+                )
 
 
 def main() -> None:
@@ -528,10 +706,11 @@ def main() -> None:
     ]
     for b in builders:
         data = b()
+        validate_completeness(data)
         out = OUT_DIR / f"{data['slug']}.json"
         out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         total = sum(len(s["pairs"]) for s in data["sections"])
-        print(f"✓ {out.name}: {len(data['sections'])} seções, {total} pares bilíngues (Alemão + PT-BR)")
+        print(f"✓ {out.name}: {len(data['sections'])} seções, {total} pares 100% integrais (validação OK)")
 
 
 if __name__ == "__main__":

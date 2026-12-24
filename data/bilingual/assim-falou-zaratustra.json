@@ -7,7 +7,7 @@
   "originalSourceLabel": "Alemão (Original · Domínio Público)",
   "originalSourceUrl": "https://www.gutenberg.org/ebooks/7205",
   "originalLicense": "Domínio Público (Project Gutenberg / Projekt Gutenberg-DE)",
-  "translationMethod": "Tradução didática por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
+  "translationMethod": "Tradução integral por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
   "sourceRef": "Project Gutenberg #7205 (DE) · Ref. EN #1998",
   "sections": [
     {
@@ -21,7 +21,7 @@
           "speaker": "Zaratustra",
           "original": "Ich lehre euch den Übermenschen. Der Mensch ist Etwas, das überwunden werden soll. Was habt ihr gethan, ihn zu überwinden?",
           "pt": "Eu vos ensino o Além-do-Homem (Übermensch). O homem é algo que deve ser superado. Que fizestes para superá-lo?",
-          "note": "O termo alemão Übermensch (frequentemente traduzido como 'super-homem' ou 'além-do-homem') nada tem a ver com superioridade biológica ou heróis de quadrinhos: designa um ideal criador de sentido próprio após o ocaso dos valores absolutos tradicionais."
+          "note": "O termo alemão Übermensch designa um ideal criador de sentido próprio após o ocaso dos valores absolutos tradicionais."
         }
       ]
     },
@@ -29,21 +29,21 @@
       "id": "tres-metamorfoses",
       "title": "Das Três Metamorfoses do Espírito",
       "stephanus": "Parte I, §1",
-      "summary": "Uma das alegorias mais famosas da filosofia moderna: como o espírito passa do peso do dever (Camelo) para a recusa (Leão) até a criação inocente (Criança).",
+      "summary": "Como o espírito passa do peso do dever (Camelo) para a recusa (Leão) até a criação inocente (Criança).",
       "pairs": [
         {
           "stephanus": "Parte I, §1",
           "speaker": "Zaratustra",
           "original": "Drei Verwandlungen nenne ich euch des Geistes: wie der Geist zum Kamele wird, und zum Löwen das Kameel, und zum Kinde zuletzt der Löwe.",
           "pt": "Três metamorfoses vos nomeio do espírito: como o espírito se torna camelo, e o camelo leão, e o leão, por fim, criança.",
-          "note": "Veja o diagrama interativo das Três Metamorfoses na aba de estudo! Cada figura representa uma relação com os valores: carregar (Camelo), destruir o 'Tu deves' (Leão) e criar o 'Eu quero' / 'Sagrado dizer-sim' (Criança)."
+          "note": "Veja o diagrama interativo das Três Metamorfoses na aba de estudo!"
         },
         {
           "stephanus": "Parte I, §1",
           "speaker": "Zaratustra",
           "original": "Unschuld ist das Kind und Vergessen, ein Neubeginnen, ein Spiel, ein aus sich rollendes Rad, eine erste Bewegung, ein heiliges Ja-sagen.",
           "pt": "Inocência é a criança, e esquecimento; um novo começo, um jogo, uma roda que gira por si mesma, um primeiro movimento, um sagrado dizer-sim.",
-          "note": "O leão conquista a liberdade ('não'), mas não pode criar novos valores. Apenas a criança — com sua inocência criativa e capacidade de brincar sem ressentimento — inaugura um novo mundo."
+          "note": "Apenas a criança — com sua inocência criativa e capacidade de brincar sem ressentimento — inaugura um novo mundo."
         }
       ]
     },
@@ -58,7 +58,7 @@
           "speaker": "Zaratustra",
           "original": "Aber der Erwachte, der Wissende sagt: Leib bin ich ganz und gar, und Nichts ausserdem; und Seele ist nur ein Wort für ein Etwas am Leibe.",
           "pt": "Mas o desperto, o sabedor, diz: corpo sou eu por inteiro, e nada além disso; e alma é apenas uma palavra para algo no corpo.",
-          "note": "Compare diretamente com o Fedro e A República de Platão: lá a alma imortal conduz o corpo mortal; aqui Zaratustra afirma que a consciência e o 'eu' são instrumentos da grande inteligência fisiológica do corpo."
+          "note": "Compare diretamente com o Fedro e A República de Platão: lá a alma imortal conduz o corpo mortal; aqui a consciência é instrumento da grande inteligência fisiológica do corpo."
         }
       ]
     },
@@ -73,7 +73,7 @@
           "speaker": "Zaratustra",
           "original": "„Wir haben das Glück erfunden“—sagen die letzten Menschen und blinzeln.",
           "pt": "“Nós inventamos a felicidade” — dizem os últimos homens, e piscam os olhos.",
-          "note": "O 'último homem' é a figura mais profética de Nietzsche: uma sociedade anestesiada por conforto, entretenimento superficial e aversão a qualquer conflito interior — incapaz de gestar 'uma estrela dançante'."
+          "note": "O 'último homem' retrata uma sociedade anestesiada por conforto e aversão a qualquer conflito interior."
         }
       ]
     }
