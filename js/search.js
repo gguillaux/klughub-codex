@@ -41,6 +41,15 @@ export function initSearch({ catalog, glossary }) {
       tokens: normalize(`bilingue traducao ia leitura ${w.title} ${w.englishTitle}`),
       action: () => navigate(`#/obra/${w.slug}/leitura`),
     })),
+    ...catalog.works.flatMap((w) =>
+      (w.canonicalHighlights || []).map((h) => ({
+        kind: "Passagem",
+        title: `${h.title} (${w.title})`,
+        snippet: `Stephanus ${h.stephanus} — ${h.snippet}`,
+        tokens: normalize(`${h.title} ${h.stephanus} ${h.snippet} ${w.title} passagem trecho`),
+        action: () => navigate(h.tab === "leitura" ? `#/obra/${w.slug}/leitura` : `#/obra/${w.slug}`),
+      }))
+    ),
     ...DIAGRAM_CATALOG.map((d) => ({
       kind: "Diagrama",
       title: d.title,

@@ -1,5 +1,7 @@
 // Diagrama Interativo 1: O Julgamento de Sócrates (399 a.C.) & Simulador do Elenchus
 
+let instanceCounter = 0;
+
 const PHASES = [
   {
     id: "acusacao",
@@ -38,11 +40,12 @@ const ELENCHUS_STEPS = [
 ];
 
 export function mountTrialDiagram(el) {
+  const uid = `trial-${++instanceCounter}`;
   let activePhase = 1;
   let elenchusStep = 0;
 
   el.innerHTML = `
-    <div class="diagram-card">
+    <div class="diagram-card" data-uid="${uid}">
       <div class="diagram-header">
         <div>
           <span class="diagram-eyebrow">Ilustração Interativa · Apologia de Sócrates</span>
@@ -51,7 +54,7 @@ export function mountTrialDiagram(el) {
         </div>
       </div>
 
-      <div class="chip-bar" id="trial-phase-bar">
+      <div class="chip-bar" data-role="phase-bar">
         ${PHASES.map((p, i) => `<button type="button" class="chip-btn${i === activePhase ? " active" : ""}" data-phase="${i}">${p.label}</button>`).join("")}
       </div>
 
@@ -60,39 +63,39 @@ export function mountTrialDiagram(el) {
           <rect x="0" y="0" width="640" height="160" fill="transparent" />
           <text x="20" y="34" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="var(--text)">Proporção do júri (~500 cidadãos)</text>
           <rect x="20" y="52" width="600" height="44" rx="10" fill="var(--bg-elevated)" stroke="var(--border-strong)" stroke-width="1.5" />
-          <rect id="trial-bar-guilty" x="20" y="52" width="336" height="44" rx="10" fill="var(--crimson)" />
-          <rect id="trial-bar-acquit" x="356" y="52" width="264" height="44" rx="10" fill="var(--teal)" />
-          <text id="trial-txt-guilty" x="36" y="79" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#ffffff">280 condenam</text>
-          <text id="trial-txt-acquit" x="604" y="79" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#ffffff">220 absolvem</text>
-          <text id="trial-note" x="20" y="128" font-family="Inter, sans-serif" font-size="12" fill="var(--text-muted)"></text>
+          <rect data-role="bar-guilty" x="20" y="52" width="336" height="44" rx="10" fill="var(--crimson)" />
+          <rect data-role="bar-acquit" x="356" y="52" width="264" height="44" rx="10" fill="var(--teal)" />
+          <text data-role="txt-guilty" x="36" y="79" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#ffffff">280 condenam</text>
+          <text data-role="txt-acquit" x="604" y="79" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="13" font-weight="700" fill="#ffffff">220 absolvem</text>
+          <text data-role="note" x="20" y="128" font-family="Inter, sans-serif" font-size="12" fill="var(--text-muted)"></text>
           <line x1="320" y1="45" x2="320" y2="104" stroke="var(--gold)" stroke-width="2" stroke-dasharray="4 3" />
           <text x="320" y="148" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" fill="var(--gold)">Maioria (251 votos)</text>
         </svg>
       </div>
 
-      <div class="diagram-panel" id="trial-phase-panel"></div>
+      <div class="diagram-panel" data-role="phase-panel"></div>
 
       <div style="margin-top: 1.15rem; padding-top: 1rem; border-top: 1px solid var(--border);">
         <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:0.5rem; margin-bottom:0.6rem;">
           <span class="diagram-eyebrow">Simulador do Elenchus (24c–25c)</span>
           <div style="display:flex; gap:0.4rem;">
-            <button type="button" class="btn btn-secondary btn-sm" id="el-prev">← Anterior</button>
-            <button type="button" class="btn btn-primary btn-sm" id="el-next">Próximo passo →</button>
+            <button type="button" class="btn btn-secondary btn-sm" data-role="el-prev">← Anterior</button>
+            <button type="button" class="btn btn-primary btn-sm" data-role="el-next">Próximo passo →</button>
           </div>
         </div>
-        <div class="diagram-panel" id="el-panel" style="margin-top:0;"></div>
+        <div class="diagram-panel" data-role="el-panel" style="margin-top:0;"></div>
       </div>
     </div>
   `;
 
   function paintPhase() {
     const p = PHASES[activePhase];
-    const gBar = el.querySelector("#trial-bar-guilty");
-    const aBar = el.querySelector("#trial-bar-acquit");
-    const gTxt = el.querySelector("#trial-txt-guilty");
-    const aTxt = el.querySelector("#trial-txt-acquit");
-    const note = el.querySelector("#trial-note");
-    const panel = el.querySelector("#trial-phase-panel");
+    const gBar = el.querySelector('[data-role="bar-guilty"]');
+    const aBar = el.querySelector('[data-role="bar-acquit"]');
+    const gTxt = el.querySelector('[data-role="txt-guilty"]');
+    const aTxt = el.querySelector('[data-role="txt-acquit"]');
+    const note = el.querySelector('[data-role="note"]');
+    const panel = el.querySelector('[data-role="phase-panel"]');
 
     if (p.guilty === 0 && p.acquitted === 0) {
       gBar.setAttribute("width", "0");
@@ -119,29 +122,29 @@ export function mountTrialDiagram(el) {
 
   function paintElenchus() {
     const s = ELENCHUS_STEPS[elenchusStep];
-    el.querySelector("#el-panel").innerHTML = `
+    el.querySelector('[data-role="el-panel"]').innerHTML = `
       <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--gold); margin-bottom: 0.25rem;">
         ${s.step} · ${s.speaker}
       </div>
       <p style="font-family: var(--font-serif); font-size: 1.03rem; color: var(--text);">${s.text}</p>
     `;
-    el.querySelector("#el-prev").disabled = elenchusStep === 0;
-    el.querySelector("#el-next").disabled = elenchusStep === ELENCHUS_STEPS.length - 1;
+    el.querySelector('[data-role="el-prev"]').disabled = elenchusStep === 0;
+    el.querySelector('[data-role="el-next"]').disabled = elenchusStep === ELENCHUS_STEPS.length - 1;
   }
 
-  el.querySelector("#trial-phase-bar").addEventListener("click", (e) => {
+  el.querySelector('[data-role="phase-bar"]').addEventListener("click", (e) => {
     const btn = e.target.closest("[data-phase]");
     if (!btn) return;
     activePhase = Number(btn.dataset.phase);
     paintPhase();
   });
-  el.querySelector("#el-prev").addEventListener("click", () => {
+  el.querySelector('[data-role="el-prev"]').addEventListener("click", () => {
     if (elenchusStep > 0) {
       elenchusStep--;
       paintElenchus();
     }
   });
-  el.querySelector("#el-next").addEventListener("click", () => {
+  el.querySelector('[data-role="el-next"]').addEventListener("click", () => {
     if (elenchusStep < ELENCHUS_STEPS.length - 1) {
       elenchusStep++;
       paintElenchus();

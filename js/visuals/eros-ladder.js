@@ -1,5 +1,7 @@
 // Diagrama Interativo 3: Escada de Eros (Diotima) & Os 7 Discursos (O Banquete)
 
+let instanceCounter = 0;
+
 const STEPS = [
   { n: 1, title: "Um belo corpo", tag: "Sensível", desc: "A iniciação começa no encantamento concreto por uma única pessoa bela — Eros nasce da experiência real, não de abstrações frias." },
   { n: 2, title: "Todos os belos corpos", tag: "Generalização", desc: "O amante descobre que a beleza num corpo é irmã da beleza em outro, libertando-se da possessividade exclusiva." },
@@ -20,11 +22,12 @@ const SPEECHES = [
 ];
 
 export function mountErosLadderDiagram(el) {
+  const uid = `eros-${++instanceCounter}`;
   let activeStep = 5;
   let activeSpeech = 5;
 
   el.innerHTML = `
-    <div class="diagram-card">
+    <div class="diagram-card" data-uid="${uid}">
       <div class="diagram-header">
         <div>
           <span class="diagram-eyebrow">Ilustração Interativa · O Banquete</span>
@@ -40,7 +43,7 @@ export function mountErosLadderDiagram(el) {
             const h = 44 + i * 32;
             const y = 216 - h;
             return `
-              <g class="eros-step" data-step="${i}" style="cursor:pointer;">
+              <g class="eros-step" data-step="${i}" role="button" tabindex="0" aria-label="Degrau ${s.n}: ${s.title}" style="cursor:pointer;">
                 <rect x="${x}" y="${y}" width="88" height="${h}" rx="8" fill="${i === activeStep ? "var(--accent)" : "var(--bg-elevated)"}" stroke="${i === activeStep ? "var(--gold)" : "var(--border-strong)"}" stroke-width="${i === activeStep ? "2.5" : "1.2"}" />
                 <text x="${x + 44}" y="${y + 22}" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="${i === activeStep ? "#ffffff" : "var(--gold)"}">Degrau ${s.n}</text>
                 <text x="${x + 44}" y="${y + 39}" text-anchor="middle" font-family="Inter, sans-serif" font-size="9.5" font-weight="600" fill="${i === activeStep ? "#f5f7fa" : "var(--text-secondary)"}">${s.tag}</text>
@@ -50,14 +53,14 @@ export function mountErosLadderDiagram(el) {
         </svg>
       </div>
 
-      <div class="diagram-panel" id="eros-step-panel"></div>
+      <div class="diagram-panel" data-role="step-panel"></div>
 
       <div style="margin-top: 1.15rem; padding-top: 1rem; border-top: 1px solid var(--border);">
         <div class="diagram-eyebrow" style="margin-bottom: 0.5rem;">Comparador dos 7 Oradores do Banquete</div>
-        <div class="chip-bar" id="speech-bar">
+        <div class="chip-bar" data-role="speech-bar">
           ${SPEECHES.map((sp, i) => `<button type="button" class="chip-btn${i === activeSpeech ? " active" : ""}" data-speech="${i}">${i + 1}. ${sp.who}</button>`).join("")}
         </div>
-        <div class="diagram-panel" id="speech-panel" style="margin-top:0;"></div>
+        <div class="diagram-panel" data-role="speech-panel" style="margin-top:0;"></div>
       </div>
     </div>
   `;
@@ -74,7 +77,7 @@ export function mountErosLadderDiagram(el) {
       texts[0].setAttribute("fill", isAct ? "#ffffff" : "var(--gold)");
       texts[1].setAttribute("fill", isAct ? "#f5f7fa" : "var(--text-secondary)");
     });
-    el.querySelector("#eros-step-panel").innerHTML = `
+    el.querySelector('[data-role="step-panel"]').innerHTML = `
       <h4>Degrau ${s.n}: ${s.title} <span style="font-family:var(--font-mono); font-size:0.72rem; color:var(--gold);">(${s.tag})</span></h4>
       <p>${s.desc}</p>
     `;
@@ -82,7 +85,7 @@ export function mountErosLadderDiagram(el) {
 
   function paintSpeech() {
     const sp = SPEECHES[activeSpeech];
-    el.querySelector("#speech-panel").innerHTML = `
+    el.querySelector('[data-role="speech-panel"]').innerHTML = `
       <h4>${sp.who} <span style="font-family:var(--font-mono); font-size:0.72rem; color:var(--text-muted);">· ${sp.role}</span></h4>
       <p>${sp.thesis}</p>
     `;
@@ -90,12 +93,20 @@ export function mountErosLadderDiagram(el) {
   }
 
   el.querySelectorAll(".eros-step").forEach((g) => {
-    g.addEventListener("click", () => {
+    const select = () => {
       activeStep = Number(g.dataset.step);
       paintStep();
+    };
+    g.addEventListener("click", select);
+    g.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        select();
+      }
     });
   });
-  el.querySelector("#speech-bar").addEventListener("click", (e) => {
+
+  el.querySelector('[data-role="speech-bar"]').addEventListener("click", (e) => {
     const btn = e.target.closest("[data-speech]");
     if (!btn) return;
     activeSpeech = Number(btn.dataset.speech);

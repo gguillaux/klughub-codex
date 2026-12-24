@@ -83,6 +83,13 @@
       "bilingualPath": "./data/bilingual/apologia-de-socrates.json",
       "sourcePath": "./data/sources/apologia-de-socrates.json",
       "translationPath": "./data/translations/apologia-de-socrates.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        { "title": "Oráculo de Delfos", "stephanus": "20e–21d", "tab": "leitura", "snippet": "A profetisa pítia e a origem da 'sabedoria humana' de Sócrates." },
+        { "title": "Interrogatório de Meleto", "stephanus": "24c–24e", "tab": "leitura", "snippet": "Exemplo clássico de elenchus no tribunal ateniense." },
+        { "title": "O Tavão de Atenas", "stephanus": "30e–31e", "tab": "leitura", "snippet": "O papel crítico do filósofo e a atuação do daimonion." },
+        { "title": "A Vida Não Examinada", "stephanus": "37e–38b", "tab": "leitura", "snippet": "A recusa do silêncio e do exílio após o veredicto de culpa." }
+      ],
       "gutenbergId": 1656,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1656",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg002.perseus-grc2.html",
@@ -109,6 +116,13 @@
       "bilingualPath": "./data/bilingual/o-banquete.json",
       "sourcePath": "./data/sources/o-banquete.json",
       "translationPath": "./data/translations/o-banquete.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        { "title": "Mito dos Andróginos (Aristófanes)", "stephanus": "189c–193d", "tab": "estudo", "snippet": "O amor como busca pela metade perdida." },
+        { "title": "Diotima: Poros e Pênia", "stephanus": "202d–204c", "tab": "leitura", "snippet": "Eros como daimon intermediário e retrato do filósofo." },
+        { "title": "A Escada de Eros", "stephanus": "210e–212a", "tab": "leitura", "snippet": "Ascensão em seis degraus do belo corpo à Beleza em Si." },
+        { "title": "Alcibíades e os Silenos", "stephanus": "215a–216c", "tab": "leitura", "snippet": "Elogio embriagado a Sócrates: feio por fora, divino por dentro." }
+      ],
       "gutenbergId": 1600,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1600",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg011.perseus-grc2.html",
@@ -135,6 +149,13 @@
       "bilingualPath": "./data/bilingual/fedro.json",
       "sourcePath": "./data/sources/fedro.json",
       "translationPath": "./data/translations/fedro.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        { "title": "Alegoria da Biga Alada", "stephanus": "246a–246c", "tab": "leitura", "snippet": "Cocheiro (Logistikón), Cavalo Branco (Thymós) e Cavalo Negro (Epithymía)." },
+        { "title": "As Quatro Loucuras Divinas", "stephanus": "244a–245b", "tab": "estudo", "snippet": "Profética, mística, poética e erótica — a inspiração além do cálculo frio." },
+        { "title": "Mito de Theuth e o Phármakon", "stephanus": "274c–275e", "tab": "leitura", "snippet": "A crítica à escrita como tecnologia da memória — paralelos com a IA generativa." },
+        { "title": "Imortalidade da Alma como Automovimento", "stephanus": "245c–245e", "tab": "leitura", "snippet": "A prova conceitual da alma como princípio que se move por si mesmo." }
+      ],
       "gutenbergId": 1636,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1636",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg012.perseus-grc2.html",
@@ -161,6 +182,16 @@
       "bilingualPath": "./data/bilingual/a-republica.json",
       "sourcePath": "./data/sources/a-republica.json",
       "translationPath": "./data/translations/a-republica.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        { "title": "Trasímaco e a Justiça do Mais Forte", "stephanus": "338c–338d", "tab": "leitura", "snippet": "O desafio realista que inaugura toda A República." },
+        { "title": "O Anel de Giges", "stephanus": "359b–360d", "tab": "leitura", "snippet": "Experimento mental sobre invisibilidade, impunidade e moralidade." },
+        { "title": "Alma Tripartite e Virtudes", "stephanus": "435b–435c", "tab": "leitura", "snippet": "Simetria entre razão, brio e apetite na alma e na pólis." },
+        { "title": "Analogia do Sol e Linha Dividida", "stephanus": "508a–511e", "tab": "leitura", "snippet": "A Ideia do Bem como fonte de verdade e inteligibilidade." },
+        { "title": "Alegoria da Caverna", "stephanus": "514a–517c", "tab": "leitura", "snippet": "Educação como conversão do olhar das sombras para a luz." },
+        { "title": "Ciclo dos 5 Regimes Políticos", "stephanus": "544c–545d", "tab": "leitura", "snippet": "Da aristocracia dos sábios até a tirania." },
+        { "title": "As Três Camas (Mímesis) e Mito de Er", "stephanus": "597b–621d", "tab": "leitura", "snippet": "Crítica à arte imitativa e escolha do destino no Livro X." }
+      ],
       "gutenbergId": 1497,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1497",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg030.perseus-grc2.html",

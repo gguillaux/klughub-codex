@@ -26,6 +26,21 @@ ROOT = Path(__file__).resolve().parent.parent
 SOURCES_DIR = ROOT / "data" / "sources"
 TRANSLATIONS_DIR = ROOT / "data" / "translations"
 GLOSSARY_PATH = ROOT / "data" / "glossary.json"
+CATALOG_PATH = ROOT / "data" / "catalog.json"
+
+
+def mark_catalog_translated(slug: str) -> None:
+    if not CATALOG_PATH.exists():
+        return
+    catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+    changed = False
+    for work in catalog.get("works", []):
+        if work.get("slug") == slug and not work.get("hasFullTranslation"):
+            work["hasFullTranslation"] = True
+            changed = True
+    if changed:
+        CATALOG_PATH.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"  ✓ Atualizado hasFullTranslation=true para {slug} em data/catalog.json")
 
 
 def load_glossary_prompt() -> str:
@@ -174,6 +189,7 @@ def main() -> None:
         out_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"  ✓ Salvo progresso em {out_path.name}")
 
+    mark_catalog_translated(args.slug)
     print(f"Concluído: {out_path}")
 
 

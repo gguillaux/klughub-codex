@@ -1231,3 +1231,150 @@ dialog.codex-dialog::backdrop {
   text-align: center;
   color: var(--text-muted);
 }
+
+/* Melhorias: Blocos de código, linha horizontal, copiar citação, nav sequencial e estados de erro */
+.prose .code-block {
+  margin: 1.25rem 0;
+  padding: 0.95rem 1.1rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-code);
+  border: 1px solid var(--border-strong);
+  overflow-x: auto;
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.prose .code-block code {
+  background: transparent;
+  border: 0;
+  padding: 0;
+}
+
+.prose .prose-hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 2rem 0;
+}
+
+.pair-head-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.copy-quote-btn {
+  border: 1px solid var(--border-strong);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  padding: 0.18rem 0.55rem;
+  border-radius: var(--radius-pill);
+  transition: border-color var(--t-fast), color var(--t-fast), background-color var(--t-fast);
+}
+
+.copy-quote-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.copy-quote-btn.copied {
+  border-color: var(--teal);
+  background: var(--teal-soft);
+  color: var(--teal);
+}
+
+.work-seq-nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.85rem;
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.work-seq-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 0.95rem 1.1rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color var(--t-fast), transform var(--t-fast), box-shadow var(--t-fast);
+}
+
+.work-seq-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-xs);
+  text-decoration: none;
+}
+
+.work-seq-card.next {
+  text-align: right;
+  align-items: flex-end;
+}
+
+.work-seq-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+}
+
+.work-seq-title {
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.state-error {
+  border-color: color-mix(in srgb, var(--crimson) 45%, var(--border));
+  background: var(--crimson-soft);
+  color: var(--text);
+}
+
+.state-error p {
+  margin: 0.45rem 0;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.state-hint {
+  font-size: 0.8rem !important;
+  color: var(--text-muted) !important;
+  margin-bottom: 0.9rem !important;
+}
+
+.profile-works-section {
+  margin-top: 2.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.profile-works-section h2 {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+}
+
+.planned-card {
+  border-style: dashed;
+  background: var(--bg-subtle);
+}
+
+@media (max-width: 640px) {
+  .work-seq-nav {
+    grid-template-columns: 1fr;
+  }
+  .work-seq-card.next {
+    text-align: left;
+    align-items: flex-start;
+  }
+}

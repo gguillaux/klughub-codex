@@ -2,24 +2,35 @@
 
 import { escapeHtml } from "./markdown.js";
 
+const APP_ROOT = new URL("../", import.meta.url);
 const sourceCache = new Map();
 const bilingualCache = new Map();
 const translationCache = new Map();
 
-async function fetchJson(url) {
+function resolveAppUrl(path) {
+  const clean = String(path || "").replace(/^\.\//, "");
+  return new URL(clean, APP_ROOT).href;
+}
+
+async function fetchJson(path) {
+  const url = resolveAppUrl(path);
   const res = await fetch(url);
   if (!res.ok) throw new Error(`HTTP ${res.status} ao carregar ${url}`);
   return res.json();
 }
 
-async function tryFetchOptionalJson(url) {
+function getSavedSection(key, maxLen) {
   try {
-    const res = await fetch(url);
-    if (!res.ok) return null;
-    return await res.json();
-  } catch (_) {
-    return null;
-  }
+    const val = Number(localStorage.getItem(key));
+    if (Number.isInteger(val) && val >= 0 && val < maxLen) return val;
+  } catch (_) {}
+  return 0;
+}
+
+function saveSection(key, idx) {
+  try {
+    localStorage.setItem(key, String(idx));
+  } catch (_) {}
 }
 
 function getFontScale() {
@@ -51,6 +62,18 @@ function highlightQuery(text, query) {
   return safe.replace(new RegExp(`(${escaped})`, "gi"), "<mark>$1</mark>");
 }
 
+function renderRetryBox(container, title, message, onRetry) {
+  container.innerHTML = `
+    <div class="state-box state-error" role="alert">
+      <strong>${escapeHtml(title)}</strong>
+      <p>${escapeHtml(message)}</p>
+      <p class="state-hint">Verifique sua conexão ou, em ambiente local, confirme se o servidor HTTP (<code>python3 -m http.server</code>) está ativo.</p>
+      <button type="button" class="btn btn-primary btn-sm" data-retry>Tentar novamente</button>
+    </div>
+  `;
+  container.querySelector("[data-retry]")?.addEventListener("click", onRetry);
+}
+
 export async function renderBilingualReader(container, work) {
   container.innerHTML = `<div class="state-box">Carregando edição bilíngue comentada de <strong>${escapeHtml(work.title)}</strong>…</div>`;
 
@@ -61,12 +84,19 @@ export async function renderBilingualReader(container, work) {
     }
     data = bilingualCache.get(work.slug);
   } catch (err) {
-    container.innerHTML = `<div class="state-box">Não foi possível carregar a edição bilíngue (${escapeHtml(err.message)}).</div>`;
+    renderRetryBox(
+      container,
+      "Não foi possível carregar a edição bilíngue",
+      err.message || "Falha de rede.",
+      () => renderBilingualReader(container, work)
+    );
     return;
   }
 
+  const progressKey = `klughub-codex-progress:${work.slug}:bilingual`;
   let viewMode = "both"; // "both" | "pt" | "orig"
-  let activeSectionIdx = 0;
+  let activeSectionIdx = getSavedSection(progressKey, data.sections.length);
+  const selectId = `bilingual-sec-${work.slug}`;
 
   container.innerHTML = `
     <div class="bilingual-banner">
@@ -79,11 +109,11 @@ export async function renderBilingualReader(container, work) {
 
     <div class="reader-toolbar">
       <div class="toolbar-group">
-        <label for="bilingual-sec-select" class="sr-only">Escolher passagem</label>
-        <select id="bilingual-sec-select" class="reader-select">
+        <label for="${escapeHtml(selectId)}" class="sr-only">Escolher passagem</label>
+        <select id="${escapeHtml(selectId)}" class="reader-select">
           ${data.sections
             .map(
-              (s, i) => `<option value="${i}">${i + 1}. ${escapeHtml(s.title)} (${escapeHtml(s.stephanus)})</option>`
+              (s, i) => `<option value="${i}"${i === activeSectionIdx ? " selected" : ""}>${i + 1}. ${escapeHtml(s.title)} (${escapeHtml(s.stephanus)})</option>`
             )
             .join("")}
         </select>
@@ -104,14 +134,15 @@ export async function renderBilingualReader(container, work) {
       </div>
     </div>
 
-    <div id="bilingual-stage"></div>
+    <div data-role="bilingual-stage"></div>
   `;
 
-  const select = container.querySelector("#bilingual-sec-select");
-  const stage = container.querySelector("#bilingual-stage");
+  const select = container.querySelector(`#${selectId}`);
+  const stage = container.querySelector('[data-role="bilingual-stage"]');
 
   function paint() {
     const sec = data.sections[activeSectionIdx];
+    saveSection(progressKey, activeSectionIdx);
     const gridClass = viewMode === "pt" ? "pair-grid mode-pt" : viewMode === "orig" ? "pair-grid mode-orig" : "pair-grid";
 
     stage.innerHTML = `
@@ -127,7 +158,12 @@ export async function renderBilingualReader(container, work) {
             <article class="pair-card">
               <div class="pair-head">
                 <span class="pair-speaker">${escapeHtml(pair.speaker || "Passagem")}</span>
-                <span>Trecho ${pi + 1} · ${escapeHtml(pair.stephanus)}</span>
+                <div class="pair-head-right">
+                  <span>Trecho ${pi + 1} · ${escapeHtml(pair.stephanus)}</span>
+                  <button type="button" class="copy-quote-btn" data-copy-idx="${pi}" title="Copiar citação em português">
+                    Copiar citação
+                  </button>
+                </div>
               </div>
               <div class="${gridClass}">
                 <div class="pair-col pair-col-pt">
@@ -153,12 +189,35 @@ export async function renderBilingualReader(container, work) {
         .join("")}
 
       <div class="source-nav">
-        <button type="button" class="btn btn-secondary" id="bil-prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Passagem anterior</button>
-        <button type="button" class="btn btn-primary" id="bil-next" ${activeSectionIdx >= data.sections.length - 1 ? "disabled" : ""}>Próxima passagem →</button>
+        <button type="button" class="btn btn-secondary" data-nav="prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Passagem anterior</button>
+        <button type="button" class="btn btn-primary" data-nav="next" ${activeSectionIdx >= data.sections.length - 1 ? "disabled" : ""}>Próxima passagem →</button>
       </div>
     `;
 
-    stage.querySelector("#bil-prev")?.addEventListener("click", () => {
+    stage.querySelectorAll("[data-copy-idx]").forEach((btn) => {
+      btn.addEventListener("click", async () => {
+        const pair = sec.pairs[Number(btn.dataset.copyIdx)];
+        if (!pair) return;
+        const citation = `“${pair.pt}”\n— Platão, ${work.title} (${pair.stephanus}) · Klughub Codex`;
+        try {
+          await navigator.clipboard.writeText(citation);
+          const originalLabel = btn.textContent;
+          btn.textContent = "Copiado ✓";
+          btn.classList.add("copied");
+          setTimeout(() => {
+            btn.textContent = originalLabel;
+            btn.classList.remove("copied");
+          }, 1800);
+        } catch (_) {
+          btn.textContent = "Falha ao copiar";
+          setTimeout(() => {
+            btn.textContent = "Copiar citação";
+          }, 1800);
+        }
+      });
+    });
+
+    stage.querySelector('[data-nav="prev"]')?.addEventListener("click", () => {
       if (activeSectionIdx > 0) {
         activeSectionIdx--;
         select.value = String(activeSectionIdx);
@@ -166,7 +225,7 @@ export async function renderBilingualReader(container, work) {
         container.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     });
-    stage.querySelector("#bil-next")?.addEventListener("click", () => {
+    stage.querySelector('[data-nav="next"]')?.addEventListener("click", () => {
       if (activeSectionIdx < data.sections.length - 1) {
         activeSectionIdx++;
         select.value = String(activeSectionIdx);
@@ -212,19 +271,33 @@ export async function renderFullTextReader(container, work) {
     }
     source = sourceCache.get(work.slug);
 
-    if (!translationCache.has(work.slug)) {
-      translationCache.set(work.slug, await tryFetchOptionalJson(work.translationPath));
+    if (work.hasFullTranslation === true) {
+      if (!translationCache.has(work.slug)) {
+        try {
+          translationCache.set(work.slug, await fetchJson(work.translationPath));
+        } catch (_) {
+          translationCache.set(work.slug, null);
+        }
+      }
+      fullTranslation = translationCache.get(work.slug);
     }
-    fullTranslation = translationCache.get(work.slug);
   } catch (err) {
-    container.innerHTML = `<div class="state-box">Não foi possível carregar o texto integral (${escapeHtml(err.message)}).</div>`;
+    renderRetryBox(
+      container,
+      "Não foi possível carregar o texto integral",
+      err.message || "Falha de rede.",
+      () => renderFullTextReader(container, work)
+    );
     return;
   }
 
-  let activeSectionIdx = 0;
+  const progressKey = `klughub-codex-progress:${work.slug}:source`;
+  let activeSectionIdx = getSavedSection(progressKey, source.sections.length);
   let langMode = "en";
   let searchQuery = "";
   const ptSectionsById = new Map((fullTranslation?.sections || []).map((s) => [s.id, s]));
+  const selectId = `source-sec-${work.slug}`;
+  const searchId = `source-search-${work.slug}`;
 
   container.innerHTML = `
     <div class="source-meta-bar">
@@ -254,10 +327,10 @@ export async function renderFullTextReader(container, work) {
 
     <div class="reader-toolbar">
       <div class="toolbar-group">
-        <label for="source-sec-select" class="sr-only">Selecionar seção ou livro</label>
-        <select id="source-sec-select" class="reader-select">
+        <label for="${escapeHtml(selectId)}" class="sr-only">Selecionar seção ou livro</label>
+        <select id="${escapeHtml(selectId)}" class="reader-select">
           ${source.sections
-            .map((s, i) => `<option value="${i}">${escapeHtml(s.title)}${s.subtitle ? ` — ${escapeHtml(s.subtitle.slice(0, 38))}` : ""}</option>`)
+            .map((s, i) => `<option value="${i}"${i === activeSectionIdx ? " selected" : ""}>${escapeHtml(s.title)}${s.subtitle ? ` — ${escapeHtml(s.subtitle.slice(0, 38))}` : ""}</option>`)
             .join("")}
         </select>
 
@@ -274,7 +347,7 @@ export async function renderFullTextReader(container, work) {
       <div class="toolbar-group">
         <input
           type="search"
-          id="source-search-input"
+          id="${escapeHtml(searchId)}"
           class="reader-input"
           placeholder="Buscar dentro desta obra…"
         />
@@ -286,12 +359,12 @@ export async function renderFullTextReader(container, work) {
       </div>
     </div>
 
-    <div id="source-stage"></div>
+    <div data-role="source-stage"></div>
   `;
 
-  const select = container.querySelector("#source-sec-select");
-  const searchInput = container.querySelector("#source-search-input");
-  const stage = container.querySelector("#source-stage");
+  const select = container.querySelector(`#${selectId}`);
+  const searchInput = container.querySelector(`#${searchId}`);
+  const stage = container.querySelector('[data-role="source-stage"]');
 
   function paint() {
     const q = searchQuery.trim();
@@ -347,6 +420,7 @@ export async function renderFullTextReader(container, work) {
       return;
     }
 
+    saveSection(progressKey, activeSectionIdx);
     const sec = source.sections[activeSectionIdx];
     const ptSec = ptSectionsById.get(sec.id);
     const usePt = langMode === "pt" && ptSec && ptSec.paragraphs.length > 0;
@@ -373,12 +447,12 @@ export async function renderFullTextReader(container, work) {
       </article>
 
       <div class="source-nav">
-        <button type="button" class="btn btn-secondary" id="src-prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Seção anterior</button>
-        <button type="button" class="btn btn-primary" id="src-next" ${activeSectionIdx >= source.sections.length - 1 ? "disabled" : ""}>Próxima seção →</button>
+        <button type="button" class="btn btn-secondary" data-nav="prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Seção anterior</button>
+        <button type="button" class="btn btn-primary" data-nav="next" ${activeSectionIdx >= source.sections.length - 1 ? "disabled" : ""}>Próxima seção →</button>
       </div>
     `;
 
-    stage.querySelector("#src-prev")?.addEventListener("click", () => {
+    stage.querySelector('[data-nav="prev"]')?.addEventListener("click", () => {
       if (activeSectionIdx > 0) {
         activeSectionIdx--;
         select.value = String(activeSectionIdx);
@@ -386,7 +460,7 @@ export async function renderFullTextReader(container, work) {
         container.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     });
-    stage.querySelector("#src-next")?.addEventListener("click", () => {
+    stage.querySelector('[data-nav="next"]')?.addEventListener("click", () => {
       if (activeSectionIdx < source.sections.length - 1) {
         activeSectionIdx++;
         select.value = String(activeSectionIdx);

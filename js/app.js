@@ -7,26 +7,93 @@ import { initSearch } from "./search.js";
 import { renderBilingualReader, renderFullTextReader, restoreFontScale } from "./reader.js";
 import { DIAGRAM_CATALOG, mountAllDiagramSlots, mountDiagram } from "./visuals/index.js";
 
+const APP_ROOT = new URL("../", import.meta.url);
+const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
+
 const state = {
   catalog: null,
   glossary: null,
   mdCache: new Map(),
+  articlesBundlePromise: null,
   tocObserver: null,
+  renderSeq: 0,
+  expanded: loadTreeState(),
 };
 
-async function fetchJson(url) {
+function resolveAppUrl(path) {
+  const clean = String(path || "").replace(/^\.\//, "");
+  return new URL(clean, APP_ROOT).href;
+}
+
+function loadTreeState() {
+  try {
+    const raw = sessionStorage.getItem(TREE_STORAGE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return {
+        philosophers: parsed.philosophers || { platao: true },
+        works: parsed.works || {},
+      };
+    }
+  } catch (_) {}
+  return { philosophers: { platao: true }, works: {} };
+}
+
+function saveTreeState() {
+  try {
+    sessionStorage.setItem(TREE_STORAGE_KEY, JSON.stringify(state.expanded));
+  } catch (_) {}
+}
+
+async function fetchJson(path) {
+  const url = resolveAppUrl(path);
   const res = await fetch(url);
   if (!res.ok) throw new Error(`Falha ao carregar ${url} (${res.status})`);
   return res.json();
 }
 
-async function fetchMarkdown(url) {
-  if (state.mdCache.has(url)) return state.mdCache.get(url);
-  const res = await fetch(url);
-  if (!res.ok) throw new Error(`Falha ao carregar ${url} (${res.status})`);
-  const text = await res.text();
-  state.mdCache.set(url, text);
-  return text;
+async function loadArticlesBundle() {
+  if (!state.articlesBundlePromise) {
+    state.articlesBundlePromise = fetchJson("./data/articles.json").catch(() => null);
+  }
+  return state.articlesBundlePromise;
+}
+
+async function fetchMarkdown(path) {
+  const normalizedKey = path.startsWith("./") ? path : `./${path.replace(/^\/+/, "")}`;
+  if (state.mdCache.has(normalizedKey)) return state.mdCache.get(normalizedKey);
+
+  const url = resolveAppUrl(normalizedKey);
+  try {
+    const res = await fetch(url);
+    if (res.ok) {
+      const text = await res.text();
+      state.mdCache.set(normalizedKey, text);
+      return text;
+    }
+  } catch (_) {
+    // Recorre ao bundle data/articles.json abaixo
+  }
+
+  const bundle = await loadArticlesBundle();
+  if (bundle && typeof bundle[normalizedKey] === "string") {
+    state.mdCache.set(normalizedKey, bundle[normalizedKey]);
+    return bundle[normalizedKey];
+  }
+
+  throw new Error(`Não foi possível carregar ${url} nem o bundle de artigos.`);
+}
+
+function renderErrorBox(target, title, message, onRetry) {
+  target.innerHTML = `
+    <div class="state-box state-error" role="alert">
+      <strong>${escapeHtml(title)}</strong>
+      <p>${escapeHtml(message)}</p>
+      <p class="state-hint">Verifique sua conexão ou, em ambiente local, confirme se o servidor HTTP (<code>python3 -m http.server</code>) está ativo.</p>
+      <button type="button" class="btn btn-primary btn-sm" data-retry>Tentar novamente</button>
+    </div>
+  `;
+  target.querySelector("[data-retry]")?.addEventListener("click", onRetry);
 }
 
 function setupTheme() {
@@ -50,7 +117,6 @@ function setupDialogs() {
     dialog.querySelectorAll("[data-close-dialog]").forEach((btn) => {
       btn.addEventListener("click", () => dialog.close());
     });
-    // Light-dismiss ao clicar fora do conteúdo
     dialog.addEventListener("click", (e) => {
       const rect = dialog.getBoundingClientRect();
       const inside =
@@ -96,40 +162,134 @@ function setupReadingProgress() {
   );
 }
 
+const CHEVRON_SVG = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 4 4 4-4 4"/></svg>`;
+
 function renderSidebar(route) {
   const sidebar = document.getElementById("sidebar");
-  const worksHtml = state.catalog.works
-    .map((w) => {
-      const active = route.name === "work" && route.slug === w.slug;
-      return `
-        <li>
-          <a href="#/obra/${escapeHtml(w.slug)}" class="nav-link${active ? " active" : ""}">
-            <span class="nav-link-inner">
-              <span class="nav-dot" style="background:${escapeHtml(w.accent)}"></span>
-              <span>${escapeHtml(w.title)}</span>
-            </span>
-          </a>
-        </li>
-      `;
-    })
-    .join("");
 
-  const philosophersHtml = state.catalog.philosophers
+  // Garante expansão automática do filósofo e da obra da rota ativa
+  if (route.name === "philosopher") {
+    state.expanded.philosophers[route.slug] = true;
+  } else if (route.name === "work") {
+    const activeWork = state.catalog.works.find((w) => w.slug === route.slug);
+    if (activeWork) {
+      state.expanded.philosophers[activeWork.philosopher] = true;
+      state.expanded.works[activeWork.slug] = true;
+    }
+  }
+
+  const philosophersTreeHtml = state.catalog.philosophers
     .map((p) => {
-      const active = route.name === "philosopher" && route.slug === p.slug;
+      const philWorks = state.catalog.works.filter((w) => w.philosopher === p.slug);
+      const isPhilOpen = Boolean(state.expanded.philosophers[p.slug]);
+      const isPhilActive = route.name === "philosopher" && route.slug === p.slug;
+      const childrenId = `nav-children-${p.slug}`;
       const badge =
         p.status === "coming_soon"
           ? `<span class="nav-badge soon">Em breve</span>`
-          : `<span class="nav-badge">${p.worksCount} obras</span>`;
+          : `<span class="nav-badge">${philWorks.length} obras</span>`;
+
+      let childrenHtml = "";
+      if (philWorks.length > 0) {
+        const worksItems = philWorks
+          .map((w) => {
+            const isWorkOpen = Boolean(state.expanded.works[w.slug]);
+            const isWorkActive = route.name === "work" && route.slug === w.slug;
+            const subId = `nav-sub-${w.slug}`;
+            const activeTab = isWorkActive ? route.tab : null;
+
+            return `
+              <li class="nav-tree-item">
+                <div class="nav-tree-row">
+                  <button
+                    type="button"
+                    class="nav-chevron-btn"
+                    data-toggle-work="${escapeHtml(w.slug)}"
+                    aria-expanded="${isWorkOpen}"
+                    aria-controls="${escapeHtml(subId)}"
+                    aria-label="Expandir seções de ${escapeHtml(w.title)}"
+                  >${CHEVRON_SVG}</button>
+                  <a href="#/obra/${escapeHtml(w.slug)}" class="nav-link${isWorkActive ? " active" : ""}">
+                    <span class="nav-link-inner">
+                      <span class="nav-dot" style="background:${escapeHtml(w.accent)}"></span>
+                      <span>${escapeHtml(w.title)}</span>
+                    </span>
+                  </a>
+                </div>
+                <ul class="nav-subchildren" id="${escapeHtml(subId)}"${isWorkOpen ? "" : " hidden"}>
+                  <li>
+                    <a href="#/obra/${escapeHtml(w.slug)}" class="nav-sublink${activeTab === "estudo" ? " active" : ""}">Estudo &amp; Análise</a>
+                  </li>
+                  <li>
+                    <a href="#/obra/${escapeHtml(w.slug)}/leitura" class="nav-sublink${activeTab === "leitura" ? " active" : ""}">Leitura Bilíngue (IA)</a>
+                  </li>
+                  <li>
+                    <a href="#/obra/${escapeHtml(w.slug)}/integral" class="nav-sublink${activeTab === "integral" ? " active" : ""}">Texto Integral</a>
+                  </li>
+                </ul>
+              </li>
+            `;
+          })
+          .join("");
+
+        childrenHtml = `
+          <ul class="nav-children" id="${escapeHtml(childrenId)}"${isPhilOpen ? "" : " hidden"}>
+            <li>
+              <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
+                <span class="nav-link-inner">Visão Geral</span>
+              </a>
+            </li>
+            ${worksItems}
+          </ul>
+        `;
+      } else if (Array.isArray(p.plannedWorks) && p.plannedWorks.length > 0) {
+        const plannedItems = p.plannedWorks
+          .map(
+            (pw) => `
+              <li>
+                <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link planned">
+                  <span class="nav-link-inner">
+                    <span class="nav-dot"></span>
+                    <span>${escapeHtml(pw.title)}</span>
+                  </span>
+                </a>
+              </li>
+            `
+          )
+          .join("");
+
+        childrenHtml = `
+          <ul class="nav-children" id="${escapeHtml(childrenId)}"${isPhilOpen ? "" : " hidden"}>
+            <li>
+              <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
+                <span class="nav-link-inner">Visão Geral &amp; @klughub</span>
+              </a>
+            </li>
+            ${plannedItems}
+          </ul>
+        `;
+      }
+
       return `
-        <li>
-          <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${active ? " active" : ""}">
-            <span class="nav-link-inner">
-              <span class="nav-dot" style="background:${escapeHtml(p.accent)}"></span>
-              <span>${escapeHtml(p.name)}</span>
-            </span>
-            ${badge}
-          </a>
+        <li class="nav-tree-item">
+          <div class="nav-tree-row">
+            <button
+              type="button"
+              class="nav-chevron-btn"
+              data-toggle-phil="${escapeHtml(p.slug)}"
+              aria-expanded="${isPhilOpen}"
+              aria-controls="${escapeHtml(childrenId)}"
+              aria-label="Expandir obras de ${escapeHtml(p.name)}"
+            >${CHEVRON_SVG}</button>
+            <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
+              <span class="nav-link-inner">
+                <span class="nav-dot" style="background:${escapeHtml(p.accent)}"></span>
+                <span>${escapeHtml(p.name)}</span>
+              </span>
+              ${badge}
+            </a>
+          </div>
+          ${childrenHtml}
         </li>
       `;
     })
@@ -147,13 +307,8 @@ function renderSidebar(route) {
     </div>
 
     <div>
-      <div class="nav-group-label">Filósofos</div>
-      <ul class="nav-list">${philosophersHtml}</ul>
-    </div>
-
-    <div>
-      <div class="nav-group-label">Diálogos de Platão</div>
-      <ul class="nav-list">${worksHtml}</ul>
+      <div class="nav-group-label">Filósofos &amp; Obras</div>
+      <ul class="nav-list">${philosophersTreeHtml}</ul>
     </div>
 
     <div class="sidebar-footer">
@@ -164,6 +319,30 @@ function renderSidebar(route) {
       </div>
     </div>
   `;
+
+  sidebar.querySelectorAll("[data-toggle-phil]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const slug = btn.dataset.togglePhil;
+      const next = !Boolean(state.expanded.philosophers[slug]);
+      state.expanded.philosophers[slug] = next;
+      saveTreeState();
+      btn.setAttribute("aria-expanded", String(next));
+      const target = document.getElementById(btn.getAttribute("aria-controls"));
+      if (target) target.hidden = !next;
+    });
+  });
+
+  sidebar.querySelectorAll("[data-toggle-work]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const slug = btn.dataset.toggleWork;
+      const next = !Boolean(state.expanded.works[slug]);
+      state.expanded.works[slug] = next;
+      saveTreeState();
+      btn.setAttribute("aria-expanded", String(next));
+      const target = document.getElementById(btn.getAttribute("aria-controls"));
+      if (target) target.hidden = !next;
+    });
+  });
 }
 
 function renderToc(tocItems) {
@@ -200,7 +379,6 @@ function renderToc(tocItems) {
     </ul>
   `;
 
-  // Faz âncoras internas rolarem sem quebrar o roteador hash
   panel.querySelectorAll("[data-toc-id]").forEach((link) => {
     link.addEventListener("click", (e) => {
       e.preventDefault();
@@ -252,53 +430,10 @@ function bindGlossaryButtons(root) {
   });
 }
 
-function renderHome(view) {
-  view.classList.add("wide");
-  renderToc([]);
-  document.title = "Klughub Codex — Wiki Moderna e Didática de Filosofia";
-
-  const totalWords = state.catalog.works.reduce((sum, w) => sum + (w.wordCountEn || 0), 0);
-
-  view.innerHTML = `
-    <section class="hero">
-      <span class="hero-eyebrow">${escapeHtml(state.catalog.site.edition)} · Canal @klughub</span>
-      <h1>Filosofia clássica, lida na fonte e explicada com clareza.</h1>
-      <p class="hero-lead">
-        O <strong>Klughub Codex</strong> é uma wiki didática em português para ler textos em domínio público,
-        comparar com traduções geradas por IA, explorar notas analíticas e manipular diagramas filosóficos interativos.
-      </p>
-      <div class="hero-actions">
-        <a href="#/obra/apologia-de-socrates" class="btn btn-primary">Começar por Apologia de Sócrates →</a>
-        <a href="#/obra/a-republica/leitura" class="btn btn-secondary">Leitura Bilíngue (IA + Original)</a>
-        <a href="#/diagramas" class="btn btn-ghost">Laboratório de Diagramas</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat">
-          <span class="stat-value">4</span>
-          <span class="stat-label">Diálogos integrais de Platão</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value">${Math.round(totalWords / 1000)} mil</span>
-          <span class="stat-label">Palavras em domínio público</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value">${DIAGRAM_CATALOG.length}</span>
-          <span class="stat-label">Diagramas interativos em JS/SVG</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value">${state.glossary.terms.length}</span>
-          <span class="stat-label">Conceitos gregos no glossário</span>
-        </div>
-      </div>
-    </section>
-
-    <div class="section-head">
-      <h2>Edição I · Diálogos de Platão</h2>
-      <p>Escolha uma obra para estudar a análise, ler trechos bilíngues ou abrir o texto integral.</p>
-    </div>
-
+function renderWorkCardsGrid(works) {
+  return `
     <div class="cards-grid">
-      ${state.catalog.works
+      ${works
         .map(
           (w) => `
             <article class="work-card">
@@ -322,6 +457,55 @@ function renderHome(view) {
         )
         .join("")}
     </div>
+  `;
+}
+
+function renderHome(view) {
+  view.classList.add("wide");
+  renderToc([]);
+  document.title = "Klughub Codex — Wiki Moderna e Didática de Filosofia";
+
+  const totalWords = state.catalog.works.reduce((sum, w) => sum + (w.wordCountEn || 0), 0);
+
+  view.innerHTML = `
+    <section class="hero">
+      <span class="hero-eyebrow">${escapeHtml(state.catalog.site.edition)} · Canal @klughub</span>
+      <h1>Filosofia clássica, lida na fonte e explicada com clareza.</h1>
+      <p class="hero-lead">
+        O <strong>Klughub Codex</strong> é uma wiki didática em português para ler textos em domínio público,
+        comparar com traduções geradas por IA, explorar notas analíticas e manipular diagramas filosóficos interativos.
+      </p>
+      <div class="hero-actions">
+        <a href="#/obra/apologia-de-socrates" class="btn btn-primary">Começar por Apologia de Sócrates →</a>
+        <a href="#/obra/a-republica/leitura" class="btn btn-secondary">Leitura Bilíngue (IA + Original)</a>
+        <a href="#/diagramas" class="btn btn-ghost">Laboratório de Diagramas</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-value">${state.catalog.works.length}</span>
+          <span class="stat-label">Diálogos integrais de Platão</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">${Math.round(totalWords / 1000)} mil</span>
+          <span class="stat-label">Palavras em domínio público</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">${DIAGRAM_CATALOG.length}</span>
+          <span class="stat-label">Diagramas interativos em JS/SVG</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value">${state.glossary.terms.length}</span>
+          <span class="stat-label">Conceitos gregos no glossário</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2>Edição I · Diálogos de Platão</h2>
+      <p>Escolha uma obra para estudar a análise, ler trechos bilíngues ou abrir o texto integral.</p>
+    </div>
+
+    ${renderWorkCardsGrid(state.catalog.works)}
 
     <div class="feature-split">
       <section class="feature-card klughub">
@@ -354,7 +538,36 @@ function renderHome(view) {
   appendFooter(view);
 }
 
-async function renderWork(view, slug, tab) {
+function buildSeqNavHtml(work) {
+  const list = state.catalog.works.filter((w) => w.philosopher === work.philosopher);
+  const idx = list.findIndex((w) => w.slug === work.slug);
+  const prev = idx > 0 ? list[idx - 1] : null;
+  const next = idx >= 0 && idx < list.length - 1 ? list[idx + 1] : null;
+  if (!prev && !next) return "";
+
+  return `
+    <nav class="work-seq-nav" aria-label="Navegação entre obras">
+      ${
+        prev
+          ? `<a href="#/obra/${escapeHtml(prev.slug)}" class="work-seq-card">
+              <span class="work-seq-label">← Obra anterior</span>
+              <span class="work-seq-title">${escapeHtml(prev.title)}</span>
+            </a>`
+          : `<div></div>`
+      }
+      ${
+        next
+          ? `<a href="#/obra/${escapeHtml(next.slug)}" class="work-seq-card next">
+              <span class="work-seq-label">Próxima obra →</span>
+              <span class="work-seq-title">${escapeHtml(next.title)}</span>
+            </a>`
+          : `<div></div>`
+      }
+    </nav>
+  `;
+}
+
+async function renderWork(view, slug, tab, seq) {
   const work = state.catalog.works.find((w) => w.slug === slug);
   if (!work) {
     renderHome(view);
@@ -388,18 +601,31 @@ async function renderWork(view, slug, tab) {
     </header>
 
     <div class="tabs" role="tablist" aria-label="Modos de estudo da obra">
-      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "estudo"}" data-tab="estudo">Estudo &amp; Análise</button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "leitura"}" data-tab="leitura">Leitura Bilíngue (IA + Original)</button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "integral"}" data-tab="integral">Texto Integral (Domínio Público)</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "estudo"}" tabindex="${tab === "estudo" ? "0" : "-1"}" data-tab="estudo">Estudo &amp; Análise</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "leitura"}" tabindex="${tab === "leitura" ? "0" : "-1"}" data-tab="leitura">Leitura Bilíngue (IA + Original)</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "integral"}" tabindex="${tab === "integral" ? "0" : "-1"}" data-tab="integral">Texto Integral (Domínio Público)</button>
     </div>
 
     <div id="work-tab-panel" role="tabpanel"></div>
   `;
 
-  view.querySelectorAll("[data-tab]").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      const next = btn.dataset.tab;
-      navigate(next === "estudo" ? `#/obra/${work.slug}` : `#/obra/${work.slug}/${next}`);
+  const tabButtons = [...view.querySelectorAll("[data-tab]")];
+  const activateTab = (next) => {
+    navigate(next === "estudo" ? `#/obra/${work.slug}` : `#/obra/${work.slug}/${next}`);
+  };
+  tabButtons.forEach((btn, idx) => {
+    btn.addEventListener("click", () => activateTab(btn.dataset.tab));
+    btn.addEventListener("keydown", (e) => {
+      let targetIdx = null;
+      if (e.key === "ArrowRight") targetIdx = (idx + 1) % tabButtons.length;
+      else if (e.key === "ArrowLeft") targetIdx = (idx - 1 + tabButtons.length) % tabButtons.length;
+      else if (e.key === "Home") targetIdx = 0;
+      else if (e.key === "End") targetIdx = tabButtons.length - 1;
+      if (targetIdx !== null) {
+        e.preventDefault();
+        tabButtons[targetIdx].focus();
+        activateTab(tabButtons[targetIdx].dataset.tab);
+      }
     });
   });
 
@@ -409,45 +635,92 @@ async function renderWork(view, slug, tab) {
     panel.innerHTML = `<div class="state-box">Carregando artigo analítico…</div>`;
     try {
       const md = await fetchMarkdown(work.contentPath);
+      if (seq !== state.renderSeq) return;
       const parsed = parseMarkdown(md);
-      // Remove h1 duplicado do cabeçalho
       const cleanHtml = parsed.html.replace(/^\s*<h1[^>]*>.*?<\/h1>\s*/i, "");
-      panel.innerHTML = `<article class="prose">${cleanHtml}</article>`;
+      panel.innerHTML = `<article class="prose">${cleanHtml}</article>${buildSeqNavHtml(work)}`;
       mountAllDiagramSlots(panel);
       renderToc(parsed.toc);
     } catch (err) {
-      panel.innerHTML = `<div class="state-box">Erro ao carregar conteúdo (${escapeHtml(err.message)}).</div>`;
+      if (seq !== state.renderSeq) return;
+      renderErrorBox(panel, "Erro ao carregar conteúdo", err.message, () => renderCurrentRoute());
       renderToc([]);
     }
   } else if (tab === "leitura") {
     renderToc([]);
     await renderBilingualReader(panel, work);
+    if (seq !== state.renderSeq) return;
   } else {
     renderToc([]);
     await renderFullTextReader(panel, work);
+    if (seq !== state.renderSeq) return;
   }
 
   appendFooter(view);
 }
 
-async function renderMarkdownPage(view, { breadcrumb, path, titleSuffix }) {
+async function renderMarkdownPage(view, { breadcrumb, path, titleSuffix, afterHtml = "" }, seq) {
   view.classList.remove("wide");
   view.innerHTML = `<div class="state-box">Carregando página…</div>`;
   try {
     const md = await fetchMarkdown(path);
+    if (seq !== state.renderSeq) return;
     const parsed = parseMarkdown(md);
     document.title = `${titleSuffix} — Klughub Codex`;
     view.innerHTML = `
       <nav class="breadcrumbs" aria-label="Caminho">${breadcrumb}</nav>
       <article class="prose">${parsed.html}</article>
+      ${afterHtml}
     `;
     mountAllDiagramSlots(view);
     renderToc(parsed.toc);
   } catch (err) {
-    view.innerHTML = `<div class="state-box">Erro ao carregar artigo (${escapeHtml(err.message)}).</div>`;
+    if (seq !== state.renderSeq) return;
+    renderErrorBox(view, "Erro ao carregar artigo", err.message, () => renderCurrentRoute());
     renderToc([]);
   }
   appendFooter(view);
+}
+
+function buildPhilosopherWorksSection(phil) {
+  const activeWorks = state.catalog.works.filter((w) => w.philosopher === phil.slug);
+  if (activeWorks.length > 0) {
+    return `
+      <section class="profile-works-section">
+        <h2>Diálogos disponíveis no Codex</h2>
+        ${renderWorkCardsGrid(activeWorks)}
+      </section>
+    `;
+  }
+  if (Array.isArray(phil.plannedWorks) && phil.plannedWorks.length > 0) {
+    return `
+      <section class="profile-works-section">
+        <h2>Obras planejadas (Edição II)</h2>
+        <div class="cards-grid">
+          ${phil.plannedWorks
+            .map(
+              (pw) => `
+                <article class="work-card planned-card">
+                  <div class="work-card-top">
+                    <span class="work-card-greek">${escapeHtml(pw.year)}</span>
+                    <span class="work-card-steph">Gutenberg #${pw.gutenbergId}</span>
+                  </div>
+                  <h3>${escapeHtml(pw.title)}</h3>
+                  <p class="work-card-desc">
+                    ${pw.onChannel ? "Já possui análise publicada no canal @klughub no YouTube." : "Prevista para a próxima etapa de curadoria e tradução por IA."}
+                  </p>
+                  <div class="work-card-actions">
+                    <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver no @klughub ↗</a>
+                  </div>
+                </article>
+              `
+            )
+            .join("")}
+        </div>
+      </section>
+    `;
+  }
+  return "";
 }
 
 function renderDiagramsLab(view) {
@@ -488,6 +761,7 @@ function renderDiagramsLab(view) {
 }
 
 async function renderCurrentRoute() {
+  const seq = ++state.renderSeq;
   const route = parseRoute();
   renderSidebar(route);
   const view = document.getElementById("app-view");
@@ -495,18 +769,23 @@ async function renderCurrentRoute() {
   if (route.name === "home") {
     renderHome(view);
   } else if (route.name === "work") {
-    await renderWork(view, route.slug, route.tab);
+    await renderWork(view, route.slug, route.tab, seq);
   } else if (route.name === "philosopher") {
     const phil = state.catalog.philosophers.find((p) => p.slug === route.slug);
     if (!phil) {
       renderHome(view);
       return;
     }
-    await renderMarkdownPage(view, {
-      breadcrumb: `<a href="#/">Início</a><span>/</span><span>${escapeHtml(phil.name)}</span>`,
-      path: phil.contentPath,
-      titleSuffix: phil.name,
-    });
+    await renderMarkdownPage(
+      view,
+      {
+        breadcrumb: `<a href="#/">Início</a><span>/</span><span>${escapeHtml(phil.name)}</span>`,
+        path: phil.contentPath,
+        titleSuffix: phil.name,
+        afterHtml: buildPhilosopherWorksSection(phil),
+      },
+      seq
+    );
   } else if (route.name === "glossary") {
     view.classList.add("wide");
     renderToc([]);
@@ -516,14 +795,20 @@ async function renderCurrentRoute() {
   } else if (route.name === "diagrams") {
     renderDiagramsLab(view);
   } else if (route.name === "about") {
-    await renderMarkdownPage(view, {
-      breadcrumb: `<a href="#/">Início</a><span>/</span><span>Sobre</span>`,
-      path: "./content/sobre.md",
-      titleSuffix: "Sobre",
-    });
+    await renderMarkdownPage(
+      view,
+      {
+        breadcrumb: `<a href="#/">Início</a><span>/</span><span>Sobre</span>`,
+        path: "./content/sobre.md",
+        titleSuffix: "Sobre",
+      },
+      seq
+    );
   }
 
-  window.scrollTo({ top: 0, behavior: "instant" });
+  if (seq === state.renderSeq) {
+    window.scrollTo({ top: 0, behavior: "instant" });
+  }
 }
 
 async function boot() {
@@ -548,13 +833,7 @@ async function boot() {
     window.addEventListener("hashchange", renderCurrentRoute);
     await renderCurrentRoute();
   } catch (err) {
-    view.innerHTML = `
-      <div class="state-box">
-        <h2>Erro ao iniciar o Klughub Codex</h2>
-        <p>${escapeHtml(err.message)}</p>
-        <p style="font-size:0.85rem;">Dica: abra o site via servidor HTTP local (ex.: <code>python3 -m http.server 8000</code>) ou pelo GitHub Pages.</p>
-      </div>
-    `;
+    renderErrorBox(view, "Erro ao iniciar o Klughub Codex", err.message, () => window.location.reload());
   }
 }
 

@@ -2,6 +2,13 @@
 
 import { escapeHtml } from "./markdown.js";
 
+function normalizeSearch(str) {
+  return String(str || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase();
+}
+
 export function openGlossaryModal(termId, glossary, catalog) {
   const dialog = document.getElementById("glossary-dialog");
   const titleEl = document.getElementById("glossary-dialog-title");
@@ -87,22 +94,24 @@ export function renderGlossaryPage(container, glossary, catalog) {
   let activeCat = "Todos";
 
   function paint() {
-    const q = (input.value || "").trim().toLowerCase();
+    const rawQuery = (input.value || "").trim();
+    const q = normalizeSearch(rawQuery);
     const filtered = glossary.terms.filter((t) => {
       const catOk = activeCat === "Todos" || t.category === activeCat;
       if (!catOk) return false;
       if (!q) return true;
       return (
-        t.term.toLowerCase().includes(q) ||
-        t.greek.toLowerCase().includes(q) ||
-        t.translit.toLowerCase().includes(q) ||
-        t.short.toLowerCase().includes(q) ||
-        t.definition.toLowerCase().includes(q)
+        normalizeSearch(t.term).includes(q) ||
+        normalizeSearch(t.greek).includes(q) ||
+        normalizeSearch(t.translit).includes(q) ||
+        normalizeSearch(t.category).includes(q) ||
+        normalizeSearch(t.short).includes(q) ||
+        normalizeSearch(t.definition).includes(q)
       );
     });
 
     if (filtered.length === 0) {
-      grid.innerHTML = `<div class="state-box" style="grid-column: 1 / -1;">Nenhum conceito encontrado para "${escapeHtml(q)}".</div>`;
+      grid.innerHTML = `<div class="state-box" style="grid-column: 1 / -1;">Nenhum conceito encontrado para "${escapeHtml(rawQuery)}".</div>`;
       return;
     }
 

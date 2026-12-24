@@ -21,29 +21,34 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
   - Escada de Eros (Diotima) & Comparador dos 7 Oradores
   - Alma Tripartite × Pólis & Ciclo dos 5 Regimes
   - Alegoria da Caverna & Linha Dividida
-- **Glossário filosófico interativo** com 25 conceitos gregos transliterados (modais inline + página dedicada).
-- **3 temas de leitura** (Pergaminho Claro, Sépia Clássico e Códice Noturno) + busca global (`Ctrl+K` ou `/`).
+- **Navegação hierárquica (drilldown)** na barra lateral: obras de cada filósofo aninhadas diretamente sob o autor, com atalhos rápidos para `Estudo & Análise`, `Leitura Bilíngue (IA)` e `Texto Integral`.
+- **Carregamento resiliente**: resolução de URLs via `import.meta.url` e bundle de fallback `data/articles.json` caso o carregamento direto de `.md` falhe.
+- **Glossário filosófico interativo** com 25 conceitos gregos transliterados (modais inline + página dedicada com busca sem acentos).
+- **3 temas de leitura** (Pergaminho Claro, Sépia Clássico e Códice Noturno), botão **Copiar citação** no leitor bilíngue, persistência da última seção lida e busca global (`Ctrl+K` ou `/`) com passagens canônicas.
 - **Roadmap pronto para Friedrich Nietzsche** (conectado aos vídeos do canal `@klughub` sobre *Assim Falou Zaratustra* e *O Nascimento da Tragédia*).
 
 ## Estrutura do Projeto
 
 ```text
 klughub-codex/
-├── index.html                  # Shell semântico da wiki
+├── index.html                  # Shell semântico da wiki + favicon SVG inline
 ├── .nojekyll                   # Desativa Jekyll no GitHub Pages
-├── .github/workflows/pages.yml # Deploy automático no GitHub Pages
+├── .gitignore                  # Ignora caches Python, _site e arquivos locais
+├── .github/workflows/pages.yml # Deploy limpo (_site/) no GitHub Pages
 ├── styles/                     # Design system (tokens, base, layout, components)
 ├── js/                         # Engine ES Modules (router, markdown, reader, search, glossary)
-│   └── visuals/                # 5 ilustrações/simuladores interativos em SVG/JS
+│   └── visuals/                # 5 ilustrações/simuladores interativos em SVG/JS (IDs escopados)
 ├── content/                    # Artigos editoriais em Markdown (sobre, filósofos, obras)
 ├── data/
-│   ├── catalog.json            # Metadados do site, filósofos e obras
+│   ├── catalog.json            # Metadados do site, filósofos, obras e passagens canônicas
 │   ├── glossary.json           # 25 termos gregos com definições
+│   ├── articles.json           # Bundle de fallback dos artigos Markdown
 │   ├── bilingual/              # Edições bilíngues comentadas (PT-BR IA + EN domínio público)
 │   └── sources/                # Textos integrais estruturados do Project Gutenberg
 └── scripts/
     ├── fetch_sources.py        # Baixa e estrutura obras do Project Gutenberg (stdlib Python)
     ├── build_bilingual.py      # Reconstrói os arquivos bilíngues a partir de data/sources/
+    ├── build_articles_bundle.py # Atualiza data/articles.json após editar content/**/*.md
     └── translate_gemini.py     # Pipeline opcional para traduzir obras inteiras via Gemini
 ```
 
@@ -73,6 +78,12 @@ python3 scripts/fetch_sources.py
 python3 scripts/fetch_sources.py --only apologia-de-socrates
 ```
 
+### Atualizar o bundle de artigos Markdown
+Sempre que editar ou criar arquivos em `content/**/*.md`, regenere `data/articles.json`:
+```bash
+python3 scripts/build_articles_bundle.py
+```
+
 ### Traduzir uma obra inteira para PT-BR com Gemini (opcional)
 ```bash
 pip install google-genai
@@ -80,7 +91,7 @@ export GEMINI_API_KEY="sua-chave"
 python3 scripts/translate_gemini.py apologia-de-socrates
 ```
 
-O script salva em `data/translations/<slug>.json`. Assim que esse arquivo existir, a aba **Texto Integral** passa a exibir automaticamente o seletor `EN (Original) / PT-BR (IA)`.
+O script salva em `data/translations/<slug>.json` e ativa automaticamente `hasFullTranslation: true` em `data/catalog.json`, exibindo o seletor `EN (Original) / PT-BR (IA)` na aba **Texto Integral**.
 
 ## Como adicionar Friedrich Nietzsche (Edição II)
 

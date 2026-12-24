@@ -96,6 +96,7 @@ const CALLOUT_LABELS = {
   KLUGHUB: { cls: "klughub", label: "Conexão Klughub" },
   NOTA: { cls: "nota", label: "Nota Editorial" },
   CITACAO: { cls: "citacao", label: "Citação" },
+  "CITAÇÃO": { cls: "citacao", label: "Citação" },
 };
 
 export function parseMarkdown(md) {
@@ -111,6 +112,29 @@ export function parseMarkdown(md) {
     const trimmed = line.trim();
 
     if (!trimmed) {
+      i++;
+      continue;
+    }
+
+    // Bloco de código cercado (```lang ... ```)
+    const fenceMatch = trimmed.match(/^```([a-z0-9_-]*)\s*$/i);
+    if (fenceMatch) {
+      const lang = escapeHtml(fenceMatch[1] || "");
+      i++;
+      const codeLines = [];
+      while (i < lines.length && !/^```\s*$/.test(lines[i].trim())) {
+        codeLines.push(lines[i]);
+        i++;
+      }
+      if (i < lines.length) i++;
+      const langAttr = lang ? ` class="language-${lang}"` : "";
+      html.push(`<pre class="code-block"><code${langAttr}>${escapeHtml(codeLines.join("\n"))}</code></pre>`);
+      continue;
+    }
+
+    // Linha horizontal (--- ou ***)
+    if (/^(?:---+|\*\*\*+)\s*$/.test(trimmed)) {
+      html.push(`<hr class="prose-hr" />`);
       i++;
       continue;
     }
@@ -153,7 +177,7 @@ export function parseMarkdown(md) {
         i++;
       }
       const first = quoteLines[0] || "";
-      const calloutMatch = first.match(/^\[!([A-Z]+)\]\s*(.*)$/);
+      const calloutMatch = first.match(/^\[!([A-ZÀ-Ú]+)\]\s*(.*)$/);
       if (calloutMatch && CALLOUT_LABELS[calloutMatch[1]]) {
         const meta = CALLOUT_LABELS[calloutMatch[1]];
         const title = calloutMatch[2].trim() || meta.label;
@@ -219,6 +243,8 @@ export function parseMarkdown(md) {
       !lines[i].trim().startsWith("#") &&
       !lines[i].trim().startsWith(">") &&
       !lines[i].trim().startsWith(":::diagram") &&
+      !lines[i].trim().startsWith("```") &&
+      !/^(?:---+|\*\*\*+)\s*$/.test(lines[i].trim()) &&
       !/^[-*]\s+/.test(lines[i].trim()) &&
       !/^\d+\.\s+/.test(lines[i].trim())
     ) {
