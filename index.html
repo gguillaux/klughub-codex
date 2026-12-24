@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="light">
+<html lang="pt-BR" data-theme="light" data-reading-font="editorial">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Gentium+Plus:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Literata:ital,opsz,wght@0,7..72,300..700;1,7..72,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,400..600&display=swap"
     rel="stylesheet"
   />
 
@@ -42,6 +42,10 @@
           document.documentElement.dataset.theme = saved;
         } else if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
           document.documentElement.dataset.theme = "dark";
+        }
+        const savedFont = localStorage.getItem("klughub-codex-font-family");
+        if (savedFont === "editorial" || savedFont === "book" || savedFont === "sans") {
+          document.documentElement.dataset.readingFont = savedFont;
         }
       } catch (_) {}
     })();

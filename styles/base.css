@@ -38,6 +38,13 @@ h4 {
   color: var(--text);
   margin-top: 0;
   letter-spacing: -0.02em;
+  font-optical-sizing: auto;
+  font-kerning: normal;
+}
+
+h1,
+h2 {
+  text-wrap: balance;
 }
 
 a {

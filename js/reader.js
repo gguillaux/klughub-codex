@@ -54,6 +54,59 @@ export function restoreFontScale() {
   } catch (_) {}
 }
 
+export function restoreReadingFont() {
+  try {
+    const saved = localStorage.getItem("klughub-codex-font-family");
+    if (saved === "editorial" || saved === "book" || saved === "sans") {
+      document.documentElement.dataset.readingFont = saved;
+    }
+  } catch (_) {}
+}
+
+function setReadingFont(family) {
+  if (family !== "editorial" && family !== "book" && family !== "sans") return;
+  document.documentElement.dataset.readingFont = family;
+  try {
+    localStorage.setItem("klughub-codex-font-family", family);
+  } catch (_) {}
+}
+
+function getReadingFont() {
+  return document.documentElement.dataset.readingFont || "editorial";
+}
+
+function buildFontFamilyControlsHtml() {
+  const cur = getReadingFont();
+  return `
+    <div class="segmented" role="group" aria-label="Família tipográfica de leitura">
+      <button type="button" data-font-family="editorial" aria-pressed="${cur === "editorial"}" title="Source Serif 4 (estilo Aeon / New Yorker)">Editorial</button>
+      <button type="button" data-font-family="book" aria-pressed="${cur === "book"}" title="Literata (estudos de legibilidade em tela)">Livro</button>
+      <button type="button" data-font-family="sans" aria-pressed="${cur === "sans"}" title="Inter (sem serifa)">Sans</button>
+    </div>
+  `;
+}
+
+function bindFontFamilyControls(container) {
+  container.querySelectorAll("[data-font-family]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const fam = btn.dataset.fontFamily;
+      setReadingFont(fam);
+      document.querySelectorAll("[data-font-family]").forEach((b) => {
+        b.setAttribute("aria-pressed", String(b.dataset.fontFamily === fam));
+      });
+    });
+  });
+}
+
+function formatParagraphsHtml(text) {
+  return String(text || "")
+    .split(/\n{2,}/)
+    .map((chunk) => chunk.trim())
+    .filter(Boolean)
+    .map((chunk) => `<p>${escapeHtml(chunk)}</p>`)
+    .join("");
+}
+
 function highlightQuery(text, query) {
   const safe = escapeHtml(text);
   const q = (query || "").trim();
@@ -152,6 +205,8 @@ export async function renderBilingualReader(container, work) {
           <button type="button" data-view="orig" aria-pressed="false">${escapeHtml(origLangName === "Grego Antigo" ? "Grego (Original)" : `${origLangName} (Original)`)}</button>
         </div>
 
+        ${buildFontFamilyControlsHtml()}
+
         <div class="segmented" role="group" aria-label="Tamanho da fonte">
           <button type="button" data-font="down" title="Diminuir fonte">A-</button>
           <button type="button" data-font="reset" title="Fonte padrão">A</button>
@@ -162,6 +217,8 @@ export async function renderBilingualReader(container, work) {
 
     <div data-role="bilingual-stage"></div>
   `;
+
+  bindFontFamilyControls(container);
 
   const select = container.querySelector(`#${selectId}`);
   const stage = container.querySelector('[data-role="bilingual-stage"]');
@@ -192,9 +249,9 @@ export async function renderBilingualReader(container, work) {
                 </div>
               </div>
               <div class="${gridClass}">
-                <div class="pair-col pair-col-pt">
+                <div class="pair-col pair-col-pt" lang="pt-BR">
                   <span class="pair-col-label">Português (Tradução por IA · Klughub Codex)</span>
-                  <div>${escapeHtml(pair.pt)}</div>
+                  <div>${formatParagraphsHtml(pair.pt)}</div>
                 </div>
                 <div class="pair-col pair-col-orig" lang="${origVariant === "english" ? "en" : escapeHtml(origLang)}">
                   <span class="pair-col-label">${
@@ -202,7 +259,7 @@ export async function renderBilingualReader(container, work) {
                       ? "Inglês (Referência em Domínio Público · Benjamin Jowett)"
                       : escapeHtml(data.originalSourceLabel || `${origLangName} (Original)`)
                   }</span>
-                  <div>${escapeHtml(origVariant === "english" && pair.english ? pair.english : pair.original)}</div>
+                  <div>${formatParagraphsHtml(origVariant === "english" && pair.english ? pair.english : pair.original)}</div>
                 </div>
               </div>
               ${
@@ -389,6 +446,7 @@ export async function renderFullTextReader(container, work) {
           class="reader-input"
           placeholder="Buscar dentro desta obra…"
         />
+        ${buildFontFamilyControlsHtml()}
         <div class="segmented" role="group" aria-label="Tamanho da fonte">
           <button type="button" data-font="down" title="Diminuir fonte">A-</button>
           <button type="button" data-font="reset" title="Fonte padrão">A</button>
@@ -399,6 +457,8 @@ export async function renderFullTextReader(container, work) {
 
     <div data-role="source-stage"></div>
   `;
+
+  bindFontFamilyControls(container);
 
   const select = container.querySelector(`#${selectId}`);
   const searchInput = container.querySelector(`#${searchId}`);

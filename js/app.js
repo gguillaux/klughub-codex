@@ -4,7 +4,7 @@ import { parseMarkdown, escapeHtml } from "./markdown.js";
 import { parseRoute, navigate } from "./router.js";
 import { openGlossaryModal, renderGlossaryPage } from "./glossary.js";
 import { initSearch } from "./search.js";
-import { renderBilingualReader, renderFullTextReader, restoreFontScale } from "./reader.js";
+import { renderBilingualReader, renderFullTextReader, restoreFontScale, restoreReadingFont } from "./reader.js";
 import { DIAGRAM_CATALOG, mountAllDiagramSlots, mountDiagram } from "./visuals/index.js";
 
 const APP_ROOT = new URL("../", import.meta.url);
@@ -814,6 +814,7 @@ async function renderCurrentRoute() {
 async function boot() {
   setupTheme();
   restoreFontScale();
+  restoreReadingFont();
   setupDialogs();
   setupMobileDrawer();
   setupReadingProgress();
