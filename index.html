@@ -6,24 +6,24 @@
   <title>Klughub Codex — Wiki Moderna e Didática de Filosofia</title>
   <meta
     name="description"
-    content="Wiki moderna e didática em português sobre filosofia, ligada ao canal Klughub (@klughub). Leia Platão, Nietzsche e Bergson no original (Grego Antigo, Alemão e Francês) com tradução integral por IA, notas analíticas, glossário e diagramas interativos."
+    content="Wiki moderna e didática em português sobre filosofia, ligada ao canal Klughub (@klughub). Leia Platão, Nietzsche, Bergson, Schleiermacher e Dilthey no original (Grego Antigo, Alemão e Francês) com tradução integral por IA, notas analíticas, glossário e diagramas interativos."
   />
   <meta property="og:title" content="Klughub Codex — Wiki Moderna e Didática de Filosofia" />
   <meta
     property="og:description"
-    content="Edição III: Platão, Nietzsche & Bergson. 13 obras em domínio público no idioma original (Grego Antigo, Alemão e Francês), tradução integral comentada por IA em PT-BR, 50 conceitos e 12 diagramas interativos."
+    content="Edição IV: Platão, Nietzsche, Bergson & Hermenêutica (Schleiermacher e Dilthey). 19 obras no idioma original, tradução integral comentada por IA em PT-BR, 60 conceitos e 14 diagramas interativos."
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://gguillaux.github.io/klughub-codex/" />
   <meta property="og:image" content="https://gguillaux.github.io/klughub-codex/assets/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Klughub Codex — Wiki Moderna e Didática de Filosofia (Platão, Nietzsche & Bergson)" />
+  <meta property="og:image:alt" content="Klughub Codex — Wiki Moderna e Didática de Filosofia" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Klughub Codex — Wiki Moderna e Didática de Filosofia" />
   <meta
     name="twitter:description"
-    content="Platão, Nietzsche & Bergson na fonte original (Grego Antigo, Alemão e Francês) com tradução integral por IA em português, glossário e 12 diagramas interativos."
+    content="Platão, Nietzsche, Bergson, Schleiermacher & Dilthey na fonte original com tradução integral por IA em português, glossário e 14 diagramas interativos."
   />
   <meta name="twitter:image" content="https://gguillaux.github.io/klughub-codex/assets/og-image.png" />
   <meta name="theme-color" content="#2b4f7c" />
@@ -42,10 +42,10 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="./styles/tokens.css?v=4" />
-  <link rel="stylesheet" href="./styles/base.css?v=4" />
-  <link rel="stylesheet" href="./styles/layout.css?v=4" />
-  <link rel="stylesheet" href="./styles/components.css?v=4" />
+  <link rel="stylesheet" href="./styles/tokens.css?v=5" />
+  <link rel="stylesheet" href="./styles/base.css?v=5" />
+  <link rel="stylesheet" href="./styles/layout.css?v=5" />
+  <link rel="stylesheet" href="./styles/components.css?v=5" />
 
   <script>
     // Evita flash de tema antes do CSS/JS principal carregar
@@ -195,6 +195,28 @@
     <div class="dialog-body" id="glossary-dialog-body"></div>
   </dialog>
 
-  <script type="module" src="./js/app.js?v=4"></script>
+  <!-- Modal de Instruções para Instalar o App (PWA) -->
+  <dialog class="codex-dialog" id="install-dialog" aria-label="Instalar o Klughub Codex como aplicativo">
+    <div class="dialog-head">
+      <div>
+        <h3>Instalar o Klughub Codex</h3>
+        <div class="glossary-greek">Aplicativo Web Progressivo (PWA) · Leitura offline</div>
+      </div>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Fechar instruções de instalação">✕</button>
+    </div>
+    <div class="dialog-body" style="font-size:0.93rem; line-height:1.6; color:var(--text-secondary);">
+      <p style="margin-top:0;">Você pode instalar o <strong>Klughub Codex</strong> na tela inicial do celular ou computador para abrir em janela própria e ler mesmo offline:</p>
+      <ul style="padding-left:1.25rem; margin:0 0 1rem; display:flex; flex-direction:column; gap:0.55rem;">
+        <li><strong>Chrome / Edge (Computador):</strong> clique no ícone de instalação (computador com seta) na barra de endereço ou abra o menu <code>⋮</code> → <em>Instalar Klughub Codex</em>.</li>
+        <li><strong>Chrome (Android):</strong> toque no menu <code>⋮</code> → <em>Instalar aplicativo</em> ou <em>Adicionar à tela inicial</em>.</li>
+        <li><strong>Safari (iPhone / iPad):</strong> toque em <strong>Compartilhar</strong> → <em>Adicionar à Tela de Início</em>.</li>
+      </ul>
+      <div style="display:flex; justify-content:flex-end;">
+        <button type="button" class="btn btn-primary btn-sm" data-close-dialog>Entendi</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="./js/app.js?v=5"></script>
 </body>
 </html>

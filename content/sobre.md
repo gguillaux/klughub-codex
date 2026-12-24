@@ -12,9 +12,9 @@ O **Klughub Codex** é uma wiki moderna, gratuita e didática de filosofia em l�
 Cada obra do Codex combina **quatro camadas complementares** para tornar o estudo dos clássicos rigoroso e acessível:
 
 1. **Estudo & Análise (Wiki):** artigos em Markdown com contexto histórico, arquitetura argumentativa, tabelas comparativas e links para o glossário conceitual.
-2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche; **Francês** para Bergson) e uma **tradução didática por IA em português do Brasil**, com notas analíticas e referências precisas.
-3. **Texto Integral (Domínio Público):** a obra completa carregada localmente a partir de acervos abertos, pronta para busca instantânea e leitura por seções/livros.
-4. **Ilustrações Interativas:** **12 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada e Alegoria da Caverna às Três Metamorfoses, ao Cone da Memória e ao Élan Vital) em modelos exploráveis.
+2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche, Schleiermacher e Dilthey; **Francês** para Bergson) e uma **tradução didática por IA em português do Brasil**, com notas analíticas e referências precisas.
+3. **Texto Integral / Fontes Originais (Domínio Público):** obras completas e trechos canônicos carregados localmente a partir de acervos abertos, prontos para busca instantânea e leitura por seções/livros.
+4. **Ilustrações Interativas:** **14 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada e Alegoria da Caverna ao Cone da Memória, ao Círculo Hermenêutico e ao ciclo *Erlebnis–Ausdruck–Verstehen*) em modelos exploráveis.
 
 > [!NOTA] Transparência sobre fontes e traduções
 > A filosofia exige rigor com as fontes:
@@ -25,6 +25,9 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 >   - *Genealogia da Moral* (1887) via **[Nietzsche Source — Digitale Kritische Gesamtausgabe (eKGWB/GM)](https://www.nietzschesource.org/eKGWB/GM)** (com referência em inglês no Project Gutenberg `#52319`).
 > - **Henri Bergson — Francês (Original na Leitura Bilíngue e no Texto Integral):**
 >   - *Matéria e Memória* (1896), *O Riso* (1900) e *A Evolução Criadora* (1907) via **[Wikisource em Francês](https://fr.wikisource.org/)** (domínio público; referências em inglês no Project Gutenberg `#4352` e `#26163`).
+> - **Schleiermacher & Dilthey — Alemão (Edição IV · Hermenêutica):**
+>   - *Sobre a Religião* (1799), *Monólogos* (1800), *Introdução às Ciências do Espírito* (1883) e *A Construção do Mundo Histórico* (1910) via **[Zeno.org](http://www.zeno.org/Philosophie)** (domínio público).
+>   - *Hermenêutica e Métodos de Tradução* (1813/1838) e *O Surgimento da Hermenêutica* (1900): trechos canônicos verificados com links para os fac-símiles históricos no Internet Archive e MDZ.
 >
 > As traduções para o português apresentadas na aba **Leitura Bilíngue** são produzidas com auxílio de **IA Generativa**, sempre com foco didático e sinalização explícita de seu método. O repositório também inclui `scripts/translate_gemini.py` (com suporte automático a fontes em inglês, alemão e francês) para gerar traduções integrais locais via Google Gemini.
 
@@ -35,8 +38,8 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 | **Edição I** | Platão | *Apologia*, *O Banquete*, *Fedro*, *A República* | Grego Antigo | Publicada |
 | **Edição II** | Friedrich Nietzsche | *O Nascimento da Tragédia*, *Humano, Demasiado Humano*, *Assim Falou Zaratustra*, *Além do Bem e do Mal*, *Genealogia da Moral*, *Ecce Homo* | Alemão | Publicada |
 | **Edição III** | Henri Bergson | *Matéria e Memória* (1896), *O Riso* (1900), *A Evolução Criadora* (1907) | Francês | Publicada |
-| **Edição IV** | Friedrich Schleiermacher | *Hermenêutica e Crítica* (1838), *Sobre os Diferentes Métodos de Tradução* (1813), *Sobre a Religião* (1799) | Alemão | Pipeline |
-| **Edição IV** | Wilhelm Dilthey | *O Surgimento da Hermenêutica* (1900), *Introdução às Ciências do Espírito* (1883), *A Construção do Mundo Histórico* (1910) | Alemão | Pipeline |
+| **Edição IV** | Friedrich Schleiermacher | *Hermenêutica e Métodos de Tradução* (1813/1838), *Sobre a Religião* (1799), *Monólogos* (1800) | Alemão | Publicada |
+| **Edição IV** | Wilhelm Dilthey | *O Surgimento da Hermenêutica* (1900), *Introdução às Ciências do Espírito* (1883), *A Construção do Mundo Histórico* (1910) | Alemão | Publicada |
 | **Futuras** | Aristóteles, Descartes, Schopenhauer, Sexto Empírico | Ética a Nicômaco, Meditações, A Arte de Ter Razão, Hipotiposes | Grego / Francês / Alemão | Em curadoria |
 
 ## Por que Platão e Nietzsche juntos?

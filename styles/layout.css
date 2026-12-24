@@ -405,6 +405,39 @@
   margin-bottom: 0.25rem;
 }
 
+/* Botão Instalar o App (PWA) no rodapé da barra lateral */
+.sidebar-install-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.62rem 0.9rem;
+  margin-top: -0.65rem;
+  border-radius: var(--radius-md);
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+  background: var(--accent);
+  color: var(--text-inverse);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: var(--shadow-xs);
+  transition: transform var(--t-fast), filter var(--t-fast), background-color var(--t-fast);
+}
+
+.sidebar-install-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  filter: brightness(1.06);
+}
+
+.sidebar-install-btn:disabled {
+  background: var(--bg-subtle);
+  border-color: var(--border);
+  color: var(--text-muted);
+  cursor: default;
+  box-shadow: none;
+}
+
 /* Conteúdo Principal */
 .main {
   min-width: 0;

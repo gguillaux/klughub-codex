@@ -668,6 +668,145 @@
       "works": [
         "a-evolucao-criadora"
       ]
+    },
+    {
+      "id": "hermeneutica",
+      "term": "Hermenêutica",
+      "greek": "Hermeneutik",
+      "translit": "Alemão / Grego (ἑρμηνεύω) · Interpretação",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "A arte e teoria geral da compreensão e interpretação de discursos, textos e expressões humanas.",
+      "definition": "Com Schleiermacher, a hermenêutica deixa de ser um conjunto de regras isoladas para a Bíblia ou o Direito e torna-se a 'arte de compreender' qualquer discurso humano. Com Dilthey, transforma-se no fundamento metodológico de todas as Ciências do Espírito.",
+      "works": [
+        "hermeneutica-e-traducao",
+        "surgimento-da-hermeneutica",
+        "construcao-do-mundo-historico"
+      ]
+    },
+    {
+      "id": "circulo-hermeneutico",
+      "term": "Círculo Hermenêutico",
+      "greek": "Hermeneutischer Zirkel",
+      "translit": "Alemão · Método Interpretativo",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Movimento contínuo entre o todo e as partes: a palavra só se compreende na frase e no livro; o livro, apenas a partir de suas partes.",
+      "definition": "Não é um círculo vicioso lógico, mas uma espiral produtiva de aprofundamento. Cada leitura provisória do todo (época, gênero, obra) ilumina a parte, que por sua vez corrige e enriquece nossa visão do todo.",
+      "works": [
+        "hermeneutica-e-traducao",
+        "surgimento-da-hermeneutica"
+      ]
+    },
+    {
+      "id": "interpretacao-gramatical",
+      "term": "Interpretação Gramatical",
+      "greek": "Grammatische Auslegung",
+      "translit": "Alemão · Schleiermacher",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Eixo objetivo da leitura que analisa a língua, o vocabulário, a sintaxe e o uso histórico compartilhado em uma época.",
+      "definition": "Em Schleiermacher, todo discurso pertence à língua comum antes mesmo de pertencer ao indivíduo. A interpretação gramatical estabelece o horizonte linguístico possível daquilo que o autor pôde dizer.",
+      "works": [
+        "hermeneutica-e-traducao"
+      ]
+    },
+    {
+      "id": "interpretacao-psicologica",
+      "term": "Interpretação Psicológica (Técnica)",
+      "greek": "Psychologische Auslegung",
+      "translit": "Alemão · Schleiermacher",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Eixo subjetivo que busca reconstruir o estilo singular, a intenção criadora e a trajetória mental do autor na obra.",
+      "definition": "Complementar à interpretação gramatical, aproxima o leitor da individualidade irrepetível do autor — tanto por comparação histórica quanto por 'adivinhação' empática do processo criador.",
+      "works": [
+        "hermeneutica-e-traducao",
+        "monologos"
+      ]
+    },
+    {
+      "id": "estrangeirizacao",
+      "term": "Estrangeirização na Tradução",
+      "greek": "Verfremdendes Übersetzen",
+      "translit": "Alemão · Teoria da Tradução",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Estratégia formulada por Schleiermacher (1813) de levar o leitor até o autor, preservando a alteridade e o estilo do original.",
+      "definition": "Em oposição à tradução domesticadora (que apaga a distância cultural para soar familiar), a estrangeirização respeita o modo de pensar da língua original — exatamente o ideal que inspira a Leitura Bilíngue do Klughub Codex.",
+      "works": [
+        "hermeneutica-e-traducao"
+      ]
+    },
+    {
+      "id": "geisteswissenschaften",
+      "term": "Ciências do Espírito",
+      "greek": "Geisteswissenschaften",
+      "translit": "Alemão · Humanidades",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Conjunto das disciplinas humanas e históricas (filosofia, história, literatura, direito, artes) que estudam expressões de sentido.",
+      "definition": "Conceito consolidado por Wilhelm Dilthey em sua 'Crítica da Razão Histórica' para assegurar autonomia epistemológica às humanidades frente ao modelo físico-matemático das ciências naturais (Naturwissenschaften).",
+      "works": [
+        "introducao-as-ciencias-do-espirito",
+        "construcao-do-mundo-historico"
+      ]
+    },
+    {
+      "id": "verstehen",
+      "term": "Verstehen (Compreensão)",
+      "greek": "Verstehen",
+      "translit": "Alemão · Epistemologia das Humanidades",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Ato de reconhecer uma vida interior e um sentido humano a partir de sinais externos sensivelmente dados (textos, gestos, obras).",
+      "definition": "Em Dilthey, 'explicamos a natureza, mas compreendemos a vida psíquica'. O Verstehen vai do balbucio infantil a Hamlet ou à Crítica da Razão Pura, ligando a experiência externa à vivência interior.",
+      "works": [
+        "surgimento-da-hermeneutica",
+        "construcao-do-mundo-historico"
+      ]
+    },
+    {
+      "id": "erklaren",
+      "term": "Erklären (Explicação Causal)",
+      "greek": "Erklären",
+      "translit": "Alemão · Ciências Naturais",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Método das ciências naturais que reduz fenômenos observáveis a leis gerais e relações externas de causa e efeito.",
+      "definition": "Essencial para a física, química e biologia, o Erklären opera por hipóteses mecânicas externas. Dilthey adverte que aplicá-lo sozinho à história ou à literatura apaga o sentido vivido pelos agentes humanos.",
+      "works": [
+        "introducao-as-ciencias-do-espirito",
+        "construcao-do-mundo-historico"
+      ]
+    },
+    {
+      "id": "erlebnis",
+      "term": "Erlebnis (Vivência)",
+      "greek": "Erlebnis",
+      "translit": "Alemão · Experiência Vivida",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Experiência imediata, integral e qualitativamente sentida — unidade básica da consciência humana na história.",
+      "definition": "Na tríade de Dilthey, a vivência (Erlebnis) antecede a abstração científica e se objetiva em obras, gestos e palavras. Dialoga de perto com a durée bergsoniana.",
+      "works": [
+        "construcao-do-mundo-historico",
+        "introducao-as-ciencias-do-espirito"
+      ]
+    },
+    {
+      "id": "ausdruck",
+      "term": "Ausdruck (Expressão)",
+      "greek": "Ausdruck",
+      "translit": "Alemão · Objetivação",
+      "tradition": "Hermenêutica",
+      "category": "Hermenêutica",
+      "short": "Manifestação externa da vivência interior — em linguagem, literatura, leis, rituais, música ou arquitetura.",
+      "definition": "É através da expressão (Ausdruck) que a vida subjetiva torna-se acessível ao outro e à história. Os textos escritos são a forma mais estável e completa de expressão para a hermenêutica.",
+      "works": [
+        "construcao-do-mundo-historico",
+        "surgimento-da-hermeneutica"
+      ]
     }
   ]
 }

@@ -22,6 +22,10 @@ const state = {
   renderSeq: 0,
   expanded: loadTreeState(),
   activeReaderNav: null,
+  deferredInstallPrompt: null,
+  isAppInstalled:
+    (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
+    window.navigator.standalone === true,
 };
 
 function resolveAppUrl(path) {
@@ -40,7 +44,10 @@ function loadTreeState() {
       };
     }
   } catch (_) {}
-  return { philosophers: { platao: true, nietzsche: true, bergson: true }, works: {} };
+  return {
+    philosophers: { platao: true, nietzsche: true, bergson: true, schleiermacher: true, dilthey: true },
+    works: {},
+  };
 }
 
 function saveTreeState() {
@@ -356,7 +363,40 @@ function renderSidebar(route) {
         <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer">Visitar canal no YouTube ↗</a>
       </div>
     </div>
+
+    <button
+      type="button"
+      class="sidebar-install-btn"
+      id="pwa-install-btn"
+      ${state.isAppInstalled ? "disabled" : ""}
+      title="Instalar o Klughub Codex como aplicativo (PWA)"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+      </svg>
+      <span>${state.isAppInstalled ? "App instalado ✓" : "Instalar o app"}</span>
+    </button>
   `;
+
+  sidebar.querySelector("#pwa-install-btn")?.addEventListener("click", async () => {
+    if (state.isAppInstalled) return;
+    if (state.deferredInstallPrompt) {
+      state.deferredInstallPrompt.prompt();
+      try {
+        const choice = await state.deferredInstallPrompt.userChoice;
+        if (choice?.outcome === "accepted") {
+          state.isAppInstalled = true;
+        }
+      } catch (_) {}
+      state.deferredInstallPrompt = null;
+      updatePwaInstallBtn();
+      return;
+    }
+    const installDialog = document.getElementById("install-dialog");
+    if (installDialog && !installDialog.open) {
+      installDialog.showModal();
+    }
+  });
 
   sidebar.querySelectorAll("[data-toggle-phil]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -507,6 +547,9 @@ function renderHome(view) {
   const platoWorks = state.catalog.works.filter((w) => w.philosopher === "platao");
   const nietzscheWorks = state.catalog.works.filter((w) => w.philosopher === "nietzsche");
   const bergsonWorks = state.catalog.works.filter((w) => w.philosopher === "bergson");
+  const hermeneuticsWorks = state.catalog.works.filter(
+    (w) => w.philosopher === "schleiermacher" || w.philosopher === "dilthey"
+  );
 
   view.innerHTML = `
     <section class="hero">
@@ -525,7 +568,7 @@ function renderHome(view) {
       <div class="hero-stats">
         <div class="stat">
           <span class="stat-value">${state.catalog.works.length}</span>
-          <span class="stat-label">Obras integrais (Platão, Nietzsche &amp; Bergson)</span>
+          <span class="stat-label">Obras (5 filósofos, 3 idiomas)</span>
         </div>
         <div class="stat">
           <span class="stat-value">${Math.round(totalWords / 1000)} mil</span>
@@ -562,6 +605,13 @@ function renderHome(view) {
     </div>
 
     ${renderWorkCardsGrid(bergsonWorks)}
+
+    <div class="section-head">
+      <h2>Edição IV · Hermenêutica — Schleiermacher &amp; Dilthey (Alemão)</h2>
+      <p>A arte de interpretar e traduzir: círculo hermenêutico, métodos de tradução e as Ciências do Espírito (<em>Geisteswissenschaften</em>).</p>
+    </div>
+
+    ${renderWorkCardsGrid(hermeneuticsWorks)}
 
     <div class="feature-split">
       <section class="feature-card klughub">
@@ -936,6 +986,16 @@ async function renderCurrentRoute() {
   }
 }
 
+function updatePwaInstallBtn() {
+  const btn = document.getElementById("pwa-install-btn");
+  if (!btn) return;
+  btn.disabled = state.isAppInstalled;
+  const label = btn.querySelector("span");
+  if (label) {
+    label.textContent = state.isAppInstalled ? "App instalado ✓" : "Instalar o app";
+  }
+}
+
 async function boot() {
   setupTheme();
   restoreFontScale();
@@ -944,6 +1004,18 @@ async function boot() {
   setupMobileDrawer();
   setupFocusModeAndShortcuts();
   setupReadingProgress();
+
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    state.deferredInstallPrompt = e;
+    updatePwaInstallBtn();
+  });
+
+  window.addEventListener("appinstalled", () => {
+    state.isAppInstalled = true;
+    state.deferredInstallPrompt = null;
+    updatePwaInstallBtn();
+  });
 
   window.addEventListener("codex:bookmarks-changed", (e) => {
     const badge = document.getElementById("bookmarks-nav-badge");

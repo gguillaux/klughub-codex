@@ -1,0 +1,87 @@
+{
+  "slug": "hermeneutica-e-traducao",
+  "title": "Hermenêutica e Métodos de Tradução",
+  "subtitle": "Edição Bilíngue Comentada — Trechos Canônicos Integrais (1813 / 1838)",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceLabel": "Alemão (Original · Domínio Público)",
+  "originalSourceUrl": "https://archive.org/details/hermeneutikundkr00schl",
+  "originalLicense": "Domínio Público · Edições históricas alemãs (1813 / 1838)",
+  "translationMethod": "Tradução integral por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
+  "sourceRef": "Fac-símile 1838 (Internet Archive) & Academia de Berlim (1813)",
+  "sections": [
+    {
+      "id": "arte-do-compreender",
+      "title": "A Hermenêutica como Arte do Compreender",
+      "stephanus": "Einleitung, §1",
+      "summary": "Schleiermacher retira a hermenêutica dos guetos teológico e jurídico e a define como teoria universal da compreensão de qualquer discurso.",
+      "pairs": [
+        {
+          "stephanus": "Einleitung, §1.1",
+          "speaker": "Schleiermacher",
+          "original": "Die Hermeneutik als Kunst des Verstehens existirt noch nicht allgemein, sondern nur mehrere spezielle Hermeneutiken. Nur Kunst des Verstehens, nicht auch der Darlegung des Verständnisses. Dies wäre nur ein spezieller Teil von der Kunst zu reden und zu schreiben, der nur von den allgemeinen Prinzipien abhängen könnte.\n\nHermeneutik kann nach der bekannten Etymologie als wissenschaftlich noch nicht genau fixierter Name sein: a) die Kunst, seine Gedanken richtig vorzutragen, b) die Kunst, die Rede eines andern einem dritten richtig mitzuteilen, c) die Kunst, die Rede eines andern richtig zu verstehen. Der wissenschaftliche Begriff bezieht sich auf das dritte, als das mittlere zwischen dem ersten und zweiten.",
+          "pt": "A hermenêutica como arte do compreender ainda não existe de modo geral, mas apenas diversas hermenêuticas especiais. Apenas arte do compreender, não também da exposição da compreensão. Isso seria apenas uma parte especial da arte de falar e de escrever, que só poderia depender dos princípios gerais.\n\nSegundo a conhecida etimologia, a hermenêutica, como nome ainda não fixado cientificamente com precisão, pode significar: a) a arte de expor corretamente os próprios pensamentos; b) a arte de comunicar corretamente a um terceiro o discurso de outro; c) a arte de compreender corretamente o discurso de outro. O conceito científico refere-se ao terceiro, como o intermediário entre o primeiro e o segundo.",
+          "note": "Eis a fundação da [[hermeneutica|hermenêutica]] moderna: antes de explicar um texto a terceiros, é preciso cultivar rigorosamente a arte de compreendê-lo."
+        },
+        {
+          "stephanus": "Einleitung, §1.2",
+          "speaker": "Schleiermacher",
+          "original": "Aber auch nicht nur schwieriger Stellen in fremder Sprache. Bekanntschaft mit dem Gegenstande und der Sprache wird vielmehr vorausgesetzt. Ist beides, so werden Stellen nur schwierig, weil man auch die leichteren nicht verstanden hat. Nur ein kunstmäßiges Verstehen begleitet stetig die Rede und die Schrift.",
+          "pt": "Mas tampouco apenas de passagens difíceis em língua estrangeira. A familiaridade com o assunto e com a língua é antes pressuposta. Havendo ambos, as passagens só se tornam difíceis porque também não se compreenderam as mais fáceis. Somente uma compreensão metódica e artística acompanha continuamente a fala e a escrita.",
+          "note": "Schleiermacher inverte o senso comum: o mal-entendido não é exceção acidental, mas o ponto de partida natural da leitura humana."
+        }
+      ]
+    },
+    {
+      "id": "circulo-e-divinacao",
+      "title": "Gramatical, Psicológica e o Círculo",
+      "stephanus": "Hermeneutik und Kritik",
+      "summary": "Os dois eixos inseparáveis da leitura e a célebre formulação do círculo hermenêutico.",
+      "pairs": [
+        {
+          "stephanus": "Eixos da Interpretação",
+          "speaker": "Schleiermacher",
+          "original": "Wie jede Rede eine zwiefache Beziehung hat, auf die Gesamtheit der Sprache und auf das gesamte Denken ihres Urhebers: so besteht auch alles Verstehen aus den zwei Momenten, die Rede zu verstehen als herausgenommen aus der Sprache, und sie zu verstehen als Tatsache im Denkenden.",
+          "pt": "Assim como todo discurso possui uma dupla relação — com a totalidade da língua e com o pensamento integral de seu autor —, toda compreensão também consiste nos dois momentos de compreender o discurso como extraído da língua e compreendê-lo como fato no pensador.",
+          "note": "Os dois polos complementares: [[interpretacao-gramatical|interpretação gramatical]] (a língua comum) e [[interpretacao-psicologica|interpretação psicológica]] (o estilo singular do autor)."
+        },
+        {
+          "stephanus": "Compreender melhor que o autor",
+          "speaker": "Schleiermacher",
+          "original": "Die Aufgabe ist auch so auszudrücken: die Rede zuerst ebenso gut und dann besser zu verstehen als ihr Urheber. Denn weil wir keine unmittelbare Kenntnis dessen haben, was in ihm ist, so müssen wir vieles zum Bewußtsein zu bringen suchen, was ihm unbewußt bleiben kann, außer sofern er selbst reflektierend sein eigener Leser wird.",
+          "pt": "A tarefa também pode ser expressa assim: compreender o discurso primeiro tão bem quanto e depois melhor do que o seu autor. Pois, como não temos conhecimento imediato daquilo que está nele, devemos procurar trazer à consciência muita coisa que pode permanecer inconsciente para ele mesmo, exceto na medida em que ele próprio, refletindo, se torne o seu próprio leitor.",
+          "note": "Não se trata de arrogância, mas de rigor histórico e linguístico — fórmula retomada por Dilthey em *O Surgimento da Hermenêutica*."
+        },
+        {
+          "stephanus": "Círculo Hermenêutico",
+          "speaker": "Schleiermacher",
+          "original": "Auch innerhalb einer einzelnen Schrift kann das Einzelne nur aus dem Ganzen verstanden werden, und es muß deshalb eine kursorische Lesung, um einen Überblick des Ganzen zu erhalten, der genaueren Auslegung vorangehen.",
+          "pt": "Também no interior de um único escrito o particular só pode ser compreendido a partir do todo, e por isso uma leitura cursiva, a fim de obter uma visão geral do todo, deve preceder a interpretação mais minuciosa.",
+          "note": "Primeira formulação clássica do [[circulo-hermeneutico|círculo hermenêutico]]. Explore o diagrama interativo na aba de estudo!"
+        }
+      ]
+    },
+    {
+      "id": "metodos-de-traducao",
+      "title": "Os Dois Caminhos da Tradução (1813)",
+      "stephanus": "Academia de Berlim",
+      "summary": "A formulação mais influente de toda a teoria da tradução: levar o leitor ao autor ou trazer o autor ao leitor.",
+      "pairs": [
+        {
+          "stephanus": "1813 (parte 1/2)",
+          "speaker": "Schleiermacher",
+          "original": "Aber welches sind nun die Wege, die der eigentliche Übersetzer einschlagen kann? Meines Erachtens giebt es deren nur zwei. Entweder der Übersetzer lässt den Schriftsteller möglichst in Ruhe, und bewegt den Leser ihm entgegen; oder er lässt den Leser möglichst in Ruhe und bewegt den Schriftsteller ihm entgegen.",
+          "pt": "Mas quais são então os caminhos que o verdadeiro tradutor pode trilhar? Em meu juízo existem apenas dois deles. Ou o tradutor deixa o escritor o mais possível em paz e move o leitor ao seu encontro; ou deixa o leitor o mais possível em paz e move o escritor ao seu encontro.",
+          "note": "Eis o fundamento da [[estrangeirizacao|estrangeirização]] (levar o leitor até o original) versus a domesticação (adaptar o autor ao idioma local)."
+        },
+        {
+          "stephanus": "1813 (parte 2/2)",
+          "speaker": "Schleiermacher",
+          "original": "Beide sind so gänzlich von einander verschieden, dass durchaus einer von beiden so streng als möglich muss verfolgt werden, aus jeder Vermischung aber ein höchst unzuverlässiges Resultat nothwendig hervorgeht, und zu besorgen ist, dass Schriftsteller und Leser sich gänzlich verfehlen.",
+          "pt": "Ambos são tão inteiramente diferentes um do outro que um dos dois deve absolutamente ser seguido o mais rigorosamente possível; de qualquer mistura, porém, decorre necessariamente um resultado altamente pouco confiável, e é de temer que escritor e leitor se desencontrem completamente.",
+          "note": "É por respeitar esse alerta que o Klughub Codex apresenta Grego Antigo, Alemão e Francês lado a lado com o PT-BR!"
+        }
+      ]
+    }
+  ]
+}

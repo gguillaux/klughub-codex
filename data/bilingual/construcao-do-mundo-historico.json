@@ -1,0 +1,44 @@
+{
+  "slug": "construcao-do-mundo-historico",
+  "title": "A Construção do Mundo Histórico",
+  "subtitle": "Edição Bilíngue Comentada — Trechos Canônicos Integrais (1910)",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceLabel": "Alemão (Original · Domínio Público)",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Dilthey,+Wilhelm/Der+Aufbau+der+geschichtlichen+Welt+in+den+Geisteswissenschaften",
+  "originalLicense": "Domínio Público (texto original em alemão · Zeno.org)",
+  "translationMethod": "Tradução integral por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
+  "sourceRef": "Zeno.org (Der Aufbau der geschichtlichen Welt, 1910)",
+  "sections": [
+    {
+      "id": "delimitacao-humanidades",
+      "title": "Delimitação das Ciências do Espírito",
+      "stephanus": "Capítulo I, §1",
+      "summary": "A formulação madura de Dilthey sobre o que distingue as humanidades e a história das ciências naturais.",
+      "pairs": [
+        {
+          "stephanus": "Capítulo I, §1",
+          "speaker": "Dilthey",
+          "original": "Es gilt, die Geisteswissenschaften von den Naturwissenschaften durch sichere Merkmale vorläufig abzugrenzen. In den letzten Dezennien haben über die Natur- und Geisteswissenschaften und besonders über die Geschichte interessante Debatten stattgefunden: ohne in die Ansichten einzugehen, die in diesen Debatten einander gegenübergetreten sind, lege ich hier einen von ihnen abweichenden Versuch vor, das Wesen der Geisteswissenschaften zu erkennen und sie von den Naturwissenschaften abzugrenzen. Die vollständige Erfassung des Unterschieds wird sich erst in den weiteren Untersuchungen vollziehen.",
+          "pt": "Importa delimitar provisoriamente as ciências do espírito das ciências da natureza por meio de traços seguros. Nas últimas décadas tiveram lugar debates interessantes sobre as ciências da natureza e do espírito, e especialmente sobre a história: sem entrar nas opiniões que se confrontaram nesses debates, apresento aqui uma tentativa divergente delas de reconhecer a essência das ciências do espírito e delimitá-las das ciências da natureza. A apreensão completa da diferença só se realizará nas investigações seguintes.",
+          "note": "Retomada tardia (1910) do projeto iniciado em 1883: dar rigor próprio às [[geisteswissenschaften|Ciências do Espírito]] sem copiarem mecanicamente o [[erklaren|Erklären]]."
+        }
+      ]
+    },
+    {
+      "id": "objetivacao-da-vida",
+      "title": "A Objetivação da Vida e o Espírito Objetivo",
+      "stephanus": "Capítulo III, 2.3",
+      "summary": "Como a plenitude da vida humana se expressa em costumes, línguas, sistemas culturais e épocas históricas.",
+      "pairs": [
+        {
+          "stephanus": "Capítulo III, 2.3, §2",
+          "speaker": "Dilthey",
+          "original": "Im Verstehen macht sich eine weitere Eigenschaft der Objektivation des Lebens geltend, welche sowohl die Gliederung nach Verwandtschaft als die Richtung der Verallgemeinerung bestimmt. Die Objektivation des Lebens enthält in sich eine Mannigfaltigkeit gegliederter Ordnungen. Von der Unterscheidung der Rassen abwärts bis zur Verschiedenheit der Ausdrucksweisen und Sitten in einem Volksstamm, ja in einer Landstadt, geht eine naturbedingte Gliederung geistiger Unterschiede.\n\nDifferenzierungen anderer Art treten dann in den Kultursystemen hervor, andere sondern die Zeitalter voneinander – kurz: viele Linien, welche Kreise verwandten Lebens unter irgendeinem Gesichtspunkt abgrenzen, durchziehen die Welt des objektiven Geistes und kreuzen sich in ihr. In unzähligen Nuancen äußert sich die Fülle des Lebens und wird durch die Wiederkehr dieser Unterschiede verstanden.",
+          "pt": "No compreender faz-se valer uma outra propriedade da objetivação da vida, que determina tanto a articulação por parentesco quanto a direção da generalização. A objetivação da vida contém em si uma multiplicidade de ordens articuladas. Desde a distinção das raças, descendo até a diversidade dos modos de expressão e dos costumes numa comunidade popular e mesmo numa cidade do interior, percorre uma articulação natural de diferenças espirituais.\n\nDiferenciações de outra espécie surgem depois nos sistemas culturais, outras separam as épocas umas das outras — em suma: muitas linhas, que delimitam círculos de vida aparentada sob algum ponto de vista, atravessam o mundo do espírito objetivo e se cruzam nele. Em inúmeras nuances manifesta-se a plenitude da vida e é compreendida através da recorrência dessas diferenças.",
+          "note": "Eis o ciclo maduro da hermenêutica diltheyana: [[erlebnis|Erlebnis]] → [[ausdruck|Ausdruck]] (objetivação da vida) → [[verstehen|Verstehen]]. Veja o diagrama interativo na aba de estudo!"
+        }
+      ]
+    }
+  ]
+}

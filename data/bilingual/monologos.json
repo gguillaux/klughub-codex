@@ -1,0 +1,44 @@
+{
+  "slug": "monologos",
+  "title": "Monólogos",
+  "subtitle": "Edição Bilíngue Comentada — Uma Dádiva de Ano-Novo (1800)",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceLabel": "Alemão (Original · Domínio Público)",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Schleiermacher,+Friedrich/Monologen",
+  "originalLicense": "Domínio Público (texto original em alemão · Zeno.org)",
+  "translationMethod": "Tradução integral por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
+  "sourceRef": "Zeno.org (Monologen, 1800)",
+  "sections": [
+    {
+      "id": "reflexao-interior",
+      "title": "I. Reflexão: O Espelho do Espírito",
+      "stephanus": "I. Betrachtung",
+      "summary": "A abertura poética dos Monólogos sobre o autoconhecimento interior e a escuta atenta do espírito.",
+      "pairs": [
+        {
+          "stephanus": "I. Betrachtung, §1",
+          "speaker": "Schleiermacher",
+          "original": "Auch die äussere Welt, mit ihren ewigen Gesetzen wie mit ihren flüchtigsten Erscheinungen, strahlt in tausend zarten und erhabenen Bildern gleich einem Zauberspiegel unseres Wesens Höchstes und Innerstes auf uns zurück. Welche aber den lauten Aufforderungen ihres tiefen Gefühles nicht gehorchen, welche die leisen Seufzer des gemisshandelten Geistes nicht vernehmen, an diesen gehen auch die wohlthätigen Bilder verloren, deren sanfter Reiz den stumpfen Sinn schärfen soll und spielend belehren.\n\nSelbst von dem was der eigene Verstand erdacht hat und immer wieder hervorbringen muss, missverstehen sie die wahre Deutung und die innerste Absicht. So durchschneiden wir die unendliche Linie der Zeit in gleichen Entfernungen, an oft nur willkürlich durch den leichtesten Schein bestimmten Punkten, die für das Leben, weil alles abgemessene Schritte verschmäht, ganz gleichgiltig sind und nach denen nichts sich richten will, weder das Gebäude unsrer Werke, noch der Kranz unserer Empfindungen, noch das Spiel unserer Schicksale: und dennoch meinen wir mit diesen Abschnitten etwas mehr als eine Erleichterung für den Zahlenbewahrer, oder ein Kleinod für den Chronologen; bei jedem vielmehr knüpft sich daran unvermeidlich der ernste Gedanke dass eine Theilung des Lebens möglich sei. Aber Wenige dringen ein in die tiefsinnige Allegorie, und verstehen den Sinn der vielfach wiederkehrenden Aufforderung.",
+          "pt": "Também o mundo exterior, com suas leis eternas assim como com seus fenômenos mais fugazes, irradia em mil imagens delicadas e sublimes, tal como um espelho mágico, o que há de mais elevado e íntimo em nosso ser de volta para nós. Mas para aqueles que não obedecem aos apelos sonoros de seu sentimento profundo, que não escutam os leves suspiros do espírito maltratado, também se perdem as imagens benéficas cujo suave encanto deve aguçar o sentido embotado e instruir brincando.\n\nMesmo daquilo que o próprio entendimento concebeu e sempre de novo tem de produzir, eles mal interpretam o verdadeiro sentido e a intenção mais íntima. Assim cortamos a linha infinita do tempo em distâncias iguais, em pontos muitas vezes determinados apenas arbitrariamente pela mais leve aparência, que para a vida — pois esta desdenha todos os passos medidos — são inteiramente indiferentes e segundo os quais nada quer reger-se, nem o edifício de nossas obras, nem a grinalda de nossas sensações, nem o jogo de nossos destinos: e no entanto julgamos que esses cortes sejam algo mais do que uma facilidade para o contador de números ou uma joia para o cronólogo; a cada um liga-se antes inevitavelmente o grave pensamento de que uma divisão da vida seja possível. Mas poucos penetram na profunda alegoria e compreendem o sentido do apelo que retorna tantas vezes.",
+          "note": "A interioridade subjetiva celebrada aqui é a raiz literária da [[interpretacao-psicologica|interpretação psicológica]] que Schleiermacher sistematizará em sua hermenêutica."
+        }
+      ]
+    },
+    {
+      "id": "consciencia-humanidade",
+      "title": "II. Exames: Contemplação e Ação",
+      "stephanus": "II. Prüfungen",
+      "summary": "O vínculo entre autoconsciência, consciência da humanidade e liberdade ética.",
+      "pairs": [
+        {
+          "stephanus": "II. Prüfungen, §2",
+          "speaker": "Schleiermacher",
+          "original": "Mit stolzer Freude denke ich noch der Zeit, da ich das Bewusstsein der Menschheit fand, und wusste, dass ich nun nie es mehr verlieren würde. Von innen kam die hohe Offenbarung, durch keine Tugendlehren und kein System der Weisen hervorgebracht: das lange Suchen, dem nicht dies, nicht jene genügen wollten, krönte ein heiter Augenblick; die Freiheit löste die dunklen Zweifel durch die That.\n\nIch darf es sagen, dass ich nie seitdem mich selbst verloren. Was sie Gewissen nennen, kenne ich so nicht mehr; so straft mich kein Gefühl, so braucht mich keines zu mahnen. Auch strebe ich nicht seitdem nach der und jener Tugend, und freue mich besonders dieser oder jener Handlung, wie Jene, denen nur im flüchtigen Leben einzeln und bisweilen ein zweifelhaftes Zeugniss der Vernunft erscheint. In stiller Ruhe, in wechselloser Einfalt führe ich ununterbrochen das Bewusstsein der ganzen Menschheit in mir. Gern und leichtes Herzens sehe ich oft mein Handeln im Zusammenhang, und sicher, dass ich nirgend etwas, was die Vernunft verleugnen müsste, finden werde.",
+          "pt": "Com orgulhosa alegria penso ainda no tempo em que encontrei a consciência da humanidade e soube que agora nunca mais a perderia. De dentro veio a alta revelação, não produzida por nenhuma doutrina da virtude nem por sistema algum dos sábios: a longa busca, à qual nem isto nem aquilo queria bastar, foi coroada por um instante sereno; a liberdade dissolveu as dúvidas obscuras através do ato.\n\nPosso dizer que desde então jamais perdi a mim mesmo. O que chamam de consciência moral não conheço mais assim; nenhum sentimento me castiga desse modo, nenhum precisa admoestar-me assim. Tampouco aspiro desde então a esta ou aquela virtude e me alegro especialmente por esta ou aquela ação, como aqueles aos quais apenas na vida fugaz aparece isolada e às vezes um duvidoso testemunho da razão. Em tranquila calma, em simplicidade imutável, trago ininterruptamente em mim a consciência de toda a humanidade. De bom grado e de coração leve contemplo frequentemente meu agir em sua conexão, certo de que em parte alguma encontrarei algo que a razão precisasse renegar.",
+          "note": "Compare com a [[erlebnis|Erlebnis]] (vivência) de Dilthey: uma experiência interior singular transforma toda a compreensão de si e do mundo."
+        }
+      ]
+    }
+  ]
+}

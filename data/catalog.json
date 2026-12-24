@@ -7,7 +7,7 @@
     "channelUrl": "https://www.youtube.com/@klughub",
     "channelBio": "Filosofia, literatura, economia, humanidades e finanças impulsionadas por Inteligência Artificial Generativa.",
     "repoUrl": "https://github.com/gguillaux/klughub-codex",
-    "edition": "Edição III · Platão, Nietzsche & Bergson",
+    "edition": "Edição IV · Platão, Nietzsche, Bergson & Hermenêutica",
     "language": "pt-BR"
   },
   "philosophers": [
@@ -62,41 +62,14 @@
       "greekName": "Deutsch · Hermeneutik & Übersetzung",
       "dates": "1768–1834",
       "origin": "Breslau / Berlim, Prússia (Alemanha)",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Filosofia Moderna (Hermenêutica)",
-      "plannedEdition": "Edição IV · Hermenêutica (Pipeline)",
-      "summary": "Teólogo, filólogo, tradutor de Platão e pai da hermenêutica moderna. No pipeline da Edição IV com suas obras centrais sobre interpretação, círculo hermenêutico e teoria da tradução.",
-      "worksCount": 0,
+      "summary": "Teólogo, filólogo, tradutor monumental de Platão e pai da hermenêutica moderna. Três obras essenciais em alemão original, tradução comentada por IA e simulador do Círculo Hermenêutico.",
+      "worksCount": 3,
       "contentPath": "./content/filosofos/schleiermacher.md",
       "accent": "#6c4f7d",
       "quote": "Compreender o discurso primeiro tão bem quanto o seu autor e, depois, ainda melhor do que ele.",
-      "quoteSource": "Hermenêutica e Crítica (1838)",
-      "plannedWorks": [
-        {
-          "title": "Hermenêutica e Crítica",
-          "originalTitle": "Hermeneutik und Kritik",
-          "year": "1838 (póst.)",
-          "sourceLabel": "Alemão (Domínio Público)",
-          "summary": "Obra fundadora da hermenêutica geral: articula interpretação gramatical, interpretação psicológica/técnica e o círculo hermenêutico.",
-          "onChannel": false
-        },
-        {
-          "title": "Sobre os Diferentes Métodos de Tradução",
-          "originalTitle": "Über die verschiedenen Methoden des Übersetzens",
-          "year": "1813",
-          "sourceLabel": "Alemão (Domínio Público)",
-          "summary": "Conferência clássica na Academia de Berlim que formula o dilema fundamental de toda tradução: levar o leitor ao autor ou o autor ao leitor.",
-          "onChannel": false
-        },
-        {
-          "title": "Sobre a Religião (Discursos)",
-          "originalTitle": "Über die Religion: Reden an die Gebildeten unter ihren Verächtern",
-          "year": "1799",
-          "sourceLabel": "Alemão (Domínio Público)",
-          "summary": "Clássico do romantismo filosófico sobre intuição, sentimento do infinito e a autonomia da experiência interpretativa.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "Hermenêutica e Crítica (1838)"
     },
     {
       "slug": "dilthey",
@@ -104,41 +77,14 @@
       "greekName": "Deutsch · Verstehen & Geisteswissenschaften",
       "dates": "1833–1911",
       "origin": "Biebrich / Berlim, Alemanha",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Filosofia Contemporânea (Hermenêutica)",
-      "plannedEdition": "Edição IV · Hermenêutica (Pipeline)",
-      "summary": "Filósofo e historiador alemão que fundamentou as Ciências do Espírito (Geisteswissenschaften) e contrapôs explicar (Erklären) a compreender (Verstehen). No pipeline da Edição IV.",
-      "worksCount": 0,
+      "summary": "Filósofo e historiador alemão que fundamentou as Ciências do Espírito (Geisteswissenschaften) e contrapôs explicar (Erklären) a compreender (Verstehen). Três obras essenciais com diagramas interativos.",
+      "worksCount": 3,
       "contentPath": "./content/filosofos/dilthey.md",
       "accent": "#5b6642",
       "quote": "Explicamos a natureza, mas compreendemos a vida psíquica.",
-      "quoteSource": "Ideias sobre uma Psicologia Descritiva e Analítica (1894)",
-      "plannedWorks": [
-        {
-          "title": "O Surgimento da Hermenêutica",
-          "originalTitle": "Die Entstehung der Hermeneutik",
-          "year": "1900",
-          "sourceLabel": "Alemão (Domínio Público)",
-          "summary": "Ensaio seminal que traça a história da arte da interpretação — da Antiguidade a Schleiermacher — e eleva a hermenêutica a método universal das humanidades.",
-          "onChannel": false
-        },
-        {
-          "title": "Introdução às Ciências do Espírito",
-          "originalTitle": "Einleitung in die Geisteswissenschaften",
-          "year": "1883",
-          "sourceLabel": "Alemão (Domínio Público)",
-          "summary": "Projeto de uma 'crítica da razão histórica' para dar autonomia epistemológica à história, filosofia, literatura e ciências humanas.",
-          "onChannel": false
-        },
-        {
-          "title": "A Construção do Mundo Histórico nas Ciências do Espírito",
-          "originalTitle": "Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften",
-          "year": "1910",
-          "sourceLabel": "Alemão (Domínio Público)",
-          "summary": "Síntese madura sobre a tríade vivência (Erlebnis), expressão (Ausdruck) e compreensão (Verstehen) na interpretação da cultura.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "Ideias sobre uma Psicologia Descritiva e Analítica (1894)"
     }
   ],
   "works": [
@@ -1110,6 +1056,381 @@
       "accent": "#467563",
       "youtubeVideos": [],
       "channelSearchQuery": "Bergson A Evolução Criadora"
+    },
+    {
+      "slug": "hermeneutica-e-traducao",
+      "philosopher": "schleiermacher",
+      "authorName": "Friedrich Schleiermacher",
+      "order": 1,
+      "title": "Hermenêutica e Métodos de Tradução",
+      "greekTitle": "Hermeneutik und Kritik · Übersetzen",
+      "englishTitle": "Hermeneutics and Translation",
+      "period": "Hermenêutica Geral & Tradução",
+      "date": "1813 / 1838",
+      "structureLabel": "Trechos Canônicos (1813 & 1838)",
+      "readTimeMinutes": 35,
+      "difficulty": "Intermediário",
+      "summary": "Textos fundadores da hermenêutica moderna e da teoria da tradução: círculo hermenêutico, interpretação gramatical vs. psicológica e o dilema estrangeirizar vs. domesticar.",
+      "themes": [
+        "Hermenêutica",
+        "Tradução",
+        "Linguagem",
+        "Interpretação"
+      ],
+      "keyConcepts": [
+        "hermeneutica",
+        "circulo-hermeneutico",
+        "interpretacao-gramatical",
+        "interpretacao-psicologica",
+        "estrangeirizacao"
+      ],
+      "diagrams": [
+        "hermeneutic-circle"
+      ],
+      "contentPath": "./content/obras/hermeneutica-e-traducao.md",
+      "bilingualPath": "./data/bilingual/hermeneutica-e-traducao.json",
+      "sourcePath": "./data/sources/hermeneutica-e-traducao.json",
+      "translationPath": "./data/translations/hermeneutica-e-traducao.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A Arte do Compreender",
+          "stephanus": "Einleitung, §1",
+          "tab": "leitura",
+          "snippet": "Hermenêutica como arte geral de compreender qualquer discurso.",
+          "sectionId": "arte-do-compreender"
+        },
+        {
+          "title": "Gramatical, Psicológica e o Círculo",
+          "stephanus": "Hermeneutik und Kritik",
+          "tab": "leitura",
+          "snippet": "Compreender o discurso melhor do que seu próprio autor.",
+          "sectionId": "circulo-e-divinacao"
+        },
+        {
+          "title": "Os Dois Caminhos da Tradução",
+          "stephanus": "1813",
+          "tab": "leitura",
+          "snippet": "Levar o leitor ao autor ou o autor ao leitor.",
+          "sectionId": "metodos-de-traducao"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": null,
+      "sourceBadge": "Edição Histórica (DE)",
+      "originalTextUrl": "https://archive.org/details/hermeneutikundkr00schl",
+      "originalTextLabel": "Fac-símile 1838 (Archive.org)",
+      "wordCountEn": 369,
+      "accent": "#6c4f7d",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Schleiermacher Hermenêutica"
+    },
+    {
+      "slug": "sobre-a-religiao",
+      "philosopher": "schleiermacher",
+      "authorName": "Friedrich Schleiermacher",
+      "order": 2,
+      "title": "Sobre a Religião",
+      "greekTitle": "Über die Religion",
+      "englishTitle": "On Religion: Speeches",
+      "period": "Romantismo Filosófico",
+      "date": "1799",
+      "structureLabel": "5 Discursos (Reden)",
+      "readTimeMinutes": 110,
+      "difficulty": "Intermediário",
+      "summary": "Cinco discursos aos intelectuais iluministas defendendo a autonomia da experiência religiosa como 'intuição e sentimento do Universo' e a pluralidade das expressões culturais.",
+      "themes": [
+        "Religião",
+        "Romantismo",
+        "Intuição",
+        "Pluralismo"
+      ],
+      "keyConcepts": [
+        "hermeneutica",
+        "ausdruck"
+      ],
+      "diagrams": [],
+      "contentPath": "./content/obras/sobre-a-religiao.md",
+      "bilingualPath": "./data/bilingual/sobre-a-religiao.json",
+      "sourcePath": "./data/sources/sobre-a-religiao.json",
+      "translationPath": "./data/translations/sobre-a-religiao.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Apologia aos Cultos",
+          "stephanus": "1. Rede, §1",
+          "tab": "leitura",
+          "snippet": "O diálogo franco com os desprezadores cultos.",
+          "sectionId": "apologia-aos-cultos"
+        },
+        {
+          "title": "A Essência da Religião",
+          "stephanus": "2. Rede",
+          "tab": "leitura",
+          "snippet": "Intuição religiosa independente da metafísica e da moral.",
+          "sectionId": "essencia-da-religiao"
+        },
+        {
+          "title": "Pluralidade das Religiões",
+          "stephanus": "5. Rede, §1",
+          "tab": "leitura",
+          "snippet": "A diversidade histórica como necessidade da cultura.",
+          "sectionId": "pluralidade-religioes"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": null,
+      "sourceBadge": "Zeno.org (DE)",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Schleiermacher,+Friedrich/%C3%9Cber+die+Religion",
+      "originalTextLabel": "Original em Alemão (Zeno.org)",
+      "wordCountEn": 58347,
+      "accent": "#7b588e",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Schleiermacher Sobre a Religião"
+    },
+    {
+      "slug": "monologos",
+      "philosopher": "schleiermacher",
+      "authorName": "Friedrich Schleiermacher",
+      "order": 3,
+      "title": "Monólogos",
+      "greekTitle": "Monologen",
+      "englishTitle": "Soliloquies",
+      "period": "Romantismo Filosófico",
+      "date": "1800",
+      "structureLabel": "Prefácios + 5 Meditações",
+      "readTimeMinutes": 55,
+      "difficulty": "Introdutório",
+      "summary": "Cinco meditações íntimas sobre a descoberta da individualidade irrepetível, a liberdade interior e a base subjetiva da interpretação psicológica.",
+      "themes": [
+        "Subjetividade",
+        "Individualidade",
+        "Liberdade",
+        "Ética"
+      ],
+      "keyConcepts": [
+        "interpretacao-psicologica",
+        "erlebnis"
+      ],
+      "diagrams": [],
+      "contentPath": "./content/obras/monologos.md",
+      "bilingualPath": "./data/bilingual/monologos.json",
+      "sourcePath": "./data/sources/monologos.json",
+      "translationPath": "./data/translations/monologos.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Reflexão: O Espelho do Espírito",
+          "stephanus": "I. Betrachtung",
+          "tab": "leitura",
+          "snippet": "O autoconhecimento e a crítica à divisão artificial do tempo.",
+          "sectionId": "reflexao-interior"
+        },
+        {
+          "title": "Exames: Contemplação e Ação",
+          "stephanus": "II. Prüfungen",
+          "tab": "leitura",
+          "snippet": "A descoberta interior da consciência da humanidade.",
+          "sectionId": "consciencia-humanidade"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": null,
+      "sourceBadge": "Zeno.org (DE)",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Schleiermacher,+Friedrich/Monologen",
+      "originalTextLabel": "Original em Alemão (Zeno.org)",
+      "wordCountEn": 23230,
+      "accent": "#5f436e",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Schleiermacher Monólogos"
+    },
+    {
+      "slug": "surgimento-da-hermeneutica",
+      "philosopher": "dilthey",
+      "authorName": "Wilhelm Dilthey",
+      "order": 1,
+      "title": "O Surgimento da Hermenêutica",
+      "greekTitle": "Die Entstehung der Hermeneutik",
+      "englishTitle": "The Rise of Hermeneutics",
+      "period": "Hermenêutica Histórica",
+      "date": "1900",
+      "structureLabel": "Trechos Canônicos (1900)",
+      "readTimeMinutes": 30,
+      "difficulty": "Introdutório",
+      "summary": "O ensaio clássico em que Dilthey define Verstehen, reconstrói a história da interpretação de Platão a Schleiermacher e fundamenta a hermenêutica nas humanidades.",
+      "themes": [
+        "Hermenêutica",
+        "Verstehen",
+        "História",
+        "Exegese"
+      ],
+      "keyConcepts": [
+        "hermeneutica",
+        "verstehen",
+        "circulo-hermeneutico",
+        "ausdruck"
+      ],
+      "diagrams": [
+        "erklaren-verstehen"
+      ],
+      "contentPath": "./content/obras/surgimento-da-hermeneutica.md",
+      "bilingualPath": "./data/bilingual/surgimento-da-hermeneutica.json",
+      "sourcePath": "./data/sources/surgimento-da-hermeneutica.json",
+      "translationPath": "./data/translations/surgimento-da-hermeneutica.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A Definição de Verstehen",
+          "stephanus": "1900, §1",
+          "tab": "leitura",
+          "snippet": "Reconhecer um interior a partir de sinais externos.",
+          "sectionId": "definicao-verstehen"
+        },
+        {
+          "title": "Da Compreensão à Exegese",
+          "stephanus": "1900, §2",
+          "tab": "leitura",
+          "snippet": "O papel central da escrita nas Ciências do Espírito.",
+          "sectionId": "arte-da-exegese"
+        },
+        {
+          "title": "O Círculo Hermenêutico",
+          "stephanus": "1900, §3",
+          "tab": "leitura",
+          "snippet": "Palavra–obra, obra–autor e obra–gênero.",
+          "sectionId": "aporia-hermeneutica"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": null,
+      "sourceBadge": "Edição 1900 (DE)",
+      "originalTextUrl": "https://archive.org/details/bub_gb_icZZAAAAcAAJ",
+      "originalTextLabel": "Edição 1900 (Archive.org)",
+      "wordCountEn": 226,
+      "accent": "#5b6642",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Dilthey Hermenêutica"
+    },
+    {
+      "slug": "introducao-as-ciencias-do-espirito",
+      "philosopher": "dilthey",
+      "authorName": "Wilhelm Dilthey",
+      "order": 2,
+      "title": "Introdução às Ciências do Espírito",
+      "greekTitle": "Einleitung in die Geisteswissenschaften",
+      "englishTitle": "Introduction to the Human Sciences",
+      "period": "Crítica da Razão Histórica",
+      "date": "1883",
+      "structureLabel": "Prefácio + 18 Capítulos",
+      "readTimeMinutes": 90,
+      "difficulty": "Avançado",
+      "summary": "O projeto fundador da autonomia das humanidades (Geisteswissenschaften), onde Dilthey critica o sujeito abstrato de Kant e reivindica o ser humano histórico inteiro.",
+      "themes": [
+        "Ciências do Espírito",
+        "História",
+        "Epistemologia",
+        "Erklären × Verstehen"
+      ],
+      "keyConcepts": [
+        "geisteswissenschaften",
+        "erklaren",
+        "verstehen",
+        "erlebnis"
+      ],
+      "diagrams": [
+        "erklaren-verstehen"
+      ],
+      "contentPath": "./content/obras/introducao-as-ciencias-do-espirito.md",
+      "bilingualPath": "./data/bilingual/introducao-as-ciencias-do-espirito.json",
+      "sourcePath": "./data/sources/introducao-as-ciencias-do-espirito.json",
+      "translationPath": "./data/translations/introducao-as-ciencias-do-espirito.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O Sangue Real do Sujeito",
+          "stephanus": "Vorrede, §7",
+          "tab": "leitura",
+          "snippet": "Crítica ao sujeito abstrato de Locke, Hume e Kant.",
+          "sectionId": "vorrede-razao-historica"
+        },
+        {
+          "title": "Autonomia das Geisteswissenschaften",
+          "stephanus": "Erstes Buch, II",
+          "tab": "leitura",
+          "snippet": "Delimitação das ciências da realidade histórico-social.",
+          "sectionId": "autonomia-ciencias-espirito"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": null,
+      "sourceBadge": "Zeno.org (DE)",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Dilthey,+Wilhelm/Einleitung+in+die+Geisteswissenschaften",
+      "originalTextLabel": "Original em Alemão (Zeno.org)",
+      "wordCountEn": 30427,
+      "accent": "#4c5936",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Dilthey Ciências do Espírito"
+    },
+    {
+      "slug": "construcao-do-mundo-historico",
+      "philosopher": "dilthey",
+      "authorName": "Wilhelm Dilthey",
+      "order": 3,
+      "title": "A Construção do Mundo Histórico",
+      "greekTitle": "Der Aufbau der geschichtlichen Welt",
+      "englishTitle": "Formation of the Historical World",
+      "period": "Hermenêutica Madura",
+      "date": "1910",
+      "structureLabel": "Vorbemerkung + 7 Capítulos",
+      "readTimeMinutes": 75,
+      "difficulty": "Avançado",
+      "summary": "A síntese tardia de Dilthey sobre a objetivação da vida, o espírito objetivo e a tríade vivência (Erlebnis), expressão (Ausdruck) e compreensão (Verstehen).",
+      "themes": [
+        "Erlebnis",
+        "Ausdruck",
+        "Verstehen",
+        "Mundo Histórico"
+      ],
+      "keyConcepts": [
+        "erlebnis",
+        "ausdruck",
+        "verstehen",
+        "geisteswissenschaften",
+        "hermeneutica"
+      ],
+      "diagrams": [
+        "erklaren-verstehen"
+      ],
+      "contentPath": "./content/obras/construcao-do-mundo-historico.md",
+      "bilingualPath": "./data/bilingual/construcao-do-mundo-historico.json",
+      "sourcePath": "./data/sources/construcao-do-mundo-historico.json",
+      "translationPath": "./data/translations/construcao-do-mundo-historico.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Delimitação das Ciências do Espírito",
+          "stephanus": "Capítulo I, §1",
+          "tab": "leitura",
+          "snippet": "Oposição metodológica frente às ciências da natureza.",
+          "sectionId": "delimitacao-humanidades"
+        },
+        {
+          "title": "A Objetivação da Vida",
+          "stephanus": "Capítulo III, 2.3",
+          "tab": "leitura",
+          "snippet": "Costumes, culturas, épocas e espírito objetivo.",
+          "sectionId": "objetivacao-da-vida"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": null,
+      "sourceBadge": "Zeno.org (DE)",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Dilthey,+Wilhelm/Der+Aufbau+der+geschichtlichen+Welt+in+den+Geisteswissenschaften",
+      "originalTextLabel": "Original em Alemão (Zeno.org)",
+      "wordCountEn": 20614,
+      "accent": "#667048",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Dilthey Mundo Histórico"
     }
   ]
 }

@@ -465,6 +465,216 @@
         "correctIndex": 1,
         "explanation": "A [[inteligencia-pratica|inteligência prática]] recorta a realidade como um cinematógrafo para agir; a [[intuicao-bergsoniana|intuição]] complementa esse olhar mergulhando diretamente no fluxo da [[duree|duração]]."
       }
+    ],
+    "hermeneutica-e-traducao": [
+      {
+        "question": "Qual é a grande mudança promovida por Schleiermacher ao definir a hermenêutica como 'arte do compreender'?",
+        "options": [
+          "Restringir a interpretação apenas a tratados jurídicos romanos.",
+          "Transformá-la em uma teoria geral aplicável a qualquer discurso humano, não só à Bíblia ou a trechos difíceis.",
+          "Substituir a leitura atenta por traduções literais palavra por palavra.",
+          "Separar completamente o estudo da língua da psicologia do autor."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[hermeneutica|hermenêutica]] geral de Schleiermacher articula a [[interpretacao-gramatical|interpretação gramatical]] e a [[interpretacao-psicologica|interpretação psicológica]] em todo ato de leitura."
+      },
+      {
+        "question": "O que significa a máxima 'compreender o discurso primeiro tão bem quanto o autor e depois melhor do que ele'?",
+        "options": [
+          "Desprezar a intenção histórica do texto original.",
+          "Tornar explícitos na análise linguística e histórica elementos que para o próprio autor podiam permanecer implícitos ou inconscientes.",
+          "Reescrever o livro inteiro eliminando as ideias antigas.",
+          "Decorar a biografia do autor sem ler a obra."
+        ],
+        "correctIndex": 1,
+        "explanation": "O leitor metodológico reconstrói o uso da língua e o movimento do [[circulo-hermeneutico|círculo hermenêutico]], iluminando relações que escapavam à consciência imediata de quem escreveu."
+      },
+      {
+        "question": "Na conferência de 1813 sobre tradução, quais são os dois únicos caminhos propostos por Schleiermacher?",
+        "options": [
+          "Traduzir em prosa ou traduzir em verso rimado.",
+          "Levar o leitor até o autor (estrangeirização) ou trazer o autor até o leitor (domesticação).",
+          "Usar apenas dicionários antigos ou apenas tradução oral.",
+          "Manter o original sem tradução ou resumi-lo em uma frase."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[estrangeirizacao|estrangeirização]] preserva a alteridade e o estilo do original — exatamente o princípio que orienta a leitura bilíngue do Klughub Codex."
+      }
+    ],
+    "sobre-a-religiao": [
+      {
+        "question": "A quem Schleiermacher dirige os célebres Discursos Sobre a Religião (1799)?",
+        "options": [
+          "Aos eruditos e 'desprezadores cultos' da religião no contexto iluminista.",
+          "Exclusivamente aos padres medievais de Roma.",
+          "Aos legisladores do Império Britânico.",
+          "Apenas aos matemáticos da Academia de Berlim."
+        ],
+        "correctIndex": 0,
+        "explanation": "No livro, Schleiermacher dialoga diretamente com a elite intelectual iluminista para defender que a religião não se reduz nem à metafísica abstrata nem à moral fria."
+      },
+      {
+        "question": "Na Segunda Discurso, como Schleiermacher define a essência da religião?",
+        "options": [
+          "Um sistema de dogmas científicos provados em laboratório.",
+          "Intuição e sentimento do Universo (Anschauung und Gefühl).",
+          "Obediência automática a regras estatais.",
+          "A negação de qualquer experiência sensível ou estética."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Schleiermacher, a experiência religiosa tem autonomia própria — distinta do saber teórico e do agir moral — como abertura receptiva ao infinito."
+      },
+      {
+        "question": "Por que Sobre a Religião é decisivo para a hermenêutica posterior?",
+        "options": [
+          "Porque valoriza a pluralidade das expressões históricas e a interpretação singular de cada experiência humana.",
+          "Porque proíbe comparar diferentes tradições culturais.",
+          "Porque propõe abolir a linguagem poética.",
+          "Porque trata todos os textos como cópias idênticas."
+        ],
+        "correctIndex": 0,
+        "explanation": "Ao reconhecer o papel da individualidade e da cultura, a obra antecipa o vínculo entre [[hermeneutica|hermenêutica]], história e [[ausdruck|expressão]] humana."
+      }
+    ],
+    "monologos": [
+      {
+        "question": "Qual é o eixo filosófico central dos Monólogos (1800) de Schleiermacher?",
+        "options": [
+          "A defesa do absolutismo monárquico prussiano.",
+          "A descoberta da individualidade irrepetível e da liberdade interior do espírito.",
+          "A história da matemática grega.",
+          "Uma crítica contra a leitura silenciosa."
+        ],
+        "correctIndex": 1,
+        "explanation": "Os Monólogos celebram a singularidade de cada ser humano — base ética e literária da [[interpretacao-psicologica|interpretação psicológica]] na hermenêutica."
+      },
+      {
+        "question": "Por que Schleiermacher vê a diversidade individual como riqueza e não como defeito?",
+        "options": [
+          "Porque cada pessoa representa a humanidade de um modo próprio e insubstituível.",
+          "Porque impede qualquer forma de diálogo social.",
+          "Porque torna todas as leis idênticas.",
+          "Porque elimina a necessidade de autoconhecimento."
+        ],
+        "correctIndex": 0,
+        "explanation": "Para o romantismo filosófico de Schleiermacher, compreender o outro exige respeitar sua forma única de ser e de se expressar."
+      },
+      {
+        "question": "Como os Monólogos se conectam ao trabalho do tradutor e do intérprete?",
+        "options": [
+          "Mostram que não há estilo pessoal em nenhum livro.",
+          "Sublinham que compreender um texto requer escutar a voz singular por trás da língua comum.",
+          "Recomendam substituir o autor pela opinião do leitor.",
+          "Rejeitam o uso de qualquer língua estrangeira."
+        ],
+        "correctIndex": 1,
+        "explanation": "Se cada indivíduo cria uma modulação própria dentro da língua, interpretar é sempre articular o eixo coletivo ([[interpretacao-gramatical|gramatical]]) e o singular ([[interpretacao-psicologica|psicológico]])."
+      }
+    ],
+    "surgimento-da-hermeneutica": [
+      {
+        "question": "Como Dilthey define o ato de Verstehen (compreensão) em 1900?",
+        "options": [
+          "Medir com precisão a velocidade de partículas físicas.",
+          "O processo pelo qual reconhecemos uma vida interior a partir de sinais externos sensivelmente dados.",
+          "Decorar datas históricas sem interpretar documentos.",
+          "Reduzir poemas a fórmulas matemáticas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Dilthey, o [[verstehen|Verstehen]] abrange desde gestos cotidianos até obras como Hamlet e a Crítica da Razão Pura, ligando [[ausdruck|expressão]] externa e sentido interno."
+      },
+      {
+        "question": "Por que a escrita ocupa um lugar privilegiado na hermenêutica de Dilthey?",
+        "options": [
+          "Porque a escrita oferece a expressão mais completa, estável e passível de exame objetivo da vida espiritual.",
+          "Porque a pintura e a música não expressam nada humano.",
+          "Porque só existem textos escritos a partir do século XX.",
+          "Porque dispensa completamente o contexto histórico."
+        ],
+        "correctIndex": 0,
+        "explanation": "Dilthey define a [[hermeneutica|hermenêutica]] como a 'arte de compreender manifestações de vida fixadas por escrito', permitindo rigor nas humanidades."
+      },
+      {
+        "question": "O que descreve o círculo hermenêutico retomado por Dilthey?",
+        "options": [
+          "Um erro fatal que torna impossível ler qualquer livro antigo.",
+          "A interdependência entre compreender as partes (palavras/obras) e compreender o todo (obra/autor/gênero).",
+          "A repetição infinita do mesmo parágrafo sem avançar.",
+          "A separação definitiva entre autor e leitor."
+        ],
+        "correctIndex": 1,
+        "explanation": "No [[circulo-hermeneutico|círculo hermenêutico]], o todo e a parte esclarecem-se mutuamente de forma progressiva."
+      }
+    ],
+    "introducao-as-ciencias-do-espirito": [
+      {
+        "question": "Qual célebre crítica Dilthey faz no Prefácio (Vorrede) ao sujeito cognoscente de Locke, Hume e Kant?",
+        "options": [
+          "Diz que 'nas veias desse sujeito abstrato não corre sangue real', mas apenas a seiva rala da razão pura.",
+          "Acusa-os de ignorarem completamente a existência da lógica.",
+          "Afirma que todos eles eram historiadores alemães.",
+          "Rejeita qualquer participação da memória no conhecimento."
+        ],
+        "correctIndex": 0,
+        "explanation": "Dilthey propõe uma 'Crítica da Razão Histórica': quem conhece não é uma mente desencarnada, mas um ser histórico que sente, quer e vive a [[erlebnis|vivência (Erlebnis)]]."
+      },
+      {
+        "question": "Qual é a oposição metodológica associada ao projeto das Geisteswissenschaften?",
+        "options": [
+          "Explicar (Erklären) a natureza por causas externas vs. Compreender (Verstehen) a vida psíquica e histórica.",
+          "Matemática contra filosofia medieval.",
+          "Oralidade grega contra imprensa moderna.",
+          "Crença religiosa contra astronomia."
+        ],
+        "correctIndex": 0,
+        "explanation": "As [[geisteswissenschaften|Ciências do Espírito]] não podem apenas imitar o [[erklaren|Erklären]] físico; exigem o [[verstehen|Verstehen]] interpretativo."
+      },
+      {
+        "question": "Por que Dilthey não aceita reduzir a história humana às leis da física?",
+        "options": [
+          "Porque os seres humanos criam valores, significados e instituições culturais que exigem interpretação de sentido.",
+          "Porque os seres humanos não vivem no espaço físico.",
+          "Porque a física impede a escrita de biografias.",
+          "Porque as leis naturais mudam a cada semana."
+        ],
+        "correctIndex": 0,
+        "explanation": "Embora o ser humano também faça parte da natureza, o mundo histórico-social só é inteligível quando interpretado em seu sentido interno."
+      }
+    ],
+    "construcao-do-mundo-historico": [
+      {
+        "question": "Qual é a tríade fundamental da hermenêutica madura de Dilthey (1910)?",
+        "options": [
+          "Tese → Antítese → Síntese.",
+          "Vivência (Erlebnis) → Expressão (Ausdruck) → Compreensão (Verstehen).",
+          "Corpo → Caverna → Sol.",
+          "Camelo → Leão → Criança."
+        ],
+        "correctIndex": 1,
+        "explanation": "A vida humana se dá na [[erlebnis|Erlebnis]], se objetiva em obras e linguagem ([[ausdruck|Ausdruck]]) e retorna à consciência pelo [[verstehen|Verstehen]]."
+      },
+      {
+        "question": "O que Dilthey chama de 'objetivação da vida'?",
+        "options": [
+          "A redução de todas as emoções a números estatísticos.",
+          "Tudo o que o espírito humano exteriorizou de forma durável: línguas, leis, artes, costumes e ciências.",
+          "O desaparecimento da história nas sociedades modernas.",
+          "O estudo exclusivo de rochas e fósseis."
+        ],
+        "correctIndex": 1,
+        "explanation": "Através da [[ausdruck|expressão]] durável (o espírito objetivo), podemos compreender épocas distantes e nos conhecermos através da história."
+      },
+      {
+        "question": "Em que ponto a obra tardia de Dilthey dialoga diretamente com Bergson?",
+        "options": [
+          "Na ênfase na vivência temporal concreta como fluxo de sentido irredutível ao mecanicismo abstrato.",
+          "Na defesa de que o tempo não existe.",
+          "Na rejeição absoluta da literatura e da arte.",
+          "Na tentativa de provar que o riso é puramente físico."
+        ],
+        "correctIndex": 0,
+        "explanation": "Tanto a [[erlebnis|Erlebnis]] de Dilthey quanto a [[duree|durée]] de Bergson partem da experiência temporal viva antes dos recortes espaciais da ciência."
+      }
     ]
   }
 }

@@ -1,0 +1,44 @@
+{
+  "slug": "introducao-as-ciencias-do-espirito",
+  "title": "Introdução às Ciências do Espírito",
+  "subtitle": "Edição Bilíngue Comentada — Trechos Canônicos Integrais (1883)",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceLabel": "Alemão (Original · Domínio Público)",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Dilthey,+Wilhelm/Einleitung+in+die+Geisteswissenschaften",
+  "originalLicense": "Domínio Público (texto original em alemão · Zeno.org)",
+  "translationMethod": "Tradução integral por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
+  "sourceRef": "Zeno.org (Einleitung in die Geisteswissenschaften, 1883)",
+  "sections": [
+    {
+      "id": "vorrede-razao-historica",
+      "title": "Prefácio: O Sangue Real do Sujeito Cognoscente",
+      "stephanus": "Vorrede, §7",
+      "summary": "A crítica mais célebre de Dilthey a Locke, Hume e Kant: quem conhece é o ser humano inteiro, vivo e histórico — não uma mente abstrata.",
+      "pairs": [
+        {
+          "stephanus": "Vorrede, §7",
+          "speaker": "Dilthey",
+          "original": "Fand ich mich in solchen Punkten vielfach in Übereinstimmung mit der erkenntnistheoretischen Schule von Locke, Hume und Kant, so mußte ich doch eben den Zusammenhang der Tatsachen des Bewußtseins, in dem wir gemeinsam das ganze Fundament der Philosophie erkennen, anders fassen, als es diese Schule getan hat. Wenn man von wenigen und nicht zur wissenschaftlichen Ausbildung gelangten Ansätzen, wie denen Herders und Wilhelm von Humboldts absieht, so hat die bisherige Erkenntnistheorie, die empiristische wie die Kants, die Erfahrung und die Erkenntnis aus einem dem bloßen Vorstellen angehörigen Tatbestand erklärt.\n\nIn den Adern des erkennenden Subjekts, das Locke, Hume und Kant konstruierten, rinnt nicht wirkliches Blut, sondern der verdünnte Saft von Vernunft als bloßer Denktätigkeit. Mich führte aber historische wie psychologische Beschäftigung mit dem ganzen Menschen dahin, diesen, in der Mannigfaltigkeit seiner Kräfte, dies wollend fühlend vorstellende Wesen auch der Erklärung der Erkenntnis und ihrer Begriffe (wie Außenwelt, Zeit, Substanz, Ursache) zugrunde zu legen, ob die Erkenntnis gleich diese ihre Begriffe nur aus dem Stoff von Wahrnehmen, Vorstellen und Denken zu weben scheint.\n\nDie Methode des folgenden Versuchs ist daher diese: jeden Bestandteil des gegenwärtigen abstrakten, wissenschaftlichen Denkens halte ich an die ganze Menschennatur, wie Erfahrung, Studium der Sprache und der Geschichte sie erweisen und suche ihren Zusammenhang. Und so ergibt sich: die wichtigsten Bestandteile unseres Bildes und unserer Erkenntnis der Wirklichkeit, wie eben persönliche Lebenseinheit, Außenwelt, Individuen außer uns, ihr Leben in der Zeit und ihre Wechselwirkung, sie alle können aus dieser ganzen Menschennatur erklärt werden, deren realer Lebensprozeß am Wollen, Fühlen und Vorstellen nur seine verschiedenen Seiten hat.\n\nNicht die Annahme eines starren a priori unseres Erkenntnisvermögens, sondern allein Entwicklungsgeschichte, welche von der Totalität unseres Wesens ausgeht, kann die Fragen beantworten, die wir alle an die Philosophie zu richten haben.",
+          "pt": "Embora em tais pontos eu me encontrasse muitas vezes de acordo com a escola epistemológica de Locke, Hume e Kant, tive contudo de conceber a própria conexão dos fatos da consciência — na qual juntos reconhecemos todo o fundamento da filosofia — de modo diferente do que essa escola o fez. Se se abstrai de poucas tentativas que não chegaram a uma elaboração científica, como as de Herder e Wilhelm von Humboldt, a teoria do conhecimento até agora, tanto a empirista quanto a de Kant, explicou a experiência e o conhecimento a partir de um fato pertencente à mera representação.\n\nNas veias do sujeito cognoscente que Locke, Hume e Kant construíram não corre sangue real, mas a seiva diluída da razão como mera atividade pensante. A ocupação tanto histórica quanto psicológica com o ser humano inteiro levou-me, porém, a colocar na base da explicação do conhecimento e de seus conceitos (como mundo exterior, tempo, substância, causa) justamente esse ser que quer, sente e representa na multiplicidade de suas forças — mesmo que o conhecimento pareça tecer esses seus conceitos apenas com o tecido da percepção, da representação e do pensamento.\n\nO método da tentativa que se segue é, portanto, este: confronto cada componente do pensamento científico abstrato atual com a natureza humana inteira, tal como a experiência, o estudo da língua e da história a evidenciam, e procuro a sua conexão. E assim resulta que os componentes mais importantes de nossa imagem e de nosso conhecimento da realidade — como precisamente a unidade vital pessoal, o mundo exterior, os indivíduos fora de nós, sua vida no tempo e sua interação — podem todos ser explicados a partir dessa natureza humana inteira, cujo processo vital real tem no querer, no sentir e no representar apenas seus diferentes lados.\n\nNão a suposição de um a priori rígido de nossa faculdade cognitiva, mas somente uma história evolutiva que parte da totalidade de nosso ser pode responder às perguntas que todos temos de dirigir à filosofia.",
+          "note": "Manifesto da 'Crítica da Razão Histórica': uma filosofia centrada na [[erlebnis|vivência (Erlebnis)]] humana integral e situada na história."
+        }
+      ]
+    },
+    {
+      "id": "autonomia-ciencias-espirito",
+      "title": "A Autonomia das Ciências do Espírito",
+      "stephanus": "Erstes Buch, II",
+      "summary": "Como delimitar as ciências da realidade histórico-social frente ao domínio das ciências naturais.",
+      "pairs": [
+        {
+          "stephanus": "Erstes Buch, II, §1",
+          "speaker": "Dilthey",
+          "original": "Das Ganze der Wissenschaften, welche die geschichtlich-gesellschaftliche Wirklichkeit zu ihrem Gegenstande haben, wird in diesem Werke unter dem Namen der Geisteswissenschaften zusammengefaßt. Der Begriff dieser Wissenschaften, vermöge dessen sie ein Ganzes bilden, die Abgrenzung dieses Ganzen gegen die Naturwissenschaft kann endgültig erst in dem Werke selber aufgeklärt und begründet werden; hier an seinem Beginn stellen wir nur die Bedeutung fest, in welcher wir den Ausdruck gebrauchen werden, und deuten vorläufig auf den Tatsacheninbegriff hin, in welchem die Abgrenzung eines solchen einheitlichen Ganzen der Geisteswissenschaften von den Wissenschaften der Natur gegründet ist.",
+          "pt": "O todo das ciências que têm por objeto a realidade histórico-social é reunido nesta obra sob o nome de ciências do espírito (Geisteswissenschaften). O conceito dessas ciências, em virtude do qual formam um todo, e a delimitação desse todo frente às ciências da natureza só podem ser definitivamente esclarecidos e fundamentados na própria obra; aqui, em seu início, fixamos apenas o significado no qual empregaremos a expressão e apontamos provisoriamente para o conjunto de fatos no qual se funda a delimitação de tal todo unitário das ciências do espírito em relação às ciências da natureza.",
+          "note": "Nascimento sistemático da distinção entre [[geisteswissenschaften|Geisteswissenschaften]] ([[verstehen|Verstehen]]) e Naturwissenschaften ([[erklaren|Erklären]])."
+        }
+      ]
+    }
+  ]
+}

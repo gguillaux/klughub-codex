@@ -2,21 +2,19 @@
 
 > *"Explicamos a natureza, mas compreendemos a vida psíquica."* — **Ideias sobre uma Psicologia Descritiva e Analítica** (1894)
 
-**Wilhelm Dilthey** (1833–1911), filósofo, psicólogo e historiador alemão, dedicou a vida a construir uma **"Crítica da Razão Histórica"**. Diante do avanço das ciências naturais no século XIX, ele buscou dar fundamento autônomo às **Ciências do Espírito (*Geisteswissenschaften*)** — história, filosofia, literatura, direito e humanidades — defendendo que compreender a vida humana exige um método próprio: a **hermenêutica**.
+**Wilhelm Dilthey** (1833–1911), filósofo e historiador alemão, dedicou a vida a fundar uma **"Crítica da Razão Histórica"**. Diante do triunfo das ciências físico-matemáticas no século XIX, defendeu a autonomia das **[[geisteswissenschaften|Ciências do Espírito]]** (*Geisteswissenschaften* — história, filosofia, literatura, direito e artes) e elevou a [[hermeneutica|hermenêutica]] a método universal das humanidades.
 
-> [!NOTA] Status no Klughub Codex — Pipeline (Edição IV · Hermenêutica)
-> Dilthey entra na pipeline da **Edição IV** ao lado de Friedrich Schleiermacher, com foco em seus textos fundamentais sobre **hermenêutica**, **compreensão (*Verstehen*)** e a tríade **vivência (*Erlebnis*) — expressão (*Ausdruck*) — compreensão (*Verstehen*)**.
+> [!CONCEITO] Edição IV no Klughub Codex
+> Esta edição reúne **3 obras fundamentais** em alemão original (*O Surgimento da Hermenêutica*, *Introdução às Ciências do Espírito* e *A Construção do Mundo Histórico*), tradução integral comentada em PT-BR e o diagrama interativo **Erklären × Verstehen & Tríade da Vida**.
 
-## Diálogo com os autores do Codex
+## Diálogo com Platão, Nietzsche, Bergson e Schleiermacher
 
-- **Com Schleiermacher:** Dilthey escreve a grande biografia de Schleiermacher e sistematiza sua intuição no ensaio *O Surgimento da Hermenêutica* (1900), elevando a interpretação de textos a base metodológica das humanidades.
-- **Com Nietzsche:** assim como a [[genealogia|genealogia]] recusa essências eternas fixas, Dilthey historiciza a consciência humana — o que somos se revela ao longo da história e das obras culturais.
-- **Com Bergson:** a noção diltheyana de vivência (*Erlebnis*) como totalidade temporal qualitativa dialoga intimamente com a [[duree|duração (durée)]] e a [[intuicao-bergsoniana|intuição]] bergsonianas.
+- **Com Schleiermacher:** sistematiza sua herança em *O Surgimento da Hermenêutica* (1900), consolidando o [[circulo-hermeneutico|círculo hermenêutico]] nas três esferas palavra–obra, obra–autor e obra–gênero.
+- **Com Nietzsche:** assim como a [[genealogia|genealogia]], recusa sujeitos abstratos a-históricos — somos seres moldados pela história e pela cultura.
+- **Com Bergson:** a [[erlebnis|vivência (Erlebnis)]] temporal de Dilthey dialoga intimamente com a [[duree|duração (durée)]] e a [[intuicao-bergsoniana|intuição]] bergsonianas.
 
-## Obras planejadas (Edição IV · Hermenêutica)
+## Obras publicadas na Edição IV
 
-| Obra | Título Original | Ano | Foco Editorial & Diagrama Previsto |
-| --- | --- | --- | --- |
-| **O Surgimento da Hermenêutica** | *Die Entstehung der Hermeneutik* | 1900 | História da interpretação (da Antiguidade a Schleiermacher) e a hermenêutica como ciência. |
-| **Introdução às Ciências do Espírito** | *Einleitung in die Geisteswissenschaften* | 1883 | Separação entre **Explicar (*Erklären*)** e **Compreender (*Verstehen*)** (diagrama previsto). |
-| **A Construção do Mundo Histórico** | *Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften* | 1910 | A tríade circular **Vivência (*Erlebnis*) → Expressão (*Ausdruck*) → Compreensão (*Verstehen*)**. |
+1. **O Surgimento da Hermenêutica** (*Die Entstehung der Hermeneutik*, 1900) — trechos canônicos verificados com link às digitalizações originais.
+2. **Introdução às Ciências do Espírito** (*Einleitung in die Geisteswissenschaften*, 1883) — texto integral em alemão (*Zeno.org*).
+3. **A Construção do Mundo Histórico** (*Der Aufbau der geschichtlichen Welt*, 1910) — texto integral em alemão (*Zeno.org*).

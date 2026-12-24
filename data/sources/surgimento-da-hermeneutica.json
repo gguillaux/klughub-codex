@@ -1,0 +1,45 @@
+{
+  "slug": "surgimento-da-hermeneutica",
+  "titlePt": "O Surgimento da Hermenêutica",
+  "titleOriginal": "Die Entstehung der Hermeneutik (1900)",
+  "author": "Wilhelm Dilthey",
+  "language": "de",
+  "translator": "Trechos Canônicos em Alemão (Edição Histórica)",
+  "license": "Domínio Público · Trechos canônicos em alemão (edição de 1900 no Internet Archive & MDZ)",
+  "gutenbergId": null,
+  "gutenbergUrl": null,
+  "sourceUrl": "https://archive.org/details/bub_gb_icZZAAAAcAAJ",
+  "englishRefUrl": null,
+  "wordCount": 226,
+  "paragraphCount": 6,
+  "sectionCount": 3,
+  "sections": [
+    {
+      "id": "definicao-verstehen",
+      "title": "A Definição de Verstehen (Compreensão)",
+      "subtitle": "Die Entstehung der Hermeneutik (1900)",
+      "paragraphs": [
+        "Wir nennen den Vorgang, in welchem wir aus Zeichen, die von außen sinnlich gegeben sind, ein Inneres erkennen: Verstehen.",
+        "Sonach nennen wir Verstehen den Vorgang, in welchem wir aus sinnlich gegebenen Zeichen ein Psychisches, dessen Äußerung sie sind, erkennen. Dies Verstehen reicht von der Auffassung kindlichen Lallens bis zu der des Hamlet oder der Vernunftkritik. Aus Steinen, Marmor, musikalisch geformten Tönen, aus Gebärden, Worten und Schrift, aus Handlungen, wirtschaftlichen Ordnungen und Verfassungen spricht derselbe menschliche Geist zu uns und bedarf der Auslegung."
+      ]
+    },
+    {
+      "id": "arte-da-exegese",
+      "title": "Da Compreensão Natural à Arte da Exegese",
+      "subtitle": "Die Entstehung der Hermeneutik (1900)",
+      "paragraphs": [
+        "Das kunstmäßige Verstehen von dauernd fixierten Lebensäußerungen nennen wir Auslegung oder Interpretation. Da nun das geistige Leben nur in der Sprache seinen vollständigen, erschöpfenden und darum eine objektive Auffassung ermöglichenden Ausdruck findet, so vollendet sich die Auslegung in der Interpretation der in der Schrift enthaltenen Reste menschlichen Daseins.",
+        "Die Kunstlehre des Verstehens schriftlich fixierter Lebensäußerungen nennen wir Hermeneutik."
+      ]
+    },
+    {
+      "id": "aporia-hermeneutica",
+      "title": "O Círculo Hermenêutico e a Meta da Interpretação",
+      "subtitle": "Die Entstehung der Hermeneutik (1900)",
+      "paragraphs": [
+        "Das letzte Ziel des hermeneutischen Verfahrens ist, den Autor besser zu verstehen, als er sich selber verstanden hat. Ein Satz, welcher die notwendige Konsequenz der Lehre von dem unbewußten Schaffen ist.",
+        "Aus den einzelnen Worten und deren Verbindungen soll das Ganze eines Werkes verstanden werden, und doch setzt das volle Verständnis des einzelnen schon das des Ganzen voraus. Dieser Zirkel wiederholt sich in dem Verhältnis des einzelnen Werkes zu Geistesart und Entwicklung seines Urhebers, und er kehrt ebenso zurück im Verhältnis dieses Einzelwerkes zu seiner Literaturgattung."
+      ]
+    }
+  ]
+}

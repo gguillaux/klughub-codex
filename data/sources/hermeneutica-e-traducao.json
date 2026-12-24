@@ -1,0 +1,46 @@
+{
+  "slug": "hermeneutica-e-traducao",
+  "titlePt": "Hermenêutica e Métodos de Tradução",
+  "titleOriginal": "Hermeneutik und Kritik (1838) & Über die verschiedenen Methoden des Übersetzens (1813)",
+  "author": "Friedrich Schleiermacher",
+  "language": "de",
+  "translator": "Trechos Canônicos em Alemão (Edição Histórica)",
+  "license": "Domínio Público · Trechos canônicos em alemão (fac-símile 1838 no Internet Archive)",
+  "gutenbergId": null,
+  "gutenbergUrl": null,
+  "sourceUrl": "https://archive.org/details/hermeneutikundkr00schl",
+  "englishRefUrl": null,
+  "wordCount": 369,
+  "paragraphCount": 7,
+  "sectionCount": 3,
+  "sections": [
+    {
+      "id": "arte-do-compreender",
+      "title": "Einleitung §1 — A Hermenêutica como Arte do Compreender",
+      "subtitle": "Hermeneutik und Kritik (1838)",
+      "paragraphs": [
+        "Die Hermeneutik als Kunst des Verstehens existirt noch nicht allgemein, sondern nur mehrere spezielle Hermeneutiken. Nur Kunst des Verstehens, nicht auch der Darlegung des Verständnisses. Dies wäre nur ein spezieller Teil von der Kunst zu reden und zu schreiben, der nur von den allgemeinen Prinzipien abhängen könnte. Hermeneutik kann nach der bekannten Etymologie als wissenschaftlich noch nicht genau fixierter Name sein: a) die Kunst, seine Gedanken richtig vorzutragen, b) die Kunst, die Rede eines andern einem dritten richtig mitzuteilen, c) die Kunst, die Rede eines andern richtig zu verstehen. Der wissenschaftliche Begriff bezieht sich auf das dritte, als das mittlere zwischen dem ersten und zweiten.",
+        "Aber auch nicht nur schwieriger Stellen in fremder Sprache. Bekanntschaft mit dem Gegenstande und der Sprache wird vielmehr vorausgesetzt. Ist beides, so werden Stellen nur schwierig, weil man auch die leichteren nicht verstanden hat. Nur ein kunstmäßiges Verstehen begleitet stetig die Rede und die Schrift."
+      ]
+    },
+    {
+      "id": "circulo-e-divinacao",
+      "title": "Interpretação Gramatical, Psicológica e o Círculo",
+      "subtitle": "Hermeneutik und Kritik (1838)",
+      "paragraphs": [
+        "Wie jede Rede eine zwiefache Beziehung hat, auf die Gesamtheit der Sprache und auf das gesamte Denken ihres Urhebers: so besteht auch alles Verstehen aus den zwei Momenten, die Rede zu verstehen als herausgenommen aus der Sprache, und sie zu verstehen als Tatsache im Denkenden.",
+        "Die Aufgabe ist auch so auszudrücken: die Rede zuerst ebenso gut und dann besser zu verstehen als ihr Urheber. Denn weil wir keine unmittelbare Kenntnis dessen haben, was in ihm ist, so müssen wir vieles zum Bewußtsein zu bringen suchen, was ihm unbewußt bleiben kann, außer sofern er selbst reflektierend sein eigener Leser wird.",
+        "Auch innerhalb einer einzelnen Schrift kann das Einzelne nur aus dem Ganzen verstanden werden, und es muß deshalb eine kursorische Lesung, um einen Überblick des Ganzen zu erhalten, der genaueren Auslegung vorangehen."
+      ]
+    },
+    {
+      "id": "metodos-de-traducao",
+      "title": "Os Dois Caminhos da Tradução (1813)",
+      "subtitle": "Über die verschiedenen Methoden des Übersetzens",
+      "paragraphs": [
+        "Aber welches sind nun die Wege, die der eigentliche Übersetzer einschlagen kann? Meines Erachtens giebt es deren nur zwei. Entweder der Übersetzer lässt den Schriftsteller möglichst in Ruhe, und bewegt den Leser ihm entgegen; oder er lässt den Leser möglichst in Ruhe und bewegt den Schriftsteller ihm entgegen.",
+        "Beide sind so gänzlich von einander verschieden, dass durchaus einer von beiden so streng als möglich muss verfolgt werden, aus jeder Vermischung aber ein höchst unzuverlässiges Resultat nothwendig hervorgeht, und zu besorgen ist, dass Schriftsteller und Leser sich gänzlich verfehlen."
+      ]
+    }
+  ]
+}

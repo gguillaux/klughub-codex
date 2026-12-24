@@ -1,0 +1,80 @@
+{
+  "slug": "surgimento-da-hermeneutica",
+  "title": "O Surgimento da Hermenêutica",
+  "subtitle": "Edição Bilíngue Comentada — Trechos Canônicos Integrais (1900)",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceLabel": "Alemão (Original · Domínio Público)",
+  "originalSourceUrl": "https://archive.org/details/bub_gb_icZZAAAAcAAJ",
+  "originalLicense": "Domínio Público · Trechos canônicos em alemão (1900)",
+  "translationMethod": "Tradução integral por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
+  "sourceRef": "Edição de 1900 (Internet Archive & MDZ)",
+  "sections": [
+    {
+      "id": "definicao-verstehen",
+      "title": "A Definição Clássica de Verstehen",
+      "stephanus": "1900, §1",
+      "summary": "A sentença mais famosa de Dilthey sobre o ato de compreender sinais externos como manifestações de uma vida interior.",
+      "pairs": [
+        {
+          "stephanus": "1900, §1.1",
+          "speaker": "Dilthey",
+          "original": "Wir nennen den Vorgang, in welchem wir aus Zeichen, die von außen sinnlich gegeben sind, ein Inneres erkennen: Verstehen.",
+          "pt": "Chamamos de compreensão (Verstehen) o processo no qual, a partir de sinais dados sensivelmente de fora, conhecemos um interior.",
+          "note": "Definição lapidar do [[verstehen|Verstehen]] em oposição ao [[erklaren|Erklären]] causal das ciências naturais."
+        },
+        {
+          "stephanus": "1900, §1.2",
+          "speaker": "Dilthey",
+          "original": "Sonach nennen wir Verstehen den Vorgang, in welchem wir aus sinnlich gegebenen Zeichen ein Psychisches, dessen Äußerung sie sind, erkennen. Dies Verstehen reicht von der Auffassung kindlichen Lallens bis zu der des Hamlet oder der Vernunftkritik. Aus Steinen, Marmor, musikalisch geformten Tönen, aus Gebärden, Worten und Schrift, aus Handlungen, wirtschaftlichen Ordnungen und Verfassungen spricht derselbe menschliche Geist zu uns und bedarf der Auslegung.",
+          "pt": "Assim, chamamos de compreensão o processo no qual, a partir de sinais sensivelmente dados, conhecemos um elemento psíquico do qual eles são a expressão. Essa compreensão estende-se desde a apreensão do balbucio infantil até a de Hamlet ou da Crítica da Razão Pura. A partir de pedras, mármore, sons musicalmente formados, de gestos, palavras e escrita, de ações, ordens econômicas e constituições, fala conosco o mesmo espírito humano e carece de interpretação.",
+          "note": "Repare na amplitude das formas de [[ausdruck|expressão (Ausdruck)]]: toda obra cultural é texto vivo esperando interpretação."
+        }
+      ]
+    },
+    {
+      "id": "arte-da-exegese",
+      "title": "Da Compreensão Natural à Arte da Exegese",
+      "stephanus": "1900, §2",
+      "summary": "Por que os monumentos escritos ocupam o centro da hermenêutica como disciplina metodológica.",
+      "pairs": [
+        {
+          "stephanus": "1900, §2.1",
+          "speaker": "Dilthey",
+          "original": "Das kunstmäßige Verstehen von dauernd fixierten Lebensäußerungen nennen wir Auslegung oder Interpretation. Da nun das geistige Leben nur in der Sprache seinen vollständigen, erschöpfenden und darum eine objektive Auffassung ermöglichenden Ausdruck findet, so vollendet sich die Auslegung in der Interpretation der in der Schrift enthaltenen Reste menschlichen Daseins.",
+          "pt": "À compreensão metódica e artística de manifestações de vida fixadas de modo duradouro chamamos exegese ou interpretação. Como a vida espiritual encontra somente na linguagem sua expressão completa, exaustiva e, por isso, que possibilita uma apreensão objetiva, a exegese culmina na interpretação dos vestígios da existência humana contidos na escrita.",
+          "note": "A escrita estabiliza o efêmero da [[erlebnis|vivência]], permitindo a crítica rigorosa nas [[geisteswissenschaften|Ciências do Espírito]]."
+        },
+        {
+          "stephanus": "1900, §2.2",
+          "speaker": "Dilthey",
+          "original": "Die Kunstlehre des Verstehens schriftlich fixierter Lebensäußerungen nennen wir Hermeneutik.",
+          "pt": "À doutrina artística do compreender manifestações de vida fixadas por escrito chamamos hermenêutica.",
+          "note": "A definição canônica de [[hermeneutica|hermenêutica]] segundo Dilthey."
+        }
+      ]
+    },
+    {
+      "id": "aporia-hermeneutica",
+      "title": "O Círculo Hermenêutico e o Autor",
+      "stephanus": "1900, §3",
+      "summary": "Dilthey retoma a herança de Schleiermacher: compreender o todo pelas partes e as partes pelo todo.",
+      "pairs": [
+        {
+          "stephanus": "1900, §3.1",
+          "speaker": "Dilthey",
+          "original": "Das letzte Ziel des hermeneutischen Verfahrens ist, den Autor besser zu verstehen, als er sich selber verstanden hat. Ein Satz, welcher die notwendige Konsequenz der Lehre von dem unbewußten Schaffen ist.",
+          "pt": "O objetivo último do procedimento hermenêutico é compreender o autor melhor do que ele mesmo se compreendeu. Uma proposição que é a consequência necessária da doutrina da criação inconsciente.",
+          "note": "Eco direto da fórmula de Schleiermacher — agora ligada à psicologia da criação artística."
+        },
+        {
+          "stephanus": "1900, §3.2",
+          "speaker": "Dilthey",
+          "original": "Aus den einzelnen Worten und deren Verbindungen soll das Ganze eines Werkes verstanden werden, und doch setzt das volle Verständnis des einzelnen schon das des Ganzen voraus. Dieser Zirkel wiederholt sich in dem Verhältnis des einzelnen Werkes zu Geistesart und Entwicklung seines Urhebers, und er kehrt ebenso zurück im Verhältnis dieses Einzelwerkes zu seiner Literaturgattung.",
+          "pt": "A partir das palavras isoladas e de suas conexões deve-se compreender o todo de uma obra, e no entanto a plena compreensão do particular já pressupõe a do todo. Esse círculo repete-se na relação da obra individual com a índole espiritual e o desenvolvimento de seu autor, e retorna igualmente na relação dessa obra singular com o seu gênero literário.",
+          "note": "Veja como o [[circulo-hermeneutico|círculo hermenêutico]] expande em três anéis concêntricos: palavra–obra, obra–autor e obra–gênero."
+        }
+      ]
+    }
+  ]
+}

@@ -1,4 +1,5 @@
-// Registro unificado das 12 ilustrações interativas em JavaScript/SVG (Platão, Nietzsche & Bergson)
+// Registro unificado das 14 ilustrações interativas em JavaScript/SVG
+// (Platão, Nietzsche, Bergson, Schleiermacher & Dilthey)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -12,6 +13,8 @@ import { mountFreeSpiritDiagram } from "./free-spirit.js";
 import { mountMemoryConeDiagram } from "./memory-cone.js";
 import { mountComicMechanismDiagram } from "./comic-mechanism.js";
 import { mountDureeElanDiagram } from "./duree-elan.js";
+import { mountHermeneuticCircleDiagram } from "./hermeneutic-circle.js";
+import { mountErklarenVerstehenDiagram } from "./erklaren-verstehen.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -26,6 +29,8 @@ export const DIAGRAM_MOUNTERS = {
   "memory-cone": mountMemoryConeDiagram,
   "comic-mechanism": mountComicMechanismDiagram,
   "duree-elan": mountDureeElanDiagram,
+  "hermeneutic-circle": mountHermeneuticCircleDiagram,
+  "erklaren-verstehen": mountErklarenVerstehenDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -112,6 +117,20 @@ export const DIAGRAM_CATALOG = [
     workSlug: "a-evolucao-criadora",
     workTitle: "Bergson · A Evolução Criadora",
     description: "Comparação visual entre tempo espacializado (cinematógrafo) e durée, mais as bifurcações evolutivas da vida.",
+  },
+  {
+    id: "hermeneutic-circle",
+    title: "Círculo Hermenêutico & Métodos de Tradução",
+    workSlug: "hermeneutica-e-traducao",
+    workTitle: "Schleiermacher · Hermenêutica",
+    description: "Espiral interativa todo–parte (eixos gramatical e psicológico) e espectro entre estrangeirização e domesticação.",
+  },
+  {
+    id: "erklaren-verstehen",
+    title: "Erklären × Verstehen & Tríade da Vida",
+    workSlug: "construcao-do-mundo-historico",
+    workTitle: "Dilthey · Ciências do Espírito",
+    description: "Comparador entre ciências naturais e humanas, além do ciclo Erlebnis → Ausdruck → Verstehen.",
   },
 ];
 
