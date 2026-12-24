@@ -767,6 +767,12 @@
   background: color-mix(in srgb, var(--bg-subtle) 35%, var(--bg-elevated));
 }
 
+.pair-col-orig[lang="grc"] {
+  font-family: var(--font-greek);
+  font-size: calc(1.07rem * var(--reader-font-scale));
+  line-height: 1.82;
+}
+
 .pair-col-label {
   display: inline-block;
   font-family: var(--font-mono);

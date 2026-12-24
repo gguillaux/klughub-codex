@@ -94,15 +94,32 @@ export async function renderBilingualReader(container, work) {
   }
 
   const progressKey = `klughub-codex-progress:${work.slug}:bilingual`;
+  const origLang = data.originalLang || "grc";
+  const origLangName = data.originalLangName || "Original";
+  const hasEnglishRef = data.sections.some((s) => s.pairs.some((p) => Boolean(p.english)));
   let viewMode = "both"; // "both" | "pt" | "orig"
+  let origVariant = "original"; // "original" (Grego Antigo padrão) | "english" (referência opcional)
   let activeSectionIdx = getSavedSection(progressKey, data.sections.length);
   const selectId = `bilingual-sec-${work.slug}`;
+
+  const sourceLinksHtml = [
+    data.perseusUrl
+      ? `<a href="${escapeHtml(data.perseusUrl)}" target="_blank" rel="noopener noreferrer">Perseus Digital Library ↗</a>`
+      : "",
+    data.originalSourceUrl
+      ? `<a href="${escapeHtml(data.originalSourceUrl)}" target="_blank" rel="noopener noreferrer">XML ${escapeHtml(origLangName)} (GitHub) ↗</a>`
+      : "",
+  ]
+    .filter(Boolean)
+    .join(" · ");
 
   container.innerHTML = `
     <div class="bilingual-banner">
       <div>
-        <strong>Tradução por IA + Fonte em Domínio Público:</strong>
-        ${escapeHtml(data.translationMethod)} (${escapeHtml(data.sourceRef)}).
+        <strong>Original em ${escapeHtml(origLangName)} + Tradução por IA (PT-BR):</strong>
+        ${escapeHtml(data.translationMethod)}
+        ${data.originalLicense ? ` · <span style="opacity:0.9;">${escapeHtml(data.originalLicense)}</span>` : ""}
+        ${sourceLinksHtml ? `<div style="margin-top:0.3rem; font-size:0.78rem;">${sourceLinksHtml}</div>` : ""}
       </div>
       <a href="#/obra/${escapeHtml(work.slug)}/integral" class="btn btn-secondary btn-sm">Ver texto integral →</a>
     </div>
@@ -117,13 +134,22 @@ export async function renderBilingualReader(container, work) {
             )
             .join("")}
         </select>
+
+        ${
+          hasEnglishRef
+            ? `<div class="segmented" role="group" aria-label="Versão da coluna original">
+                <button type="button" data-orig-variant="original" aria-pressed="true">${escapeHtml(origLangName)}</button>
+                <button type="button" data-orig-variant="english" aria-pressed="false">Inglês (Jowett)</button>
+              </div>`
+            : ""
+        }
       </div>
 
       <div class="toolbar-group">
         <div class="segmented" role="group" aria-label="Modo de exibição">
           <button type="button" data-view="both" aria-pressed="true">Lado a Lado</button>
           <button type="button" data-view="pt" aria-pressed="false">Português (IA)</button>
-          <button type="button" data-view="orig" aria-pressed="false">Original</button>
+          <button type="button" data-view="orig" aria-pressed="false">${escapeHtml(origLangName === "Grego Antigo" ? "Grego (Original)" : `${origLangName} (Original)`)}</button>
         </div>
 
         <div class="segmented" role="group" aria-label="Tamanho da fonte">
@@ -170,9 +196,13 @@ export async function renderBilingualReader(container, work) {
                   <span class="pair-col-label">Português (Tradução por IA · Klughub Codex)</span>
                   <div>${escapeHtml(pair.pt)}</div>
                 </div>
-                <div class="pair-col pair-col-orig" lang="en">
-                  <span class="pair-col-label">Inglês (Domínio Público · Benjamin Jowett)</span>
-                  <div>${escapeHtml(pair.original)}</div>
+                <div class="pair-col pair-col-orig" lang="${origVariant === "english" ? "en" : escapeHtml(origLang)}">
+                  <span class="pair-col-label">${
+                    origVariant === "english"
+                      ? "Inglês (Referência em Domínio Público · Benjamin Jowett)"
+                      : escapeHtml(data.originalSourceLabel || `${origLangName} (Original)`)
+                  }</span>
+                  <div>${escapeHtml(origVariant === "english" && pair.english ? pair.english : pair.original)}</div>
                 </div>
               </div>
               ${
@@ -238,6 +268,14 @@ export async function renderBilingualReader(container, work) {
   select.addEventListener("change", () => {
     activeSectionIdx = Number(select.value);
     paint();
+  });
+
+  container.querySelectorAll("[data-orig-variant]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      origVariant = btn.dataset.origVariant;
+      container.querySelectorAll("[data-orig-variant]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      paint();
+    });
   });
 
   container.querySelectorAll("[data-view]").forEach((btn) => {

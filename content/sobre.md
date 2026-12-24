@@ -12,18 +12,18 @@ O **Klughub Codex** é uma wiki moderna, gratuita e didática de filosofia em l�
 Cada obra do Codex combina **quatro camadas complementares** para tornar o estudo dos clássicos rigoroso e acessível:
 
 1. **Estudo & Análise (Wiki):** artigos em Markdown com contexto histórico, arquitetura argumentativa, tabelas comparativas e links para o glossário conceitual.
-2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **texto em domínio público** e uma **tradução por IA em português do Brasil**, acompanhados de paginação Stephanus e notas analíticas.
+2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **original em Grego Antigo** (edição crítica de John Burnet / *Oxford Classical Texts* via Perseus Digital Library) e uma **tradução didática por IA em português do Brasil**, acompanhados de paginação Stephanus, notas analíticas e opção secundária de consulta ao inglês de Benjamin Jowett.
 3. **Texto Integral (Domínio Público):** o diálogo completo carregado localmente a partir do Project Gutenberg, pronto para busca instantânea e leitura por seções/livros — além de links diretos para as edições em grego antigo no GitHub.
 4. **Ilustrações Interativas:** diagramas e simuladores em JavaScript/SVG que transformam conceitos abstratos (como a Biga Alada, a Escada de Eros e a Alegoria da Caverna) em modelos exploráveis.
 
 > [!NOTA] Transparência sobre fontes e traduções
-> A filosofia exige rigor com as fontes. Os textos integrais desta primeira edição vêm das traduções clássicas em inglês de **Benjamin Jowett** (1817–1893), em domínio público via **Project Gutenberg**:
-> - *Apologia de Sócrates*: eBook #1656
-> - *O Banquete*: eBook #1600
-> - *Fedro*: eBook #1636
-> - *A República*: eBook #1497
->
-> As edições em **grego antigo** são referenciadas diretamente nos repositórios abertos do GitHub [`classicaholic/Plato`](https://github.com/classicaholic/Plato) (baseado no Perseus Digital Library) e [`jtauber/plato-texts`](https://github.com/jtauber/plato-texts).
+> A filosofia exige rigor com as fontes:
+> - **Grego Antigo (Leitura Bilíngue):** edição crítica de **John Burnet** (*Platonis Opera*, Oxford Classical Texts), disponibilizada pela **[Perseus Digital Library](https://www.perseus.tufts.edu/)** sob licença **CC BY-SA 4.0** através do repositório [`classicaholic/Plato`](https://github.com/classicaholic/Plato) (com referência complementar a [`jtauber/plato-texts`](https://github.com/jtauber/plato-texts)).
+> - **Inglês (Texto Integral e referência opcional):** traduções clássicas de **Benjamin Jowett** (1817–1893), em domínio público via **Project Gutenberg**:
+>   - *Apologia de Sócrates*: eBook #1656
+>   - *O Banquete*: eBook #1600
+>   - *Fedro*: eBook #1636
+>   - *A República*: eBook #1497
 >
 > As traduções para o português apresentadas na aba **Leitura Bilíngue** são produzidas com auxílio de **IA Generativa**, sempre com foco didático e sinalização explícita de seu método. Para quem deseja estudar em profundidade, a wiki inclui ainda o script `scripts/translate_gemini.py` para gerar traduções integrais locais via Google Gemini.
 
