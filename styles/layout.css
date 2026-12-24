@@ -511,6 +511,59 @@
   backdrop-filter: blur(2px);
 }
 
+/* Botão Modo Foco (Zen Reading) */
+.focus-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  height: 34px;
+  padding: 0 0.7rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: background-color var(--t-fast), color var(--t-fast), border-color var(--t-fast);
+}
+
+.focus-btn:hover {
+  color: var(--text);
+  border-color: var(--border-strong);
+  background: var(--bg-elevated);
+}
+
+.focus-btn[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  color: var(--accent);
+  font-weight: 600;
+}
+
+body.focus-mode .sidebar,
+body.focus-mode .toc,
+body.focus-mode .menu-btn {
+  display: none !important;
+}
+
+body.focus-mode .shell,
+body.focus-mode .shell.no-toc {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+body.focus-mode .main {
+  padding-top: 2.6rem;
+}
+
+body.focus-mode .main-inner.wide {
+  max-width: 1020px;
+}
+
+body.focus-mode .topbar {
+  border-bottom-color: color-mix(in srgb, var(--border) 60%, transparent);
+}
+
 /* Responsividade */
 @media (max-width: 1240px) {
   .shell {

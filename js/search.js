@@ -1,9 +1,17 @@
-// Busca global instantânea (<dialog>) cobrindo filósofos, obras, diagramas e glossário
+// Busca global instantânea (<dialog>) cobrindo filósofos, obras, diagramas, glossário
+// e busca sob demanda nos textos PT-BR da Leitura Bilíngue
 
 import { escapeHtml } from "./markdown.js";
 import { navigate } from "./router.js";
 import { openGlossaryModal } from "./glossary.js";
 import { DIAGRAM_CATALOG } from "./visuals/index.js";
+
+const APP_ROOT = new URL("../", import.meta.url);
+
+function resolveAppUrl(path) {
+  const clean = String(path || "").replace(/^\.\//, "");
+  return new URL(clean, APP_ROOT).href;
+}
 
 function normalize(str) {
   return String(str || "")
@@ -12,12 +20,33 @@ function normalize(str) {
     .toLowerCase();
 }
 
+function extractCenteredSnippet(rawText, query) {
+  const clean = String(rawText || "").replace(/\s+/g, " ").trim();
+  if (!query) return clean.slice(0, 140) + (clean.length > 140 ? "…" : "");
+  const normClean = normalize(clean);
+  const normQ = normalize(query);
+  const idx = normClean.indexOf(normQ);
+  if (idx === -1) return clean.slice(0, 140) + (clean.length > 140 ? "…" : "");
+  const start = Math.max(0, idx - 55);
+  const end = Math.min(clean.length, idx + query.length + 85);
+  return `${start > 0 ? "…" : ""}${clean.slice(start, end)}${end < clean.length ? "…" : ""}`;
+}
+
 export function initSearch({ catalog, glossary }) {
   const dialog = document.getElementById("search-dialog");
   const openBtn = document.getElementById("search-open-btn");
   const input = document.getElementById("search-modal-input");
   const list = document.getElementById("search-results");
   if (!dialog || !input || !list) return;
+
+  // Garante rodapé informativo no modal de busca
+  let statusEl = dialog.querySelector(".search-modal-footer");
+  if (!statusEl) {
+    statusEl = document.createElement("div");
+    statusEl.className = "search-modal-footer";
+    statusEl.textContent = "↑↓ navegar · Enter abrir · Esc fechar";
+    dialog.appendChild(statusEl);
+  }
 
   const index = [
     ...catalog.philosophers.map((p) => ({
@@ -47,7 +76,14 @@ export function initSearch({ catalog, glossary }) {
         title: `${h.title} (${w.title})`,
         snippet: `${h.stephanus} — ${h.snippet}`,
         tokens: normalize(`${h.title} ${h.stephanus} ${h.snippet} ${w.title} ${w.authorName || ""} passagem trecho`),
-        action: () => navigate(h.tab === "leitura" ? `#/obra/${w.slug}/leitura` : `#/obra/${w.slug}`),
+        action: () => {
+          if (h.tab === "leitura") {
+            const secSuffix = h.sectionId ? `/${encodeURIComponent(h.sectionId)}` : "";
+            navigate(`#/obra/${w.slug}/leitura${secSuffix}`);
+          } else {
+            navigate(`#/obra/${w.slug}`);
+          }
+        },
       }))
     ),
     ...DIAGRAM_CATALOG.map((d) => ({
@@ -66,14 +102,60 @@ export function initSearch({ catalog, glossary }) {
     })),
   ];
 
+  let bilingualLoaded = false;
+  let bilingualPromise = null;
+
+  function ensureBilingualCorpus() {
+    if (bilingualLoaded || bilingualPromise) return bilingualPromise;
+    statusEl.textContent = "Indexando traduções bilíngues em PT-BR…";
+    bilingualPromise = Promise.allSettled(
+      catalog.works.map(async (w) => {
+        const res = await fetch(resolveAppUrl(w.bilingualPath));
+        if (!res.ok) return null;
+        return { work: w, data: await res.json() };
+      })
+    ).then((results) => {
+      let pairCount = 0;
+      for (const r of results) {
+        if (r.status !== "fulfilled" || !r.value) continue;
+        const { work: w, data } = r.value;
+        for (const sec of data.sections || []) {
+          for (const pair of sec.pairs || []) {
+            if (!pair.pt) continue;
+            index.push({
+              kind: "Trecho PT-BR",
+              title: `${sec.title} (${w.title})`,
+              stephanus: pair.stephanus || sec.stephanus || "",
+              rawText: pair.pt,
+              tokens: normalize(`${pair.pt} ${pair.note || ""} ${sec.title} ${w.title} ${w.authorName || ""}`),
+              action: () => navigate(`#/obra/${w.slug}/leitura/${encodeURIComponent(sec.id)}`),
+            });
+            pairCount++;
+          }
+        }
+      }
+      bilingualLoaded = true;
+      statusEl.textContent = `↑↓ navegar · Enter abrir · Esc fechar · ${pairCount} trechos PT-BR indexados`;
+      if (dialog.open && input.value.trim().length > 0) {
+        renderResults(input.value);
+      }
+    });
+    return bilingualPromise;
+  }
+
   let activeIdx = 0;
   let currentMatches = [];
 
   function renderResults(query) {
-    const q = normalize(query.trim());
-    currentMatches = q
-      ? index.filter((item) => item.tokens.includes(q)).slice(0, 14)
-      : index.slice(0, 8);
+    const rawQ = query.trim();
+    const q = normalize(rawQ);
+    if (!q) {
+      currentMatches = index.filter((item) => item.kind !== "Trecho PT-BR").slice(0, 8);
+    } else {
+      const metaHits = index.filter((item) => item.kind !== "Trecho PT-BR" && item.tokens.includes(q));
+      const textHits = index.filter((item) => item.kind === "Trecho PT-BR" && item.tokens.includes(q));
+      currentMatches = [...metaHits.slice(0, 10), ...textHits.slice(0, 8)].slice(0, 16);
+    }
     activeIdx = 0;
 
     if (currentMatches.length === 0) {
@@ -82,19 +164,23 @@ export function initSearch({ catalog, glossary }) {
     }
 
     list.innerHTML = currentMatches
-      .map(
-        (item, idx) => `
+      .map((item, idx) => {
+        const snippet =
+          item.kind === "Trecho PT-BR"
+            ? `${item.stephanus ? `${item.stephanus} — ` : ""}${extractCenteredSnippet(item.rawText, rawQ)}`
+            : item.snippet;
+        return `
           <li>
             <button type="button" class="search-result-btn${idx === 0 ? " active" : ""}" data-idx="${idx}" role="option">
               <div class="search-result-top">
                 <span class="search-result-title">${escapeHtml(item.title)}</span>
                 <span class="search-result-kind">${escapeHtml(item.kind)}</span>
               </div>
-              <span class="search-result-snippet">${escapeHtml(item.snippet)}</span>
+              <span class="search-result-snippet">${escapeHtml(snippet)}</span>
             </button>
           </li>
-        `
-      )
+        `;
+      })
       .join("");
   }
 
@@ -103,6 +189,7 @@ export function initSearch({ catalog, glossary }) {
       dialog.showModal();
       input.value = "";
       renderResults("");
+      ensureBilingualCorpus();
       setTimeout(() => input.focus(), 20);
     }
   }

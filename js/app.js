@@ -6,6 +6,8 @@ import { openGlossaryModal, renderGlossaryPage } from "./glossary.js";
 import { initSearch } from "./search.js";
 import { renderBilingualReader, renderFullTextReader, restoreFontScale, restoreReadingFont } from "./reader.js";
 import { DIAGRAM_CATALOG, mountAllDiagramSlots, mountDiagram } from "./visuals/index.js";
+import { getBookmarks, renderBookmarksPage } from "./bookmarks.js";
+import { renderWorkQuiz } from "./quiz.js";
 
 const APP_ROOT = new URL("../", import.meta.url);
 const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
@@ -13,11 +15,13 @@ const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
 const state = {
   catalog: null,
   glossary: null,
+  quizzes: { works: {} },
   mdCache: new Map(),
   articlesBundlePromise: null,
   tocObserver: null,
   renderSeq: 0,
   expanded: loadTreeState(),
+  activeReaderNav: null,
 };
 
 function resolveAppUrl(path) {
@@ -139,6 +143,39 @@ function setupMobileDrawer() {
   menuBtn?.addEventListener("click", () => setOpen(!document.body.classList.contains("sidebar-open")));
   backdrop?.addEventListener("click", () => setOpen(false));
   window.addEventListener("hashchange", () => setOpen(false));
+}
+
+function setupFocusModeAndShortcuts() {
+  const focusBtn = document.getElementById("focus-mode-btn");
+  function setFocus(next) {
+    document.body.classList.toggle("focus-mode", next);
+    focusBtn?.setAttribute("aria-pressed", String(next));
+  }
+  focusBtn?.addEventListener("click", () => setFocus(!document.body.classList.contains("focus-mode")));
+
+  window.addEventListener("keydown", (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const tag = document.activeElement?.tagName;
+    const isTyping = ["INPUT", "TEXTAREA", "SELECT"].includes(tag) || document.activeElement?.isContentEditable;
+    const anyDialogOpen = Boolean(document.querySelector("dialog[open]"));
+    if (anyDialogOpen) return;
+
+    if (e.key === "Escape" && document.body.classList.contains("focus-mode")) {
+      setFocus(false);
+      return;
+    }
+    if (isTyping) return;
+
+    const k = e.key.toLowerCase();
+    if (k === "f") {
+      e.preventDefault();
+      setFocus(!document.body.classList.contains("focus-mode"));
+    } else if (k === "j") {
+      state.activeReaderNav?.nextSection?.();
+    } else if (k === "k") {
+      state.activeReaderNav?.prevSection?.();
+    }
+  });
 }
 
 function setupReadingProgress() {
@@ -302,6 +339,7 @@ function renderSidebar(route) {
         <li><a href="#/" class="nav-link${route.name === "home" ? " active" : ""}"><span class="nav-link-inner">Início</span></a></li>
         <li><a href="#/diagramas" class="nav-link${route.name === "diagrams" ? " active" : ""}"><span class="nav-link-inner">Laboratório de Diagramas</span><span class="nav-badge">${DIAGRAM_CATALOG.length}</span></a></li>
         <li><a href="#/glossario" class="nav-link${route.name === "glossary" ? " active" : ""}"><span class="nav-link-inner">Glossário Filosófico</span><span class="nav-badge">${state.glossary.terms.length}</span></a></li>
+        <li><a href="#/salvos" class="nav-link${route.name === "bookmarks" ? " active" : ""}"><span class="nav-link-inner">Passagens Salvas</span><span class="nav-badge" id="bookmarks-nav-badge">${getBookmarks().length}</span></a></li>
         <li><a href="#/sobre" class="nav-link${route.name === "about" ? " active" : ""}"><span class="nav-link-inner">Sobre o Klughub Codex</span></a></li>
       </ul>
     </div>
@@ -577,7 +615,52 @@ function buildSeqNavHtml(work) {
   `;
 }
 
-async function renderWork(view, slug, tab, seq) {
+function buildKlughubVideosHtml(work) {
+  const videos = Array.isArray(work.youtubeVideos) ? work.youtubeVideos.filter((v) => v && v.url) : [];
+  const searchQuery = encodeURIComponent(work.channelSearchQuery || `${work.authorName || ""} ${work.title}`.trim());
+  const searchUrl = `https://www.youtube.com/@klughub/search?query=${searchQuery}`;
+
+  if (videos.length > 0) {
+    return `
+      <section class="klughub-watch-card" aria-label="Vídeos relacionados no YouTube">
+        <div class="klughub-watch-head">
+          <span class="badge-eyebrow">YouTube · @klughub</span>
+          <h3>Assista no canal Klughub</h3>
+          <p>Vídeos relacionados a <strong>${escapeHtml(work.title)}</strong> publicados no @klughub.</p>
+        </div>
+        <div class="klughub-video-list">
+          ${videos
+            .map(
+              (v) => `
+                <a href="${escapeHtml(v.url)}" target="_blank" rel="noopener noreferrer" class="klughub-video-item">
+                  <span>▶</span>
+                  <span>${escapeHtml(v.title || work.title)}</span>
+                  <span style="margin-left:auto;">↗</span>
+                </a>
+              `
+            )
+            .join("")}
+        </div>
+      </section>
+    `;
+  }
+
+  return `
+    <section class="klughub-watch-card" aria-label="Canal Klughub no YouTube">
+      <div class="klughub-watch-head">
+        <span class="badge-eyebrow">YouTube · @klughub</span>
+        <h3>Assista no @klughub</h3>
+        <p>Aprofunde <strong>${escapeHtml(work.title)}</strong> com ensaios em vídeo sobre filosofia, literatura e IA generativa no canal oficial Klughub.</p>
+      </div>
+      <div class="klughub-watch-actions">
+        <a href="${searchUrl}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Buscar sobre esta obra no @klughub ↗</a>
+        <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Abrir canal @klughub ↗</a>
+      </div>
+    </section>
+  `;
+}
+
+async function renderWork(view, slug, tab, sectionId, seq) {
   const work = state.catalog.works.find((w) => w.slug === slug);
   if (!work) {
     renderHome(view);
@@ -655,8 +738,9 @@ async function renderWork(view, slug, tab, seq) {
       if (seq !== state.renderSeq) return;
       const parsed = parseMarkdown(md);
       const cleanHtml = parsed.html.replace(/^\s*<h1[^>]*>.*?<\/h1>\s*/i, "");
-      panel.innerHTML = `<article class="prose">${cleanHtml}</article>${buildSeqNavHtml(work)}`;
+      panel.innerHTML = `<article class="prose">${cleanHtml}</article><div id="work-quiz-mount"></div>${buildKlughubVideosHtml(work)}${buildSeqNavHtml(work)}`;
       mountAllDiagramSlots(panel);
+      renderWorkQuiz(panel.querySelector("#work-quiz-mount"), work.slug, state.quizzes);
       renderToc(parsed.toc);
     } catch (err) {
       if (seq !== state.renderSeq) return;
@@ -665,12 +749,14 @@ async function renderWork(view, slug, tab, seq) {
     }
   } else if (tab === "leitura") {
     renderToc([]);
-    await renderBilingualReader(panel, work);
+    const nav = await renderBilingualReader(panel, work, sectionId);
     if (seq !== state.renderSeq) return;
+    state.activeReaderNav = nav;
   } else {
     renderToc([]);
-    await renderFullTextReader(panel, work);
+    const nav = await renderFullTextReader(panel, work, sectionId);
     if (seq !== state.renderSeq) return;
+    state.activeReaderNav = nav;
   }
 
   appendFooter(view);
@@ -779,6 +865,7 @@ function renderDiagramsLab(view) {
 
 async function renderCurrentRoute() {
   const seq = ++state.renderSeq;
+  state.activeReaderNav = null;
   const route = parseRoute();
   renderSidebar(route);
   const view = document.getElementById("app-view");
@@ -786,7 +873,13 @@ async function renderCurrentRoute() {
   if (route.name === "home") {
     renderHome(view);
   } else if (route.name === "work") {
-    await renderWork(view, route.slug, route.tab, seq);
+    await renderWork(view, route.slug, route.tab, route.sectionId || null, seq);
+  } else if (route.name === "bookmarks") {
+    view.classList.remove("wide");
+    renderToc([]);
+    document.title = "Passagens Salvas — Klughub Codex";
+    renderBookmarksPage(view);
+    appendFooter(view);
   } else if (route.name === "philosopher") {
     const phil = state.catalog.philosophers.find((p) => p.slug === route.slug);
     if (!phil) {
@@ -834,18 +927,33 @@ async function boot() {
   restoreReadingFont();
   setupDialogs();
   setupMobileDrawer();
+  setupFocusModeAndShortcuts();
   setupReadingProgress();
+
+  window.addEventListener("codex:bookmarks-changed", (e) => {
+    const badge = document.getElementById("bookmarks-nav-badge");
+    if (badge) badge.textContent = String(e.detail?.count ?? getBookmarks().length);
+  });
+
+  if (
+    "serviceWorker" in navigator &&
+    (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")
+  ) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  }
 
   const view = document.getElementById("app-view");
   bindGlossaryButtons(view);
 
   try {
-    const [catalog, glossary] = await Promise.all([
+    const [catalog, glossary, quizzes] = await Promise.all([
       fetchJson("./data/catalog.json"),
       fetchJson("./data/glossary.json"),
+      fetchJson("./data/quizzes.json").catch(() => ({ works: {} })),
     ]);
     state.catalog = catalog;
     state.glossary = glossary;
+    state.quizzes = quizzes;
 
     initSearch({ catalog, glossary });
     window.addEventListener("hashchange", renderCurrentRoute);

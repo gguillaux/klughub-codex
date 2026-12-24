@@ -1,0 +1,365 @@
+{
+  "works": {
+    "apologia-de-socrates": [
+      {
+        "question": "Qual é o sentido central da 'sabedoria humana' reconhecida por Sócrates após ouvir o Oráculo de Delfos?",
+        "options": [
+          "Dominar a retórica dos sofistas para vencer qualquer tribunal.",
+          "Saber que nada sabe — reconhecer os limites do próprio conhecimento.",
+          "Acusar os poetas e artesãos de ignorarem completamente suas técnicas.",
+          "Recusar qualquer forma de diálogo público com os cidadãos de Atenas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ao interrogar políticos, poetas e artesãos por meio do [[elenchus|elenchus]], Sócrates percebeu que sua única vantagem estava em não presumir saber o que desconhece — essa humildade crítica define a [[sophia|sophía]] humana."
+      },
+      {
+        "question": "Na Apologia, como Sócrates descreve o papel do seu daimonion?",
+        "options": [
+          "Uma voz que ordena ações políticas e sugere leis à Assembleia.",
+          "Um deus estrangeiro criado para substituir os cultos de Atenas.",
+          "Um sinal interior que apenas o adverte e o detém, nunca ordenando agir.",
+          "Uma técnica de memorização aprendida com os oradores do tribunal."
+        ],
+        "correctIndex": 2,
+        "explanation": "O [[daimonion|daimonion]] atua como freio negativo da consciência ética: ele desvia Sócrates do que seria errado, inclusive da vida política partidária, sem jamais impor dogmas positivos."
+      },
+      {
+        "question": "Por que Sócrates se compara a um 'tavão' (moscardo) pousado sobre Atenas?",
+        "options": [
+          "Porque desejava fugir da cidade e viver isolado no exílio.",
+          "Porque desperta a cidade acomodada por meio do questionamento constante.",
+          "Porque cobrava grandes honorários para treinar os jovens nobres.",
+          "Porque defendia a abolição imediata das leis atenienses."
+        ],
+        "correctIndex": 1,
+        "explanation": "Como um tavão que incomoda um cavalo nobre mas sonolento, o filósofo mantém a [[polis|pólis]] vigilante, lembrando os cidadãos de cuidar da [[arete|areté]] e da alma antes da riqueza e da fama."
+      }
+    ],
+    "o-banquete": [
+      {
+        "question": "Segundo Diotima, por que Eros não é um deus perfeito nem um mortal comum?",
+        "options": [
+          "Porque é um daimon intermediário nascido da carência (Pênia) e do recurso (Poros).",
+          "Porque rejeita qualquer forma de beleza corporal ou artística.",
+          "Porque foi banido do Olimpo por desobedecer a Aristófanes.",
+          "Porque representa apenas a satisfação física imediata."
+        ],
+        "correctIndex": 0,
+        "explanation": "Sendo filho de Pênia (falta) e Poros (engenhosidade), [[eros|Eros]] é um ser intermediário que une o humano e o divino — um verdadeiro filósofo que sente a [[aporia|falta]] e busca continuamente a sabedoria."
+      },
+      {
+        "question": "Qual é o objetivo da 'Escada de Eros' descrita por Diotima?",
+        "options": [
+          "Desprezar todas as coisas belas da terra desde o primeiro instante.",
+          "Usar as belezas sensíveis como degraus para ascender à Beleza em si.",
+          "Substituir o amor pela filosofia pelo sucesso nos discursos poéticos.",
+          "Provar que a beleza depende inteiramente do gosto de cada pessoa."
+        ],
+        "correctIndex": 1,
+        "explanation": "A ascensão erótica parte de um belo corpo, passa aos múltiplos corpos, às práticas, aos saberes e culmina na [[eidos|Forma]] eterna da Beleza — etapa mais alta da [[dialetica|dialética]] no diálogo."
+      },
+      {
+        "question": "Por que Alcibíades compara Sócrates às estátuas dos silenos?",
+        "options": [
+          "Porque Sócrates era um escultor famoso em Atenas.",
+          "Porque, sob aparência exterior modesta ou irônica, guarda imagens divinas por dentro.",
+          "Porque Sócrates só falava quando estava embriagado nos banquetes.",
+          "Porque recusava participar de qualquer discussão sobre a virtude."
+        ],
+        "correctIndex": 1,
+        "explanation": "A imagem subverte o ideal tradicional de [[kalokagathia|kalokagathía]]: a verdadeira grandeza e [[arete|areté]] de Sócrates não estão na beleza física, mas na força transformadora de suas palavras."
+      }
+    ],
+    "fedro": [
+      {
+        "question": "Na alegoria da Biga Alada, o que representa o Cavalo Negro rebelde?",
+        "options": [
+          "A razão calculadora que conduz a alma ao céu.",
+          "O brio e a busca pela honra disciplinada.",
+          "Os impulsos e apetites sensíveis que resistem ao controle.",
+          "A memória racional das Formas eternas."
+        ],
+        "correctIndex": 2,
+        "explanation": "A imagem tripartite antecipa A República: o Cocheiro é o [[logistikon|Logistikón]], o Cavalo Branco é o [[thymos|Thymós]] e o Cavalo Negro corresponde à [[epithymia|Epithymía]]."
+      },
+      {
+        "question": "Por que o rei Thamus chama a escrita de phármakon no Mito de Theuth?",
+        "options": [
+          "Porque a escrita é tanto remédio para registro quanto veneno que pode atrofiar a memória viva.",
+          "Porque os textos escritos eram usados apenas em rituais médicos egípcios.",
+          "Porque a escrita impede definitivamente a existência de leis.",
+          "Porque apenas os sofistas sabiam ler em Atenas."
+        ],
+        "correctIndex": 0,
+        "explanation": "[[pharmakon|Phármakon]] significa simultaneamente remédio e veneno. Ao confiar na memória externa, o aprendiz arrisca cultivar aparência de sabedoria em vez de verdadeira [[anamnesis|anámnese]] interior."
+      },
+      {
+        "question": "Qual prova conceitual Sócrates oferece no Fedro para a imortalidade da alma?",
+        "options": [
+          "A alma depende de um corpo jovem para continuar existindo.",
+          "A alma é o princípio que se move por si mesmo (automovimento) e por isso não cessa.",
+          "A alma é criada por votação unânime dos deuses do Olimpo.",
+          "A alma sobrevive apenas enquanto houver textos escritos sobre ela."
+        ],
+        "correctIndex": 1,
+        "explanation": "Tudo o que é movido por outro pode parar; apenas o automovente é fonte perene de movimento — um argumento retomado séculos depois na tradição metafísica ocidental."
+      }
+    ],
+    "a-republica": [
+      {
+        "question": "Qual é o objetivo do experimento mental do Anel de Giges proposto por Glauco?",
+        "options": [
+          "Testar se as pessoas continuariam sendo justas caso tivessem invisibilidade e impunidade total.",
+          "Demonstrar que o ouro é mais valioso do que o conhecimento científico.",
+          "Provar que as leis da Lídia eram superiores às leis de Atenas.",
+          "Explicar como os filósofos devem construir exércitos invisíveis."
+        ],
+        "correctIndex": 0,
+        "explanation": "Glauco desafia Sócrates a mostrar que a [[dikaiosyne|justiça]] vale por si mesma — não apenas por medo de punição ou reputação social."
+      },
+      {
+        "question": "Na Alegoria da Caverna, o que simbolizam as sombras projetadas na parede?",
+        "options": [
+          "O grau máximo de intelecção dialética (noesis).",
+          "A aparência sensível e as opiniões não examinadas tomadas por realidade.",
+          "A luz direta da Ideia do Bem.",
+          "As leis matemáticas puras da geometria."
+        ],
+        "correctIndex": 1,
+        "explanation": "As sombras correspondem à [[eikasia|eikasia]] e ao mundo da [[doxa|doxa]]. A educação filosófica consiste em girar o olhar das imagens mediadas em direção à [[aletheia|alétheia]] e à [[episteme|episteme]]."
+      },
+      {
+        "question": "Quando a alma tripartite (e a cidade) alcança a justiça segundo Platão?",
+        "options": [
+          "Quando os desejos corporais governam livremente a razão.",
+          "Quando todos os cidadãos abandonam a educação e vivem apenas da arte imitativa.",
+          "Quando cada parte cumpre sua própria função em harmonia sob a liderança da razão.",
+          "Quando o tirano concentra o poder e elimina o brio dos guardiões."
+        ],
+        "correctIndex": 2,
+        "explanation": "A [[dikaiosyne|justiça]] nasce quando o [[logistikon|Logistikón]] governa com sabedoria, o [[thymos|Thymós]] apoia com coragem e a [[epithymia|Epithymía]] se modera em benefício de toda a [[polis|pólis]]."
+      },
+      {
+        "question": "Por que Platão afirma no Livro X que a pintura e a arte imitativa estão 'a três graus da verdade'?",
+        "options": [
+          "Porque copiam a aparência sensível de objetos que já são cópias das Formas eternas.",
+          "Porque exigem três anos de estudo na Academia antes de serem compreendidas.",
+          "Porque os pintores só retratavam personagens da guerra de Troia.",
+          "Porque a música não possui qualquer relação com o ritmo."
+        ],
+        "correctIndex": 0,
+        "explanation": "No exemplo das três camas, a [[mimesis|mímesis]] artística imita a cama do marceneiro (2º grau), que por sua vez imita a [[eidos|Forma]] ideal da cama (1º grau)."
+      }
+    ],
+    "o-nascimento-da-tragedia": [
+      {
+        "question": "Como Nietzsche define o par estético Apolíneo × Dionisíaco?",
+        "options": [
+          "Razão científica contra ignorância religiosa.",
+          "Forma, medida e sonho (Apolo) em tensão criadora com música, êxtase e unidade vital (Dioniso).",
+          "Pintura egípcia contra escultura romana.",
+          "Pessimismo acadêmico contra moral otimista moderna."
+        ],
+        "correctIndex": 1,
+        "explanation": "A tragédia ática nasce da aliança fecunda entre o [[apolineo|apolíneo]] (bela aparência, individuação) e o [[dionisiaco|dionisíaco]] (embriaguez musical, dissolução do eu)."
+      },
+      {
+        "question": "Qual figura histórica Nietzsche aponta como responsável pelo declínio da tragédia grega?",
+        "options": [
+          "Homero, por criar a epopeia heroica.",
+          "Ésquilo, por introduzir o coro trágico.",
+          "Sócrates, cujo racionalismo otimista inspirou Eurípides a exigir explicações lógicas para tudo.",
+          "Heráclito, por afirmar o devir constante."
+        ],
+        "correctIndex": 2,
+        "explanation": "No chamado 'socratismo estético' (§12), a fórmula 'tudo deve ser inteligível para ser belo' expulsa o mistério [[dionisiaco|dionisíaco]] do palco trágico."
+      },
+      {
+        "question": "Que questão central Nietzsche retoma em sua 'Tentativa de Autocrítica' (1886)?",
+        "options": [
+          "Por que justamente os gregos — tão vigorosos e afirmativos — precisaram da tragédia e da arte?",
+          "Como transformar a filosofia em um sistema puramente lógico à maneira de Descartes.",
+          "Por que a música deveria ser completamente separada da experiência estética.",
+          "Como restaurar literalmente o teatro ateniense do século V a.C."
+        ],
+        "correctIndex": 0,
+        "explanation": "O prefácio tardio preserva a grande intuição de 1872: a arte não nasce da fuga ingênua da dor, mas da força necessária para transfigurar a existência trágica."
+      }
+    ],
+    "humano-demasiado-humano": [
+      {
+        "question": "O que Nietzsche propõe com a 'química dos conceitos e sentimentos' no §1?",
+        "options": [
+          "Substituir toda filosofia por experimentos de laboratório químico.",
+          "Investigar se os valores tidos por sublimes e eternos nascem de impulsos humanos e processos históricos.",
+          "Provar que existe um mundo separado das Ideias imutáveis.",
+          "Retornar à metafísica romântica de Schopenhauer e Wagner."
+        ],
+        "correctIndex": 1,
+        "explanation": "É a virada histórica que antecipa a [[genealogia|genealogia]]: desfazer a ilusão de origens milagrosas e mostrar a gênese imanente dos valores morais e estéticos."
+      },
+      {
+        "question": "Qual é o 'erro hereditário dos filósofos' criticado no §2?",
+        "options": [
+          "A falta de sentido histórico ao tomar o ser humano atual como verdade eterna e imutável.",
+          "O excesso de estudo em idiomas clássicos.",
+          "A rejeição de argumentos racionais em favor de aforismos curtos.",
+          "O interesse pela psicologia da vida cotidiana."
+        ],
+        "correctIndex": 0,
+        "explanation": "Ao projetar um presente passageiro como essência eterna, os filósofos ignoram que tudo veio a ser — tese central do [[perspectivismo|perspectivismo]] e da crítica histórica."
+      },
+      {
+        "question": "Como a imagem final do 'andarilho' (§638) caracteriza o espírito livre?",
+        "options": [
+          "Alguém desesperado que recusa sair de sua cidade natal.",
+          "Um viajante curioso que aceita não ter um destino final fixo e se alegra com a manhã da lucidez.",
+          "Um profeta dogmático que exige obediência absoluta dos leitores.",
+          "Um ermitão que abandona completamente o pensamento crítico."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[espirito-livre|espírito livre]] deixa para trás o conforto dos dogmas definitivos para cultivar a investigação aberta, sóbria e experimental."
+      }
+    ],
+    "assim-falou-zaratustra": [
+      {
+        "question": "Qual é a sequência exata das Três Metamorfoses do Espírito em Zaratustra?",
+        "options": [
+          "Leão → Camelo → Criança",
+          "Camelo → Criança → Leão",
+          "Camelo → Leão → Criança",
+          "Criança → Camelo → Leão"
+        ],
+        "correctIndex": 2,
+        "explanation": "O Camelo carrega o peso do 'tu deves'; o Leão conquista a liberdade do 'eu quero' negando velhos valores; e a Criança representa inocência criativa e um novo começo rumo à [[transvaloracao|criação de valores]]."
+      },
+      {
+        "question": "O que o 'Último Homem' simboliza no Prólogo (§5)?",
+        "options": [
+          "O ápice criador do Além-do-Homem.",
+          "Um ideal de conformismo anestesiado, confortável e avesso a qualquer grande tensão ou risco.",
+          "O guerreiro trágico descrito na Ilíada.",
+          "O filósofo crítico que inventa novos valores."
+        ],
+        "correctIndex": 1,
+        "explanation": "O Último Homem é o contraponto irônico ao [[ubermensch|Übermensch]]: prefere o pequeno prazer sem atrito e evita o risco de criar sentido após a [[morte-de-deus|morte de Deus]]."
+      },
+      {
+        "question": "O que significa afirmar que o corpo é uma 'grande razão' (Parte I, §4)?",
+        "options": [
+          "Que a consciência racional deve ignorar completamente as sensações vitais.",
+          "Que o eu consciente é um instrumento da inteligência fisiológica viva e plural do próprio corpo.",
+          "Que Nietzsche defende um dualismo entre alma imortal e corpo inferior.",
+          "Que apenas atletas olímpicos podem compreender filosofia."
+        ],
+        "correctIndex": 1,
+        "explanation": "Zaratustra inverte frontalmente o dualismo platônico: o corpo não é prisão da alma, mas o campo dinâmico da própria [[vontade-de-potencia|vontade de potência]]."
+      }
+    ],
+    "alem-do-bem-e-do-mal": [
+      {
+        "question": "Que pergunta provocadora inaugura o §1 de Além do Bem e do Mal?",
+        "options": [
+          "Por que os poetas não devem entrar na cidade ideal?",
+          "Supondo que queremos a verdade: por que não antes a inverdade, a incerteza ou a ignorância?",
+          "Como provar matematicamente a imortalidade da alma?",
+          "Qual regime político dura mais séculos sem revoluções?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Em vez de aceitar cegamente o valor absoluto da verdade, Nietzsche aplica o [[perspectivismo|perspectivismo]] e pergunta que tipo de vida e interesse sustenta a própria 'vontade de verdade'."
+      },
+      {
+        "question": "No célebre §260, qual é a diferença fundamental entre moral dos senhores e moral dos escravos?",
+        "options": [
+          "A moral nobre parte da autoafirmação ('bom' × 'ruim'); a escrava reage primeiro ao inimigo ('bom' × 'mau').",
+          "A moral nobre se baseia em leis escritas; a escrava, apenas em mitos orais.",
+          "Ambas têm exatamente a mesma origem psicológica e histórica.",
+          "A moral escrava rejeita qualquer noção de culpa ou obrigação."
+        ],
+        "correctIndex": 0,
+        "explanation": "Essa distinção entre gut/schlecht e gut/böse prepara diretamente o estudo da [[genealogia|genealogia]] e do [[ressentimento|ressentimento]] desenvolvido em 1887."
+      },
+      {
+        "question": "Que advertência está contida no aforismo §146 ('lutar com monstros' e 'olhar para o abismo')?",
+        "options": [
+          "Quem combate forças destrutivas ou dogmas precisa vigiar-se para não se tornar igual ao que combate.",
+          "O filósofo deve evitar refletir sobre problemas psicológicos profundos.",
+          "A crítica radical é sempre inútil diante da tradição.",
+          "O espírito livre jamais corre riscos interiores."
+        ],
+        "correctIndex": 0,
+        "explanation": "É um alerta de lucidez para o [[espirito-livre|espírito livre]]: a oposição apaixonada pode acabar reproduzindo a mesma rigidez e fanatismo do adversário."
+      }
+    ],
+    "genealogia-da-moral": [
+      {
+        "question": "O que caracteriza a 'rebelião escrava na moral' analisada na Dissertação I (§10)?",
+        "options": [
+          "Uma reforma econômica nas cidades gregas.",
+          "A inversão de valores impulsionada pelo ressentimento, que diz 'não' ao que lhe é exterior antes de se afirmar.",
+          "O abandono total da linguagem moral pelos romanos.",
+          "A invenção da democracia ateniense por Clístenes."
+        ],
+        "correctIndex": 1,
+        "explanation": "Enquanto a valoração nobre nasce de um 'sim' criador a si mesma, o [[ressentimento|ressentimento]] precisa primeiro fabricar um 'inimigo mau' para só então definir-se como 'bom'."
+      },
+      {
+        "question": "Como Nietzsche entende o esquecimento na abertura da Dissertação II (§1)?",
+        "options": [
+          "Um defeito passivo da memória que deve ser eliminado por completo.",
+          "Uma força ativa e salutar que abre espaço para o presente, a saúde mental e a ação.",
+          "Uma prova da fraqueza fisiológica do ser humano.",
+          "Uma consequência exclusiva do ideal ascético."
+        ],
+        "correctIndex": 1,
+        "explanation": "Sem o esquecimento ativo, não haveria silêncio psíquico nem digestão da experiência — só contra ele foi preciso gravar a 'memória da vontade' que origina a promessa e a [[ma-consciencia|má consciência]]."
+      },
+      {
+        "question": "Qual é o diagnóstico final de Nietzsche sobre o ideal ascético na Dissertação III (§28)?",
+        "options": [
+          "Ele destruiu o sofrimento humano para sempre.",
+          "Ele deu um sentido ao sofrimento sem saída: o ser humano prefere querer o nada a não querer.",
+          "Ele não teve qualquer impacto na história da ciência moderna.",
+          "Ele foi inventado pelos filósofos pré-socráticos em Mileto."
+        ],
+        "correctIndex": 1,
+        "explanation": "O problema não era a dor em si, mas sofrer sem saber para quê. O [[ideal-ascetico|ideal ascético]] ofereceu uma interpretação que protegeu a vontade — embora às custas de um passo em direção ao [[niilismo|niilismo]]."
+      }
+    ],
+    "ecce-homo": [
+      {
+        "question": "O que expressa a fórmula latina 'Amor Fati' em Ecce Homo?",
+        "options": [
+          "A resignação passiva e triste diante de qualquer injustiça.",
+          "Não apenas suportar o necessário, mas amá-lo — dizer sim à vida tal como ela acontece.",
+          "A crença de que a história humana é guiada por punições divinas.",
+          "A recusa absoluta de toda experiência dolorosa."
+        ],
+        "correctIndex": 1,
+        "explanation": "[[amor-fati|Amor Fati]] é a versão existencial e afirmativa do [[eterno-retorno|Eterno Retorno]]: nada desejar de diferente, nem para trás nem para a frente."
+      },
+      {
+        "question": "Por que Nietzsche declara 'eu não sou um homem, eu sou dinamite' e recusa ser chamado de santo?",
+        "options": [
+          "Porque pretendia fundar uma nova religião com seguidores obedientes.",
+          "Porque rejeita qualquer leitura dogmática e vê sua obra como uma crise libertadora contra velhas mentiras milenares.",
+          "Porque defendia a destruição física das bibliotecas europeias.",
+          "Porque escrevia apenas tratados técnicos de engenharia."
+        ],
+        "correctIndex": 1,
+        "explanation": "No capítulo final, Nietzsche explica que sua missão é a [[transvaloracao|transvaloração de todos os valores]] — não criar 'crentes', mas despertar consciências independentes."
+      },
+      {
+        "question": "Qual é o tom marcante da abertura de Ecce Homo ('Sobretudo, não me confundais!')?",
+        "options": [
+          "Uma combinação provocadora de autoironia teatral e lucidez sobre o risco de ser mal interpretado.",
+          "Um pedido formal de desculpas por todos os livros anteriores.",
+          "Um resumo escolar neutro da biografia de Platão.",
+          "Um manifesto acadêmico sem marcas pessoais."
+        ],
+        "correctIndex": 0,
+        "explanation": "Escrita em 1888, a autobiografia filosófica busca separar o autor real das caricaturas e dogmatismos que ele temia ver associados ao seu nome."
+      }
+    ]
+  }
+}

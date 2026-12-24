@@ -10,10 +10,18 @@ export function parseRoute(hash = window.location.hash) {
   }
   if (parts[0] === "obra" && parts[1]) {
     const tab = parts[2] === "leitura" || parts[2] === "integral" ? parts[2] : "estudo";
-    return { name: "work", slug: parts[1], tab, raw: `#/obra/${parts[1]}${tab !== "estudo" ? `/${tab}` : ""}` };
+    const sectionId =
+      (tab === "leitura" || tab === "integral") && parts[3]
+        ? decodeURIComponent(parts[3])
+        : null;
+    const suffix = tab !== "estudo" ? `/${tab}${sectionId ? `/${encodeURIComponent(sectionId)}` : ""}` : "";
+    return { name: "work", slug: parts[1], tab, sectionId, raw: `#/obra/${parts[1]}${suffix}` };
   }
   if (parts[0] === "filosofo" && parts[1]) {
     return { name: "philosopher", slug: parts[1], raw: `#/filosofo/${parts[1]}` };
+  }
+  if (parts[0] === "salvos") {
+    return { name: "bookmarks", raw: "#/salvos" };
   }
   if (parts[0] === "glossario") {
     return { name: "glossary", raw: "#/glossario" };

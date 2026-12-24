@@ -1,6 +1,7 @@
 // Leitor Bilíngue (IA PT-BR + Original Domínio Público) & Leitor de Texto Integral
 
-import { escapeHtml } from "./markdown.js";
+import { escapeHtml, formatInline } from "./markdown.js";
+import { makeBookmarkId, isBookmarked, toggleBookmark } from "./bookmarks.js";
 
 const APP_ROOT = new URL("../", import.meta.url);
 const sourceCache = new Map();
@@ -127,7 +128,17 @@ function renderRetryBox(container, title, message, onRetry) {
   container.querySelector("[data-retry]")?.addEventListener("click", onRetry);
 }
 
-export async function renderBilingualReader(container, work) {
+function syncDeepLink(slug, tab, sectionId) {
+  if (!sectionId) return;
+  const targetHash = `#/obra/${slug}/${tab}/${encodeURIComponent(sectionId)}`;
+  if (window.location.hash !== targetHash) {
+    try {
+      history.replaceState(null, "", targetHash);
+    } catch (_) {}
+  }
+}
+
+export async function renderBilingualReader(container, work, initialSectionId = null) {
   container.innerHTML = `<div class="state-box">Carregando edição bilíngue comentada de <strong>${escapeHtml(work.title)}</strong>…</div>`;
 
   let data;
@@ -141,9 +152,9 @@ export async function renderBilingualReader(container, work) {
       container,
       "Não foi possível carregar a edição bilíngue",
       err.message || "Falha de rede.",
-      () => renderBilingualReader(container, work)
+      () => renderBilingualReader(container, work, initialSectionId)
     );
-    return;
+    return null;
   }
 
   const progressKey = `klughub-codex-progress:${work.slug}:bilingual`;
@@ -153,6 +164,10 @@ export async function renderBilingualReader(container, work) {
   let viewMode = "both"; // "both" | "pt" | "orig"
   let origVariant = "original"; // "original" (Grego Antigo padrão) | "english" (referência opcional)
   let activeSectionIdx = getSavedSection(progressKey, data.sections.length);
+  if (initialSectionId) {
+    const foundIdx = data.sections.findIndex((s) => s.id === initialSectionId);
+    if (foundIdx >= 0) activeSectionIdx = foundIdx;
+  }
   const selectId = `bilingual-sec-${work.slug}`;
 
   const hasStephanus = Boolean(work.stephanusRange);
@@ -229,23 +244,34 @@ export async function renderBilingualReader(container, work) {
   function paint() {
     const sec = data.sections[activeSectionIdx];
     saveSection(progressKey, activeSectionIdx);
+    syncDeepLink(work.slug, "leitura", sec.id);
     const gridClass = viewMode === "pt" ? "pair-grid mode-pt" : viewMode === "orig" ? "pair-grid mode-orig" : "pair-grid";
 
     stage.innerHTML = `
       <div class="bilingual-section-head">
-        <span class="work-card-steph" style="display:inline-block; margin-bottom:0.4rem;">${escapeHtml(refPrefix + sec.stephanus)}</span>
+        <div class="section-head-row">
+          <span class="work-card-steph">${escapeHtml(refPrefix + sec.stephanus)}</span>
+          <button type="button" class="copy-link-btn" data-copy-link title="Copiar link direto para esta passagem">
+            Copiar link
+          </button>
+        </div>
         <h2>${escapeHtml(sec.title)}</h2>
         <p>${escapeHtml(sec.summary)}</p>
       </div>
 
       ${sec.pairs
-        .map(
-          (pair, pi) => `
+        .map((pair, pi) => {
+          const bmId = makeBookmarkId(work.slug, sec.id, pi);
+          const saved = isBookmarked(bmId);
+          return `
             <article class="pair-card">
               <div class="pair-head">
                 <span class="pair-speaker">${escapeHtml(pair.speaker || "Passagem")}</span>
                 <div class="pair-head-right">
                   <span>Trecho ${pi + 1} · ${escapeHtml(pair.stephanus)}</span>
+                  <button type="button" class="bookmark-btn${saved ? " saved" : ""}" data-bookmark-idx="${pi}" aria-pressed="${saved}" title="Salvar trecho no caderno">
+                    ${saved ? "Salvo ★" : "Salvar ☆"}
+                  </button>
                   <button type="button" class="copy-quote-btn" data-copy-idx="${pi}" title="Copiar citação em português">
                     Copiar citação
                   </button>
@@ -269,13 +295,13 @@ export async function renderBilingualReader(container, work) {
                 pair.note
                   ? `<details class="pair-note" ${pi === 0 ? "open" : ""}>
                       <summary>Nota analítica &amp; contexto</summary>
-                      <div class="pair-note-body">${escapeHtml(pair.note)}</div>
+                      <div class="pair-note-body">${formatInline(pair.note)}</div>
                     </details>`
                   : ""
               }
             </article>
-          `
-        )
+          `;
+        })
         .join("")}
 
       <div class="source-nav">
@@ -283,6 +309,47 @@ export async function renderBilingualReader(container, work) {
         <button type="button" class="btn btn-primary" data-nav="next" ${activeSectionIdx >= data.sections.length - 1 ? "disabled" : ""}>Próxima passagem →</button>
       </div>
     `;
+
+    stage.querySelector("[data-copy-link]")?.addEventListener("click", async (e) => {
+      const btn = e.currentTarget;
+      const url = `${window.location.origin}${window.location.pathname}#/obra/${work.slug}/leitura/${encodeURIComponent(sec.id)}`;
+      try {
+        await navigator.clipboard.writeText(url);
+        btn.textContent = "Link copiado ✓";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          btn.textContent = "Copiar link";
+          btn.classList.remove("copied");
+        }, 1800);
+      } catch (_) {
+        btn.textContent = "Falha ao copiar";
+        setTimeout(() => {
+          btn.textContent = "Copiar link";
+        }, 1800);
+      }
+    });
+
+    stage.querySelectorAll("[data-bookmark-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const pi = Number(btn.dataset.bookmarkIdx);
+        const pair = sec.pairs[pi];
+        if (!pair) return;
+        const id = makeBookmarkId(work.slug, sec.id, pi);
+        const nowSaved = toggleBookmark({
+          id,
+          workSlug: work.slug,
+          workTitle: work.title,
+          authorName: work.authorName || "Filosofia",
+          sectionId: sec.id,
+          sectionTitle: sec.title,
+          stephanus: pair.stephanus,
+          pt: pair.pt,
+        });
+        btn.textContent = nowSaved ? "Salvo ★" : "Salvar ☆";
+        btn.classList.toggle("saved", nowSaved);
+        btn.setAttribute("aria-pressed", String(nowSaved));
+      });
+    });
 
     stage.querySelectorAll("[data-copy-idx]").forEach((btn) => {
       btn.addEventListener("click", async () => {
@@ -357,9 +424,27 @@ export async function renderBilingualReader(container, work) {
   });
 
   paint();
+
+  function goPrev() {
+    if (activeSectionIdx > 0) {
+      activeSectionIdx--;
+      select.value = String(activeSectionIdx);
+      paint();
+      container.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+  function goNext() {
+    if (activeSectionIdx < data.sections.length - 1) {
+      activeSectionIdx++;
+      select.value = String(activeSectionIdx);
+      paint();
+      container.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+  return { prevSection: goPrev, nextSection: goNext };
 }
 
-export async function renderFullTextReader(container, work) {
+export async function renderFullTextReader(container, work, initialSectionId = null) {
   container.innerHTML = `<div class="state-box">Carregando texto integral em domínio público de <strong>${escapeHtml(work.title)}</strong>…</div>`;
 
   let source;
@@ -385,13 +470,17 @@ export async function renderFullTextReader(container, work) {
       container,
       "Não foi possível carregar o texto integral",
       err.message || "Falha de rede.",
-      () => renderFullTextReader(container, work)
+      () => renderFullTextReader(container, work, initialSectionId)
     );
-    return;
+    return null;
   }
 
   const progressKey = `klughub-codex-progress:${work.slug}:source`;
   let activeSectionIdx = getSavedSection(progressKey, source.sections.length);
+  if (initialSectionId) {
+    const foundIdx = source.sections.findIndex((s) => s.id === initialSectionId);
+    if (foundIdx >= 0) activeSectionIdx = foundIdx;
+  }
   let langMode = "en";
   let searchQuery = "";
   const ptSectionsById = new Map((fullTranslation?.sections || []).map((s) => [s.id, s]));
@@ -543,6 +632,7 @@ export async function renderFullTextReader(container, work) {
 
     saveSection(progressKey, activeSectionIdx);
     const sec = source.sections[activeSectionIdx];
+    syncDeepLink(work.slug, "integral", sec.id);
     const ptSec = ptSectionsById.get(sec.id);
     const usePt = langMode === "pt" && ptSec && ptSec.paragraphs.length > 0;
     const paragraphs = usePt ? ptSec.paragraphs : sec.paragraphs;
@@ -625,4 +715,27 @@ export async function renderFullTextReader(container, work) {
   });
 
   paint();
+
+  return {
+    prevSection() {
+      if (activeSectionIdx > 0) {
+        activeSectionIdx--;
+        select.value = String(activeSectionIdx);
+        searchQuery = "";
+        searchInput.value = "";
+        paint();
+        container.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    },
+    nextSection() {
+      if (activeSectionIdx < source.sections.length - 1) {
+        activeSectionIdx++;
+        select.value = String(activeSectionIdx);
+        searchQuery = "";
+        searchInput.value = "";
+        paint();
+        container.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    },
+  };
 }

@@ -25,8 +25,16 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **9 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
   - Nietzsche: Balança Apolíneo × Dionisíaco, As 3 Fases Filosóficas (1872–1888), As Três Metamorfoses do Espírito, Inversão Genealógica dos Valores.
-- **Glossário filosófico interativo** com **40 conceitos** (Grego Antigo, Alemão e Latim) com busca sem acentos e modais inline.
-- **3 temas de leitura** (Pergaminho Claro, Sépia Clássico e Códice Noturno), seletor tipográfico (**Editorial / Livro / Sans**), anti-halation no modo escuro, botão **Copiar citação** e busca global (`Ctrl+K` ou `/`).
+- **Glossário filosófico interativo** com **40 conceitos** (Grego Antigo, Alemão e Latim) com busca sem acentos, modais inline e referências clicáveis (`[[termo]]`) dentro dos artigos, das notas bilíngues e dos quizzes.
+- **Recursos de estudo e leitura**:
+  - **100% integral na Leitura Bilíngue:** todas as 77 passagens bilíngues de Platão e Nietzsche possuem tradução integral sem cortes e quebras de parágrafo espelhadas entre original e PT-BR.
+  - **Deep-links por passagem:** links diretos `#/obra/<slug>/leitura/<sectionId>` com botão **Copiar link** (ideal para descrições de vídeos no `@klughub`).
+  - **Caderno de Passagens Salvas (`#/salvos`):** salve trechos favoritos no navegador (`localStorage`) e exporte tudo em Markdown (`.md` ou área de transferência).
+  - **Mini-revisão didática por obra:** quiz interativo ao final de cada aba *Estudo & Análise* (`data/quizzes.json`) com feedback imediato ligado ao glossário.
+  - **Bloco "Assista no @klughub":** suporte ao campo opcional `youtubeVideos: [{ title, url }]` em `data/catalog.json` (com busca automática no canal oficial quando vazio).
+  - **Modo Foco (Zen Reading) e atalhos:** `F` alterna leitura sem distrações, `Esc` sai do Modo Foco, `J` / `K` avançam ou voltam passagens no leitor, e `Ctrl+K` / `/` abrem a busca global (incluindo busca sob demanda nos textos PT-BR da Leitura Bilíngue).
+  - **Cartão social (`og:image` + `twitter:card`) & PWA offline leve:** `assets/og-image.png`, `manifest.webmanifest` e `sw.js` (network-first com fallback offline).
+- **3 temas de leitura** (Pergaminho Claro, Sépia Clássico e Códice Noturno), seletor tipográfico (**Editorial / Livro / Sans**), anti-halation no modo escuro e botão **Copiar citação**.
 
 ## Estrutura do Projeto
 

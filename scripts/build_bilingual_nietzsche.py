@@ -12,6 +12,7 @@ Inclui trava automática de completude:
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -120,7 +121,7 @@ def build_birth_of_tragedy() -> dict:
                         "Tomamos esses nomes emprestados dos gregos, que tornam perceptíveis ao observador perspicaz as profundas doutrinas secretas de sua concepção de arte não em conceitos, mas nas figuras incisivamente claras de seu mundo de deuses.\n\n"
                         "Às suas duas divindades artísticas, Apolo e Dioniso, vincula-se nosso reconhecimento de que no mundo grego subsiste uma imensa oposição, segundo origem e objetivos, entre a arte do escultor — a apolínea — e a arte não figurativa da música, como a de Dioniso: dois impulsos tão diferentes caminham lado a lado, na maioria das vezes em aberta discórdia mútua e incitando-se reciprocamente a partos cada vez mais novos e mais vigorosos, para perpetuar neles a luta daquela oposição que a palavra comum “arte” apenas aparentemente recobre; até que por fim, por um ato metafísico maravilhoso da “vontade” helênica, aparecem emparelhados um com o outro e, nesse emparelhamento, geram finalmente a obra de arte ao mesmo tempo dionisíaca e apolínea da tragédia ática."
                     ),
-                    "note": "Nietzsche rompe com a imagem clássica de uma Grécia puramente serena e racional. Apolo simboliza medida, forma, escultura e sonho; Dioniso simboliza música, êxtase, dissolução do eu e embriaguez vital. Use o simulador interativo na aba de estudo!"
+                    "note": "Nietzsche rompe com a imagem clássica de uma Grécia puramente serena e racional. O [[apolineo|apolíneo]] simboliza medida, forma, escultura e sonho; o [[dionisiaco|dionisíaco]] simboliza música, êxtase, dissolução do eu e embriaguez vital. Use o simulador interativo na aba de estudo!"
                 }
             ],
         },
@@ -186,7 +187,7 @@ def build_human_all_too_human() -> dict:
                         "A filosofia histórica, ao contrário — que já não pode mais ser pensada separada da ciência natural, sendo o mais jovem de todos os métodos filosóficos —, apurou em casos isolados (e presumivelmente esse será o seu resultado em todos) que não há opostos, exceto no exagero habitual da concepção popular ou metafísica, e que um erro da razão está na base dessa contraposição: segundo sua explicação, rigorosamente tomada, não há nem um agir não egoísta nem uma contemplação inteiramente desinteressada; ambos são apenas sublimações nas quais o elemento fundamental parece quase volatilizado e só se mostra presente para a observação mais sutil.\n\n"
                         "— Tudo aquilo de que precisamos, e que somente na presente altura das ciências particulares pode nos ser dado, é uma química das representações e sentimentos morais, religiosos e estéticos, bem como de todas aquelas moções que experimentamos em nós mesmos no grande e no pequeno comércio da cultura e da sociedade, e até na solidão: e se essa química encerrasse com o resultado de que também nesse domínio as cores mais esplêndidas foram obtidas de matérias baixas e até desprezadas? Terão muitos vontade de acompanhar tais investigações? A humanidade ama afastar da mente as questões sobre procedência e começos: não é preciso ser quase desumanizado para sentir em si a inclinação oposta? —"
                     ),
-                    "note": "Ruptura radical com Platão e Schopenhauer! Em vez de postular um mundo das Formas separado, Nietzsche propõe uma análise histórico-natural da gênese dos valores."
+                    "note": "Ruptura radical com Platão e Schopenhauer! Em vez de postular um mundo das [[eidos|Formas]] separado, Nietzsche propõe a [[genealogia|análise histórico-natural]] da gênese dos valores."
                 }
             ],
         },
@@ -206,7 +207,7 @@ def build_human_all_too_human() -> dict:
                         "— Ora, tudo o que há de essencial no desenvolvimento humano ocorreu em tempos primevos, muito antes daqueles quatro mil anos que aproximadamente conhecemos; nestes, o homem talvez já não tenha mudado muito. Ali, porém, o filósofo vê “instintos” no homem atual e pressupõe que estes pertençam aos fatos imutáveis do ser humano e, nessa medida, possam fornecer uma chave para a compreensão do mundo em geral; toda a teleologia está construída sobre o fato de se falar do homem dos últimos quatro milênios como de um homem eterno, para o qual todas as coisas no mundo teriam, desde seu início, uma direção natural.\n\n"
                         "Tudo, porém, tornou-se; não existem fatos eternos: assim como não existem verdades absolutas. — Por conseguinte, o filosofar histórico é necessário daqui em diante e, com ele, a virtude da modéstia."
                     ),
-                    "note": "Uma das formulações mais claras do método histórico-genealógico de Nietzsche: desnaturalizar o que parece óbvio e eterno mostrando sua construção no tempo."
+                    "note": "Uma das formulações mais claras do método da [[genealogia|genealogia histórica]] de Nietzsche: desnaturalizar o que parece óbvio e eterno mostrando sua construção no tempo."
                 }
             ],
         },
@@ -226,7 +227,7 @@ def build_human_all_too_human() -> dict:
                         "Assim pode bem acontecer uma vez ao andarilho; mas então chegam, como recompensa, as manhãs deliciosas de outras regiões e de outros dias, em que já no alvorecer ele vê os bandos das Musas passarem dançando junto a si na névoa da montanha; em que depois, quando caminha tranquilamente, no equilíbrio da alma matutina, sob árvores, de suas copas e esconderijos de folhagem lhe são lançadas apenas coisas boas e luminosas — os presentes de todos aqueles espíritos livres que têm morada na montanha, na floresta e na solidão e que, tal como ele, à sua maneira ora alegre ora pensativa, são andarilhos e filósofos.\n\n"
                         "Nascidos dos segredos da alvorada, eles meditam sobre como o dia, entre a décima e a décima segunda badalada, pode ter um rosto tão puro, translúcido e transfiguradamente sereno: — eles buscam a filosofia da manhã."
                     ),
-                    "note": "A metáfora do 'andarilho' (Wanderer) sintetiza o ethos do espírito livre: abandonar a nostalgia de dogmas definitivos em favor da curiosidade, da leveza e da lucidez experimental."
+                    "note": "A metáfora do 'andarilho' (Wanderer) sintetiza o ethos do [[espirito-livre|espírito livre]]: abandonar a nostalgia de dogmas definitivos em favor da curiosidade, da leveza e da lucidez experimental."
                 }
             ],
         },
@@ -256,7 +257,7 @@ def build_zarathustra() -> dict:
                     "speaker": "Zaratustra",
                     "original": find_para(slug, "Ich lehre euch den Übermenschen."),
                     "pt": "Eu vos ensino o Além-do-Homem (Übermensch). O homem é algo que deve ser superado. Que fizestes para superá-lo?",
-                    "note": "O termo alemão Übermensch designa um ideal criador de sentido próprio após o ocaso dos valores absolutos tradicionais."
+                    "note": "O termo alemão [[ubermensch|Übermensch]] designa um ideal criador de sentido próprio após o ocaso dos valores absolutos tradicionais e a [[morte-de-deus|morte de Deus]]."
                 }
             ],
         },
@@ -278,7 +279,7 @@ def build_zarathustra() -> dict:
                     "speaker": "Zaratustra",
                     "original": find_para(slug, "Unschuld ist das Kind und Vergessen"),
                     "pt": "Inocência é a criança, e esquecimento; um novo começo, um jogo, uma roda que gira por si mesma, um primeiro movimento, um sagrado dizer-sim.",
-                    "note": "Apenas a criança — com sua inocência criativa e capacidade de brincar sem ressentimento — inaugura um novo mundo."
+                    "note": "Apenas a criança — com sua inocência criativa e capacidade de brincar sem [[ressentimento|ressentimento]] — inaugura a [[transvaloracao|criação de novos valores]]."
                 },
             ],
         },
@@ -353,7 +354,7 @@ def build_beyond_good_and_evil() -> dict:
                         "— De fato, detivemo-nos por longo tempo diante da pergunta pela causa dessa vontade — até que, por fim, paramos inteiramente diante de uma pergunta ainda mais fundamental. Perguntamos pelo valor dessa vontade. Supondo que queremos verdade: por que não, antes, não-verdade? E incerteza? Mesmo ignorância?\n\n"
                         "— O problema do valor da verdade pôs-se diante de nós — ou fomos nós que nos pusemos diante do problema? Quem dentre nós é aqui Édipo? Quem é Esfinge? É um encontro marcado, ao que parece, de perguntas e pontos de interrogação. — E há quem acredite que por fim nos quer parecer como se o problema jamais tivesse sido posto até agora — como se fosse por nós pela primeira vez visto, encarado, ousado? Pois há uma ousadia nisso, e talvez não exista nenhuma maior."
                     ),
-                    "note": "A pergunta que desmonta dois milênios de dogmatismo: antes de pressupor que a verdade é sempre o bem supremo, é preciso questionar o seu valor para a vida."
+                    "note": "A pergunta que desmonta dois milênios de dogmatismo: antes de pressupor que a verdade é sempre o bem supremo, é preciso questionar o seu valor para a vida sob a lente do [[perspectivismo|perspectivismo]]."
                 }
             ],
         },
@@ -388,7 +389,7 @@ def build_beyond_good_and_evil() -> dict:
                         "No primeiro caso, quando são os dominantes que determinam o conceito “bom”, são os estados elevados e orgulhosos da alma que são sentidos como o que distingue e determina a hierarquia. O ser humano nobre separa de si os seres nos quais se expressa o contrário de tais estados elevados e orgulhosos: ele os despreza. Note-se de imediato que, nessa primeira espécie de moral, a oposição “bom” e “ruim” significa tanto quanto “nobre” e “desprezível”: — a oposição “bom” e “mau” é de outra origem.\n\n"
                         "Desprezado é o covarde, o medroso, o mesquinho, aquele que pensa na estreita utilidade; igualmente o desconfiado com seu olhar sem liberdade, aquele que se rebaixa, o tipo canino de ser humano que se deixa maltratar, o bajulador mendicante, sobretudo o mentiroso: — é uma crença básica de todos os aristocratas que o povo comum é mentiroso. “Nós, os verazes” — assim se chamavam na Grécia Antiga os nobres. Salta aos olhos que as designações morais de valor foram por toda parte primeiro aplicadas a seres humanos e só derivadamente e tarde a ações: razão pela qual é um grave equívoco quando historiadores da moral partem de perguntas como “por que a ação compassiva foi louvada?”"
                     ),
-                    "note": "Parte 1/4 do célebre §260: as duas raízes tipológicas da avaliação moral e a distinção crucial entre bom/ruim (gut/schlecht) e bom/mau (gut/böse)."
+                    "note": "Parte 1/4 do célebre §260: as duas raízes tipológicas da avaliação moral e a distinção crucial entre bom/ruim (gut/schlecht) e bom/mau (gut/böse), que prepara a [[genealogia|Genealogia da Moral]]."
                 },
                 {
                     "stephanus": "§260 (parte 2/4)",
@@ -523,7 +524,7 @@ def build_genealogy() -> dict:
                         "Um homem assim sacode de si, num só impulso, muita verminose que nos outros se enterra; somente aqui também é possível — supondo que seja mesmo possível sobre a terra — o verdadeiro “amor aos seus inimigos”. Quanta reverência por seus inimigos já não tem um homem nobre! — e tal reverência é já uma ponte para o amor… Pois ele exige seu inimigo para si, como sua distinção; não suporta nenhum outro inimigo senão aquele no qual nada há a desprezar e muito há a honrar!\n\n"
                         "Em contraposição, imagine-se “o inimigo” tal como o concebe o homem do ressentimento — e justamente aqui está seu ato, sua criação: ele concebeu “o inimigo mau”, “o Mau”, e precisamente como conceito fundamental a partir do qual ele agora também imagina para si, como réplica e contrapartida, um “Bom” — a si mesmo!…"
                     ),
-                    "note": "Parte 3/3: o clímax psicológico de Dissertação I, §10 — na moral nobre o 'bom' vem primeiro; na moral do ressentimento, o 'mau' (o inimigo) é inventado primeiro."
+                    "note": "Parte 3/3: o clímax psicológico de Dissertação I, §10 — na moral nobre o 'bom' vem primeiro; na moral do [[ressentimento|ressentimento]], o 'mau' (o inimigo) é inventado primeiro."
                 },
             ],
         },
@@ -552,7 +553,7 @@ def build_genealogy() -> dict:
                         "Exatamente esse animal necessariamente esquecidiço, no qual o esquecer representa uma força, uma forma de saúde vigorosa, criou em si agora uma faculdade contrária, uma memória, com cujo auxílio o esquecimento é suspenso para certos casos — a saber, para os casos em que se deve prometer: portanto, de modo algum um mero não-poder-mais-livrar-se passivo da impressão uma vez gravada, nem apenas a indigestão diante de uma palavra uma vez empenhada da qual não se consegue mais dar conta, mas um ativo não-querer-mais-livrar-se, um continuar-a-querer o que uma vez foi querido, uma verdadeira memória da vontade: de tal modo que, entre o originário “eu quero”, “eu farei” e a efetiva descarga da vontade, seu ato, possa interpor-se sem hesitação um mundo inteiro de coisas novas e estranhas, de circunstâncias e até de atos de vontade, sem que essa longa cadeia da vontade se rompa.\n\n"
                         "Mas o que tudo isso pressupõe! Como o ser humano, para dispor assim antecipadamente do futuro, precisou primeiro aprender a separar o acontecimento necessário do casual, a pensar causalmente, a ver e antecipar o distante como presente, a fixar com segurança o que é fim e o que é meio para ele, a calcular e computar em geral — como para isso o próprio ser humano precisou primeiro tornar-se calculável, regular, necessário, inclusive para si mesmo em sua própria representação, para enfim poder, do modo como o faz quem promete, responder por si mesmo como futuro!"
                     ),
-                    "note": "Parte 2/2 de II, §1: a promessa exige uma verdadeira 'memória da vontade' e conecta ética, previsão causal e autodomínio."
+                    "note": "Parte 2/2 de II, §1: a promessa exige uma verdadeira 'memória da vontade' e conecta ética, previsão causal e a gênese da [[ma-consciencia|má consciência]]."
                 },
             ],
         },
@@ -571,7 +572,7 @@ def build_genealogy() -> dict:
                         "Exatamente isso significa o ideal ascético: que algo faltava, que uma imensa lacuna cercava o ser humano — ele não sabia justificar-se, explicar-se, afirmar-se a si mesmo, sofria com o problema do seu sentido. Sofria também de outro modo, era no essencial um animal doentio: mas não era o próprio sofrimento o seu problema, e sim o fato de faltar resposta ao grito da pergunta “para que sofrer?” O ser humano, o animal mais bravo e mais habituado ao sofrimento, não nega em si o sofrimento: ele o quer, ele próprio o procura, pressupondo que lhe mostrem um sentido para ele, um para-quê do sofrimento.\n\n"
                         "A falta de sentido do sofrimento, e não o sofrimento, foi a maldição que até agora esteve estendida sobre a humanidade — e o ideal ascético ofereceu-lhe um sentido! Foi até agora o único sentido; qualquer sentido é melhor do que nenhum sentido; o ideal ascético foi sob todo aspecto o “faute de mieux” por excelência que existiu até hoje. Nele o sofrimento foi interpretado; o imenso vazio pareceu preenchido; a porta fechou-se diante de todo niilismo suicida."
                     ),
-                    "note": "Parte 1/2 de III, §28: o famoso diagnóstico da falta de sentido ('o problema não era sofrer, mas sofrer sem saber para quê')."
+                    "note": "Parte 1/2 de III, §28: o famoso diagnóstico da falta de sentido sob o [[ideal-ascetico|ideal ascético]] ('o problema não era sofrer, mas sofrer sem saber para quê')."
                 },
                 {
                     "stephanus": "Dissertação III, §28 (parte 2/2)",
@@ -582,7 +583,7 @@ def build_genealogy() -> dict:
                         "Não se pode absolutamente esconder o que propriamente expressa todo aquele querer que recebeu sua direção a partir do ideal ascético: esse ódio contra o humano, mais ainda contra o animal, mais ainda contra o material, essa repulsa pelos sentidos, pela própria razão, esse medo da felicidade e da beleza, esse anseio de fugir de toda aparência, mudança, devir, morte, desejo, do próprio desejar — tudo isso significa, ousemos compreendê-lo, uma vontade de nada, uma aversão à vida, uma revolta contra os pressupostos mais fundamentais da vida, mas é e continua sendo uma vontade!…\n\n"
                         "E, para dizê-lo ainda no final como o disse no início: o ser humano prefere querer o nada a não querer…"
                     ),
-                    "note": "Parte 2/2 de III, §28: a frase final da Genealogia da Moral sintetiza todo o drama do niilismo moderno."
+                    "note": "Parte 2/2 de III, §28: a frase final da Genealogia da Moral sintetiza todo o drama do [[niilismo|niilismo]] moderno."
                 },
             ],
         },
@@ -642,7 +643,7 @@ def build_ecce_homo() -> dict:
                         "A minha fórmula para a grandeza no ser humano é amor fati: que não se queira ter nada diferente, nem para a frente, nem para trás, nem por toda a eternidade.\n\n"
                         "Não apenas suportar o necessário, menos ainda ocultá-lo — todo idealismo é mendacidade diante do necessário —, mas amá-lo…"
                     ),
-                    "note": "A fórmula latina Amor Fati resume a ética nietzschiana da aceitação afirmativa do destino."
+                    "note": "A fórmula latina [[amor-fati|Amor Fati]] resume a ética nietzschiana da aceitação afirmativa do destino — irmã do [[eterno-retorno|Eterno Retorno]]."
                 }
             ],
         },
@@ -680,6 +681,53 @@ def build_ecce_homo() -> dict:
     return d
 
 
+def mirror_paragraph_breaks(text: str, reference_pt: str) -> str:
+    """Espelha as quebras de parágrafo (\\n\\n) de `reference_pt` em `text` (Alemão),
+    quebrando em fronteiras naturais de frase e preservando 100% dos caracteres originais."""
+    flat = re.sub(r"\s+", " ", (text or "").strip())
+    if not flat:
+        return flat
+    pt_paras = [p.strip() for p in re.split(r"\n{2,}", (reference_pt or "").strip()) if p.strip()]
+    k = len(pt_paras)
+    if k <= 1 or "\n\n" in (text or ""):
+        return text
+
+    candidates = [m.start() + 1 for m in re.finditer(r"(?:\.|;|\?|!|…)\s+", flat)]
+    candidates = [c for c in candidates if 40 <= c <= len(flat) - 40]
+    if not candidates:
+        return flat
+
+    total_pt = sum(len(p) for p in pt_paras)
+    targets = []
+    cum = 0
+    for p in pt_paras[:-1]:
+        cum += len(p)
+        targets.append(int(round(len(flat) * (cum / total_pt))))
+
+    chosen: list[int] = []
+    min_pos = 0
+    for t in targets:
+        avail = [c for c in candidates if c >= min_pos + 40]
+        if not avail:
+            break
+        best = min(avail, key=lambda c: abs(c - t))
+        chosen.append(best)
+        min_pos = best
+
+    if not chosen:
+        return flat
+
+    chunks = []
+    prev = 0
+    for cut in chosen:
+        chunks.append(flat[prev:cut].strip())
+        prev = cut
+    chunks.append(flat[prev:].strip())
+    result = "\n\n".join(c for c in chunks if c)
+    assert re.sub(r"\s+", " ", result) == flat, "Quebra de parágrafo alterou o texto original!"
+    return result
+
+
 def validate_completeness(data: dict) -> None:
     slug = data["slug"]
     for sec in data["sections"]:
@@ -706,6 +754,9 @@ def main() -> None:
     ]
     for b in builders:
         data = b()
+        for sec in data["sections"]:
+            for pair in sec["pairs"]:
+                pair["original"] = mirror_paragraph_breaks(pair["original"], pair["pt"])
         validate_completeness(data)
         out = OUT_DIR / f"{data['slug']}.json"
         out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

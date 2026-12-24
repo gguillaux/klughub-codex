@@ -36,7 +36,7 @@ function sanitizeUrl(rawUrl) {
   return "#";
 }
 
-function formatInline(rawText) {
+export function formatInline(rawText) {
   // 1) Protege código inline com placeholders
   const codeTokens = [];
   let text = escapeHtml(rawText).replace(/`([^`]+)`/g, (_, code) => {

@@ -80,6 +80,69 @@ def slice_greek(slug: str, start_anchor: str, end_anchor: str) -> str:
     return excerpt
 
 
+def mirror_paragraph_breaks(text: str, reference_pt: str) -> str:
+    """Espelha a quantidade aproximada de quebras de parágrafo (\\n\\n) de `reference_pt` em `text`,
+    quebrando apenas em fronteiras naturais de frase e preservando 100% dos caracteres originais."""
+    flat = re.sub(r"\s+", " ", (text or "").strip())
+    if not flat:
+        return flat
+    pt_paras = [p.strip() for p in re.split(r"\n{2,}", (reference_pt or "").strip()) if p.strip()]
+    k = len(pt_paras)
+    if k <= 1 or "\n\n" in (text or ""):
+        return text
+
+    candidates = [m.start() + 1 for m in re.finditer(r"(?:\.|;|\?|!|·|…)\s+", flat)]
+    candidates = [c for c in candidates if 40 <= c <= len(flat) - 40]
+    if not candidates:
+        return flat
+
+    total_pt = sum(len(p) for p in pt_paras)
+    targets = []
+    cum = 0
+    for p in pt_paras[:-1]:
+        cum += len(p)
+        targets.append(int(round(len(flat) * (cum / total_pt))))
+
+    chosen: list[int] = []
+    min_pos = 0
+    for t in targets:
+        avail = [c for c in candidates if c >= min_pos + 40]
+        if not avail:
+            break
+        best = min(avail, key=lambda c: abs(c - t))
+        chosen.append(best)
+        min_pos = best
+
+    if not chosen:
+        return flat
+
+    chunks = []
+    prev = 0
+    for cut in chosen:
+        chunks.append(flat[prev:cut].strip())
+        prev = cut
+    chunks.append(flat[prev:].strip())
+    result = "\n\n".join(c for c in chunks if c)
+    assert re.sub(r"\s+", " ", result) == flat, "Quebra de parágrafo alterou o texto original!"
+    return result
+
+
+def validate_completeness(data: dict) -> None:
+    slug = data["slug"]
+    for sec in data["sections"]:
+        for i, pair in enumerate(sec["pairs"]):
+            lo = len(pair["original"])
+            lp = len(pair["pt"])
+            if lo < 60:
+                continue
+            ratio = lp / lo
+            if not (0.80 <= ratio <= 1.65):
+                raise AssertionError(
+                    f"[{slug}/{sec['id']}#{i}] Proporção fora da faixa integral: "
+                    f"orig={lo}, pt={lp}, ratio={ratio:.2f}"
+                )
+
+
 def load_en_para(slug: str, sec_id: str, idx: int) -> str:
     if slug not in _EN_CACHE:
         _EN_CACHE[slug] = json.loads((SOURCES_DIR / f"{slug}.json").read_text(encoding="utf-8"))
@@ -174,20 +237,36 @@ GREEK_ANCHORS: dict[str, dict[str, list[tuple[str, str]]]] = {
         "diotima-poros-penia": [
             (
                 "τί οὖν ἄν, ἔφην, εἴη ὁ Ἔρως; θνητός; ἥκιστά γε.",
+                "εἷς δὲ τούτων ἐστὶ καὶ ὁ Ἔρως.",
+            ),
+            (
+                "πατρὸς δέ, ἦν δʼ ἐγώ, τίνος ἐστὶ καὶ μητρός;",
+                "σοφίας τε αὖ καὶ ἀμαθίας ἐν μέσῳ ἐστίν.",
+            ),
+            (
+                "ἔχει γὰρ ὧδε. θεῶν οὐδεὶς φιλοσοφεῖ",
                 "τὸ δέ γε ἐρῶν ἄλλην ἰδέαν τοιαύτην ἔχον, οἵαν ἐγὼ διῆλθον.",
-            )
+            ),
         ],
         "escada-do-belo": [
             (
                 "ὃς γὰρ ἂν μέχρι ἐνταῦθα πρὸς τὰ ἐρωτικὰ παιδαγωγηθῇ",
+                "καὶ γνῷ αὐτὸ τελευτῶν ὃ ἔστι καλόν.",
+            ),
+            (
+                "ἐνταῦθα τοῦ βίου, ὦ φίλε Σώκρατες, ἔφη ἡ Μαντινικὴ ξένη",
                 "εἴπέρ τῳ ἄλλῳ ἀνθρώπων ἀθανάτῳ καὶ ἐκείνῳ;",
-            )
+            ),
         ],
         "alcibiades-sileno": [
             (
                 "Σωκράτη δʼ ἐγὼ ἐπαινεῖν, ὦ ἄνδρες, οὕτως ἐπιχειρήσω",
+                "ἐκπεπληγμένοι ἐσμὲν καὶ κατεχόμεθα.",
+            ),
+            (
+                "ἐγὼ γοῦν, ὦ ἄνδρες, εἰ μὴ ἔμελλον κομιδῇ δόξειν μεθύειν",
                 "ὥστε οὐκ ἔχω ὅτι χρήσωμαι τούτῳ τῷ ἀνθρώπῳ.",
-            )
+            ),
         ],
     },
     "fedro": {
@@ -251,8 +330,12 @@ GREEK_ANCHORS: dict[str, dict[str, list[tuple[str, str]]]] = {
         "anel-giges": [
             (
                 "ὡς δὲ καὶ οἱ ἐπιτηδεύοντες ἀδυναμίᾳ τοῦ ἀδικεῖν",
+                "καὶ τὴν ἀρχὴν οὕτω κατασχεῖν.",
+            ),
+            (
+                "εἰ οὖν δύο τοιούτω δακτυλίω γενοίσθην",
                 "ταῦτα μὲν οὖν δὴ οὕτω.",
-            )
+            ),
         ],
         "alma-tripartite": [
             (
@@ -355,11 +438,15 @@ def main() -> None:
                 # Preserva o inglês de Jowett (se ainda estiver em `original` sem campo `english`)
                 if "english" not in pair and pair.get("original"):
                     pair["english"] = pair["original"]
-                pair["original"] = slice_greek(slug, start_a, end_a)
+                greek_raw = slice_greek(slug, start_a, end_a)
+                pair["original"] = mirror_paragraph_breaks(greek_raw, pair.get("pt", ""))
+                if pair.get("english"):
+                    pair["english"] = mirror_paragraph_breaks(pair["english"], pair.get("pt", ""))
                 total_pairs += 1
 
+        validate_completeness(data)
         path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(f"✓ {path.name}: {len(data['sections'])} seções, {total_pairs} pares atualizados para Grego Antigo")
+        print(f"✓ {path.name}: {len(data['sections'])} seções, {total_pairs} pares atualizados (Grego Antigo + validação OK)")
 
 
 if __name__ == "__main__":

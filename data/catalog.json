@@ -83,25 +83,29 @@
           "title": "Oráculo de Delfos",
           "stephanus": "20e–21d",
           "tab": "leitura",
-          "snippet": "A profetisa pítia e a origem da 'sabedoria humana' de Sócrates."
+          "snippet": "A profetisa pítia e a origem da 'sabedoria humana' de Sócrates.",
+          "sectionId": "oraculo-delfos"
         },
         {
           "title": "Interrogatório de Meleto",
           "stephanus": "24c–24e",
           "tab": "leitura",
-          "snippet": "Exemplo clássico de elenchus no tribunal ateniense."
+          "snippet": "Exemplo clássico de elenchus no tribunal ateniense.",
+          "sectionId": "interrogatorio-meleto"
         },
         {
           "title": "O Tavão de Atenas",
           "stephanus": "30e–31e",
           "tab": "leitura",
-          "snippet": "O papel crítico do filósofo e a atuação do daimonion."
+          "snippet": "O papel crítico do filósofo e a atuação do daimonion.",
+          "sectionId": "tavao-de-atenas"
         },
         {
           "title": "A Vida Não Examinada",
           "stephanus": "37e–38b",
           "tab": "leitura",
-          "snippet": "A recusa do silêncio e do exílio após o veredicto de culpa."
+          "snippet": "A recusa do silêncio e do exílio após o veredicto de culpa.",
+          "sectionId": "vida-nao-examinada"
         }
       ],
       "gutenbergId": 1656,
@@ -111,7 +115,9 @@
       "accent": "#9e5a2b",
       "authorName": "Platão",
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg002.perseus-grc2.html",
-      "originalTextLabel": "Texto grego (GitHub)"
+      "originalTextLabel": "Texto grego (GitHub)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão Apologia de Sócrates"
     },
     {
       "slug": "o-banquete",
@@ -159,19 +165,22 @@
           "title": "Diotima: Poros e Pênia",
           "stephanus": "202d–204c",
           "tab": "leitura",
-          "snippet": "Eros como daimon intermediário e retrato do filósofo."
+          "snippet": "Eros como daimon intermediário e retrato do filósofo.",
+          "sectionId": "diotima-poros-penia"
         },
         {
           "title": "A Escada de Eros",
           "stephanus": "210e–212a",
           "tab": "leitura",
-          "snippet": "Ascensão em seis degraus do belo corpo à Beleza em Si."
+          "snippet": "Ascensão em seis degraus do belo corpo à Beleza em Si.",
+          "sectionId": "escada-do-belo"
         },
         {
           "title": "Alcibíades e os Silenos",
           "stephanus": "215a–216c",
           "tab": "leitura",
-          "snippet": "Elogio embriagado a Sócrates: feio por fora, divino por dentro."
+          "snippet": "Elogio embriagado a Sócrates: feio por fora, divino por dentro.",
+          "sectionId": "alcibiades-sileno"
         }
       ],
       "gutenbergId": 1600,
@@ -181,7 +190,9 @@
       "accent": "#8c3b5b",
       "authorName": "Platão",
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg011.perseus-grc2.html",
-      "originalTextLabel": "Texto grego (GitHub)"
+      "originalTextLabel": "Texto grego (GitHub)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão O Banquete"
     },
     {
       "slug": "fedro",
@@ -224,7 +235,8 @@
           "title": "Alegoria da Biga Alada",
           "stephanus": "246a–246c",
           "tab": "leitura",
-          "snippet": "Cocheiro (Logistikón), Cavalo Branco (Thymós) e Cavalo Negro (Epithymía)."
+          "snippet": "Cocheiro (Logistikón), Cavalo Branco (Thymós) e Cavalo Negro (Epithymía).",
+          "sectionId": "biga-alada"
         },
         {
           "title": "As Quatro Loucuras Divinas",
@@ -236,13 +248,15 @@
           "title": "Mito de Theuth e o Phármakon",
           "stephanus": "274c–275e",
           "tab": "leitura",
-          "snippet": "A crítica à escrita como tecnologia da memória — paralelos com a IA generativa."
+          "snippet": "A crítica à escrita como tecnologia da memória — paralelos com a IA generativa.",
+          "sectionId": "mito-theuth"
         },
         {
           "title": "Imortalidade da Alma como Automovimento",
           "stephanus": "245c–245e",
           "tab": "leitura",
-          "snippet": "A prova conceitual da alma como princípio que se move por si mesmo."
+          "snippet": "A prova conceitual da alma como princípio que se move por si mesmo.",
+          "sectionId": "imortalidade-alma"
         }
       ],
       "gutenbergId": 1636,
@@ -252,7 +266,9 @@
       "accent": "#2d6a62",
       "authorName": "Platão",
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg012.perseus-grc2.html",
-      "originalTextLabel": "Texto grego (GitHub)"
+      "originalTextLabel": "Texto grego (GitHub)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão Fedro"
     },
     {
       "slug": "a-republica",
@@ -298,43 +314,50 @@
           "title": "Trasímaco e a Justiça do Mais Forte",
           "stephanus": "338c–338d",
           "tab": "leitura",
-          "snippet": "O desafio realista que inaugura toda A República."
+          "snippet": "O desafio realista que inaugura toda A República.",
+          "sectionId": "trasimaco"
         },
         {
           "title": "O Anel de Giges",
           "stephanus": "359b–360d",
           "tab": "leitura",
-          "snippet": "Experimento mental sobre invisibilidade, impunidade e moralidade."
+          "snippet": "Experimento mental sobre invisibilidade, impunidade e moralidade.",
+          "sectionId": "anel-giges"
         },
         {
           "title": "Alma Tripartite e Virtudes",
           "stephanus": "435b–435c",
           "tab": "leitura",
-          "snippet": "Simetria entre razão, brio e apetite na alma e na pólis."
+          "snippet": "Simetria entre razão, brio e apetite na alma e na pólis.",
+          "sectionId": "alma-tripartite"
         },
         {
           "title": "Analogia do Sol e Linha Dividida",
           "stephanus": "508a–511e",
           "tab": "leitura",
-          "snippet": "A Ideia do Bem como fonte de verdade e inteligibilidade."
+          "snippet": "A Ideia do Bem como fonte de verdade e inteligibilidade.",
+          "sectionId": "analogia-sol"
         },
         {
           "title": "Alegoria da Caverna",
           "stephanus": "514a–517c",
           "tab": "leitura",
-          "snippet": "Educação como conversão do olhar das sombras para a luz."
+          "snippet": "Educação como conversão do olhar das sombras para a luz.",
+          "sectionId": "alegoria-caverna"
         },
         {
           "title": "Ciclo dos 5 Regimes Políticos",
           "stephanus": "544c–545d",
           "tab": "leitura",
-          "snippet": "Da aristocracia dos sábios até a tirania."
+          "snippet": "Da aristocracia dos sábios até a tirania.",
+          "sectionId": "ciclo-regimes"
         },
         {
           "title": "As Três Camas (Mímesis) e Mito de Er",
           "stephanus": "597b–621d",
           "tab": "leitura",
-          "snippet": "Crítica à arte imitativa e escolha do destino no Livro X."
+          "snippet": "Crítica à arte imitativa e escolha do destino no Livro X.",
+          "sectionId": "mimese-camas"
         }
       ],
       "gutenbergId": 1497,
@@ -344,7 +367,9 @@
       "accent": "#2f5f98",
       "authorName": "Platão",
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg030.perseus-grc2.html",
-      "originalTextLabel": "Texto grego (GitHub)"
+      "originalTextLabel": "Texto grego (GitHub)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão A República"
     },
     {
       "slug": "o-nascimento-da-tragedia",
@@ -385,19 +410,22 @@
           "title": "Apolíneo e Dionisíaco",
           "stephanus": "§1",
           "tab": "leitura",
-          "snippet": "A dualidade estética de Apolo (sonho) e Dioniso (embriaguez)."
+          "snippet": "A dualidade estética de Apolo (sonho) e Dioniso (embriaguez).",
+          "sectionId": "apolineo-dionisiaco"
         },
         {
           "title": "Eurípides e o Socratismo Estético",
           "stephanus": "§12",
           "tab": "leitura",
-          "snippet": "Como o racionalismo socrático substituiu o mistério trágico."
+          "snippet": "Como o racionalismo socrático substituiu o mistério trágico.",
+          "sectionId": "socratismo-estetico"
         },
         {
           "title": "Tentativa de Autocrítica",
           "stephanus": "Autocrítica, §1",
           "tab": "leitura",
-          "snippet": "Nietzsche revisita sua estreia em 1886."
+          "snippet": "Nietzsche revisita sua estreia em 1886.",
+          "sectionId": "tentativa-autocritica"
         }
       ],
       "gutenbergId": 7206,
@@ -405,7 +433,9 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/7206",
       "originalTextLabel": "Original em Alemão (#7206)",
       "wordCountEn": 41972,
-      "accent": "#9e3b2e"
+      "accent": "#9e3b2e",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Nietzsche O Nascimento da Tragédia"
     },
     {
       "slug": "humano-demasiado-humano",
@@ -446,19 +476,22 @@
           "title": "Química dos Conceitos e Sentimentos",
           "stephanus": "§1",
           "tab": "leitura",
-          "snippet": "Como valores sublimes emergem de impulsos humanos."
+          "snippet": "Como valores sublimes emergem de impulsos humanos.",
+          "sectionId": "quimica-conceitos"
         },
         {
           "title": "Erro Hereditário dos Filósofos",
           "stephanus": "§2",
           "tab": "leitura",
-          "snippet": "A crítica à falta de sentido histórico na filosofia."
+          "snippet": "A crítica à falta de sentido histórico na filosofia.",
+          "sectionId": "erro-hereditario"
         },
         {
           "title": "O Andarilho e a Filosofia da Manhã",
           "stephanus": "§638",
           "tab": "leitura",
-          "snippet": "O ethos curioso e experimental do espírito livre."
+          "snippet": "O ethos curioso e experimental do espírito livre.",
+          "sectionId": "o-andarilho"
         }
       ],
       "gutenbergId": 7207,
@@ -466,7 +499,9 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/7207",
       "originalTextLabel": "Original em Alemão (#7207)",
       "wordCountEn": 85818,
-      "accent": "#6b5a34"
+      "accent": "#6b5a34",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Nietzsche Humano, Demasiado Humano"
     },
     {
       "slug": "assim-falou-zaratustra",
@@ -509,25 +544,29 @@
           "title": "Eu vos ensino o Além-do-Homem",
           "stephanus": "Prólogo, §3",
           "tab": "leitura",
-          "snippet": "O homem é algo que deve ser superado."
+          "snippet": "O homem é algo que deve ser superado.",
+          "sectionId": "ubermensch"
         },
         {
           "title": "As Três Metamorfoses do Espírito",
           "stephanus": "Parte I, §1",
           "tab": "leitura",
-          "snippet": "Camelo, Leão e Criança — do dever à criação."
+          "snippet": "Camelo, Leão e Criança — do dever à criação.",
+          "sectionId": "tres-metamorfoses"
         },
         {
           "title": "Dos Desprezadores do Corpo",
           "stephanus": "Parte I, §4",
           "tab": "leitura",
-          "snippet": "O corpo como 'grande razão' contra o dualismo platônico."
+          "snippet": "O corpo como 'grande razão' contra o dualismo platônico.",
+          "sectionId": "desprezadores-corpo"
         },
         {
           "title": "O Último Homem",
           "stephanus": "Prólogo, §5",
           "tab": "leitura",
-          "snippet": "A crítica profética ao conformismo anestesiado."
+          "snippet": "A crítica profética ao conformismo anestesiado.",
+          "sectionId": "ultimo-homem"
         }
       ],
       "gutenbergId": 7205,
@@ -535,7 +574,9 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/7205",
       "originalTextLabel": "Original em Alemão (#7205)",
       "wordCountEn": 82954,
-      "accent": "#b55228"
+      "accent": "#b55228",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Nietzsche Assim Falou Zaratustra"
     },
     {
       "slug": "alem-do-bem-e-do-mal",
@@ -577,19 +618,22 @@
           "title": "A Vontade de Verdade",
           "stephanus": "§1",
           "tab": "leitura",
-          "snippet": "Por que queremos a verdade em vez da incerteza?"
+          "snippet": "Por que queremos a verdade em vez da incerteza?",
+          "sectionId": "vontade-verdade"
         },
         {
           "title": "O Aforismo do Abismo",
           "stephanus": "§146",
           "tab": "leitura",
-          "snippet": "Quem luta com monstros e olha para o abismo."
+          "snippet": "Quem luta com monstros e olha para o abismo.",
+          "sectionId": "abismo"
         },
         {
           "title": "Moral dos Senhores e dos Escravos",
           "stephanus": "§260",
           "tab": "leitura",
-          "snippet": "As duas gramáticas psicológicas da avaliação moral."
+          "snippet": "As duas gramáticas psicológicas da avaliação moral.",
+          "sectionId": "senhores-escravos"
         }
       ],
       "gutenbergId": 7204,
@@ -597,7 +641,9 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/7204",
       "originalTextLabel": "Original em Alemão (#7204)",
       "wordCountEn": 58821,
-      "accent": "#4d4c7d"
+      "accent": "#4d4c7d",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Nietzsche Além do Bem e do Mal"
     },
     {
       "slug": "genealogia-da-moral",
@@ -641,25 +687,29 @@
           "title": "Desconhecemo-nos a nós mesmos",
           "stephanus": "Prólogo, §1",
           "tab": "leitura",
-          "snippet": "Por que cada um é para si mesmo o mais distante."
+          "snippet": "Por que cada um é para si mesmo o mais distante.",
+          "sectionId": "vorrede"
         },
         {
           "title": "A Rebelião Escrava e o Ressentimento",
           "stephanus": "Dissertação I, §10",
           "tab": "leitura",
-          "snippet": "A inversão de 'bom/ruim' em 'bom/mau'."
+          "snippet": "A inversão de 'bom/ruim' em 'bom/mau'.",
+          "sectionId": "ressentimento"
         },
         {
           "title": "O Animal que Pode Prometer",
           "stephanus": "Dissertação II, §1",
           "tab": "leitura",
-          "snippet": "Schuld (culpa e dívida) e a gênese da consciência."
+          "snippet": "Schuld (culpa e dívida) e a gênese da consciência.",
+          "sectionId": "animal-prometer"
         },
         {
           "title": "O Que Significam os Ideais Ascéticos?",
           "stephanus": "Dissertação III, §28",
           "tab": "leitura",
-          "snippet": "O homem prefere querer o nada a não querer."
+          "snippet": "O homem prefere querer o nada a não querer.",
+          "sectionId": "ideal-ascetico"
         }
       ],
       "gutenbergId": null,
@@ -667,7 +717,9 @@
       "originalTextUrl": "https://www.nietzschesource.org/eKGWB/GM",
       "originalTextLabel": "Original eKGWB (Alemão)",
       "wordCountEn": 45948,
-      "accent": "#7c2d3a"
+      "accent": "#7c2d3a",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Nietzsche Genealogia da Moral"
     },
     {
       "slug": "ecce-homo",
@@ -709,19 +761,22 @@
           "title": "Sobretudo, não me confundais!",
           "stephanus": "Prólogo, §1",
           "tab": "leitura",
-          "snippet": "A abertura teatral da autobiografia filosófica."
+          "snippet": "A abertura teatral da autobiografia filosófica.",
+          "sectionId": "vorwort"
         },
         {
           "title": "Amor Fati",
           "stephanus": "Inteligente, §10",
           "tab": "leitura",
-          "snippet": "Não apenas suportar o necessário, mas amá-lo."
+          "snippet": "Não apenas suportar o necessário, mas amá-lo.",
+          "sectionId": "amor-fati"
         },
         {
           "title": "Eu não sou um homem; sou dinamite",
           "stephanus": "Destino, §1",
           "tab": "leitura",
-          "snippet": "Por que Nietzsche recusa discípulos e santificações."
+          "snippet": "Por que Nietzsche recusa discípulos e santificações.",
+          "sectionId": "destino"
         }
       ],
       "gutenbergId": 7202,
@@ -729,7 +784,9 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/7202",
       "originalTextLabel": "Original em Alemão (#7202)",
       "wordCountEn": 30047,
-      "accent": "#9c6615"
+      "accent": "#9c6615",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Nietzsche Ecce Homo"
     }
   ]
 }
