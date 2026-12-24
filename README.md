@@ -63,6 +63,13 @@ klughub-codex/
     └── translate_gemini.py      # Pipeline opcional de tradução integral via Gemini (EN/DE → PT-BR)
 ```
 
+## Backlog · Próximas Edições
+
+- **Edição III — Henri Bergson (Francês · Domínio Público + Tradução por IA):**
+  - *Matéria e Memória* (*Matière et Mémoire*, 1896)
+  - *O Riso* (*Le Rire*, 1900)
+  - *A Evolução Criadora* (*L’Évolution créatrice*, 1907)
+
 ## Como rodar localmente
 
 ```bash

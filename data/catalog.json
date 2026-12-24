@@ -40,6 +40,48 @@
       "accent": "#9e3b2e",
       "quote": "Para onde foram os deuses? Vou dizer-vos: nós os matamos!",
       "quoteSource": "A Gaia Ciência, §125"
+    },
+    {
+      "slug": "bergson",
+      "name": "Henri Bergson",
+      "greekName": "Français · Durée & Élan Vital",
+      "dates": "1859–1941",
+      "origin": "Paris, França",
+      "status": "coming_soon",
+      "era": "Filosofia Contemporânea",
+      "plannedEdition": "Edição III · Backlog",
+      "summary": "Filósofo francês Nobel de Literatura (1927), pensador da duração (durée), da memória, do élan vital e do cômico. No backlog da Edição III com seus três livros centrais em francês original e tradução por IA.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/bergson.md",
+      "accent": "#3d6b59",
+      "quote": "O tempo é invenção ou não é absolutamente nada.",
+      "quoteSource": "A Evolução Criadora (1907)",
+      "plannedWorks": [
+        {
+          "title": "Matéria e Memória",
+          "originalTitle": "Matière et Mémoire",
+          "year": "1896",
+          "sourceLabel": "Francês (Domínio Público)",
+          "summary": "Ensaio sobre a relação do corpo com o espírito, a percepção pura e o célebre Cone da Memória.",
+          "onChannel": false
+        },
+        {
+          "title": "O Riso",
+          "originalTitle": "Le Rire",
+          "year": "1900",
+          "sourceLabel": "Francês (Domínio Público)",
+          "summary": "Ensaio sobre a significação do cômico: o riso como reação social ao mecânico enxertado no vivo.",
+          "onChannel": false
+        },
+        {
+          "title": "A Evolução Criadora",
+          "originalTitle": "L’Évolution créatrice",
+          "year": "1907",
+          "sourceLabel": "Francês (Domínio Público)",
+          "summary": "A obra-prima de Bergson sobre o tempo vivido (durée), o élan vital, intuição vs. inteligência e a crítica ao mecanicismo.",
+          "onChannel": false
+        }
+      ]
     }
   ],
   "works": [

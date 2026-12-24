@@ -798,25 +798,31 @@ function buildPhilosopherWorksSection(phil) {
   if (Array.isArray(phil.plannedWorks) && phil.plannedWorks.length > 0) {
     return `
       <section class="profile-works-section">
-        <h2>Obras planejadas (Edição II)</h2>
+        <h2>Obras planejadas (${escapeHtml(phil.plannedEdition || "Backlog")})</h2>
         <div class="cards-grid">
           ${phil.plannedWorks
             .map(
-              (pw) => `
-                <article class="work-card planned-card">
-                  <div class="work-card-top">
-                    <span class="work-card-greek">${escapeHtml(pw.year)}</span>
-                    <span class="work-card-steph">Gutenberg #${pw.gutenbergId}</span>
-                  </div>
-                  <h3>${escapeHtml(pw.title)}</h3>
-                  <p class="work-card-desc">
-                    ${pw.onChannel ? "Já possui análise publicada no canal @klughub no YouTube." : "Prevista para a próxima etapa de curadoria e tradução por IA."}
-                  </p>
-                  <div class="work-card-actions">
-                    <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Ver no @klughub ↗</a>
-                  </div>
-                </article>
-              `
+              (pw) => {
+                const badgeText = pw.sourceLabel || (pw.gutenbergId ? `Gutenberg #${pw.gutenbergId}` : "Backlog");
+                const descText =
+                  pw.summary ||
+                  (pw.onChannel
+                    ? "Já possui análise publicada no canal @klughub no YouTube."
+                    : "Prevista para a próxima etapa de curadoria e tradução por IA.");
+                return `
+                  <article class="work-card planned-card">
+                    <div class="work-card-top">
+                      <span class="work-card-greek">${escapeHtml(pw.originalTitle ? `${pw.originalTitle} · ${pw.year}` : pw.year)}</span>
+                      <span class="work-card-steph">${escapeHtml(badgeText)}</span>
+                    </div>
+                    <h3>${escapeHtml(pw.title)}</h3>
+                    <p class="work-card-desc">${escapeHtml(descText)}</p>
+                    <div class="work-card-actions">
+                      <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Acompanhar no @klughub ↗</a>
+                    </div>
+                  </article>
+                `;
+              }
             )
             .join("")}
         </div>
