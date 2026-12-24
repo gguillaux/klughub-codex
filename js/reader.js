@@ -155,12 +155,15 @@ export async function renderBilingualReader(container, work) {
   let activeSectionIdx = getSavedSection(progressKey, data.sections.length);
   const selectId = `bilingual-sec-${work.slug}`;
 
+  const hasStephanus = Boolean(work.stephanusRange);
+  const refPrefix = hasStephanus ? "Stephanus " : "";
+
   const sourceLinksHtml = [
     data.perseusUrl
       ? `<a href="${escapeHtml(data.perseusUrl)}" target="_blank" rel="noopener noreferrer">Perseus Digital Library ↗</a>`
       : "",
     data.originalSourceUrl
-      ? `<a href="${escapeHtml(data.originalSourceUrl)}" target="_blank" rel="noopener noreferrer">XML ${escapeHtml(origLangName)} (GitHub) ↗</a>`
+      ? `<a href="${escapeHtml(data.originalSourceUrl)}" target="_blank" rel="noopener noreferrer">${data.perseusUrl ? `XML ${escapeHtml(origLangName)} (GitHub)` : `Fonte original (${escapeHtml(origLangName)})`} ↗</a>`
       : "",
   ]
     .filter(Boolean)
@@ -230,7 +233,7 @@ export async function renderBilingualReader(container, work) {
 
     stage.innerHTML = `
       <div class="bilingual-section-head">
-        <span class="work-card-steph" style="display:inline-block; margin-bottom:0.4rem;">Stephanus ${escapeHtml(sec.stephanus)}</span>
+        <span class="work-card-steph" style="display:inline-block; margin-bottom:0.4rem;">${escapeHtml(refPrefix + sec.stephanus)}</span>
         <h2>${escapeHtml(sec.title)}</h2>
         <p>${escapeHtml(sec.summary)}</p>
       </div>
@@ -285,7 +288,8 @@ export async function renderBilingualReader(container, work) {
       btn.addEventListener("click", async () => {
         const pair = sec.pairs[Number(btn.dataset.copyIdx)];
         if (!pair) return;
-        const citation = `“${pair.pt}”\n— Platão, ${work.title} (${pair.stephanus}) · Klughub Codex`;
+        const authorLabel = work.authorName || "Platão";
+        const citation = `“${pair.pt}”\n— ${authorLabel}, ${work.title} (${pair.stephanus}) · Klughub Codex`;
         try {
           await navigator.clipboard.writeText(citation);
           const originalLabel = btn.textContent;
@@ -394,27 +398,46 @@ export async function renderFullTextReader(container, work) {
   const selectId = `source-sec-${work.slug}`;
   const searchId = `source-search-${work.slug}`;
 
+  const srcLang = source.language || "en";
+  const isGermanSource = srcLang === "de";
+  const defaultLangLabel = isGermanSource ? "DE (Original)" : "EN (Original)";
+  const defaultSubtitleLang = isGermanSource
+    ? `Original em Alemão (${source.license})`
+    : `Domínio público em inglês (${source.translator})`;
+
+  const metaLinks = [
+    source.sourceUrl && source.sourceUrl !== source.gutenbergUrl
+      ? `<a href="${escapeHtml(source.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fonte original (Alemão) ↗</a>`
+      : "",
+    source.gutenbergUrl
+      ? `<a href="${escapeHtml(source.gutenbergUrl)}" target="_blank" rel="noopener noreferrer">Project Gutenberg${source.gutenbergId ? ` #${source.gutenbergId}` : ""} ↗</a>`
+      : "",
+    source.greekSourceUrl
+      ? `<a href="${escapeHtml(source.greekSourceUrl)}" target="_blank" rel="noopener noreferrer">Original em Grego (GitHub) ↗</a>`
+      : "",
+    source.englishRefUrl && source.englishRefUrl !== source.gutenbergUrl
+      ? `<a href="${escapeHtml(source.englishRefUrl)}" target="_blank" rel="noopener noreferrer">Ref. em Inglês (Gutenberg) ↗</a>`
+      : "",
+  ].filter(Boolean).join("");
+
   container.innerHTML = `
     <div class="source-meta-bar">
       <div>
         <strong>${escapeHtml(source.titleOriginal)}</strong> ·
         ${source.wordCount.toLocaleString("pt-BR")} palavras ·
         ${source.sectionCount} ${work.slug === "a-republica" ? "partes" : "seções"} ·
-        Tradução de ${escapeHtml(source.translator)} (${escapeHtml(source.license)})
+        ${escapeHtml(source.translator)} (${escapeHtml(source.license)})
       </div>
-      <div class="source-meta-links">
-        <a href="${escapeHtml(source.gutenbergUrl)}" target="_blank" rel="noopener noreferrer">Project Gutenberg #${source.gutenbergId} ↗</a>
-        <a href="${escapeHtml(source.greekSourceUrl)}" target="_blank" rel="noopener noreferrer">Original em Grego (GitHub) ↗</a>
-      </div>
+      <div class="source-meta-links">${metaLinks}</div>
     </div>
 
     ${
       fullTranslation
-        ? `<div class="bilingual-banner"><div><strong>Tradução integral por IA detectada!</strong> Alterne entre Inglês e Português (PT-BR) abaixo.</div></div>`
+        ? `<div class="bilingual-banner"><div><strong>Tradução integral por IA detectada!</strong> Alterne entre ${escapeHtml(defaultLangLabel)} e Português (PT-BR) abaixo.</div></div>`
         : `<div class="bilingual-banner" style="background: var(--callout-nota-bg); border-color: color-mix(in srgb, var(--teal) 32%, transparent);">
             <div>
               <strong style="color: var(--teal);">Quer traduzir a obra inteira para PT-BR com IA?</strong>
-              O texto integral abaixo está no domínio público em inglês. Para gerar sua tradução completa localmente via Gemini, rode:
+              O texto integral abaixo está no domínio público ${isGermanSource ? "em alemão original" : "em inglês"}. Para gerar sua tradução completa localmente via Gemini, rode:
               <code>python3 scripts/translate_gemini.py ${escapeHtml(work.slug)}</code>
             </div>
           </div>`
@@ -432,7 +455,7 @@ export async function renderFullTextReader(container, work) {
         ${
           fullTranslation
             ? `<div class="segmented" role="group" aria-label="Idioma">
-                <button type="button" data-lang="en" aria-pressed="true">EN (Original)</button>
+                <button type="button" data-lang="en" aria-pressed="true">${escapeHtml(defaultLangLabel)}</button>
                 <button type="button" data-lang="pt" aria-pressed="false">PT-BR (IA)</button>
               </div>`
             : ""
@@ -525,11 +548,11 @@ export async function renderFullTextReader(container, work) {
     const paragraphs = usePt ? ptSec.paragraphs : sec.paragraphs;
 
     stage.innerHTML = `
-      <article class="source-reader" lang="${usePt ? "pt-BR" : "en"}">
+      <article class="source-reader" lang="${usePt ? "pt-BR" : escapeHtml(srcLang)}">
         <h2>${escapeHtml(sec.title)}</h2>
         <div class="source-subtitle">
           ${escapeHtml(sec.subtitle || "")}
-          ${usePt ? " · Tradução por IA (PT-BR)" : " · Domínio público em inglês (Benjamin Jowett)"}
+          ${usePt ? " · Tradução por IA (PT-BR)" : ` · ${escapeHtml(defaultSubtitleLang)}`}
         </div>
 
         ${paragraphs

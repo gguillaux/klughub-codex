@@ -1,0 +1,59 @@
+{
+  "slug": "humano-demasiado-humano",
+  "title": "Humano, Demasiado Humano",
+  "subtitle": "Edição Bilíngue Comentada — Um Livro para Espíritos Livres (1878)",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceLabel": "Alemão (Original · Domínio Público)",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/7207",
+  "originalLicense": "Domínio Público (Project Gutenberg / Projekt Gutenberg-DE)",
+  "translationMethod": "Tradução didática por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
+  "sourceRef": "Project Gutenberg #7207 (DE) · Ref. EN #38145",
+  "sections": [
+    {
+      "id": "quimica-conceitos",
+      "title": "Química dos Conceitos e Sentimentos",
+      "stephanus": "§1",
+      "summary": "Abertura da fase 'espírito livre': em vez de aceitar origens metafísicas milagrosas, Nietzsche propõe investigar historicamente como valores sublimes brotam de impulsos humanos.",
+      "pairs": [
+        {
+          "stephanus": "§1",
+          "speaker": "Nietzsche",
+          "original": "Chemie der Begriffe und Empfindungen. - Die Philosophischen Probleme nehmen jetzt wieder fast in allen Stücken dieselbe Form der Frage an, wie vor zweitausend Jahren.- wie kann Etwas aus seinem Gegensatz entstehen, zum Beispiel Vernünftiges aus Vernunftlosem, Empfindendes aus Todtem, Logik aus Unlogik, interesseloses Anschauen aus begehrlichem Wollen, Leben für Andere aus Egoismus, Wahrheit aus Irrthümern? Die metaphysische Philosophie half sich bisher über diese Schwierigkeit hinweg, insofern sie die Entstehung des Einen aus dem Andern leugnete und für die höher gewertheten Dinge einen Wunder-Ursprung annahm, unmittelbar aus dem Kern und Wesen des \"Dinges an sich\" heraus. Die historische Philosophie dagegen, welche gar nicht mehr getrennt von der Naturwissenschaft zu denken ist, die allerjüngste aller philosophischen Methoden, ermittelte in einzelnen Fällen (und vermuthlich wird diess in allen ihr Ergebniss sein), dass es keine Gegensätze sind, ausser in der gewohnten Uebertreibung der populären oder metaphysischen Auffassung und dass ein Irrthum der Vernunft dieser Gegenüberstellung zu Grunde liegt: nach ihrer Erklärung giebt es, streng gefasst, weder ein unegoistisches Handeln, noch ein völlig interesseloses Anschauen, es sind beides nur Sublimirungen, bei denen das Grundelement fast verflüchtigt erscheint und nur noch für die feinste Beobachtung sich als vorhanden erweist. - Alles, was wir brauchen und was erst bei der gegenwärtigen Höhe der einzelnen Wissenschaften uns gegeben werden kann, ist eine Chemie der moralischen, religiösen, ästhetischen Vorstellungen und Empfindungen, ebenso aller jener Regungen, welche wir im Gross- und Kleinverkehr der Cultur und Gesellschaft, ja in der Einsamkeit an uns erleben: wie, wenn diese Chemie mit dem Ergebniss abschlösse, dass auch auf diesem Gebiete die herrlichsten Farben aus niedrigen, ja verachteten Stoffen gewonnen sind? Werden Viele Lust haben, solchen Untersuchungen zu folgen? Die Menschheit liebt es, die Fragen über Herkunft und Anfänge sich aus dem Sinn zu schlagen: muss man nicht fast entmenscht sein, um den entgegengesetzten Hang in sich zu spüren? -",
+          "pt": "Química dos conceitos e sentimentos. — Os problemas filosóficos retomam agora, em quase todos os pontos, a mesma forma de pergunta que tinham há dois mil anos: como pode algo nascer de seu oposto — por exemplo, o racional do irracional, o sensível do morto, a lógica da ilógica, a contemplação desinteressada do desejo cobiçoso, o altruísmo do egoísmo, a verdade dos erros?\n\nA filosofia metafísica facilitava a tarefa negando que um surgisse do outro e atribuindo às coisas tidas como superiores uma origem milagrosa, diretamente do cerne e da essência da 'coisa em si'.\n\nJá a filosofia histórica — que não pode mais ser separada da ciência natural — demonstra que não existem opostos absolutos, mas apenas sublimações: tudo o que precisamos é de uma química das representações e sentimentos morais, religiosos e estéticos.",
+          "note": "Ruptura radical com Platão e Schopenhauer! Em vez de postular um mundo das Formas separado, Nietzsche propõe uma análise quase científica e histórica da gênese dos valores."
+        }
+      ]
+    },
+    {
+      "id": "erro-hereditario",
+      "title": "O Erro Hereditário dos Filósofos",
+      "stephanus": "§2",
+      "summary": "A crítica nietzschiana ao essencialismo: não existe um 'ser humano eterno' — tudo o que pensamos e sentimos tornou-se o que é no tempo.",
+      "pairs": [
+        {
+          "stephanus": "§2",
+          "speaker": "Nietzsche",
+          "original": "Erbfehler der Philosophen. - Alle Philosophen haben den gemeinsamen Fehler an sich, dass sie vom gegenwärtigen Menschen ausgehen und durch eine Analyse desselben an's Ziel zu kommen meinen. Unwillkürlich schwebt ihnen \"der Mensch\" als eine aeterna veritas, als ein Gleichbleibendes in allem Strudel, als ein sicheres Maass der Dinge vor. Alles, was der Philosoph über den Menschen aussagt, ist aber im Grunde nicht mehr, als ein Zeugniss über den Menschen eines sehr beschränkten Zeitraumes. Mangel an historischem Sinn ist der Erbfehler aller Philosophen; manche sogar nehmen unversehens die allerjüngste Gestaltung des Menschen, wie eine solche unter dem Eindruck bestimmter Religionen, ja bestimmter politischer Ereignisse entstanden ist, als die feste Form, von der man ausgehen müsse. Sie wollen nicht lernen, dass der Mensch geworden ist, dass auch das Erkenntnissvermögen geworden ist; während Einige von ihnen sogar die ganze Welt aus diesem Erkenntnissvermögen sich herausspinnen lassen. - Nun ist alles Wesentliche der menschlichen Entwickelung in Urzeiten vor sich gegangen, lange vor jenen vier tausend Jahren, die wir ungefähr kennen; in diesen mag sich der Mensch nicht viel mehr verändert haben. Da sieht aber der Philosoph \"Instincte\" am gegenwärtigen Menschen und nimmt an, dass diese zu den unveränderlichen Thatsachen des Menschen gehören und insofern einen Schüssel zum Verständniss der Welt überhaupt abgeben können; die ganze Teleologie ist darauf gebaut, dass man vom Menschen der letzten vier Jahrtausende als von einem ewigen redet, zu welchem hin alle Dinge in der Welt von ihrem Anbeginne eine natürliche Richtung haben. Alles aber ist geworden; es giebt keine ewigen Thatsachen: sowie es keine absoluten Wahrheiten giebt. - Demnach ist das historische Philosophiren von jetzt ab nöthig und mit ihm die Tugend der Bescheidung.",
+          "pt": "Erro hereditário dos filósofos. — Todos os filósofos padecem do mesmo erro: partem do ser humano atual e acreditam alcançar a meta por meio de uma análise dele. Involuntariamente, paira-lhes diante dos olhos 'o ser humano' como uma verdade eterna, algo constante em meio a todo turbilhão, uma medida segura das coisas.\n\nMas tudo o que o filósofo enuncia sobre o homem não passa, no fundo, de um testemunho sobre o homem de um período muito restrito de tempo. A falta de sentido histórico é o erro hereditário de todos os filósofos.\n\nNão existem fatos eternos, assim como não existem verdades absolutas. — Por isso, daqui em diante, faz-se necessário o filosofar histórico e, com ele, a virtude da modéstia.",
+          "note": "Uma das formulações mais claras do método histórico-genealógico de Nietzsche: desnaturalizar o que parece óbvio e eterno mostrando sua construção no tempo."
+        }
+      ]
+    },
+    {
+      "id": "o-andarilho",
+      "title": "O Andarilho e a Filosofia da Manhã",
+      "stephanus": "§638",
+      "summary": "A bela conclusão do primeiro volume: quem conquista liberdade da razão vive como um andarilho — não em busca de um destino final único, mas atento às surpresas da estrada.",
+      "pairs": [
+        {
+          "stephanus": "§638",
+          "speaker": "Nietzsche",
+          "original": "Der Wanderer. - Wer nur einigermaassen zur Freiheit der Vernunft gekommen ist, kann sich auf Erden nicht anders fühlen, denn als Wanderer, - wenn auch nicht als Reisender nach einem letzten Ziele: denn dieses giebt es nicht. Wohl aber will er zusehen und die Augen dafür offen haben, was Alles in der Welt eigentlich vorgeht; desshalb darf er sein Herz nicht allzufest an alles Einzelne anhängen; es muss in ihm selber etwas Wanderndes sein, das seine Freude an dem Wechsel und der Vergänglichkeit habe. Freilich werden einem solchen Menschen böse Nächte kommen, wo er müde ist und das Thor der Stadt, welche ihm Rast bieten sollte, verschlossen findet; vielleicht, dass noch dazu, wie im Orient, die Wüste bis an das Thor reicht, dass die Raubthiere bald ferner bald näher her heulen, dass ein starker Wind sich erhebt, dass Räuber ihm seine Zugthiere wegführen. Dann sinkt für ihn wohl die schreckliche Nacht wie eine zweite Wüste auf die Wüste, und sein Herz wird des Wanderns müde. Geht ihm dann die Morgensonne auf, glühend wie eine Gottheit des Zornes, öffnet sich die Stadt, so sieht er in den Gesichtern der hier Hausenden vielleicht noch mehr Wüste, Schmutz, Trug, Unsicherheit, als vor den Thoren - und der Tag ist fast schlimmer, als die Nacht. So mag es wohl einmal dem Wanderer ergehen; aber dann kommen, als Entgelt, die wonnevollen Morgen anderer Gegenden und Tage, wo er schon im Grauen des Lichtes die Musenschwärme im Nebel des Gebirges nahe an sich vorübertanzen sieht, wo ihm nachher, wenn er still, in dem Gleichmaass der Vormittagsseele, unter Bäumen sich ergeht, aus deren Wipfeln und Laubverstecken heraus lauter gute und helle Dinge zugeworfen werden, die Geschenke aller jener freien Geister, die in Berg, Wald und Einsamkeit zu Hause sind und welche, gleich ihm, in ihrer bald fröhlichen bald nachdenklichen Weise, Wanderer und Philosophen sind. Geboren aus den Geheimnissen der Frühe, sinnen sie darüber nach, wie der Tag zwischen dem zehnten und zwölften Glockenschlage ein so reines, durchleuchtetes, verklärt-heiteres Gesicht haben könne: - sie suchen die Philosophie des Vormittages.",
+          "pt": "O andarilho. — Quem alcançou ao menos em certa medida a liberdade da razão não pode sentir-se sobre a terra senão como um andarilho — embora não como um viajante rumo a um objetivo último, pois este não existe. Mas ele certamente quer observar bem e manter os olhos abertos para tudo o que realmente se passa no mundo.\n\nTal homem passará por noites escuras e horas amargas no deserto; mas então virão as manhãs alegres de outras paragens e de outros dias — quando, ainda sob a bruma matinal, verá as musas passarem dançando pelos montes.\n\nE mais tarde, quando passear tranquilamente sob o sol da manhã, cairão ao seu redor todas as boas e claras coisas — presentes daqueles espíritos livres que habitam montanhas, florestas e solidões: eles buscam a filosofia da manhã.",
+          "note": "A metáfora do 'andarilho' (Wanderer) sintetiza o ethos do espírito livre: abandonar a nostalgia de dogmas definitivos em favor da curiosidade, da leveza e da lucidez experimental."
+        }
+      ]
+    }
+  ]
+}

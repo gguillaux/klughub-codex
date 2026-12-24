@@ -30,23 +30,23 @@ export function initSearch({ catalog, glossary }) {
     ...catalog.works.map((w) => ({
       kind: "Obra",
       title: w.title,
-      snippet: `${w.greekTitle} (${w.stephanusRange}) — ${w.summary}`,
-      tokens: normalize(`${w.title} ${w.englishTitle} ${w.greekTitle} ${w.summary} ${(w.themes || []).join(" ")}`),
+      snippet: `${w.greekTitle} (${w.stephanusRange || w.structureLabel || w.date}) — ${w.summary}`,
+      tokens: normalize(`${w.title} ${w.englishTitle} ${w.greekTitle} ${w.authorName || ""} ${w.summary} ${(w.themes || []).join(" ")}`),
       action: () => navigate(`#/obra/${w.slug}`),
     })),
     ...catalog.works.map((w) => ({
       kind: "Bilíngue",
       title: `${w.title} — Leitura Bilíngue (IA)`,
-      snippet: `Trechos comentados em PT-BR + original de domínio público (${w.stephanusRange}).`,
-      tokens: normalize(`bilingue traducao ia leitura ${w.title} ${w.englishTitle}`),
+      snippet: `Trechos comentados em PT-BR + texto original (${w.stephanusRange || w.structureLabel || w.date}).`,
+      tokens: normalize(`bilingue traducao ia leitura ${w.title} ${w.englishTitle} ${w.authorName || ""}`),
       action: () => navigate(`#/obra/${w.slug}/leitura`),
     })),
     ...catalog.works.flatMap((w) =>
       (w.canonicalHighlights || []).map((h) => ({
         kind: "Passagem",
         title: `${h.title} (${w.title})`,
-        snippet: `Stephanus ${h.stephanus} — ${h.snippet}`,
-        tokens: normalize(`${h.title} ${h.stephanus} ${h.snippet} ${w.title} passagem trecho`),
+        snippet: `${h.stephanus} — ${h.snippet}`,
+        tokens: normalize(`${h.title} ${h.stephanus} ${h.snippet} ${w.title} ${w.authorName || ""} passagem trecho`),
         action: () => navigate(h.tab === "leitura" ? `#/obra/${w.slug}/leitura` : `#/obra/${w.slug}`),
       }))
     ),

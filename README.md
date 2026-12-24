@@ -4,57 +4,58 @@
 
 Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem necessidade de bundler ou etapas complexas de compilação.
 
-## O que esta Edição I (Platão) inclui
+## O que esta Edição II (Platão & Nietzsche) inclui
 
-- **4 diálogos essenciais de Platão**:
-  - **Apologia de Sócrates** (`17a–42a`, Gutenberg `#1656`)
-  - **O Banquete** (`172a–223d`, Gutenberg `#1600`)
-  - **Fedro** (`227a–279c`, Gutenberg `#1636`)
-  - **A República** (`327a–621d`, Livros I–X, Gutenberg `#1497`)
+- **Edição I — Platão (4 diálogos · Original em Grego Antigo):**
+  - **Apologia de Sócrates** (`17a–42a`, Gutenberg `#1656` + Perseus OCT)
+  - **O Banquete** (`172a–223d`, Gutenberg `#1600` + Perseus OCT)
+  - **Fedro** (`227a–279c`, Gutenberg `#1636` + Perseus OCT)
+  - **A República** (`327a–621d`, Livros I–X, Gutenberg `#1497` + Perseus OCT)
+- **Edição II — Friedrich Nietzsche (6 obras · Original em Alemão):**
+  - **O Nascimento da Tragédia** (1872, Gutenberg `#7206`)
+  - **Humano, Demasiado Humano** (1878, Gutenberg `#7207`)
+  - **Assim Falou Zaratustra** (1883–1885, Gutenberg `#7205`)
+  - **Além do Bem e do Mal** (1886, Gutenberg `#7204`)
+  - **Genealogia da Moral** (1887, Nietzsche Source `eKGWB/GM`)
+  - **Ecce Homo** (1888, Gutenberg `#7202`)
 - **3 modos de estudo por obra**:
-  1. **Estudo & Análise:** artigo didático em Markdown com contexto histórico, tabelas, callouts e links para o glossário.
-  2. **Leitura Bilíngue (IA + Original):** trechos canônicos lado a lado (Português traduzido por IA + Inglês em domínio público de Benjamin Jowett), com paginação Stephanus e notas analíticas.
-  3. **Texto Integral (Domínio Público):** obra completa (~175 mil palavras no total) com seletor de seções/livros, busca interna e links para o original em grego no GitHub (`classicaholic/Plato` e `jtauber/plato-texts`).
-- **5 ilustrações / simuladores interativos em JS/SVG**:
-  - Julgamento de Sócrates & Simulador do *Elenchus*
-  - A Biga Alada & o *Phármakon* (Oralidade × Escrita × IA)
-  - Escada de Eros (Diotima) & Comparador dos 7 Oradores
-  - Alma Tripartite × Pólis & Ciclo dos 5 Regimes
-  - Alegoria da Caverna & Linha Dividida
-- **Navegação hierárquica (drilldown)** na barra lateral: obras de cada filósofo aninhadas diretamente sob o autor, com atalhos rápidos para `Estudo & Análise`, `Leitura Bilíngue (IA)` e `Texto Integral`.
-- **Carregamento resiliente**: resolução de URLs via `import.meta.url` e bundle de fallback `data/articles.json` caso o carregamento direto de `.md` falhe.
-- **Glossário filosófico interativo** com 25 conceitos gregos transliterados (modais inline + página dedicada com busca sem acentos).
-- **3 temas de leitura** (Pergaminho Claro, Sépia Clássico e Códice Noturno), botão **Copiar citação** no leitor bilíngue, persistência da última seção lida e busca global (`Ctrl+K` ou `/`) com passagens canônicas.
-- **Roadmap pronto para Friedrich Nietzsche** (conectado aos vídeos do canal `@klughub` sobre *Assim Falou Zaratustra* e *O Nascimento da Tragédia*).
+  1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
+  2. **Leitura Bilíngue (IA + Original):** trechos canônicos lado a lado entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche) e tradução didática por IA em PT-BR, com notas analíticas.
+  3. **Texto Integral (Domínio Público):** obras completas (**~520 mil palavras** somadas) com seletor de seções/livros e busca interna.
+- **9 ilustrações / simuladores interativos em JS/SVG**:
+  - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
+  - Nietzsche: Balança Apolíneo × Dionisíaco, As 3 Fases Filosóficas (1872–1888), As Três Metamorfoses do Espírito, Inversão Genealógica dos Valores.
+- **Glossário filosófico interativo** com **40 conceitos** (Grego Antigo, Alemão e Latim) com busca sem acentos e modais inline.
+- **3 temas de leitura** (Pergaminho Claro, Sépia Clássico e Códice Noturno), seletor tipográfico (**Editorial / Livro / Sans**), anti-halation no modo escuro, botão **Copiar citação** e busca global (`Ctrl+K` ou `/`).
 
 ## Estrutura do Projeto
 
 ```text
 klughub-codex/
-├── index.html                  # Shell semântico da wiki + favicon SVG inline
-├── .nojekyll                   # Desativa Jekyll no GitHub Pages
-├── .gitignore                  # Ignora caches Python, _site e arquivos locais
-├── .github/workflows/pages.yml # Deploy limpo (_site/) no GitHub Pages
-├── styles/                     # Design system (tokens, base, layout, components)
-├── js/                         # Engine ES Modules (router, markdown, reader, search, glossary)
-│   └── visuals/                # 5 ilustrações/simuladores interativos em SVG/JS (IDs escopados)
-├── content/                    # Artigos editoriais em Markdown (sobre, filósofos, obras)
+├── index.html                   # Shell semântico + favicon SVG + Google Fonts
+├── .nojekyll                    # Desativa Jekyll no GitHub Pages
+├── .gitignore                   # Ignora caches Python, .cache e _site
+├── .github/workflows/pages.yml  # Deploy limpo (_site/) no GitHub Pages
+├── styles/                      # Design system (tokens, base, layout, components)
+├── js/                          # Engine ES Modules (router, markdown, reader, search, glossary)
+│   └── visuals/                 # 9 ilustrações/simuladores interativos em SVG/JS
+├── content/                     # 13 artigos editoriais em Markdown (sobre, 2 filósofos, 10 obras)
 ├── data/
-│   ├── catalog.json            # Metadados do site, filósofos, obras e passagens canônicas
-│   ├── glossary.json           # 25 termos gregos com definições
-│   ├── articles.json           # Bundle de fallback dos artigos Markdown
-│   ├── bilingual/              # Edições bilíngues comentadas (PT-BR IA + EN domínio público)
-│   └── sources/                # Textos integrais estruturados do Project Gutenberg
+│   ├── catalog.json             # Metadados do site, filósofos, 10 obras e passagens canônicas
+│   ├── glossary.json            # 40 termos em Grego Antigo, Alemão e Latim
+│   ├── articles.json            # Bundle de fallback dos 13 artigos Markdown
+│   ├── bilingual/               # 10 edições bilíngues comentadas (Original + PT-BR IA)
+│   └── sources/                 # 10 textos integrais em domínio público
 └── scripts/
-    ├── fetch_sources.py        # Baixa e estrutura obras do Project Gutenberg (stdlib Python)
-    ├── build_bilingual.py      # Reconstrói os arquivos bilíngues a partir de data/sources/
+    ├── fetch_sources.py         # Baixa os 4 diálogos de Platão (Gutenberg EN)
+    ├── fetch_nietzsche.py       # Baixa as 6 obras de Nietzsche (Gutenberg DE + eKGWB/GM)
+    ├── build_bilingual.py       # Constrói bilíngues de Platão (Grego Antigo Perseus OCT)
+    ├── build_bilingual_nietzsche.py # Constrói bilíngues de Nietzsche (Alemão Original)
     ├── build_articles_bundle.py # Atualiza data/articles.json após editar content/**/*.md
-    └── translate_gemini.py     # Pipeline opcional para traduzir obras inteiras via Gemini
+    └── translate_gemini.py      # Pipeline opcional de tradução integral via Gemini (EN/DE → PT-BR)
 ```
 
 ## Como rodar localmente
-
-Por usar `fetch()` e ES Modules, abra a pasta via servidor HTTP local:
 
 ```bash
 python3 -m http.server 8000
@@ -62,51 +63,21 @@ python3 -m http.server 8000
 
 Depois acesse `http://localhost:8000`.
 
-## Como publicar no GitHub Pages
+## Scripts úteis
 
-1. Faça commit e `git push origin main` das alterações.
-2. No GitHub, acesse **Settings → Pages**.
-3. Em **Source**, selecione **GitHub Actions** (o workflow `.github/workflows/pages.yml` publicará automaticamente o site).
-4. A wiki ficará disponível em `https://gguillaux.github.io/klughub-codex/`.
-
-## Atualizando fontes e gerando traduções integrais por IA
-
-### Re-baixar textos do Project Gutenberg
 ```bash
-python3 scripts/fetch_sources.py
-# ou apenas uma obra:
-python3 scripts/fetch_sources.py --only apologia-de-socrates
-```
+# Atualizar bundle de artigos após editar content/**/*.md
+python3 -B scripts/build_articles_bundle.py
 
-### Atualizar o bundle de artigos Markdown
-Sempre que editar ou criar arquivos em `content/**/*.md`, regenere `data/articles.json`:
-```bash
-python3 scripts/build_articles_bundle.py
-```
-
-### Traduzir uma obra inteira para PT-BR com Gemini (opcional)
-```bash
+# Traduzir uma obra inteira para PT-BR com Gemini (opcional; suporta EN e DE)
 pip install google-genai
 export GEMINI_API_KEY="sua-chave"
-python3 scripts/translate_gemini.py apologia-de-socrates
+python3 -B scripts/translate_gemini.py genealogia-da-moral
 ```
-
-O script salva em `data/translations/<slug>.json` e ativa automaticamente `hasFullTranslation: true` em `data/catalog.json`, exibindo o seletor `EN (Original) / PT-BR (IA)` na aba **Texto Integral**.
-
-## Como adicionar Friedrich Nietzsche (Edição II)
-
-Os IDs do Project Gutenberg já estão mapeados em `scripts/fetch_sources.py` (`FUTURE_NIETZSCHE_WORKS`):
-- *Assim Falou Zaratustra* (`#1998`)
-- *O Nascimento da Tragédia* (`#51356`)
-- *Além do Bem e do Mal* (`#4363`)
-
-Para ativar:
-1. Mova as obras desejadas para `WORKS` em `scripts/fetch_sources.py` ajustando `startMarker`/`hasBooks` e execute o script.
-2. Crie `content/obras/<slug>.md` e `data/bilingual/<slug>.json`.
-3. Registre as obras em `data/catalog.json` e mude o status de `nietzsche` de `"coming_soon"` para `"active"`.
 
 ## Licença e Fontes
 
 - Código e artigos editoriais do **Klughub Codex**: **MIT License** (ver [LICENSE](./LICENSE)).
-- Textos integrais em inglês de Platão: **Domínio Público** via [Project Gutenberg](https://www.gutenberg.org/) (traduções de Benjamin Jowett).
-- Referências em grego antigo: [`classicaholic/Plato`](https://github.com/classicaholic/Plato) (Perseus Digital Library) e [`jtauber/plato-texts`](https://github.com/jtauber/plato-texts).
+- **Platão — Grego Antigo:** John Burnet (*Platonis Opera*, Oxford Classical Texts) via [Perseus Digital Library](https://www.perseus.tufts.edu/) (CC BY-SA 4.0) e [`classicaholic/Plato`](https://github.com/classicaholic/Plato).
+- **Platão — Inglês (Texto Integral):** Benjamin Jowett via [Project Gutenberg](https://www.gutenberg.org/) (`#1656`, `#1600`, `#1636`, `#1497`).
+- **Nietzsche — Alemão:** [Project Gutenberg](https://www.gutenberg.org/) (`#7202`, `#7204`, `#7205`, `#7206`, `#7207`) e [Nietzsche Source (eKGWB/GM)](https://www.nietzschesource.org/eKGWB/GM).

@@ -7,7 +7,7 @@
     "channelUrl": "https://www.youtube.com/@klughub",
     "channelBio": "Filosofia, literatura, economia, humanidades e finanças impulsionadas por Inteligência Artificial Generativa.",
     "repoUrl": "https://github.com/gguillaux/klughub-codex",
-    "edition": "Edição I · Platão",
+    "edition": "Edição II · Platão & Nietzsche",
     "language": "pt-BR"
   },
   "philosophers": [
@@ -32,30 +32,10 @@
       "greekName": "Φρ. Νίτσε",
       "dates": "1844–1900",
       "origin": "Röcken, Prússia (Alemanha)",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Filosofia Contemporânea",
-      "summary": "Filólogo e crítico radical do platonismo, da moral tradicional e do niilismo. Já explorado em vídeos do canal @klughub (Assim Falou Zaratustra e O Nascimento da Tragédia).",
-      "worksCount": 0,
-      "plannedWorks": [
-        {
-          "title": "O Nascimento da Tragédia",
-          "year": "1872",
-          "gutenbergId": 51356,
-          "onChannel": true
-        },
-        {
-          "title": "Assim Falou Zaratustra",
-          "year": "1883–1885",
-          "gutenbergId": 1998,
-          "onChannel": true
-        },
-        {
-          "title": "Além do Bem e do Mal",
-          "year": "1886",
-          "gutenbergId": 4363,
-          "onChannel": false
-        }
-      ],
+      "summary": "Filólogo, crítico radical do platonismo, da moral tradicional e do niilismo. Seis obras essenciais com originais em alemão, tradução comentada por IA e diagramas interativos — conectadas aos vídeos do canal @klughub.",
+      "worksCount": 6,
       "contentPath": "./content/filosofos/nietzsche.md",
       "accent": "#9e3b2e",
       "quote": "Para onde foram os deuses? Vou dizer-vos: nós os matamos!",
@@ -76,25 +56,62 @@
       "readTimeMinutes": 35,
       "difficulty": "Introdutório",
       "summary": "O discurso de defesa de Sócrates perante o tribunal ateniense de 500 juízes. Um manifesto sobre o exame de consciência, a ignorância consciente e a fidelidade à verdade até a morte.",
-      "themes": ["Ética", "Método Socrático", "Justiça", "Cidadania", "Morte"],
-      "keyConcepts": ["elenchus", "aporia", "daimonion", "sophia", "arete"],
-      "diagrams": ["trial"],
+      "themes": [
+        "Ética",
+        "Método Socrático",
+        "Justiça",
+        "Cidadania",
+        "Morte"
+      ],
+      "keyConcepts": [
+        "elenchus",
+        "aporia",
+        "daimonion",
+        "sophia",
+        "arete"
+      ],
+      "diagrams": [
+        "trial"
+      ],
       "contentPath": "./content/obras/apologia-de-socrates.md",
       "bilingualPath": "./data/bilingual/apologia-de-socrates.json",
       "sourcePath": "./data/sources/apologia-de-socrates.json",
       "translationPath": "./data/translations/apologia-de-socrates.json",
       "hasFullTranslation": false,
       "canonicalHighlights": [
-        { "title": "Oráculo de Delfos", "stephanus": "20e–21d", "tab": "leitura", "snippet": "A profetisa pítia e a origem da 'sabedoria humana' de Sócrates." },
-        { "title": "Interrogatório de Meleto", "stephanus": "24c–24e", "tab": "leitura", "snippet": "Exemplo clássico de elenchus no tribunal ateniense." },
-        { "title": "O Tavão de Atenas", "stephanus": "30e–31e", "tab": "leitura", "snippet": "O papel crítico do filósofo e a atuação do daimonion." },
-        { "title": "A Vida Não Examinada", "stephanus": "37e–38b", "tab": "leitura", "snippet": "A recusa do silêncio e do exílio após o veredicto de culpa." }
+        {
+          "title": "Oráculo de Delfos",
+          "stephanus": "20e–21d",
+          "tab": "leitura",
+          "snippet": "A profetisa pítia e a origem da 'sabedoria humana' de Sócrates."
+        },
+        {
+          "title": "Interrogatório de Meleto",
+          "stephanus": "24c–24e",
+          "tab": "leitura",
+          "snippet": "Exemplo clássico de elenchus no tribunal ateniense."
+        },
+        {
+          "title": "O Tavão de Atenas",
+          "stephanus": "30e–31e",
+          "tab": "leitura",
+          "snippet": "O papel crítico do filósofo e a atuação do daimonion."
+        },
+        {
+          "title": "A Vida Não Examinada",
+          "stephanus": "37e–38b",
+          "tab": "leitura",
+          "snippet": "A recusa do silêncio e do exílio após o veredicto de culpa."
+        }
       ],
       "gutenbergId": 1656,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1656",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg002.perseus-grc2.html",
       "wordCountEn": 11383,
-      "accent": "#9e5a2b"
+      "accent": "#9e5a2b",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg002.perseus-grc2.html",
+      "originalTextLabel": "Texto grego (GitHub)"
     },
     {
       "slug": "o-banquete",
@@ -109,25 +126,62 @@
       "readTimeMinutes": 65,
       "difficulty": "Intermediário",
       "summary": "Durante um banquete em homenagem ao poeta Agatão, sete oradores elogiam Eros — culminando na fala de Diotima sobre o amor como desejo da beleza eterna e na confissão embriagada de Alcibíades.",
-      "themes": ["Amor (Eros)", "Beleza", "Filosofia", "Retórica", "Desejo"],
-      "keyConcepts": ["eros", "eidos", "kalokagathia", "maieutica", "daimonion"],
-      "diagrams": ["eros-ladder"],
+      "themes": [
+        "Amor (Eros)",
+        "Beleza",
+        "Filosofia",
+        "Retórica",
+        "Desejo"
+      ],
+      "keyConcepts": [
+        "eros",
+        "eidos",
+        "kalokagathia",
+        "maieutica",
+        "daimonion"
+      ],
+      "diagrams": [
+        "eros-ladder"
+      ],
       "contentPath": "./content/obras/o-banquete.md",
       "bilingualPath": "./data/bilingual/o-banquete.json",
       "sourcePath": "./data/sources/o-banquete.json",
       "translationPath": "./data/translations/o-banquete.json",
       "hasFullTranslation": false,
       "canonicalHighlights": [
-        { "title": "Mito dos Andróginos (Aristófanes)", "stephanus": "189c–193d", "tab": "estudo", "snippet": "O amor como busca pela metade perdida." },
-        { "title": "Diotima: Poros e Pênia", "stephanus": "202d–204c", "tab": "leitura", "snippet": "Eros como daimon intermediário e retrato do filósofo." },
-        { "title": "A Escada de Eros", "stephanus": "210e–212a", "tab": "leitura", "snippet": "Ascensão em seis degraus do belo corpo à Beleza em Si." },
-        { "title": "Alcibíades e os Silenos", "stephanus": "215a–216c", "tab": "leitura", "snippet": "Elogio embriagado a Sócrates: feio por fora, divino por dentro." }
+        {
+          "title": "Mito dos Andróginos (Aristófanes)",
+          "stephanus": "189c–193d",
+          "tab": "estudo",
+          "snippet": "O amor como busca pela metade perdida."
+        },
+        {
+          "title": "Diotima: Poros e Pênia",
+          "stephanus": "202d–204c",
+          "tab": "leitura",
+          "snippet": "Eros como daimon intermediário e retrato do filósofo."
+        },
+        {
+          "title": "A Escada de Eros",
+          "stephanus": "210e–212a",
+          "tab": "leitura",
+          "snippet": "Ascensão em seis degraus do belo corpo à Beleza em Si."
+        },
+        {
+          "title": "Alcibíades e os Silenos",
+          "stephanus": "215a–216c",
+          "tab": "leitura",
+          "snippet": "Elogio embriagado a Sócrates: feio por fora, divino por dentro."
+        }
       ],
       "gutenbergId": 1600,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1600",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg011.perseus-grc2.html",
       "wordCountEn": 22118,
-      "accent": "#8c3b5b"
+      "accent": "#8c3b5b",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg011.perseus-grc2.html",
+      "originalTextLabel": "Texto grego (GitHub)"
     },
     {
       "slug": "fedro",
@@ -142,25 +196,63 @@
       "readTimeMinutes": 70,
       "difficulty": "Intermediário",
       "summary": "À sombra de um plátano fora dos muros de Atenas, Sócrates e Fedro debatem amor, loucura divina, a biga alada da alma, retórica verdadeira e o perigo da escrita como tecnologia da memória.",
-      "themes": ["Retórica", "Alma", "Memória & Escrita", "Eros", "Tecnologia"],
-      "keyConcepts": ["pharmakon", "anamnesis", "eros", "logistikon", "thymos", "epithymia"],
-      "diagrams": ["chariot"],
+      "themes": [
+        "Retórica",
+        "Alma",
+        "Memória & Escrita",
+        "Eros",
+        "Tecnologia"
+      ],
+      "keyConcepts": [
+        "pharmakon",
+        "anamnesis",
+        "eros",
+        "logistikon",
+        "thymos",
+        "epithymia"
+      ],
+      "diagrams": [
+        "chariot"
+      ],
       "contentPath": "./content/obras/fedro.md",
       "bilingualPath": "./data/bilingual/fedro.json",
       "sourcePath": "./data/sources/fedro.json",
       "translationPath": "./data/translations/fedro.json",
       "hasFullTranslation": false,
       "canonicalHighlights": [
-        { "title": "Alegoria da Biga Alada", "stephanus": "246a–246c", "tab": "leitura", "snippet": "Cocheiro (Logistikón), Cavalo Branco (Thymós) e Cavalo Negro (Epithymía)." },
-        { "title": "As Quatro Loucuras Divinas", "stephanus": "244a–245b", "tab": "estudo", "snippet": "Profética, mística, poética e erótica — a inspiração além do cálculo frio." },
-        { "title": "Mito de Theuth e o Phármakon", "stephanus": "274c–275e", "tab": "leitura", "snippet": "A crítica à escrita como tecnologia da memória — paralelos com a IA generativa." },
-        { "title": "Imortalidade da Alma como Automovimento", "stephanus": "245c–245e", "tab": "leitura", "snippet": "A prova conceitual da alma como princípio que se move por si mesmo." }
+        {
+          "title": "Alegoria da Biga Alada",
+          "stephanus": "246a–246c",
+          "tab": "leitura",
+          "snippet": "Cocheiro (Logistikón), Cavalo Branco (Thymós) e Cavalo Negro (Epithymía)."
+        },
+        {
+          "title": "As Quatro Loucuras Divinas",
+          "stephanus": "244a–245b",
+          "tab": "estudo",
+          "snippet": "Profética, mística, poética e erótica — a inspiração além do cálculo frio."
+        },
+        {
+          "title": "Mito de Theuth e o Phármakon",
+          "stephanus": "274c–275e",
+          "tab": "leitura",
+          "snippet": "A crítica à escrita como tecnologia da memória — paralelos com a IA generativa."
+        },
+        {
+          "title": "Imortalidade da Alma como Automovimento",
+          "stephanus": "245c–245e",
+          "tab": "leitura",
+          "snippet": "A prova conceitual da alma como princípio que se move por si mesmo."
+        }
       ],
       "gutenbergId": 1636,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1636",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg012.perseus-grc2.html",
       "wordCountEn": 23043,
-      "accent": "#2d6a62"
+      "accent": "#2d6a62",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg012.perseus-grc2.html",
+      "originalTextLabel": "Texto grego (GitHub)"
     },
     {
       "slug": "a-republica",
@@ -175,28 +267,469 @@
       "readTimeMinutes": 360,
       "difficulty": "Avançado",
       "summary": "Em dez livros monumentais, Platão investiga o que é a justiça na alma e na cidade ideal — reunindo a Alma Tripartite, a Linha Dividida, a Alegoria da Caverna, o ciclo dos regimes e a crítica à mimese.",
-      "themes": ["Política", "Justiça", "Epistemologia", "Educação", "Estética"],
-      "keyConcepts": ["dikaiosyne", "polis", "eidos", "noesis", "dianoia", "pistis", "eikasia", "mimesis"],
-      "diagrams": ["tripartite", "cave"],
+      "themes": [
+        "Política",
+        "Justiça",
+        "Epistemologia",
+        "Educação",
+        "Estética"
+      ],
+      "keyConcepts": [
+        "dikaiosyne",
+        "polis",
+        "eidos",
+        "noesis",
+        "dianoia",
+        "pistis",
+        "eikasia",
+        "mimesis"
+      ],
+      "diagrams": [
+        "tripartite",
+        "cave"
+      ],
       "contentPath": "./content/obras/a-republica.md",
       "bilingualPath": "./data/bilingual/a-republica.json",
       "sourcePath": "./data/sources/a-republica.json",
       "translationPath": "./data/translations/a-republica.json",
       "hasFullTranslation": false,
       "canonicalHighlights": [
-        { "title": "Trasímaco e a Justiça do Mais Forte", "stephanus": "338c–338d", "tab": "leitura", "snippet": "O desafio realista que inaugura toda A República." },
-        { "title": "O Anel de Giges", "stephanus": "359b–360d", "tab": "leitura", "snippet": "Experimento mental sobre invisibilidade, impunidade e moralidade." },
-        { "title": "Alma Tripartite e Virtudes", "stephanus": "435b–435c", "tab": "leitura", "snippet": "Simetria entre razão, brio e apetite na alma e na pólis." },
-        { "title": "Analogia do Sol e Linha Dividida", "stephanus": "508a–511e", "tab": "leitura", "snippet": "A Ideia do Bem como fonte de verdade e inteligibilidade." },
-        { "title": "Alegoria da Caverna", "stephanus": "514a–517c", "tab": "leitura", "snippet": "Educação como conversão do olhar das sombras para a luz." },
-        { "title": "Ciclo dos 5 Regimes Políticos", "stephanus": "544c–545d", "tab": "leitura", "snippet": "Da aristocracia dos sábios até a tirania." },
-        { "title": "As Três Camas (Mímesis) e Mito de Er", "stephanus": "597b–621d", "tab": "leitura", "snippet": "Crítica à arte imitativa e escolha do destino no Livro X." }
+        {
+          "title": "Trasímaco e a Justiça do Mais Forte",
+          "stephanus": "338c–338d",
+          "tab": "leitura",
+          "snippet": "O desafio realista que inaugura toda A República."
+        },
+        {
+          "title": "O Anel de Giges",
+          "stephanus": "359b–360d",
+          "tab": "leitura",
+          "snippet": "Experimento mental sobre invisibilidade, impunidade e moralidade."
+        },
+        {
+          "title": "Alma Tripartite e Virtudes",
+          "stephanus": "435b–435c",
+          "tab": "leitura",
+          "snippet": "Simetria entre razão, brio e apetite na alma e na pólis."
+        },
+        {
+          "title": "Analogia do Sol e Linha Dividida",
+          "stephanus": "508a–511e",
+          "tab": "leitura",
+          "snippet": "A Ideia do Bem como fonte de verdade e inteligibilidade."
+        },
+        {
+          "title": "Alegoria da Caverna",
+          "stephanus": "514a–517c",
+          "tab": "leitura",
+          "snippet": "Educação como conversão do olhar das sombras para a luz."
+        },
+        {
+          "title": "Ciclo dos 5 Regimes Políticos",
+          "stephanus": "544c–545d",
+          "tab": "leitura",
+          "snippet": "Da aristocracia dos sábios até a tirania."
+        },
+        {
+          "title": "As Três Camas (Mímesis) e Mito de Er",
+          "stephanus": "597b–621d",
+          "tab": "leitura",
+          "snippet": "Crítica à arte imitativa e escolha do destino no Livro X."
+        }
       ],
       "gutenbergId": 1497,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1497",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg030.perseus-grc2.html",
       "wordCountEn": 118326,
-      "accent": "#2f5f98"
+      "accent": "#2f5f98",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg030.perseus-grc2.html",
+      "originalTextLabel": "Texto grego (GitHub)"
+    },
+    {
+      "slug": "o-nascimento-da-tragedia",
+      "philosopher": "nietzsche",
+      "authorName": "Friedrich Nietzsche",
+      "order": 1,
+      "title": "O Nascimento da Tragédia",
+      "greekTitle": "Die Geburt der Tragödie",
+      "englishTitle": "The Birth of Tragedy",
+      "period": "Fase Juvenil (Estética & Filologia)",
+      "date": "1872",
+      "structureLabel": "Seções §1–§25 + Autocrítica",
+      "readTimeMinutes": 80,
+      "difficulty": "Intermediário",
+      "summary": "A estreia arrebatadora de Nietzsche: a tragédia grega nasce da união entre o Apolíneo (forma, sonho) e o Dionisíaco (música, êxtase) — e entra em declínio sob o racionalismo socrático.",
+      "themes": [
+        "Estética",
+        "Tragédia Grega",
+        "Sócrates",
+        "Música",
+        "Cultura"
+      ],
+      "keyConcepts": [
+        "apolineo",
+        "dionisiaco",
+        "morte-de-deus"
+      ],
+      "diagrams": [
+        "apollo-dionysus"
+      ],
+      "contentPath": "./content/obras/o-nascimento-da-tragedia.md",
+      "bilingualPath": "./data/bilingual/o-nascimento-da-tragedia.json",
+      "sourcePath": "./data/sources/o-nascimento-da-tragedia.json",
+      "translationPath": "./data/translations/o-nascimento-da-tragedia.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Apolíneo e Dionisíaco",
+          "stephanus": "§1",
+          "tab": "leitura",
+          "snippet": "A dualidade estética de Apolo (sonho) e Dioniso (embriaguez)."
+        },
+        {
+          "title": "Eurípides e o Socratismo Estético",
+          "stephanus": "§12",
+          "tab": "leitura",
+          "snippet": "Como o racionalismo socrático substituiu o mistério trágico."
+        },
+        {
+          "title": "Tentativa de Autocrítica",
+          "stephanus": "Autocrítica, §1",
+          "tab": "leitura",
+          "snippet": "Nietzsche revisita sua estreia em 1886."
+        }
+      ],
+      "gutenbergId": 7206,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/7206",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/7206",
+      "originalTextLabel": "Original em Alemão (#7206)",
+      "wordCountEn": 41972,
+      "accent": "#9e3b2e"
+    },
+    {
+      "slug": "humano-demasiado-humano",
+      "philosopher": "nietzsche",
+      "authorName": "Friedrich Nietzsche",
+      "order": 2,
+      "title": "Humano, Demasiado Humano",
+      "greekTitle": "Menschliches, Allzumenschliches",
+      "englishTitle": "Human, All Too Human",
+      "period": "Fase Intermediária (Espírito Livre)",
+      "date": "1878",
+      "structureLabel": "638 Aforismos (Vol. I)",
+      "readTimeMinutes": 140,
+      "difficulty": "Intermediário",
+      "summary": "O grande livro de ruptura: Nietzsche abandona a metafísica romântica e inaugura a 'química dos conceitos' e a filosofia histórica do espírito livre e do andarilho.",
+      "themes": [
+        "Espírito Livre",
+        "Psicologia",
+        "História",
+        "Ciência",
+        "Crítica da Metafísica"
+      ],
+      "keyConcepts": [
+        "espirito-livre",
+        "genealogia",
+        "perspectivismo"
+      ],
+      "diagrams": [
+        "free-spirit"
+      ],
+      "contentPath": "./content/obras/humano-demasiado-humano.md",
+      "bilingualPath": "./data/bilingual/humano-demasiado-humano.json",
+      "sourcePath": "./data/sources/humano-demasiado-humano.json",
+      "translationPath": "./data/translations/humano-demasiado-humano.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Química dos Conceitos e Sentimentos",
+          "stephanus": "§1",
+          "tab": "leitura",
+          "snippet": "Como valores sublimes emergem de impulsos humanos."
+        },
+        {
+          "title": "Erro Hereditário dos Filósofos",
+          "stephanus": "§2",
+          "tab": "leitura",
+          "snippet": "A crítica à falta de sentido histórico na filosofia."
+        },
+        {
+          "title": "O Andarilho e a Filosofia da Manhã",
+          "stephanus": "§638",
+          "tab": "leitura",
+          "snippet": "O ethos curioso e experimental do espírito livre."
+        }
+      ],
+      "gutenbergId": 7207,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/7207",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/7207",
+      "originalTextLabel": "Original em Alemão (#7207)",
+      "wordCountEn": 85818,
+      "accent": "#6b5a34"
+    },
+    {
+      "slug": "assim-falou-zaratustra",
+      "philosopher": "nietzsche",
+      "authorName": "Friedrich Nietzsche",
+      "order": 3,
+      "title": "Assim Falou Zaratustra",
+      "greekTitle": "Also sprach Zarathustra",
+      "englishTitle": "Thus Spoke Zarathustra",
+      "period": "Fase de Maturidade (Poema Filosófico)",
+      "date": "1883–1885",
+      "structureLabel": "Prólogo + 4 Partes",
+      "readTimeMinutes": 150,
+      "difficulty": "Intermediário / Avançado",
+      "summary": "A obra-prima literária de Nietzsche: o profeta Zaratustra desce da montanha para anunciar o Além-do-Homem, as Três Metamorfoses do Espírito, o Último Homem e o Eterno Retorno.",
+      "themes": [
+        "Übermensch",
+        "Eterno Retorno",
+        "Corpo",
+        "Niilismo",
+        "Criação de Valores"
+      ],
+      "keyConcepts": [
+        "ubermensch",
+        "eterno-retorno",
+        "vontade-de-potencia",
+        "morte-de-deus",
+        "niilismo"
+      ],
+      "diagrams": [
+        "metamorphoses"
+      ],
+      "contentPath": "./content/obras/assim-falou-zaratustra.md",
+      "bilingualPath": "./data/bilingual/assim-falou-zaratustra.json",
+      "sourcePath": "./data/sources/assim-falou-zaratustra.json",
+      "translationPath": "./data/translations/assim-falou-zaratustra.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Eu vos ensino o Além-do-Homem",
+          "stephanus": "Prólogo, §3",
+          "tab": "leitura",
+          "snippet": "O homem é algo que deve ser superado."
+        },
+        {
+          "title": "As Três Metamorfoses do Espírito",
+          "stephanus": "Parte I, §1",
+          "tab": "leitura",
+          "snippet": "Camelo, Leão e Criança — do dever à criação."
+        },
+        {
+          "title": "Dos Desprezadores do Corpo",
+          "stephanus": "Parte I, §4",
+          "tab": "leitura",
+          "snippet": "O corpo como 'grande razão' contra o dualismo platônico."
+        },
+        {
+          "title": "O Último Homem",
+          "stephanus": "Prólogo, §5",
+          "tab": "leitura",
+          "snippet": "A crítica profética ao conformismo anestesiado."
+        }
+      ],
+      "gutenbergId": 7205,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/7205",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/7205",
+      "originalTextLabel": "Original em Alemão (#7205)",
+      "wordCountEn": 82954,
+      "accent": "#b55228"
+    },
+    {
+      "slug": "alem-do-bem-e-do-mal",
+      "philosopher": "nietzsche",
+      "authorName": "Friedrich Nietzsche",
+      "order": 4,
+      "title": "Além do Bem e do Mal",
+      "greekTitle": "Jenseits von Gut und Böse",
+      "englishTitle": "Beyond Good and Evil",
+      "period": "Fase de Maturidade (Crítica Conceitual)",
+      "date": "1886",
+      "structureLabel": "Prólogo + 9 Capítulos (§1–§296)",
+      "readTimeMinutes": 115,
+      "difficulty": "Avançado",
+      "summary": "Um 'prelúdio a uma filosofia do futuro' que desmonta os preconceitos dogmáticos dos filósofos, questiona a 'vontade de verdade' e distingue moral dos senhores e moral dos escravos.",
+      "themes": [
+        "Epistemologia",
+        "Perspectivismo",
+        "Moral",
+        "Vontade de Potência",
+        "Psicologia"
+      ],
+      "keyConcepts": [
+        "perspectivismo",
+        "vontade-de-potencia",
+        "transvaloracao",
+        "espirito-livre"
+      ],
+      "diagrams": [
+        "genealogy-morals"
+      ],
+      "contentPath": "./content/obras/alem-do-bem-e-do-mal.md",
+      "bilingualPath": "./data/bilingual/alem-do-bem-e-do-mal.json",
+      "sourcePath": "./data/sources/alem-do-bem-e-do-mal.json",
+      "translationPath": "./data/translations/alem-do-bem-e-do-mal.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A Vontade de Verdade",
+          "stephanus": "§1",
+          "tab": "leitura",
+          "snippet": "Por que queremos a verdade em vez da incerteza?"
+        },
+        {
+          "title": "O Aforismo do Abismo",
+          "stephanus": "§146",
+          "tab": "leitura",
+          "snippet": "Quem luta com monstros e olha para o abismo."
+        },
+        {
+          "title": "Moral dos Senhores e dos Escravos",
+          "stephanus": "§260",
+          "tab": "leitura",
+          "snippet": "As duas gramáticas psicológicas da avaliação moral."
+        }
+      ],
+      "gutenbergId": 7204,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/7204",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/7204",
+      "originalTextLabel": "Original em Alemão (#7204)",
+      "wordCountEn": 58821,
+      "accent": "#4d4c7d"
+    },
+    {
+      "slug": "genealogia-da-moral",
+      "philosopher": "nietzsche",
+      "authorName": "Friedrich Nietzsche",
+      "order": 5,
+      "title": "Genealogia da Moral",
+      "greekTitle": "Zur Genealogie der Moral",
+      "englishTitle": "On the Genealogy of Morality",
+      "period": "Fase de Maturidade (Obra-Prima Analítica)",
+      "date": "1887",
+      "structureLabel": "Prólogo + 3 Dissertações",
+      "readTimeMinutes": 100,
+      "difficulty": "Avançado",
+      "summary": "A obra mais sistemática e influente de Nietzsche: investiga historicamente o Ressentimento, a Má Consciência (culpa/dívida) e o triunfo dos Ideais Ascéticos.",
+      "themes": [
+        "Genealogia",
+        "Ressentimento",
+        "Culpa & Dívida",
+        "Ideal Ascético",
+        "Niilismo"
+      ],
+      "keyConcepts": [
+        "genealogia",
+        "ressentimento",
+        "ma-consciencia",
+        "ideal-ascetico",
+        "niilismo",
+        "transvaloracao"
+      ],
+      "diagrams": [
+        "genealogy-morals"
+      ],
+      "contentPath": "./content/obras/genealogia-da-moral.md",
+      "bilingualPath": "./data/bilingual/genealogia-da-moral.json",
+      "sourcePath": "./data/sources/genealogia-da-moral.json",
+      "translationPath": "./data/translations/genealogia-da-moral.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Desconhecemo-nos a nós mesmos",
+          "stephanus": "Prólogo, §1",
+          "tab": "leitura",
+          "snippet": "Por que cada um é para si mesmo o mais distante."
+        },
+        {
+          "title": "A Rebelião Escrava e o Ressentimento",
+          "stephanus": "Dissertação I, §10",
+          "tab": "leitura",
+          "snippet": "A inversão de 'bom/ruim' em 'bom/mau'."
+        },
+        {
+          "title": "O Animal que Pode Prometer",
+          "stephanus": "Dissertação II, §1",
+          "tab": "leitura",
+          "snippet": "Schuld (culpa e dívida) e a gênese da consciência."
+        },
+        {
+          "title": "O Que Significam os Ideais Ascéticos?",
+          "stephanus": "Dissertação III, §28",
+          "tab": "leitura",
+          "snippet": "O homem prefere querer o nada a não querer."
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/52319",
+      "originalTextUrl": "https://www.nietzschesource.org/eKGWB/GM",
+      "originalTextLabel": "Original eKGWB (Alemão)",
+      "wordCountEn": 45948,
+      "accent": "#7c2d3a"
+    },
+    {
+      "slug": "ecce-homo",
+      "philosopher": "nietzsche",
+      "authorName": "Friedrich Nietzsche",
+      "order": 6,
+      "title": "Ecce Homo",
+      "greekTitle": "Ecce homo: Wie man wird, was man ist",
+      "englishTitle": "Ecce Homo",
+      "period": "Fase Final (Autobiografia Filosófica)",
+      "date": "1888",
+      "structureLabel": "Prólogo + 4 Capítulos",
+      "readTimeMinutes": 65,
+      "difficulty": "Intermediário",
+      "summary": "Escrito às vésperas do colapso de 1889, é o balanço provocador e irônico que Nietzsche faz de toda a sua obra — culminando na fórmula do Amor Fati e em 'Por que sou um destino'.",
+      "themes": [
+        "Autobiografia",
+        "Amor Fati",
+        "Estilo",
+        "Destino",
+        "Autoavaliação"
+      ],
+      "keyConcepts": [
+        "amor-fati",
+        "eterno-retorno",
+        "transvaloracao",
+        "ubermensch"
+      ],
+      "diagrams": [
+        "free-spirit"
+      ],
+      "contentPath": "./content/obras/ecce-homo.md",
+      "bilingualPath": "./data/bilingual/ecce-homo.json",
+      "sourcePath": "./data/sources/ecce-homo.json",
+      "translationPath": "./data/translations/ecce-homo.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Sobretudo, não me confundais!",
+          "stephanus": "Prólogo, §1",
+          "tab": "leitura",
+          "snippet": "A abertura teatral da autobiografia filosófica."
+        },
+        {
+          "title": "Amor Fati",
+          "stephanus": "Inteligente, §10",
+          "tab": "leitura",
+          "snippet": "Não apenas suportar o necessário, mas amá-lo."
+        },
+        {
+          "title": "Eu não sou um homem; sou dinamite",
+          "stephanus": "Destino, §1",
+          "tab": "leitura",
+          "snippet": "Por que Nietzsche recusa discípulos e santificações."
+        }
+      ],
+      "gutenbergId": 7202,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/7202",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/7202",
+      "originalTextLabel": "Original em Alemão (#7202)",
+      "wordCountEn": 30047,
+      "accent": "#9c6615"
     }
   ]
 }

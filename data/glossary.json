@@ -8,7 +8,11 @@
       "category": "Método",
       "short": "Exame dialético por perguntas que testa a coerência das crenças de um interlocutor até revelar contradições.",
       "definition": "O método central de Sócrates nos diálogos iniciais. O interlocutor afirma uma definição (como 'justiça' ou 'piedade'); Sócrates faz perguntas aparentemente simples que extraem premissas aceitas pelo próprio debatedor e mostra que elas entram em choque com a tese original. Não visa humilhar, mas purificar a mente de falsas certezas.",
-      "works": ["apologia-de-socrates", "o-banquete", "a-republica"]
+      "works": [
+        "apologia-de-socrates",
+        "o-banquete",
+        "a-republica"
+      ]
     },
     {
       "id": "aporia",
@@ -18,7 +22,10 @@
       "category": "Método",
       "short": "Impasse produtivo ou 'sem-saída' filosófico que nasce quando descobrimos não saber o que achávamos saber.",
       "definition": "Literalmente 'ausência de caminho'. Em Platão, chegar à aporia é o verdadeiro começo da filosofia: apenas quem reconhece a própria ignorância sente o impulso genuíno de buscar o conhecimento verdadeiro.",
-      "works": ["apologia-de-socrates", "o-banquete"]
+      "works": [
+        "apologia-de-socrates",
+        "o-banquete"
+      ]
     },
     {
       "id": "maieutica",
@@ -28,7 +35,11 @@
       "category": "Método",
       "short": "A 'arte do parto' intelectual: ajudar o interlocutor a dar à luz ideias que já carregava latentemente.",
       "definition": "Homenagem de Sócrates à profissão de parteira de sua mãe, Fenarete. O filósofo não deposita conhecimento pronto na mente alheia como quem enche um vaso vazio; conduz perguntas para que a razão do outro descubra a verdade por si mesma.",
-      "works": ["o-banquete", "fedro", "a-republica"]
+      "works": [
+        "o-banquete",
+        "fedro",
+        "a-republica"
+      ]
     },
     {
       "id": "daimonion",
@@ -38,7 +49,10 @@
       "category": "Ética & Religião",
       "short": "Voz ou sinal divino interior que, segundo Sócrates, sempre o dissuadia de cometer erros, nunca lhe ordenando agir.",
       "definition": "Na Apologia, Sócrates esclarece que esse sinal o acompanhava desde a infância e serviu de pretexto para a acusação de introduzir 'novas divindades'. Funciona como uma espécie de consciência moral intuitiva que trava ações injustas ou imprudentes.",
-      "works": ["apologia-de-socrates", "fedro"]
+      "works": [
+        "apologia-de-socrates",
+        "fedro"
+      ]
     },
     {
       "id": "sophia",
@@ -48,7 +62,10 @@
       "category": "Epistemologia",
       "short": "Sabedoria superior. Na Apologia, Sócrates distingue a sabedoria divina da 'sabedoria humana' (saber o que não se sabe).",
       "definition": "Enquanto os sofistas prometiam vender sophia pronta, Sócrates define o filósofo como philó-sophos: não o dono da sabedoria, mas seu amante e buscador incansável.",
-      "works": ["apologia-de-socrates", "a-republica"]
+      "works": [
+        "apologia-de-socrates",
+        "a-republica"
+      ]
     },
     {
       "id": "arete",
@@ -58,7 +75,10 @@
       "category": "Ética",
       "short": "Excelência plena na realização da própria função — seja de uma faca, de um cidadão ou da alma humana.",
       "definition": "Mais ampla do que 'virtude' no sentido moralista moderno. Em Platão, a areté humana é a saúde harmônica da alma: coragem, temperança, sabedoria e justiça atuando juntas.",
-      "works": ["apologia-de-socrates", "a-republica"]
+      "works": [
+        "apologia-de-socrates",
+        "a-republica"
+      ]
     },
     {
       "id": "eros",
@@ -68,7 +88,10 @@
       "category": "Metafísica & Ética",
       "short": "Força intermediária entre carência e plenitude que move a alma do belo sensível em direção ao Bem eterno.",
       "definition": "Em O Banquete, Diotima define Eros não como um deus perfeito, mas como um daimon — filho de Poros (Recurso) e Pênia (Pobreza). Por desejar o que lhe falta, Eros é o próprio motor da filosofia.",
-      "works": ["o-banquete", "fedro"]
+      "works": [
+        "o-banquete",
+        "fedro"
+      ]
     },
     {
       "id": "kalokagathia",
@@ -78,7 +101,10 @@
       "category": "Estética & Ética",
       "short": "Ideal grego que une o belo (kalós) ao bom (agathós) como faces inseparáveis da formação humana.",
       "definition": "Na educação ateniense e em Platão, beleza física, nobreza moral e rigor intelectual deveriam convergir. Sócrates subverte o aspecto puramente externo desse ideal em O Banquete: é feio como um Sileno, mas belíssimo por dentro.",
-      "works": ["o-banquete", "a-republica"]
+      "works": [
+        "o-banquete",
+        "a-republica"
+      ]
     },
     {
       "id": "pharmakon",
@@ -88,7 +114,9 @@
       "category": "Linguagem & Tecnologia",
       "short": "Palavra ambígua que significa simultaneamente 'remédio' e 'veneno' — usada por Platão para julgar a escrita.",
       "definition": "No mito de Theuth (Fedro 274c–275b), o rei Thamus adverte que a escrita não é remédio para a memória (mnémē), mas para a simples lembrança externa (hypómnēsis). O conceito tornou-se célebre na crítica contemporânea (como em Derrida) e dialoga diretamente com a era da IA generativa.",
-      "works": ["fedro"]
+      "works": [
+        "fedro"
+      ]
     },
     {
       "id": "anamnesis",
@@ -98,7 +126,10 @@
       "category": "Epistemologia",
       "short": "Teoria segundo a qual aprender verdades universais é recordar o que a alma contemplou antes do nascimento.",
       "definition": "No Fedro, a experiência do belo sensível desperta a memória adormecida da alma, fazendo crescer novamente suas 'asas' em direção às Formas que ela viu no séquito dos deuses.",
-      "works": ["fedro", "o-banquete"]
+      "works": [
+        "fedro",
+        "o-banquete"
+      ]
     },
     {
       "id": "eidos",
@@ -108,7 +139,11 @@
       "category": "Metafísica",
       "short": "Arquétipo inteligível, eterno e imutável do qual as coisas sensíveis são apenas cópias ou participações.",
       "definition": "A 'Ideia' em Platão não é um pensamento subjetivo na cabeça de alguém, mas uma realidade objetiva: a Justiça em si, a Beleza em si, o Triângulo em si. O mundo visível muda constantemente; as Formas permanecem.",
-      "works": ["o-banquete", "fedro", "a-republica"]
+      "works": [
+        "o-banquete",
+        "fedro",
+        "a-republica"
+      ]
     },
     {
       "id": "aletheia",
@@ -118,7 +153,10 @@
       "category": "Epistemologia",
       "short": "Literalmente 'não-esquecimento' ou 'desvelamento' — a verdade como o que sai da sombra para a luz.",
       "definition": "Em contraste com o esquecimento (léthē), alétheia expressa a travessia do prisioneiro da Caverna que deixa para trás as sombras projetadas e passa a enxergar os seres à luz do sol.",
-      "works": ["a-republica", "fedro"]
+      "works": [
+        "a-republica",
+        "fedro"
+      ]
     },
     {
       "id": "doxa",
@@ -128,7 +166,9 @@
       "category": "Epistemologia",
       "short": "Crença instável e mutável baseada em aparências, hábitos sociais ou percepção sensorial imediata.",
       "definition": "Na Linha Dividida de A República, a doxa corresponde à metade inferior (mundo visível) e abrange a eikasia (imaginação/sombras) e a pistis (crença nas coisas físicas). Pode até acertar por sorte, mas carece de fundamentação racional.",
-      "works": ["a-republica"]
+      "works": [
+        "a-republica"
+      ]
     },
     {
       "id": "episteme",
@@ -138,7 +178,9 @@
       "category": "Epistemologia",
       "short": "Conhecimento rigoroso, estável e demonstrado, voltado às realidades inteligíveis e imutáveis.",
       "definition": "Ocupa a metade superior da Linha Dividida (mundo inteligível) e compreende a dianoia (pensamento discursivo/matemático) e a noesis (intuição intelectual dialética).",
-      "works": ["a-republica"]
+      "works": [
+        "a-republica"
+      ]
     },
     {
       "id": "eikasia",
@@ -148,7 +190,9 @@
       "category": "Epistemologia",
       "short": "O grau mais baixo da Linha Dividida: apreensão de sombras, reflexos, ecos e imagens de segunda mão.",
       "definition": "Corresponde aos prisioneiros acorrentados no fundo da Caverna, que tomam as sombras na parede pela totalidade do real.",
-      "works": ["a-republica"]
+      "works": [
+        "a-republica"
+      ]
     },
     {
       "id": "pistis",
@@ -158,7 +202,9 @@
       "category": "Epistemologia",
       "short": "Segundo nível da Linha Dividida: confiança perceptiva nos objetos físicos, animais e artefatos materiais.",
       "definition": "Na Caverna, equivale a virar-se para trás e ver as estatuetas e o fogo que geravam as sombras — ainda dentro do mundo sensível e mutável, mas acima da pura ilusão.",
-      "works": ["a-republica"]
+      "works": [
+        "a-republica"
+      ]
     },
     {
       "id": "dianoia",
@@ -168,7 +214,9 @@
       "category": "Epistemologia",
       "short": "Terceiro nível da Linha Dividida: raciocínio matemático e geométrico que parte de hipóteses e diagramas.",
       "definition": "O geômetra desenha um círculo imperfeito na areia para pensar o Círculo perfeito. É o primeiro degrau no mundo inteligível, ainda dependente de premissas não demonstradas.",
-      "works": ["a-republica"]
+      "works": [
+        "a-republica"
+      ]
     },
     {
       "id": "noesis",
@@ -178,7 +226,9 @@
       "category": "Epistemologia",
       "short": "O ápice do conhecimento: compreensão direta e dialética das Formas e da Ideia do Bem.",
       "definition": "Enquanto a dianoia parte de hipóteses e desce para conclusões, a noesis sobe pelas hipóteses até alcançar um princípio não-hipotético — a própria Ideia do Bem, figurada pelo Sol.",
-      "works": ["a-republica"]
+      "works": [
+        "a-republica"
+      ]
     },
     {
       "id": "dikaiosyne",
@@ -188,7 +238,10 @@
       "category": "Ética & Política",
       "short": "Harmonia funcional em que cada parte da alma ou da cidade cumpre exatamente a sua própria tarefa.",
       "definition": "Em A República, Platão redefine justiça contra Trasímaco: não é a vantagem do mais forte, mas a saúde interior onde a razão governa, o brio auxilia e os apetites obedecem sem invadir o papel alheio.",
-      "works": ["a-republica", "apologia-de-socrates"]
+      "works": [
+        "a-republica",
+        "apologia-de-socrates"
+      ]
     },
     {
       "id": "polis",
@@ -198,7 +251,10 @@
       "category": "Política",
       "short": "Comunidade política autônoma da Grécia antiga; em A República, funciona como uma 'alma escrita em letras maiores'.",
       "definition": "Para Platão, indivíduo e cidade espelham-se mutuamente: compreender a justiça na organização coletiva ajuda a enxergar a estrutura moral dentro de cada ser humano.",
-      "works": ["a-republica", "apologia-de-socrates"]
+      "works": [
+        "a-republica",
+        "apologia-de-socrates"
+      ]
     },
     {
       "id": "logistikon",
@@ -208,7 +264,10 @@
       "category": "Psicologia",
       "short": "A faculdade da razão e do cálculo reflexivo; representada pelo cocheiro no Fedro e pelos filósofos na República.",
       "definition": "Busca a verdade e o bem do todo, não apenas impulsos momentâneos. Sua virtude específica é a sabedoria (sophía / phrónēsis).",
-      "works": ["a-republica", "fedro"]
+      "works": [
+        "a-republica",
+        "fedro"
+      ]
     },
     {
       "id": "thymos",
@@ -218,7 +277,10 @@
       "category": "Psicologia",
       "short": "O ânimo guerreiro, senso de honra e indignação justa; o cavalo branco do Fedro e os guardiões na República.",
       "definition": "Aliado natural da razão quando bem educado pela música e ginástica. Sua virtude própria é a coragem (andreía).",
-      "works": ["a-republica", "fedro"]
+      "works": [
+        "a-republica",
+        "fedro"
+      ]
     },
     {
       "id": "epithymia",
@@ -228,7 +290,10 @@
       "category": "Psicologia",
       "short": "Os desejos corporais, fome, sede, sexo e amor ao ganho; o cavalo negro do Fedro e a classe produtiva na República.",
       "definition": "Essencial para a sobrevivência, mas insaciável sem disciplina. Quando governada pela razão, realiza a virtude da temperança (sōphrosýnē).",
-      "works": ["a-republica", "fedro"]
+      "works": [
+        "a-republica",
+        "fedro"
+      ]
     },
     {
       "id": "mimesis",
@@ -238,7 +303,10 @@
       "category": "Estética",
       "short": "Ato de imitar ou copiar aparências; no Livro X de A República, a arte mimética é criticada por estar 'a três graus da verdade'.",
       "definition": "No exemplo das três camas, há a Forma da cama (feita por Deus), a cama material (feita pelo marceneiro) e a pintura da cama (feita pelo artista). A crítica de Platão inaugura o debate milenar sobre arte, ficção e realidade simulada.",
-      "works": ["a-republica", "fedro"]
+      "works": [
+        "a-republica",
+        "fedro"
+      ]
     },
     {
       "id": "dialetica",
@@ -248,7 +316,226 @@
       "category": "Método",
       "short": "Arte do diálogo racional que sobe das aparências e hipóteses até a essência das Formas.",
       "definition": "Diferente da retórica manipulativa (que apenas persuade uma multidão), a dialética busca a verdade compartilhada por meio de perguntas, distinções conceituais e sínteses.",
-      "works": ["fedro", "a-republica", "o-banquete"]
+      "works": [
+        "fedro",
+        "a-republica",
+        "o-banquete"
+      ]
+    },
+    {
+      "id": "apolineo",
+      "term": "Apolíneo",
+      "greek": "Das Apollinische",
+      "translit": "Alemão · Estética",
+      "tradition": "Nietzsche",
+      "category": "Estética (Nietzsche)",
+      "short": "Princípio artístico da forma, da medida, da luz, da individuação e do sonho — simbolizado pelo deus Apolo.",
+      "definition": "Em O Nascimento da Tragédia, o apolíneo dá contorno e beleza luminosa ao caos da existência. Isolado, torna-se rigidez racional; unido ao dionisíaco, produz a tragédia ática.",
+      "works": [
+        "o-nascimento-da-tragedia",
+        "ecce-homo"
+      ]
+    },
+    {
+      "id": "dionisiaco",
+      "term": "Dionisíaco",
+      "greek": "Das Dionysische",
+      "translit": "Alemão · Estética",
+      "tradition": "Nietzsche",
+      "category": "Estética (Nietzsche)",
+      "short": "Impulso artístico da embriaguez, da música, do êxtase e da dissolução das fronteiras do ego — simbolizado por Dioniso.",
+      "definition": "Revela o fundo trágico, abundante e doloroso da vida. Nietzsche vê no abandono do dionisíaco pelo racionalismo socrático o declínio da tragédia grega.",
+      "works": [
+        "o-nascimento-da-tragedia",
+        "assim-falou-zaratustra",
+        "ecce-homo"
+      ]
+    },
+    {
+      "id": "ubermensch",
+      "term": "Übermensch (Além-do-Homem)",
+      "greek": "Übermensch",
+      "translit": "Alemão · Antropologia",
+      "tradition": "Nietzsche",
+      "category": "Filosofia (Nietzsche)",
+      "short": "Ideal de autossupersão humana que cria sentido e valores próprios na terra após o declínio das certezas absolutas.",
+      "definition": "Longe de caricaturas biológicas ou super-heróis, o Übermensch em Assim Falou Zaratustra representa quem supera o conformismo do 'último homem' e diz um sagrado 'sim' à vida finita.",
+      "works": [
+        "assim-falou-zaratustra",
+        "ecce-homo"
+      ]
+    },
+    {
+      "id": "vontade-de-potencia",
+      "term": "Vontade de Potência",
+      "greek": "Wille zur Macht",
+      "translit": "Alemão · Ontologia",
+      "tradition": "Nietzsche",
+      "category": "Filosofia (Nietzsche)",
+      "short": "Impulso fundamental da vida não apenas a sobreviver, mas a expandir-se, superar obstáculos e criar forma.",
+      "definition": "Em oposição à 'vontade de viver' pessimista de Schopenhauer e ao simples instinto de conservação, Nietzsche descreve a vontade de potência como força dinâmica de afirmação e auto-superação.",
+      "works": [
+        "assim-falou-zaratustra",
+        "alem-do-bem-e-do-mal",
+        "genealogia-da-moral"
+      ]
+    },
+    {
+      "id": "eterno-retorno",
+      "term": "Eterno Retorno",
+      "greek": "Ewige Wiederkunft",
+      "translit": "Alemão · Ética",
+      "tradition": "Nietzsche",
+      "category": "Filosofia (Nietzsche)",
+      "short": "Experimento existencial supremo: e se você tivesse de reviver exatamente esta vida, com cada dor e alegria, infinitas vezes?",
+      "definition": "Mais do que uma hipótese cosmológica, funciona como critério ético radical em Assim Falou Zaratustra e A Gaia Ciência: apenas quem afirmaria cada instante vive plenamente.",
+      "works": [
+        "assim-falou-zaratustra",
+        "ecce-homo"
+      ]
+    },
+    {
+      "id": "amor-fati",
+      "term": "Amor Fati (Amor ao Destino)",
+      "greek": "Amor fati",
+      "translit": "Latim · Ética",
+      "tradition": "Nietzsche",
+      "category": "Ética (Nietzsche)",
+      "short": "A fórmula nietzschiana da grandeza: não apenas tolerar o necessário, mas amá-lo sem ressentimento.",
+      "definition": "Definido em Ecce Homo como 'nada querer de diferente, nem para a frente, nem para trás, nem por toda a eternidade'. É o ápice da afirmação trágica da existência.",
+      "works": [
+        "ecce-homo",
+        "assim-falou-zaratustra"
+      ]
+    },
+    {
+      "id": "ressentimento",
+      "term": "Ressentimento",
+      "greek": "Ressentiment",
+      "translit": "Francês (usado no original alemão)",
+      "tradition": "Nietzsche",
+      "category": "Psicologia (Nietzsche)",
+      "short": "Rancor ruminado por quem se sente impotente para agir diretamente, convertendo frustração em julgamento moral.",
+      "definition": "Na Genealogia da Moral (I, §10), Nietzsche mostra como o ressentimento torna-se criador: ele inverte o par 'bom/ruim' em 'bom/mau', rotulando a força vital como 'maldade' e a própria fraqueza como 'bondade'.",
+      "works": [
+        "genealogia-da-moral",
+        "alem-do-bem-e-do-mal"
+      ]
+    },
+    {
+      "id": "transvaloracao",
+      "term": "Transvaloração de Todos os Valores",
+      "greek": "Umwertung aller Werte",
+      "translit": "Alemão · Axiologia",
+      "tradition": "Nietzsche",
+      "category": "Crítica Moral (Nietzsche)",
+      "short": "Projeto crítico de reexaminar a hierarquia dos valores herdados e recolocar a afirmação da vida como critério central.",
+      "definition": "Não significa inverter mecanicamente o bem e o mal sem critério, mas desfazer o domínio dos valores que negam o corpo, os instintos criadores e a existência terrena.",
+      "works": [
+        "alem-do-bem-e-do-mal",
+        "genealogia-da-moral",
+        "ecce-homo"
+      ]
+    },
+    {
+      "id": "niilismo",
+      "term": "Niilismo",
+      "greek": "Nihilismus",
+      "translit": "Alemão · Cultura",
+      "tradition": "Nietzsche",
+      "category": "Diagnóstico (Nietzsche)",
+      "short": "A desvalorização dos valores supremos — quando a resposta para a pergunta 'para quê?' desaparece.",
+      "definition": "Para Nietzsche, o niilismo já estava embutido na metafísica platônico-cristã ao depositar o sentido num 'além'. O desafio moderno é atravessar o niilismo passivo rumo a uma criação ativa de sentido.",
+      "works": [
+        "genealogia-da-moral",
+        "assim-falou-zaratustra",
+        "alem-do-bem-e-do-mal"
+      ]
+    },
+    {
+      "id": "espirito-livre",
+      "term": "Espírito Livre",
+      "greek": "Freigeist",
+      "translit": "Alemão · Método",
+      "tradition": "Nietzsche",
+      "category": "Filosofia (Nietzsche)",
+      "short": "Aquele que pensa de modo diferente do esperado por sua época, tradição ou origem — o 'andarilho' da razão.",
+      "definition": "Protagonista de Humano, Demasiado Humano e Além do Bem e do Mal. Desconfia de dogmas confortáveis e prefere a investigação histórica e experimental à certeza herdada.",
+      "works": [
+        "humano-demasiado-humano",
+        "alem-do-bem-e-do-mal"
+      ]
+    },
+    {
+      "id": "perspectivismo",
+      "term": "Perspectivismo",
+      "greek": "Perspektivismus",
+      "translit": "Alemão · Epistemologia",
+      "tradition": "Nietzsche",
+      "category": "Epistemologia (Nietzsche)",
+      "short": "Tese de que todo conhecimento é situado em uma perspectiva vital, histórica e interpretativa — não existe 'olho de Deus'.",
+      "definition": "Contra a objetividade desencarnada, Nietzsche afirma na Genealogia da Moral (III, §12) que quanto mais afetos e olhos diferentes deixarmos falar sobre uma coisa, mais completo será nosso 'conceito' dela.",
+      "works": [
+        "alem-do-bem-e-do-mal",
+        "genealogia-da-moral",
+        "humano-demasiado-humano"
+      ]
+    },
+    {
+      "id": "ideal-ascetico",
+      "term": "Ideal Ascético",
+      "greek": "Asketisches Ideal",
+      "translit": "Alemão · Crítica Moral",
+      "tradition": "Nietzsche",
+      "category": "Crítica Moral (Nietzsche)",
+      "short": "Culto à renúncia do corpo, dos prazeres e da terra como caminho de redenção ou 'verdade pura'.",
+      "definition": "Tema da Terceira Dissertação da Genealogia da Moral. Venceu historicamente porque deu sentido ao sofrimento — pois 'o homem prefere querer o nada a não querer'.",
+      "works": [
+        "genealogia-da-moral"
+      ]
+    },
+    {
+      "id": "ma-consciencia",
+      "term": "Má Consciência",
+      "greek": "Schlechtes Gewissen",
+      "translit": "Alemão · Psicologia",
+      "tradition": "Nietzsche",
+      "category": "Psicologia (Nietzsche)",
+      "short": "Internalização dos instintos que, bloqueados pela vida social, voltam-se contra o próprio indivíduo sob forma de culpa.",
+      "definition": "Analisada na Segunda Dissertação da Genealogia da Moral a partir do duplo sentido da palavra alemã Schuld ('culpa' e 'dívida').",
+      "works": [
+        "genealogia-da-moral"
+      ]
+    },
+    {
+      "id": "morte-de-deus",
+      "term": "Morte de Deus",
+      "greek": "Gott ist tot",
+      "translit": "Alemão · Diagnóstico",
+      "tradition": "Nietzsche",
+      "category": "Diagnóstico (Nietzsche)",
+      "short": "Diagnóstico histórico de que os fundamentos metafísicos e religiosos que sustentavam a moral ocidental perderam credibilidade.",
+      "definition": "Não é um slogan triunfalista, mas o anúncio de uma crise civilizatória: com o colapso do 'mundo verdadeiro' platônico-cristão, toda a humanidade precisa reinventar a base de seus valores.",
+      "works": [
+        "assim-falou-zaratustra",
+        "alem-do-bem-e-do-mal",
+        "genealogia-da-moral"
+      ]
+    },
+    {
+      "id": "genealogia",
+      "term": "Genealogia",
+      "greek": "Genealogie",
+      "translit": "Alemão · Método",
+      "tradition": "Nietzsche",
+      "category": "Método (Nietzsche)",
+      "short": "Investigação histórica e psicológica das origens humanas, políticas e afetivas dos nossos valores morais.",
+      "definition": "Diferente de buscar uma essência eterna ('o que é a Justiça?'), a genealogia pergunta: 'sob quais condições e a serviço de que tipo de vida inventamos esses juízos?'",
+      "works": [
+        "genealogia-da-moral",
+        "humano-demasiado-humano",
+        "alem-do-bem-e-do-mal"
+      ]
     }
   ]
 }

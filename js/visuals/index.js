@@ -1,10 +1,14 @@
-// Registro unificado das ilustrações interativas em JavaScript/SVG
+// Registro unificado das 9 ilustrações interativas em JavaScript/SVG (Platão & Nietzsche)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
 import { mountErosLadderDiagram } from "./eros-ladder.js";
 import { mountCaveDiagram } from "./cave.js";
 import { mountTripartiteDiagram } from "./tripartite.js";
+import { mountApolloDionysusDiagram } from "./apollo-dionysus.js";
+import { mountMetamorphosesDiagram } from "./metamorphoses.js";
+import { mountGenealogyMoralsDiagram } from "./genealogy-morals.js";
+import { mountFreeSpiritDiagram } from "./free-spirit.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -12,6 +16,10 @@ export const DIAGRAM_MOUNTERS = {
   "eros-ladder": mountErosLadderDiagram,
   cave: mountCaveDiagram,
   tripartite: mountTripartiteDiagram,
+  "apollo-dionysus": mountApolloDionysusDiagram,
+  metamorphoses: mountMetamorphosesDiagram,
+  "genealogy-morals": mountGenealogyMoralsDiagram,
+  "free-spirit": mountFreeSpiritDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -19,36 +27,64 @@ export const DIAGRAM_CATALOG = [
     id: "trial",
     title: "Julgamento de Sócrates & Método Elenchus",
     workSlug: "apologia-de-socrates",
-    workTitle: "Apologia de Sócrates",
+    workTitle: "Platão · Apologia de Sócrates",
     description: "Fases do julgamento de 399 a.C., gráfico das votações (~280×220 e pena final) e simulador passo a passo do elenchus.",
   },
   {
     id: "eros-ladder",
     title: "Escada de Eros & os Sete Discursos",
     workSlug: "o-banquete",
-    workTitle: "O Banquete",
+    workTitle: "Platão · O Banquete",
     description: "Os 6 degraus da ascensão ao Belo em Si (Diotima) em SVG interativo e comparador clicável dos 7 oradores da noite.",
   },
   {
     id: "chariot",
     title: "A Biga Alada & o Phármakon da Memória",
     workSlug: "fedro",
-    workTitle: "Fedro",
+    workTitle: "Platão · Fedro",
     description: "Simulador com controles deslizantes para Logistikón, Thymós e Epithymía, além da comparação Oralidade vs. Escrita vs. IA.",
   },
   {
     id: "tripartite",
     title: "Alma Tripartite × Pólis & Regimes Políticos",
     workSlug: "a-republica",
-    workTitle: "A República",
+    workTitle: "Platão · A República",
     description: "Simetria entre partes da alma, classes sociais e virtudes cardeais, mais o ciclo de degeneração dos 5 regimes.",
   },
   {
     id: "cave",
     title: "Alegoria da Caverna & Linha Dividida",
     workSlug: "a-republica",
-    workTitle: "A República",
-    description: "Mapa interativo dos 4 níveis epistêmicos (Eikasia, Pistis, Dianoia e Noesis) da sombra até a Ideia do Bem.",
+    workTitle: "Platão · A República",
+    description: "Mapa interativo clicável dos 4 níveis epistêmicos (Eikasia, Pistis, Dianoia e Noesis) da sombra até a Ideia do Bem.",
+  },
+  {
+    id: "apollo-dionysus",
+    title: "A Balança Apolíneo × Dionisíaco",
+    workSlug: "o-nascimento-da-tragedia",
+    workTitle: "Nietzsche · O Nascimento da Tragédia",
+    description: "Simulador de equilíbrio entre forma (Apolo) e êxtase musical (Dioniso) com cenários históricos.",
+  },
+  {
+    id: "free-spirit",
+    title: "As Três Fases Filosóficas de Nietzsche",
+    workSlug: "humano-demasiado-humano",
+    workTitle: "Nietzsche · 1872–1888",
+    description: "Linha do tempo interativa ligando as 6 obras de Nietzsche no Codex, da tragédia grega ao Amor Fati.",
+  },
+  {
+    id: "metamorphoses",
+    title: "As Três Metamorfoses do Espírito",
+    workSlug: "assim-falou-zaratustra",
+    workTitle: "Nietzsche · Assim Falou Zaratustra",
+    description: "Jornada clicável entre Camelo ('Tu deves'), Leão ('Eu quero') e Criança ('Sagrado dizer-sim').",
+  },
+  {
+    id: "genealogy-morals",
+    title: "A Inversão Genealógica dos Valores",
+    workSlug: "genealogia-da-moral",
+    workTitle: "Nietzsche · Genealogia da Moral",
+    description: "Comparador entre moral dos senhores e moral dos escravos (ressentimento), além das 3 dissertações.",
   },
 ];
 

@@ -60,11 +60,11 @@ export function renderGlossaryPage(container, glossary, catalog) {
     </nav>
     <header class="work-header">
       <div class="work-header-top">
-        <span class="badge-eyebrow">Léxico Grego &amp; Filosófico</span>
+        <span class="badge-eyebrow">Léxico Filosófico</span>
         <span class="work-card-steph">${glossary.terms.length} conceitos</span>
       </div>
       <h1>Glossário Filosófico</h1>
-      <p class="work-subtitle">Termos gregos transliterados e explicados de forma didática para acompanhar a leitura de Platão.</p>
+      <p class="work-subtitle">Conceitos essenciais em Grego Antigo, Alemão e Latim explicados de forma didática para acompanhar Platão e Nietzsche.</p>
     </header>
 
     <div class="glossary-controls">

@@ -12,32 +12,31 @@ O **Klughub Codex** é uma wiki moderna, gratuita e didática de filosofia em l�
 Cada obra do Codex combina **quatro camadas complementares** para tornar o estudo dos clássicos rigoroso e acessível:
 
 1. **Estudo & Análise (Wiki):** artigos em Markdown com contexto histórico, arquitetura argumentativa, tabelas comparativas e links para o glossário conceitual.
-2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **original em Grego Antigo** (edição crítica de John Burnet / *Oxford Classical Texts* via Perseus Digital Library) e uma **tradução didática por IA em português do Brasil**, acompanhados de paginação Stephanus, notas analíticas e opção secundária de consulta ao inglês de Benjamin Jowett.
-3. **Texto Integral (Domínio Público):** o diálogo completo carregado localmente a partir do Project Gutenberg, pronto para busca instantânea e leitura por seções/livros — além de links diretos para as edições em grego antigo no GitHub.
-4. **Ilustrações Interativas:** diagramas e simuladores em JavaScript/SVG que transformam conceitos abstratos (como a Biga Alada, a Escada de Eros e a Alegoria da Caverna) em modelos exploráveis.
+2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche) e uma **tradução didática por IA em português do Brasil**, com notas analíticas e referências precisas.
+3. **Texto Integral (Domínio Público):** a obra completa carregada localmente a partir de acervos abertos, pronta para busca instantânea e leitura por seções/livros.
+4. **Ilustrações Interativas:** **9 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada e Alegoria da Caverna às Três Metamorfoses e à Inversão Genealógica dos Valores) em modelos exploráveis.
 
 > [!NOTA] Transparência sobre fontes e traduções
 > A filosofia exige rigor com as fontes:
-> - **Grego Antigo (Leitura Bilíngue):** edição crítica de **John Burnet** (*Platonis Opera*, Oxford Classical Texts), disponibilizada pela **[Perseus Digital Library](https://www.perseus.tufts.edu/)** sob licença **CC BY-SA 4.0** através do repositório [`classicaholic/Plato`](https://github.com/classicaholic/Plato) (com referência complementar a [`jtauber/plato-texts`](https://github.com/jtauber/plato-texts)).
-> - **Inglês (Texto Integral e referência opcional):** traduções clássicas de **Benjamin Jowett** (1817–1893), em domínio público via **Project Gutenberg**:
->   - *Apologia de Sócrates*: eBook #1656
->   - *O Banquete*: eBook #1600
->   - *Fedro*: eBook #1636
->   - *A República*: eBook #1497
+> - **Platão — Grego Antigo (Leitura Bilíngue):** edição crítica de **John Burnet** (*Platonis Opera*, Oxford Classical Texts), via **[Perseus Digital Library](https://www.perseus.tufts.edu/)** sob licença **CC BY-SA 4.0** no repositório [`classicaholic/Plato`](https://github.com/classicaholic/Plato) (referência complementar: [`jtauber/plato-texts`](https://github.com/jtauber/plato-texts)).
+> - **Platão — Inglês (Texto Integral e referência opcional):** traduções clássicas de **Benjamin Jowett** (domínio público via **Project Gutenberg**: `#1656`, `#1600`, `#1636`, `#1497`).
+> - **Nietzsche — Alemão (Original na Leitura Bilíngue e no Texto Integral):**
+>   - *O Nascimento da Tragédia* (`#7206`), *Humano, Demasiado Humano* (`#7207`), *Assim Falou Zaratustra* (`#7205`), *Além do Bem e do Mal* (`#7204`) e *Ecce Homo* (`#7202`) via **Project Gutenberg / Projekt Gutenberg-DE** (domínio público).
+>   - *Genealogia da Moral* (1887) via **[Nietzsche Source — Digitale Kritische Gesamtausgabe (eKGWB/GM)](https://www.nietzschesource.org/eKGWB/GM)** (com referência em inglês no Project Gutenberg `#52319`).
 >
-> As traduções para o português apresentadas na aba **Leitura Bilíngue** são produzidas com auxílio de **IA Generativa**, sempre com foco didático e sinalização explícita de seu método. Para quem deseja estudar em profundidade, a wiki inclui ainda o script `scripts/translate_gemini.py` para gerar traduções integrais locais via Google Gemini.
+> As traduções para o português apresentadas na aba **Leitura Bilíngue** são produzidas com auxílio de **IA Generativa**, sempre com foco didático e sinalização explícita de seu método. O repositório também inclui `scripts/translate_gemini.py` (com suporte automático a fontes em inglês e alemão) para gerar traduções integrais locais via Google Gemini.
 
-## Roteiro de Expansão
+## Edições Publicadas & Roteiro
 
-| Edição | Filósofo | Obras | Status |
-| --- | --- | --- | --- |
-| **Edição I** | Platão | *Apologia*, *O Banquete*, *Fedro*, *A República* | Publicada |
-| **Edição II** | Friedrich Nietzsche | *O Nascimento da Tragédia*, *Assim Falou Zaratustra*, *Além do Bem e do Mal* | Planejada |
-| **Futuras** | Pré-socráticos, Aristóteles, Descartes, Schopenhauer, Sexto Empírico | Diálogos e tratados em domínio público | Em curadoria |
+| Edição | Filósofo | Obras | Idioma Original | Status |
+| --- | --- | --- | --- | --- |
+| **Edição I** | Platão | *Apologia*, *O Banquete*, *Fedro*, *A República* | Grego Antigo | Publicada |
+| **Edição II** | Friedrich Nietzsche | *O Nascimento da Tragédia*, *Humano, Demasiado Humano*, *Assim Falou Zaratustra*, *Além do Bem e do Mal*, *Genealogia da Moral*, *Ecce Homo* | Alemão | Publicada |
+| **Futuras** | Aristóteles, Descartes, Schopenhauer, Sexto Empírico | Ética a Nicômaco, Meditações, A Arte de Ter Razão, Hipotiposes | Grego / Francês / Alemão | Em curadoria |
 
-## Por que começar por Platão e depois Nietzsche?
+## Por que Platão e Nietzsche juntos?
 
-Existe uma arco intelectual extraordinário entre os dois autores: Platão inaugura a metafísica das Formas eternas, a defesa da razão como guia da alma e o ideal de uma verdade acima das aparências. Mais de dois mil anos depois, **Nietzsche** define sua própria filosofia como uma tentativa de inverter o platonismo — recolocando o corpo, a arte trágica e a afirmação da vida no centro do pensamento. Ler ambos lado a lado ilumina toda a história da filosofia ocidental.
+Existe um arco intelectual extraordinário entre os dois autores: Platão inaugura a metafísica das Formas eternas, a defesa da razão como guia da alma e o ideal de uma verdade acima das aparências. Mais de dois mil anos depois, **Nietzsche** define sua própria filosofia como um "platonismo invertido" — recolocando o corpo, a arte trágica e a afirmação da vida no centro do pensamento. Ler ambos lado a lado ilumina toda a história da filosofia ocidental.
 
 ## Tecnologia e Hospedagem
 

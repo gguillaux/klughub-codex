@@ -36,7 +36,7 @@ function loadTreeState() {
       };
     }
   } catch (_) {}
-  return { philosophers: { platao: true }, works: {} };
+  return { philosophers: { platao: true, nietzsche: true }, works: {} };
 }
 
 function saveTreeState() {
@@ -439,7 +439,7 @@ function renderWorkCardsGrid(works) {
             <article class="work-card">
               <div class="work-card-top">
                 <span class="work-card-greek">${escapeHtml(w.greekTitle)}</span>
-                <span class="work-card-steph">${escapeHtml(w.stephanusRange)}</span>
+                <span class="work-card-steph">${escapeHtml(w.stephanusRange || w.structureLabel || w.date)}</span>
               </div>
               <h3><a href="#/obra/${escapeHtml(w.slug)}">${escapeHtml(w.title)}</a></h3>
               <div class="work-card-meta">${escapeHtml(w.date)} · ${escapeHtml(w.difficulty)} · ~${w.readTimeMinutes} min</div>
@@ -466,24 +466,27 @@ function renderHome(view) {
   document.title = "Klughub Codex — Wiki Moderna e Didática de Filosofia";
 
   const totalWords = state.catalog.works.reduce((sum, w) => sum + (w.wordCountEn || 0), 0);
+  const platoWorks = state.catalog.works.filter((w) => w.philosopher === "platao");
+  const nietzscheWorks = state.catalog.works.filter((w) => w.philosopher === "nietzsche");
 
   view.innerHTML = `
     <section class="hero">
       <span class="hero-eyebrow">${escapeHtml(state.catalog.site.edition)} · Canal @klughub</span>
-      <h1>Filosofia clássica, lida na fonte e explicada com clareza.</h1>
+      <h1>Filosofia clássica e moderna, lida na fonte e explicada com clareza.</h1>
       <p class="hero-lead">
-        O <strong>Klughub Codex</strong> é uma wiki didática em português para ler textos em domínio público,
-        comparar com traduções geradas por IA, explorar notas analíticas e manipular diagramas filosóficos interativos.
+        O <strong>Klughub Codex</strong> é uma wiki didática em português para ler clássicos em domínio público no idioma original
+        (<strong>Grego Antigo</strong> e <strong>Alemão</strong>), comparar com traduções geradas por IA, explorar notas analíticas
+        e manipular diagramas filosóficos interativos.
       </p>
       <div class="hero-actions">
-        <a href="#/obra/apologia-de-socrates" class="btn btn-primary">Começar por Apologia de Sócrates →</a>
-        <a href="#/obra/a-republica/leitura" class="btn btn-secondary">Leitura Bilíngue (IA + Original)</a>
+        <a href="#/obra/apologia-de-socrates" class="btn btn-primary">Começar por Platão →</a>
+        <a href="#/obra/genealogia-da-moral" class="btn btn-secondary">Explorar Nietzsche</a>
         <a href="#/diagramas" class="btn btn-ghost">Laboratório de Diagramas</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
           <span class="stat-value">${state.catalog.works.length}</span>
-          <span class="stat-label">Diálogos integrais de Platão</span>
+          <span class="stat-label">Obras integrais (Platão &amp; Nietzsche)</span>
         </div>
         <div class="stat">
           <span class="stat-value">${Math.round(totalWords / 1000)} mil</span>
@@ -495,17 +498,24 @@ function renderHome(view) {
         </div>
         <div class="stat">
           <span class="stat-value">${state.glossary.terms.length}</span>
-          <span class="stat-label">Conceitos gregos no glossário</span>
+          <span class="stat-label">Conceitos no glossário</span>
         </div>
       </div>
     </section>
 
     <div class="section-head">
-      <h2>Edição I · Diálogos de Platão</h2>
-      <p>Escolha uma obra para estudar a análise, ler trechos bilíngues ou abrir o texto integral.</p>
+      <h2>Edição I · Platão (Grego Antigo)</h2>
+      <p>Quatro diálogos fundamentais com original politônico (Burnet/Perseus) e tradução comentada.</p>
     </div>
 
-    ${renderWorkCardsGrid(state.catalog.works)}
+    ${renderWorkCardsGrid(platoWorks)}
+
+    <div class="section-head">
+      <h2>Edição II · Friedrich Nietzsche (Alemão)</h2>
+      <p>Seis obras essenciais com original em alemão, tradução comentada e simuladores interativos.</p>
+    </div>
+
+    ${renderWorkCardsGrid(nietzscheWorks)}
 
     <div class="feature-split">
       <section class="feature-card klughub">
@@ -522,14 +532,14 @@ function renderHome(view) {
       </section>
 
       <section class="feature-card nietzsche">
-        <span class="badge-eyebrow">Próximo no Codex · Edição II</span>
-        <h3>Friedrich Nietzsche (em breve)</h3>
+        <span class="badge-eyebrow">Diálogo Crítico</span>
+        <h3>Platão × Nietzsche</h3>
         <p>
-          Depois de Platão, a wiki avança para seu grande antagonista — já explorado no canal @klughub com
-          <em>Assim Falou Zaratustra</em> e <em>O Nascimento da Tragédia</em>. O pipeline de fontes em domínio público já está pronto.
+          Compare diretamente o idealismo das Formas eternas com o "platonismo invertido" de Nietzsche —
+          da Apologia de Sócrates e A República até O Nascimento da Tragédia, Zaratustra e Genealogia da Moral.
         </p>
         <div style="display:flex; flex-wrap:wrap; gap:0.6rem; margin-top:auto;">
-          <a href="#/filosofo/nietzsche" class="btn btn-secondary btn-sm">Ver roadmap Nietzsche →</a>
+          <a href="#/filosofo/nietzsche" class="btn btn-secondary btn-sm">Perfil de Nietzsche →</a>
           <a href="#/filosofo/platao" class="btn btn-ghost btn-sm">Perfil de Platão</a>
         </div>
       </section>
@@ -577,18 +587,25 @@ async function renderWork(view, slug, tab, seq) {
   view.classList.toggle("wide", tab !== "estudo");
   document.title = `${work.title} — Klughub Codex`;
 
+  const phil = state.catalog.philosophers.find((p) => p.slug === work.philosopher);
+  const philName = phil ? phil.name : (work.authorName || "Filosofia");
+  const refBadge = work.stephanusRange ? `Stephanus ${work.stephanusRange}` : (work.structureLabel || work.date);
+  const sourceBadge = work.gutenbergId ? `Gutenberg #${work.gutenbergId}` : "Edição Crítica (DE)";
+  const origUrl = work.originalTextUrl || work.greekRepoUrl;
+  const origLabel = work.originalTextLabel || "Texto original";
+
   view.innerHTML = `
     <nav class="breadcrumbs" aria-label="Caminho">
       <a href="#/">Início</a><span>/</span>
-      <a href="#/filosofo/platao">Platão</a><span>/</span>
+      <a href="#/filosofo/${escapeHtml(work.philosopher)}">${escapeHtml(philName)}</a><span>/</span>
       <span>${escapeHtml(work.title)}</span>
     </nav>
 
     <header class="work-header">
       <div class="work-header-top">
         <span class="badge-eyebrow" style="color:${escapeHtml(work.accent)}; border-color:${escapeHtml(work.accent)}44;">${escapeHtml(work.period)}</span>
-        <span class="work-card-steph">Stephanus ${escapeHtml(work.stephanusRange)}</span>
-        <span class="work-card-steph">Gutenberg #${work.gutenbergId}</span>
+        <span class="work-card-steph">${escapeHtml(refBadge)}</span>
+        <span class="work-card-steph">${escapeHtml(sourceBadge)}</span>
       </div>
       <h1>${escapeHtml(work.title)}</h1>
       <p class="work-subtitle">${escapeHtml(work.greekTitle)} · ${escapeHtml(work.englishTitle)}</p>
@@ -596,7 +613,7 @@ async function renderWork(view, slug, tab, seq) {
         <span class="work-meta-item"><strong>Data:</strong> ${escapeHtml(work.date)}</span>
         <span class="work-meta-item"><strong>Nível:</strong> ${escapeHtml(work.difficulty)}</span>
         <span class="work-meta-item"><strong>Estudo:</strong> ~${work.readTimeMinutes} min</span>
-        <span class="work-meta-item"><a href="${escapeHtml(work.greekRepoUrl)}" target="_blank" rel="noopener noreferrer">Texto grego (GitHub) ↗</a></span>
+        ${origUrl ? `<span class="work-meta-item"><a href="${escapeHtml(origUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(origLabel)} ↗</a></span>` : ""}
       </div>
     </header>
 
@@ -687,7 +704,7 @@ function buildPhilosopherWorksSection(phil) {
   if (activeWorks.length > 0) {
     return `
       <section class="profile-works-section">
-        <h2>Diálogos disponíveis no Codex</h2>
+        <h2>Obras de ${escapeHtml(phil.name)} no Codex</h2>
         ${renderWorkCardsGrid(activeWorks)}
       </section>
     `;

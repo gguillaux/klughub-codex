@@ -1,0 +1,59 @@
+{
+  "slug": "ecce-homo",
+  "title": "Ecce Homo",
+  "subtitle": "Edição Bilíngue Comentada — Como se Torna o que se É (1888)",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceLabel": "Alemão (Original · Domínio Público)",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/7202",
+  "originalLicense": "Domínio Público (Project Gutenberg / Projekt Gutenberg-DE)",
+  "translationMethod": "Tradução didática por IA (PT-BR) acompanhada do texto original em Alemão (domínio público) e notas analíticas",
+  "sourceRef": "Project Gutenberg #7202 (DE) · Ref. EN #52190",
+  "sections": [
+    {
+      "id": "vorwort",
+      "title": "Prólogo: Não me confundais!",
+      "stephanus": "Prólogo, §1",
+      "summary": "Escrito poucos meses antes do colapso de 1889, Ecce Homo é uma autobiografia filosófica audaciosa, irônica e dramática.",
+      "pairs": [
+        {
+          "stephanus": "Prólogo, §1",
+          "speaker": "Nietzsche",
+          "original": "In Voraussicht, dass ich über Kurzem mit der schwersten Forderung an die Menschheit herantreten muss, die je an sie gestellt wurde, scheint es mir unerlässlich, zu sagen, wer ich bin. Im Grunde dürfte man's wissen: denn ich habe mich nicht \"unbezeugt gelassen\". Das Missverhältniss aber zwischen der Grösse meiner Aufgabe und der Kleinheit meiner Zeitgenossen ist darin zum Ausdruck gekommen, dass man mich weder gehört, noch auch nur gesehn hat. Ich lebe auf meinen eignen Credit hin, es ist vielleicht bloss ein Vorurtheil, dass ich lebe?... Ich brauche nur irgend einen \"Gebildeten\" zu sprechen, der im Sommer ins Oberengadin kommt, um mich zu überzeugen, dass ich nicht lebe... Unter diesen Umständen giebt es eine Pflicht, gegen die im Grunde meine Gewohnheit, noch mehr der Stolz meiner Instinkte revoltirt, nämlich zu sagen: Hört mich! denn ich bin der und der. Verwechselt mich vor Allem nicht!",
+          "pt": "Prevendo que em breve terei de apresentar à humanidade a mais pesada exigência que já lhe foi feita, parece-me indispensável dizer quem eu sou. No fundo, já deveriam sabê-lo: pois não me deixei 'sem testemunho'.\n\nA desproporção, porém, entre a grandeza da minha tarefa e a pequenez dos meus contemporâneos manifestou-se no fato de que não me ouviram — nem sequer me viram. Vivo sobre o meu próprio crédito; talvez seja apenas um preconceito que eu viva?\n\nPor isso, em meio a uma época de falsidades, o orgulho dos meus instintos me impele a dizer com clareza: Ouvi-me! Pois eu sou este e aquele. Sobretudo, não me confundais!",
+          "note": "Ecce Homo tem uma tensão literária única: mistura autoironia teatral ('Por que escrevo livros tão bons') com lucidez crítica sobre o próprio impacto histórico."
+        }
+      ]
+    },
+    {
+      "id": "amor-fati",
+      "title": "Por Que Sou Tão Inteligente: Amor Fati",
+      "stephanus": "Inteligente, §10",
+      "summary": "A fórmula máxima de afirmação da existência em Nietzsche: não apenas suportar o necessário, mas amá-lo.",
+      "pairs": [
+        {
+          "stephanus": "Inteligente, §10",
+          "speaker": "Nietzsche",
+          "original": "Meine Formel für die Grösse am Menschen ist amor fati: dass man Nichts anders haben will, vorwärts nicht, rückwärts nicht, in alle Ewigkeit nicht. Das Nothwendige nicht bloss ertragen, noch weniger verhehlen - aller Idealismus ist Verlogenheit vor dem Nothwendigen -, sondern es lieben...",
+          "pt": "A minha fórmula para a grandeza no ser humano é o amor fati: nada querer de diferente, nem para a frente, nem para trás, nem por toda a eternidade.\n\nNão apenas suportar o necessário, menos ainda ocultá-lo — todo idealismo é mendacidade diante do necessário —, mas amá-lo.",
+          "note": "Atenção: o trecho completo de Ecce Homo aborda também nutrição, clima e recreação; aqui isolamos a célebre definição final de Amor Fati (em latim no original!), que resume a ética nietzschiana da aceitação afirmativa do destino."
+        }
+      ]
+    },
+    {
+      "id": "destino",
+      "title": "Por Que Sou Um Destino",
+      "stephanus": "Destino, §1",
+      "summary": "O capítulo derradeiro em que Nietzsche se vê como dinamite cultural e divisor de águas da história ocidental.",
+      "pairs": [
+        {
+          "stephanus": "Destino, §1",
+          "speaker": "Nietzsche",
+          "original": "Ich kenne mein Loos. Es wird sich einmal an meinen Namen die Erinnerung an etwas Ungeheures anknüpfen, - an eine Krisis, wie es keine auf Erden gab, an die tiefste GewissensCollision, an eine Entscheidung heraufbeschworen gegen Alles, was bis dahin geglaubt, gefordert, geheiligt worden war. Ich bin kein Mensch, ich bin Dynamit. - Und mit Alledem ist Nichts in mir von einem Religionsstifter - Religionen sind Pöbel-Affairen, ich habe nöthig, mir die Hände nach der Berührung mit religiösen Menschen zu waschen... Ich will keine \"Gläubigen\", ich denke, ich bin zu boshaft dazu, um an mich selbst zu glauben, ich rede niemals zu Massen... Ich habe eine erschreckliche Angst davor, dass man mich eines Tags heilig spricht: man wird errathen, weshalb ich dies Buch vorher herausgebe, es soll verhüten, dass man Unfug mit mir treibt... Ich will kein Heiliger sein, lieber noch ein Hanswurst... Vielleicht bin ich ein Hanswurst... Und trotzdem oder vielmehr nicht trotzdem denn es gab nichts Verlogneres bisher als Heilige - redet aus mir die Wahrheit. - Aber meine Wahrheit ist furchtbar: denn man hiess bisher die Lüge Wahrheit. - Umwerthung aller Werthe: das ist meine Formel für einen Akt höchster Selbstbesinnung der Menschheit, der in mir Fleisch und Genie geworden ist. Mein Loos will, dass ich der erste anständige Mensch sein muss, dass ich mich gegen die Verlogenheit von Jahrtausenden im Gegensatz weiss... Ich erst habe die Wahrheit entdeckt, dadurch dass ich zuerst die Lüge als Lüge empfand - roch... Mein Genie ist in meinen Nüstern... Ich widerspreche, wie nie widersprochen worden ist und bin trotzdem der Gegensatz eines neinsagenden Geistes. Ich bin ein froher Botschafter, wie es keinen gab ich kenne Aufgaben von einer Höhe, dass der Begriff dafür bisher gefehlt hat; erst von mir an giebt es wieder Hoffnungen. Mit Alledem bin ich nothwendig auch der Mensch des Verhängnisses. Denn wenn die Wahrheit mit der Lüge von Jahrtausenden in Kampf tritt, werden wir Erschütterungen haben, einen Krampf von Erdbeben, eine Versetzung von Berg und Thal, wie dergleichen nie geträumt worden ist. Der Begriff Politik ist dann gänzlich in einen Geisterkrieg aufgegangen, alle Machtgebilde der alten Gesellschaft sind in die Luft gesprengt - sie ruhen allesamt auf der Lüge: es wird Kriege geben, wie es noch keine auf Erden gegeben hat. Erst von mir an giebt es auf Erden grosse Politik.",
+          "pt": "Conheço o meu destino. Um dia se ligará ao meu nome a lembrança de algo monstruoso — de uma crise como jamais houve sobre a terra, da mais profunda colisão de consciência, de uma decisão conjurada contra tudo o que até então fora acreditado, exigido e santificado.\n\nEu não sou um homem; sou dinamite. — E, com tudo isso, nada há em mim de fundador de religiões: as religiões são assunto da plebe; preciso lavar as mãos depois de ter contato com pessoas religiosas.\n\nNão quero 'crentes', creio que sou malicioso demais para isso; não creio em mim mesmo. Tenho um medo terrível de que um dia me declarem santo. Não quero ser santo — antes ser um bufão.",
+          "note": "Ironia trágica e fascinante: um autor que se declarava 'dinamite' e implorava 'não quero crentes, tenho medo de ser declarado santo' — avisando o leitor moderno contra leituras dogmáticas ou fanáticas de sua obra."
+        }
+      ]
+    }
+  ]
+}

@@ -61,12 +61,14 @@ def translate_paragraphs(
     section_title: str,
     paragraphs: list[str],
     glossary_notes: str,
+    source_lang: str = "en",
 ) -> list[str]:
     from google.genai import types
 
+    lang_label = "alemão (texto original)" if source_lang == "de" else "inglês (tradução clássica de Benjamin Jowett)"
     numbered = "\n\n".join(f"[{i + 1}] {p}" for i, p in enumerate(paragraphs))
     prompt = f"""Você é um tradutor filosófico especializado em literatura clássica para o projeto Klughub Codex.
-Traduza os parágrafos abaixo da obra "{title}" ({section_title}) do inglês (tradução clássica de Benjamin Jowett) para o português do Brasil (PT-BR).
+Traduza os parágrafos abaixo da obra "{title}" ({section_title}) do {lang_label} para o português do Brasil (PT-BR).
 
 Diretrizes:
 1. Preserve o tom filosófico, elegante, claro e didático.
@@ -169,6 +171,7 @@ def main() -> None:
                 section_title=sec["title"],
                 paragraphs=batch,
                 glossary_notes=glossary_notes,
+                source_lang=source.get("language", "en"),
             )
             translated_all.extend(translated_batch)
             time.sleep(0.4)
