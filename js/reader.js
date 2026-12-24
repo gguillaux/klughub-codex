@@ -1,0 +1,433 @@
+// Leitor Bilíngue (IA PT-BR + Original Domínio Público) & Leitor de Texto Integral
+
+import { escapeHtml } from "./markdown.js";
+
+const sourceCache = new Map();
+const bilingualCache = new Map();
+const translationCache = new Map();
+
+async function fetchJson(url) {
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`HTTP ${res.status} ao carregar ${url}`);
+  return res.json();
+}
+
+async function tryFetchOptionalJson(url) {
+  try {
+    const res = await fetch(url);
+    if (!res.ok) return null;
+    return await res.json();
+  } catch (_) {
+    return null;
+  }
+}
+
+function getFontScale() {
+  return Number(document.documentElement.style.getPropertyValue("--reader-font-scale")) || 1;
+}
+
+function setFontScale(next) {
+  const clamped = Math.min(1.3, Math.max(0.85, Math.round(next * 100) / 100));
+  document.documentElement.style.setProperty("--reader-font-scale", String(clamped));
+  try {
+    localStorage.setItem("klughub-codex-font-scale", String(clamped));
+  } catch (_) {}
+}
+
+export function restoreFontScale() {
+  try {
+    const saved = Number(localStorage.getItem("klughub-codex-font-scale"));
+    if (saved >= 0.85 && saved <= 1.3) {
+      document.documentElement.style.setProperty("--reader-font-scale", String(saved));
+    }
+  } catch (_) {}
+}
+
+function highlightQuery(text, query) {
+  const safe = escapeHtml(text);
+  const q = (query || "").trim();
+  if (!q || q.length < 2) return safe;
+  const escaped = q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  return safe.replace(new RegExp(`(${escaped})`, "gi"), "<mark>$1</mark>");
+}
+
+export async function renderBilingualReader(container, work) {
+  container.innerHTML = `<div class="state-box">Carregando edição bilíngue comentada de <strong>${escapeHtml(work.title)}</strong>…</div>`;
+
+  let data;
+  try {
+    if (!bilingualCache.has(work.slug)) {
+      bilingualCache.set(work.slug, await fetchJson(work.bilingualPath));
+    }
+    data = bilingualCache.get(work.slug);
+  } catch (err) {
+    container.innerHTML = `<div class="state-box">Não foi possível carregar a edição bilíngue (${escapeHtml(err.message)}).</div>`;
+    return;
+  }
+
+  let viewMode = "both"; // "both" | "pt" | "orig"
+  let activeSectionIdx = 0;
+
+  container.innerHTML = `
+    <div class="bilingual-banner">
+      <div>
+        <strong>Tradução por IA + Fonte em Domínio Público:</strong>
+        ${escapeHtml(data.translationMethod)} (${escapeHtml(data.sourceRef)}).
+      </div>
+      <a href="#/obra/${escapeHtml(work.slug)}/integral" class="btn btn-secondary btn-sm">Ver texto integral →</a>
+    </div>
+
+    <div class="reader-toolbar">
+      <div class="toolbar-group">
+        <label for="bilingual-sec-select" class="sr-only">Escolher passagem</label>
+        <select id="bilingual-sec-select" class="reader-select">
+          ${data.sections
+            .map(
+              (s, i) => `<option value="${i}">${i + 1}. ${escapeHtml(s.title)} (${escapeHtml(s.stephanus)})</option>`
+            )
+            .join("")}
+        </select>
+      </div>
+
+      <div class="toolbar-group">
+        <div class="segmented" role="group" aria-label="Modo de exibição">
+          <button type="button" data-view="both" aria-pressed="true">Lado a Lado</button>
+          <button type="button" data-view="pt" aria-pressed="false">Português (IA)</button>
+          <button type="button" data-view="orig" aria-pressed="false">Original</button>
+        </div>
+
+        <div class="segmented" role="group" aria-label="Tamanho da fonte">
+          <button type="button" data-font="down" title="Diminuir fonte">A-</button>
+          <button type="button" data-font="reset" title="Fonte padrão">A</button>
+          <button type="button" data-font="up" title="Aumentar fonte">A+</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="bilingual-stage"></div>
+  `;
+
+  const select = container.querySelector("#bilingual-sec-select");
+  const stage = container.querySelector("#bilingual-stage");
+
+  function paint() {
+    const sec = data.sections[activeSectionIdx];
+    const gridClass = viewMode === "pt" ? "pair-grid mode-pt" : viewMode === "orig" ? "pair-grid mode-orig" : "pair-grid";
+
+    stage.innerHTML = `
+      <div class="bilingual-section-head">
+        <span class="work-card-steph" style="display:inline-block; margin-bottom:0.4rem;">Stephanus ${escapeHtml(sec.stephanus)}</span>
+        <h2>${escapeHtml(sec.title)}</h2>
+        <p>${escapeHtml(sec.summary)}</p>
+      </div>
+
+      ${sec.pairs
+        .map(
+          (pair, pi) => `
+            <article class="pair-card">
+              <div class="pair-head">
+                <span class="pair-speaker">${escapeHtml(pair.speaker || "Passagem")}</span>
+                <span>Trecho ${pi + 1} · ${escapeHtml(pair.stephanus)}</span>
+              </div>
+              <div class="${gridClass}">
+                <div class="pair-col pair-col-pt">
+                  <span class="pair-col-label">Português (Tradução por IA · Klughub Codex)</span>
+                  <div>${escapeHtml(pair.pt)}</div>
+                </div>
+                <div class="pair-col pair-col-orig" lang="en">
+                  <span class="pair-col-label">Inglês (Domínio Público · Benjamin Jowett)</span>
+                  <div>${escapeHtml(pair.original)}</div>
+                </div>
+              </div>
+              ${
+                pair.note
+                  ? `<details class="pair-note" ${pi === 0 ? "open" : ""}>
+                      <summary>Nota analítica &amp; contexto</summary>
+                      <div class="pair-note-body">${escapeHtml(pair.note)}</div>
+                    </details>`
+                  : ""
+              }
+            </article>
+          `
+        )
+        .join("")}
+
+      <div class="source-nav">
+        <button type="button" class="btn btn-secondary" id="bil-prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Passagem anterior</button>
+        <button type="button" class="btn btn-primary" id="bil-next" ${activeSectionIdx >= data.sections.length - 1 ? "disabled" : ""}>Próxima passagem →</button>
+      </div>
+    `;
+
+    stage.querySelector("#bil-prev")?.addEventListener("click", () => {
+      if (activeSectionIdx > 0) {
+        activeSectionIdx--;
+        select.value = String(activeSectionIdx);
+        paint();
+        container.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+    stage.querySelector("#bil-next")?.addEventListener("click", () => {
+      if (activeSectionIdx < data.sections.length - 1) {
+        activeSectionIdx++;
+        select.value = String(activeSectionIdx);
+        paint();
+        container.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+  }
+
+  select.addEventListener("change", () => {
+    activeSectionIdx = Number(select.value);
+    paint();
+  });
+
+  container.querySelectorAll("[data-view]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      viewMode = btn.dataset.view;
+      container.querySelectorAll("[data-view]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      paint();
+    });
+  });
+
+  container.querySelectorAll("[data-font]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const act = btn.dataset.font;
+      if (act === "down") setFontScale(getFontScale() - 0.08);
+      else if (act === "up") setFontScale(getFontScale() + 0.08);
+      else setFontScale(1);
+    });
+  });
+
+  paint();
+}
+
+export async function renderFullTextReader(container, work) {
+  container.innerHTML = `<div class="state-box">Carregando texto integral em domínio público de <strong>${escapeHtml(work.title)}</strong>…</div>`;
+
+  let source;
+  let fullTranslation = null;
+  try {
+    if (!sourceCache.has(work.slug)) {
+      sourceCache.set(work.slug, await fetchJson(work.sourcePath));
+    }
+    source = sourceCache.get(work.slug);
+
+    if (!translationCache.has(work.slug)) {
+      translationCache.set(work.slug, await tryFetchOptionalJson(work.translationPath));
+    }
+    fullTranslation = translationCache.get(work.slug);
+  } catch (err) {
+    container.innerHTML = `<div class="state-box">Não foi possível carregar o texto integral (${escapeHtml(err.message)}).</div>`;
+    return;
+  }
+
+  let activeSectionIdx = 0;
+  let langMode = "en";
+  let searchQuery = "";
+  const ptSectionsById = new Map((fullTranslation?.sections || []).map((s) => [s.id, s]));
+
+  container.innerHTML = `
+    <div class="source-meta-bar">
+      <div>
+        <strong>${escapeHtml(source.titleOriginal)}</strong> ·
+        ${source.wordCount.toLocaleString("pt-BR")} palavras ·
+        ${source.sectionCount} ${work.slug === "a-republica" ? "partes" : "seções"} ·
+        Tradução de ${escapeHtml(source.translator)} (${escapeHtml(source.license)})
+      </div>
+      <div class="source-meta-links">
+        <a href="${escapeHtml(source.gutenbergUrl)}" target="_blank" rel="noopener noreferrer">Project Gutenberg #${source.gutenbergId} ↗</a>
+        <a href="${escapeHtml(source.greekSourceUrl)}" target="_blank" rel="noopener noreferrer">Original em Grego (GitHub) ↗</a>
+      </div>
+    </div>
+
+    ${
+      fullTranslation
+        ? `<div class="bilingual-banner"><div><strong>Tradução integral por IA detectada!</strong> Alterne entre Inglês e Português (PT-BR) abaixo.</div></div>`
+        : `<div class="bilingual-banner" style="background: var(--callout-nota-bg); border-color: color-mix(in srgb, var(--teal) 32%, transparent);">
+            <div>
+              <strong style="color: var(--teal);">Quer traduzir a obra inteira para PT-BR com IA?</strong>
+              O texto integral abaixo está no domínio público em inglês. Para gerar sua tradução completa localmente via Gemini, rode:
+              <code>python3 scripts/translate_gemini.py ${escapeHtml(work.slug)}</code>
+            </div>
+          </div>`
+    }
+
+    <div class="reader-toolbar">
+      <div class="toolbar-group">
+        <label for="source-sec-select" class="sr-only">Selecionar seção ou livro</label>
+        <select id="source-sec-select" class="reader-select">
+          ${source.sections
+            .map((s, i) => `<option value="${i}">${escapeHtml(s.title)}${s.subtitle ? ` — ${escapeHtml(s.subtitle.slice(0, 38))}` : ""}</option>`)
+            .join("")}
+        </select>
+
+        ${
+          fullTranslation
+            ? `<div class="segmented" role="group" aria-label="Idioma">
+                <button type="button" data-lang="en" aria-pressed="true">EN (Original)</button>
+                <button type="button" data-lang="pt" aria-pressed="false">PT-BR (IA)</button>
+              </div>`
+            : ""
+        }
+      </div>
+
+      <div class="toolbar-group">
+        <input
+          type="search"
+          id="source-search-input"
+          class="reader-input"
+          placeholder="Buscar dentro desta obra…"
+        />
+        <div class="segmented" role="group" aria-label="Tamanho da fonte">
+          <button type="button" data-font="down" title="Diminuir fonte">A-</button>
+          <button type="button" data-font="reset" title="Fonte padrão">A</button>
+          <button type="button" data-font="up" title="Aumentar fonte">A+</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="source-stage"></div>
+  `;
+
+  const select = container.querySelector("#source-sec-select");
+  const searchInput = container.querySelector("#source-search-input");
+  const stage = container.querySelector("#source-stage");
+
+  function paint() {
+    const q = searchQuery.trim();
+    if (q.length >= 2) {
+      const qLower = q.toLowerCase();
+      const hits = [];
+      for (let si = 0; si < source.sections.length; si++) {
+        const sec = source.sections[si];
+        const ptSec = ptSectionsById.get(sec.id);
+        const paras = langMode === "pt" && ptSec ? ptSec.paragraphs : sec.paragraphs;
+        for (let pi = 0; pi < paras.length; pi++) {
+          if (paras[pi].toLowerCase().includes(qLower)) {
+            hits.push({ si, secTitle: sec.title, pi, text: paras[pi] });
+            if (hits.length >= 40) break;
+          }
+        }
+        if (hits.length >= 40) break;
+      }
+
+      stage.innerHTML = `
+        <div class="source-reader">
+          <h2>Resultados da busca: "${escapeHtml(q)}"</h2>
+          <p class="source-subtitle">${hits.length === 40 ? "Mostrando os primeiros 40 trechos encontrados" : `${hits.length} trecho(s) encontrado(s)`} nesta obra.</p>
+          ${
+            hits.length === 0
+              ? `<p style="color: var(--text-muted);">Nenhuma ocorrência encontrada para "${escapeHtml(q)}".</p>`
+              : hits
+                  .map(
+                    (h) => `
+                      <div class="source-para" style="padding: 0.7rem 0; border-bottom: 1px solid var(--border); flex-direction: column; gap: 0.3rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:center; font-family:var(--font-mono); font-size:0.72rem; color:var(--text-muted);">
+                          <span>${escapeHtml(h.secTitle)} · §${h.pi + 1}</span>
+                          <button type="button" class="btn btn-ghost btn-sm" data-jump-sec="${h.si}">Abrir seção →</button>
+                        </div>
+                        <div>${highlightQuery(h.text, q)}</div>
+                      </div>
+                    `
+                  )
+                  .join("")
+          }
+        </div>
+      `;
+
+      stage.querySelectorAll("[data-jump-sec]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeSectionIdx = Number(btn.dataset.jumpSec);
+          select.value = String(activeSectionIdx);
+          searchQuery = "";
+          searchInput.value = "";
+          paint();
+        });
+      });
+      return;
+    }
+
+    const sec = source.sections[activeSectionIdx];
+    const ptSec = ptSectionsById.get(sec.id);
+    const usePt = langMode === "pt" && ptSec && ptSec.paragraphs.length > 0;
+    const paragraphs = usePt ? ptSec.paragraphs : sec.paragraphs;
+
+    stage.innerHTML = `
+      <article class="source-reader" lang="${usePt ? "pt-BR" : "en"}">
+        <h2>${escapeHtml(sec.title)}</h2>
+        <div class="source-subtitle">
+          ${escapeHtml(sec.subtitle || "")}
+          ${usePt ? " · Tradução por IA (PT-BR)" : " · Domínio público em inglês (Benjamin Jowett)"}
+        </div>
+
+        ${paragraphs
+          .map(
+            (p, idx) => `
+              <div class="source-para">
+                <span class="source-para-num">${idx + 1}</span>
+                <div>${escapeHtml(p)}</div>
+              </div>
+            `
+          )
+          .join("")}
+      </article>
+
+      <div class="source-nav">
+        <button type="button" class="btn btn-secondary" id="src-prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Seção anterior</button>
+        <button type="button" class="btn btn-primary" id="src-next" ${activeSectionIdx >= source.sections.length - 1 ? "disabled" : ""}>Próxima seção →</button>
+      </div>
+    `;
+
+    stage.querySelector("#src-prev")?.addEventListener("click", () => {
+      if (activeSectionIdx > 0) {
+        activeSectionIdx--;
+        select.value = String(activeSectionIdx);
+        paint();
+        container.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+    stage.querySelector("#src-next")?.addEventListener("click", () => {
+      if (activeSectionIdx < source.sections.length - 1) {
+        activeSectionIdx++;
+        select.value = String(activeSectionIdx);
+        paint();
+        container.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+  }
+
+  select.addEventListener("change", () => {
+    activeSectionIdx = Number(select.value);
+    searchQuery = "";
+    searchInput.value = "";
+    paint();
+  });
+
+  let debounce;
+  searchInput.addEventListener("input", () => {
+    clearTimeout(debounce);
+    debounce = setTimeout(() => {
+      searchQuery = searchInput.value;
+      paint();
+    }, 180);
+  });
+
+  container.querySelectorAll("[data-lang]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      langMode = btn.dataset.lang;
+      container.querySelectorAll("[data-lang]").forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
+      paint();
+    });
+  });
+
+  container.querySelectorAll("[data-font]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const act = btn.dataset.font;
+      if (act === "down") setFontScale(getFontScale() - 0.08);
+      else if (act === "up") setFontScale(getFontScale() + 0.08);
+      else setFontScale(1);
+    });
+  });
+
+  paint();
+}

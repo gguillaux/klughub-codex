@@ -1,0 +1,254 @@
+{
+  "terms": [
+    {
+      "id": "elenchus",
+      "term": "Elenchus (Refutação Socrática)",
+      "greek": "ἔλεγχος",
+      "translit": "élenkhos",
+      "category": "Método",
+      "short": "Exame dialético por perguntas que testa a coerência das crenças de um interlocutor até revelar contradições.",
+      "definition": "O método central de Sócrates nos diálogos iniciais. O interlocutor afirma uma definição (como 'justiça' ou 'piedade'); Sócrates faz perguntas aparentemente simples que extraem premissas aceitas pelo próprio debatedor e mostra que elas entram em choque com a tese original. Não visa humilhar, mas purificar a mente de falsas certezas.",
+      "works": ["apologia-de-socrates", "o-banquete", "a-republica"]
+    },
+    {
+      "id": "aporia",
+      "term": "Aporia",
+      "greek": "ἀπορία",
+      "translit": "aporía",
+      "category": "Método",
+      "short": "Impasse produtivo ou 'sem-saída' filosófico que nasce quando descobrimos não saber o que achávamos saber.",
+      "definition": "Literalmente 'ausência de caminho'. Em Platão, chegar à aporia é o verdadeiro começo da filosofia: apenas quem reconhece a própria ignorância sente o impulso genuíno de buscar o conhecimento verdadeiro.",
+      "works": ["apologia-de-socrates", "o-banquete"]
+    },
+    {
+      "id": "maieutica",
+      "term": "Maiêutica",
+      "greek": "μαιευτική",
+      "translit": "maieutikḗ",
+      "category": "Método",
+      "short": "A 'arte do parto' intelectual: ajudar o interlocutor a dar à luz ideias que já carregava latentemente.",
+      "definition": "Homenagem de Sócrates à profissão de parteira de sua mãe, Fenarete. O filósofo não deposita conhecimento pronto na mente alheia como quem enche um vaso vazio; conduz perguntas para que a razão do outro descubra a verdade por si mesma.",
+      "works": ["o-banquete", "fedro", "a-republica"]
+    },
+    {
+      "id": "daimonion",
+      "term": "Daimonion (Sinal Interior)",
+      "greek": "δαιμόνιον",
+      "translit": "daimónion",
+      "category": "Ética & Religião",
+      "short": "Voz ou sinal divino interior que, segundo Sócrates, sempre o dissuadia de cometer erros, nunca lhe ordenando agir.",
+      "definition": "Na Apologia, Sócrates esclarece que esse sinal o acompanhava desde a infância e serviu de pretexto para a acusação de introduzir 'novas divindades'. Funciona como uma espécie de consciência moral intuitiva que trava ações injustas ou imprudentes.",
+      "works": ["apologia-de-socrates", "fedro"]
+    },
+    {
+      "id": "sophia",
+      "term": "Sophia (Sabedoria)",
+      "greek": "σοφία",
+      "translit": "sophía",
+      "category": "Epistemologia",
+      "short": "Sabedoria superior. Na Apologia, Sócrates distingue a sabedoria divina da 'sabedoria humana' (saber o que não se sabe).",
+      "definition": "Enquanto os sofistas prometiam vender sophia pronta, Sócrates define o filósofo como philó-sophos: não o dono da sabedoria, mas seu amante e buscador incansável.",
+      "works": ["apologia-de-socrates", "a-republica"]
+    },
+    {
+      "id": "arete",
+      "term": "Areté (Virtude / Excelência)",
+      "greek": "ἀρετή",
+      "translit": "aretḗ",
+      "category": "Ética",
+      "short": "Excelência plena na realização da própria função — seja de uma faca, de um cidadão ou da alma humana.",
+      "definition": "Mais ampla do que 'virtude' no sentido moralista moderno. Em Platão, a areté humana é a saúde harmônica da alma: coragem, temperança, sabedoria e justiça atuando juntas.",
+      "works": ["apologia-de-socrates", "a-republica"]
+    },
+    {
+      "id": "eros",
+      "term": "Eros (Desejo / Amor Filosófico)",
+      "greek": "ἔρως",
+      "translit": "érōs",
+      "category": "Metafísica & Ética",
+      "short": "Força intermediária entre carência e plenitude que move a alma do belo sensível em direção ao Bem eterno.",
+      "definition": "Em O Banquete, Diotima define Eros não como um deus perfeito, mas como um daimon — filho de Poros (Recurso) e Pênia (Pobreza). Por desejar o que lhe falta, Eros é o próprio motor da filosofia.",
+      "works": ["o-banquete", "fedro"]
+    },
+    {
+      "id": "kalokagathia",
+      "term": "Kalokagathía",
+      "greek": "καλοκαγαθία",
+      "translit": "kalokagathía",
+      "category": "Estética & Ética",
+      "short": "Ideal grego que une o belo (kalós) ao bom (agathós) como faces inseparáveis da formação humana.",
+      "definition": "Na educação ateniense e em Platão, beleza física, nobreza moral e rigor intelectual deveriam convergir. Sócrates subverte o aspecto puramente externo desse ideal em O Banquete: é feio como um Sileno, mas belíssimo por dentro.",
+      "works": ["o-banquete", "a-republica"]
+    },
+    {
+      "id": "pharmakon",
+      "term": "Phármakon",
+      "greek": "φάρμακον",
+      "translit": "phármakon",
+      "category": "Linguagem & Tecnologia",
+      "short": "Palavra ambígua que significa simultaneamente 'remédio' e 'veneno' — usada por Platão para julgar a escrita.",
+      "definition": "No mito de Theuth (Fedro 274c–275b), o rei Thamus adverte que a escrita não é remédio para a memória (mnémē), mas para a simples lembrança externa (hypómnēsis). O conceito tornou-se célebre na crítica contemporânea (como em Derrida) e dialoga diretamente com a era da IA generativa.",
+      "works": ["fedro"]
+    },
+    {
+      "id": "anamnesis",
+      "term": "Anámnese (Reminiscência)",
+      "greek": "ἀνάμνησις",
+      "translit": "anámnēsis",
+      "category": "Epistemologia",
+      "short": "Teoria segundo a qual aprender verdades universais é recordar o que a alma contemplou antes do nascimento.",
+      "definition": "No Fedro, a experiência do belo sensível desperta a memória adormecida da alma, fazendo crescer novamente suas 'asas' em direção às Formas que ela viu no séquito dos deuses.",
+      "works": ["fedro", "o-banquete"]
+    },
+    {
+      "id": "eidos",
+      "term": "Eidos / Ideia (Forma)",
+      "greek": "εἶδος / ἰδέα",
+      "translit": "eîdos / idéa",
+      "category": "Metafísica",
+      "short": "Arquétipo inteligível, eterno e imutável do qual as coisas sensíveis são apenas cópias ou participações.",
+      "definition": "A 'Ideia' em Platão não é um pensamento subjetivo na cabeça de alguém, mas uma realidade objetiva: a Justiça em si, a Beleza em si, o Triângulo em si. O mundo visível muda constantemente; as Formas permanecem.",
+      "works": ["o-banquete", "fedro", "a-republica"]
+    },
+    {
+      "id": "aletheia",
+      "term": "Alétheia (Verdade / Desvelamento)",
+      "greek": "ἀλήθεια",
+      "translit": "alḗtheia",
+      "category": "Epistemologia",
+      "short": "Literalmente 'não-esquecimento' ou 'desvelamento' — a verdade como o que sai da sombra para a luz.",
+      "definition": "Em contraste com o esquecimento (léthē), alétheia expressa a travessia do prisioneiro da Caverna que deixa para trás as sombras projetadas e passa a enxergar os seres à luz do sol.",
+      "works": ["a-republica", "fedro"]
+    },
+    {
+      "id": "doxa",
+      "term": "Doxa (Opinião)",
+      "greek": "δόξα",
+      "translit": "dóxa",
+      "category": "Epistemologia",
+      "short": "Crença instável e mutável baseada em aparências, hábitos sociais ou percepção sensorial imediata.",
+      "definition": "Na Linha Dividida de A República, a doxa corresponde à metade inferior (mundo visível) e abrange a eikasia (imaginação/sombras) e a pistis (crença nas coisas físicas). Pode até acertar por sorte, mas carece de fundamentação racional.",
+      "works": ["a-republica"]
+    },
+    {
+      "id": "episteme",
+      "term": "Episteme (Conhecimento Verdadeiro)",
+      "greek": "ἐπιστήμη",
+      "translit": "epistḗmē",
+      "category": "Epistemologia",
+      "short": "Conhecimento rigoroso, estável e demonstrado, voltado às realidades inteligíveis e imutáveis.",
+      "definition": "Ocupa a metade superior da Linha Dividida (mundo inteligível) e compreende a dianoia (pensamento discursivo/matemático) e a noesis (intuição intelectual dialética).",
+      "works": ["a-republica"]
+    },
+    {
+      "id": "eikasia",
+      "term": "Eikasia (Imaginação / Ilusão)",
+      "greek": "εἰκασία",
+      "translit": "eikasía",
+      "category": "Epistemologia",
+      "short": "O grau mais baixo da Linha Dividida: apreensão de sombras, reflexos, ecos e imagens de segunda mão.",
+      "definition": "Corresponde aos prisioneiros acorrentados no fundo da Caverna, que tomam as sombras na parede pela totalidade do real.",
+      "works": ["a-republica"]
+    },
+    {
+      "id": "pistis",
+      "term": "Pistis (Crença Sensível)",
+      "greek": "πίστις",
+      "translit": "pístis",
+      "category": "Epistemologia",
+      "short": "Segundo nível da Linha Dividida: confiança perceptiva nos objetos físicos, animais e artefatos materiais.",
+      "definition": "Na Caverna, equivale a virar-se para trás e ver as estatuetas e o fogo que geravam as sombras — ainda dentro do mundo sensível e mutável, mas acima da pura ilusão.",
+      "works": ["a-republica"]
+    },
+    {
+      "id": "dianoia",
+      "term": "Dianoia (Pensamento Discursivo)",
+      "greek": "διάνοια",
+      "translit": "diánoia",
+      "category": "Epistemologia",
+      "short": "Terceiro nível da Linha Dividida: raciocínio matemático e geométrico que parte de hipóteses e diagramas.",
+      "definition": "O geômetra desenha um círculo imperfeito na areia para pensar o Círculo perfeito. É o primeiro degrau no mundo inteligível, ainda dependente de premissas não demonstradas.",
+      "works": ["a-republica"]
+    },
+    {
+      "id": "noesis",
+      "term": "Noesis (Intelecção / Dialética)",
+      "greek": "νόησις",
+      "translit": "nóēsis",
+      "category": "Epistemologia",
+      "short": "O ápice do conhecimento: compreensão direta e dialética das Formas e da Ideia do Bem.",
+      "definition": "Enquanto a dianoia parte de hipóteses e desce para conclusões, a noesis sobe pelas hipóteses até alcançar um princípio não-hipotético — a própria Ideia do Bem, figurada pelo Sol.",
+      "works": ["a-republica"]
+    },
+    {
+      "id": "dikaiosyne",
+      "term": "Dikaiosyne (Justiça)",
+      "greek": "δικαιοσύνη",
+      "translit": "dikaiosýnē",
+      "category": "Ética & Política",
+      "short": "Harmonia funcional em que cada parte da alma ou da cidade cumpre exatamente a sua própria tarefa.",
+      "definition": "Em A República, Platão redefine justiça contra Trasímaco: não é a vantagem do mais forte, mas a saúde interior onde a razão governa, o brio auxilia e os apetites obedecem sem invadir o papel alheio.",
+      "works": ["a-republica", "apologia-de-socrates"]
+    },
+    {
+      "id": "polis",
+      "term": "Pólis (Cidade-Estado)",
+      "greek": "πόλις",
+      "translit": "pólis",
+      "category": "Política",
+      "short": "Comunidade política autônoma da Grécia antiga; em A República, funciona como uma 'alma escrita em letras maiores'.",
+      "definition": "Para Platão, indivíduo e cidade espelham-se mutuamente: compreender a justiça na organização coletiva ajuda a enxergar a estrutura moral dentro de cada ser humano.",
+      "works": ["a-republica", "apologia-de-socrates"]
+    },
+    {
+      "id": "logistikon",
+      "term": "Logistikón (Parte Racional)",
+      "greek": "λογιστικόν",
+      "translit": "logistikón",
+      "category": "Psicologia",
+      "short": "A faculdade da razão e do cálculo reflexivo; representada pelo cocheiro no Fedro e pelos filósofos na República.",
+      "definition": "Busca a verdade e o bem do todo, não apenas impulsos momentâneos. Sua virtude específica é a sabedoria (sophía / phrónēsis).",
+      "works": ["a-republica", "fedro"]
+    },
+    {
+      "id": "thymos",
+      "term": "Thymós (Parte Irascível / Brio)",
+      "greek": "θυμός",
+      "translit": "thymós",
+      "category": "Psicologia",
+      "short": "O ânimo guerreiro, senso de honra e indignação justa; o cavalo branco do Fedro e os guardiões na República.",
+      "definition": "Aliado natural da razão quando bem educado pela música e ginástica. Sua virtude própria é a coragem (andreía).",
+      "works": ["a-republica", "fedro"]
+    },
+    {
+      "id": "epithymia",
+      "term": "Epithymía (Parte Apetitiva)",
+      "greek": "ἐπιθυμία",
+      "translit": "epithymía",
+      "category": "Psicologia",
+      "short": "Os desejos corporais, fome, sede, sexo e amor ao ganho; o cavalo negro do Fedro e a classe produtiva na República.",
+      "definition": "Essencial para a sobrevivência, mas insaciável sem disciplina. Quando governada pela razão, realiza a virtude da temperança (sōphrosýnē).",
+      "works": ["a-republica", "fedro"]
+    },
+    {
+      "id": "mimesis",
+      "term": "Mímesis (Imitação / Representação)",
+      "greek": "μίμησις",
+      "translit": "mímēsis",
+      "category": "Estética",
+      "short": "Ato de imitar ou copiar aparências; no Livro X de A República, a arte mimética é criticada por estar 'a três graus da verdade'.",
+      "definition": "No exemplo das três camas, há a Forma da cama (feita por Deus), a cama material (feita pelo marceneiro) e a pintura da cama (feita pelo artista). A crítica de Platão inaugura o debate milenar sobre arte, ficção e realidade simulada.",
+      "works": ["a-republica", "fedro"]
+    },
+    {
+      "id": "dialetica",
+      "term": "Dialética",
+      "greek": "διαλεκτική",
+      "translit": "dialektikḗ",
+      "category": "Método",
+      "short": "Arte do diálogo racional que sobe das aparências e hipóteses até a essência das Formas.",
+      "definition": "Diferente da retórica manipulativa (que apenas persuade uma multidão), a dialética busca a verdade compartilhada por meio de perguntas, distinções conceituais e sínteses.",
+      "works": ["fedro", "a-republica", "o-banquete"]
+    }
+  ]
+}

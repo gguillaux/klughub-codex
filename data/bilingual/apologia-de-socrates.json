@@ -1,0 +1,155 @@
+{
+  "slug": "apologia-de-socrates",
+  "title": "Apologia de Sócrates",
+  "subtitle": "Edição Bilíngue Comentada — Trechos Canônicos",
+  "translationMethod": "Tradução por IA (PT-BR) a partir de Benjamin Jowett (domínio público)",
+  "sourceRef": "Project Gutenberg #1656",
+  "sections": [
+    {
+      "id": "abertura",
+      "title": "Abertura perante o Tribunal",
+      "stephanus": "17a–18a",
+      "summary": "Sócrates abre sua defesa desmontando a acusação de que seria um orador habilidoso e reivindica a linguagem simples da praça pública.",
+      "pairs": [
+        {
+          "stephanus": "17a–18a",
+          "speaker": "Sócrates",
+          "original": "How you, O Athenians, have been affected by my accusers, I cannot tell; but I know that they almost made me forget who I was—so persuasively did they speak; and yet they have hardly uttered a word of truth. But of the many falsehoods told by them, there was one which quite amazed me;—I mean when they said that you should be upon your guard and not allow yourselves to be deceived by the force of my eloquence. To say this, when they were certain to be detected as soon as I opened my lips and proved myself to be anything but a great speaker, did indeed appear to me most shameless—unless by the force of eloquence they mean the force of truth; for if such is their meaning, I admit that I am eloquent. But in how different a way from theirs! Well, as I was saying, they have scarcely spoken the truth at all; but from me you shall hear the whole truth: not, however, delivered after their manner in a set oration duly ornamented with words and phrases. No, by heaven! but I shall use the words and arguments which occur to me at the moment; for I am confident in the justice of my cause (Or, I am certain that I am right in taking this course.): at my time of life I ought not to be appearing before you, O men of Athens, in the character of a juvenile orator—let no one expect it of me. And I must beg of you to grant me a favour:—If I defend myself in my accustomed manner, and you hear me using the words which I have been in the habit of using in the agora, at the tables of the money-changers, or anywhere else, I would ask you not to be surprised, and not to interrupt me on this account. For I am more than seventy years of age, and appearing now for the first time in a court of law, I am quite a stranger to the language of the place; and therefore I would have you regard me as if I were really a stranger, whom you would excuse if he spoke in his native tongue, and after the fashion of his country:—Am I making an unfair request of you? Never mind the manner, which may or may not be good; but think only of the truth of my words, and give heed to that: let the speaker speak truly and the judge decide justly.",
+          "pt": "Não sei, atenienses, de que maneira meus acusadores vos impressionaram; mas sei que quase me fizeram esquecer quem eu sou, tão persuasivamente falaram — e, no entanto, dificilmente proferiram uma única palavra de verdade. Entre as muitas falsidades que disseram, houve uma que me deixou verdadeiramente assombrado: quando advertiram que deveis ficar de sobreaviso para não vos deixardes enganar pela força da minha eloquência. Dizer isso quando estavam certos de ser desmentidos assim que eu abrisse a boca e provasse não ser de modo algum um grande orador pareceu-me o cúmulo da desfaçatez — a menos que por força da eloquência entendam a força da verdade; se for esse o sentido, admito que sou eloquente. Mas de quão diferente maneira da deles! Bem, como eu dizia, eles quase não falaram verdade alguma; de mim, porém, ouvireis toda a verdade: não, contudo, num discurso ensaiado e enfeitado de palavras e frases à maneira deles. Não, por Zeus! Usarei as palavras e os argumentos que me ocorrerem no momento, pois confio na justiça da minha causa; e, na minha idade, não me convém apresentar-me diante de vós, homens de Atenas, no papel de um jovem orador — que ninguém espere isso de mim. Devo pedir-vos ainda um favor: se me defender à minha maneira habitual e me ouvirdes usar as palavras que costumo empregar na ágora, junto às mesas dos cambistas ou em qualquer outro lugar, peço que não vos surpreendais nem me interrompais por isso. Pois tenho mais de setenta anos e, comparecendo agora pela primeira vez a um tribunal, sou inteiramente estranho à linguagem deste lugar; por isso, gostaria que me tratásseis como a um verdadeiro estrangeiro, a quem perdoaríeis se falasse em sua língua natal e segundo o costume de sua terra. Faço-vos um pedido injusto? Não presteis atenção ao modo de falar, seja bom ou ruim; pensai apenas na verdade das minhas palavras e dai ouvidos a ela: ao orador cabe falar a verdade e ao juiz decidir com justiça.",
+          "note": "Repare na ironia socrática logo na abertura: ao negar ser um 'orador' e redefinir eloquência como 'força da verdade', Sócrates traça a fronteira entre retórica sofística (persuadir a qualquer custo) e filosofia (prestar contas da verdade). O pedido para ser tratado como 'estrangeiro' expõe o abismo entre o diálogo da ágora e a teatralidade dos tribunais."
+        }
+      ]
+    },
+    {
+      "id": "oraculo-delfos",
+      "title": "O Oráculo de Delfos e a Sabedoria Humana",
+      "stephanus": "20e–21d",
+      "summary": "Para explicar sua má fama, Sócrates relata a pergunta de seu amigo Querofonte ao oráculo de Apolo em Delfos.",
+      "pairs": [
+        {
+          "stephanus": "20e–21b",
+          "speaker": "Sócrates",
+          "original": "I dare say, Athenians, that some one among you will reply, “Yes, Socrates, but what is the origin of these accusations which are brought against you; there must have been something strange which you have been doing? All these rumours and this talk about you would never have arisen if you had been like other men: tell us, then, what is the cause of them, for we should be sorry to judge hastily of you.” Now I regard this as a fair challenge, and I will endeavour to explain to you the reason why I am called wise and have such an evil fame. Please to attend then. And although some of you may think that I am joking, I declare that I will tell you the entire truth. Men of Athens, this reputation of mine has come of a certain sort of wisdom which I possess. If you ask me what kind of wisdom, I reply, wisdom such as may perhaps be attained by man, for to that extent I am inclined to believe that I am wise; whereas the persons of whom I was speaking have a superhuman wisdom which I may fail to describe, because I have it not myself; and he who says that I have, speaks falsely, and is taking away my character. And here, O men of Athens, I must beg you not to interrupt me, even if I seem to say something extravagant. For the word which I will speak is not mine. I will refer you to a witness who is worthy of credit; that witness shall be the God of Delphi—he will tell you about my wisdom, if I have any, and of what sort it is. You must have known Chaerephon; he was early a friend of mine, and also a friend of yours, for he shared in the recent exile of the people, and returned with you. Well, Chaerephon, as you know, was very impetuous in all his doings, and he went to Delphi and boldly asked the oracle to tell him whether—as I was saying, I must beg you not to interrupt—he asked the oracle to tell him whether anyone was wiser than I was, and the Pythian prophetess answered, that there was no man wiser. Chaerephon is dead himself; but his brother, who is in court, will confirm the truth of what I am saying.",
+          "pt": "Talvez algum de vós, atenienses, objete: 'Mas, Sócrates, qual é a origem dessas acusações contra ti? Certamente fizeste algo estranho! Todos esses boatos e conversas sobre ti não teriam surgido se fosses igual aos outros homens: dize-nos, então, qual é a causa disso, pois lamentaríamos julgar-te apressadamente.' Considero esse desafio justo e tentarei explicar por que me chamam sábio e tenho tão má reputação. Prestai atenção, portanto. Embora alguns de vós possam pensar que estou brincando, declaro que vos direi toda a verdade. Homens de Atenas, essa reputação provém de uma certa espécie de sabedoria que possuo. Se me perguntais que espécie é essa, respondo: uma sabedoria talvez alcançável pelo ser humano, pois até esse ponto inclino-me a crer que sou sábio; já as pessoas de quem falava possuem uma sabedoria sobre-humana que talvez eu não saiba descrever, pois não a possuo — e quem diz que a possuo fala falsamente e difama o meu caráter. E aqui, homens de Atenas, peço que não me interrompais, mesmo que eu pareça dizer algo extravagante. Pois a palavra que direi não é minha. Remeter-vos-ei a uma testemunha digna de crédito: o Deus de Delfos. Ele vos dirá sobre minha sabedoria, se alguma tenho, e de que tipo ela é. Certamente conhecestes Querofonte; foi amigo meu desde cedo, e também vosso, pois partilhou o recente exílio do povo e regressou convosco. Pois bem, Querofonte, como sabeis, era muito impetuoso em tudo que fazia; foi a Delfos e ousou perguntar ao oráculo — peço novamente que não me interrompais — se havia alguém mais sábio do que eu, e a profetisa pítia respondeu que nenhum homem era mais sábio. O próprio Querofonte já morreu; mas seu irmão, que está aqui no tribunal, confirmará a verdade do que digo.",
+          "note": "Sócrates recorre a Apolo — deus central de Atenas — como testemunha de defesa, invertendo a acusação de impiedade. A 'sabedoria humana' (anthropínē sophía) consiste em reconhecer os limites do próprio saber."
+        },
+        {
+          "stephanus": "21b–21c",
+          "speaker": "Sócrates",
+          "original": "Why do I mention this? Because I am going to explain to you why I have such an evil name. When I heard the answer, I said to myself, What can the god mean? and what is the interpretation of his riddle? for I know that I have no wisdom, small or great. What then can he mean when he says that I am the wisest of men? And yet he is a god, and cannot lie; that would be against his nature. After long consideration, I thought of a method of trying the question. I reflected that if I could only find a man wiser than myself, then I might go to the god with a refutation in my hand. I should say to him, “Here is a man who is wiser than I am; but you said that I was the wisest.” Accordingly I went to one who had the reputation of wisdom, and observed him—his name I need not mention; he was a politician whom I selected for examination—and the result was as follows: When I began to talk with him, I could not help thinking that he was not really wise, although he was thought wise by many, and still wiser by himself; and thereupon I tried to explain to him that he thought himself wise, but was not really wise; and the consequence was that he hated me, and his enmity was shared by several who were present and heard me. So I left him, saying to myself, as I went away: Well, although I do not suppose that either of us knows anything really beautiful and good, I am better off than he is,—for he knows nothing, and thinks that he knows; I neither know nor think that I know. In this latter particular, then, I seem to have slightly the advantage of him. Then I went to another who had still higher pretensions to wisdom, and my conclusion was exactly the same. Whereupon I made another enemy of him, and of many others besides him.",
+          "pt": "Por que menciono isso? Porque vou explicar por que tenho tão má fama. Quando ouvi a resposta, disse a mim mesmo: 'Que pode significar o deus? Qual é a interpretação de seu enigma? Pois sei que não tenho sabedoria alguma, nem pequena nem grande. Que quer ele dizer, então, ao afirmar que sou o mais sábio dos homens? Contudo, ele é um deus e não pode mentir; isso contrariaria sua natureza.' Depois de longa reflexão, pensei num método para testar a questão. Refleti que, se eu apenas encontrasse um homem mais sábio do que eu, poderia ir ao deus com uma refutação nas mãos. Diria a ele: 'Eis aqui um homem mais sábio do que eu; mas tu disseste que eu era o mais sábio.' Assim, fui ter com um homem que tinha reputação de sábio e o examinei — não preciso mencionar seu nome; basta dizer que era um político — e eis o resultado: ao conversar com ele, não pude deixar de pensar que ele não era realmente sábio, embora fosse considerado sábio por muitos e, mais ainda, por si mesmo. E então tentei mostrar-lhe que ele se julgava sábio, mas não era; a consequência foi que ele me odiou, e sua inimizade foi partilhada por vários dos presentes. Ao retirar-me, concluí comigo mesmo: sou mais sábio do que este homem; pois nenhum de nós sabe realmente nada de belo ou bom, mas ele julga saber algo quando não sabe; eu, porém, não sei e tampouco julgo saber. Nesse pequeno ponto, pois, pareço ser mais sábio do que ele: não presumo saber aquilo que não sei.",
+          "note": "Nasce aqui a famosa paráfrase 'só sei que nada sei' (embora Sócrates não pronuncie exatamente essa frase literal). O exame dos políticos, poetas e artesãos desencadeia o elenchus público — e a hostilidade social que leva ao processo de 399 a.C."
+        }
+      ]
+    },
+    {
+      "id": "interrogatorio-meleto",
+      "title": "O Interrogatório de Meleto",
+      "stephanus": "24c–24e",
+      "summary": "Um exemplo magistral de elenchus no tribunal: Sócrates força seu acusador a entrar em contradição diante dos juízes.",
+      "pairs": [
+        {
+          "stephanus": "24c–24d",
+          "speaker": "Sócrates",
+          "original": "Come hither, Meletus, and let me ask a question of you. You think a great deal about the improvement of youth?",
+          "pt": "Vem cá, Meleto, e deixa-me fazer-te uma pergunta. Tu te preocupas muito com o aperfeiçoamento da juventude?",
+          "note": "Sócrates traz a técnica da ágora para dentro do júri, transformando uma defesa passiva em investigação ativa."
+        },
+        {
+          "stephanus": "24d",
+          "speaker": "Meleto",
+          "original": "Yes, I do.",
+          "pt": "Sim, preocupo-me.",
+          "note": "Uma concessão aparentemente inofensiva que abre a armadilha dialética."
+        },
+        {
+          "stephanus": "24d",
+          "speaker": "Sócrates",
+          "original": "Tell the judges, then, who is their improver; for you must know, as you have taken the pains to discover their corrupter, and are citing and accusing me before them. Speak, then, and tell the judges who their improver is.—Observe, Meletus, that you are silent, and have nothing to say. But is not this rather disgraceful, and a very considerable proof of what I was saying, that you have no interest in the matter? Speak up, friend, and tell us who their improver is.",
+          "pt": "Dize aos juízes, então, quem é o seu aperfeiçoador; pois deves sabê-lo, já que tiveste o cuidado de descobrir quem a corrompe e me citas e acusas diante deles. Fala, pois, e dize aos juízes quem é quem a torna melhor. — Observai, Meleto, que estás em silêncio e não sabes o que dizer. Mas não há desonra nisso, e não é prova cabal do que digo, a saber, que tu não deste à questão um pensamento sério? Fala, amigo, quem torna os jovens melhores?",
+          "note": "O silêncio de Meleto é enfatizado perante os 500 juízes: quem acusa alguém de corromper precisa saber definir o que seria educar corretamente."
+        },
+        {
+          "stephanus": "24d–24e",
+          "speaker": "Meleto",
+          "original": "The laws.",
+          "pt": "As leis.",
+          "note": "Resposta impessoal e evasiva — que permitirá a Sócrates cobrar quem conhece e aplica essas leis."
+        },
+        {
+          "stephanus": "24e",
+          "speaker": "Sócrates",
+          "original": "But that, my good sir, is not my meaning. I want to know who the person is, who, in the first place, knows the laws.",
+          "pt": "Mas não é isso, meu bom senhor, o que quero saber. Quero saber quem é a pessoa que, em primeiro lugar, conhece as leis.",
+          "note": "Pouco adiante, Meleto afirmará que todos os atenienses (juízes, conselheiros, cidadãos) melhoram os jovens e só Sócrates os corrompe — uma tese absurda quando comparada à analogia do adestrador de cavalos."
+        }
+      ]
+    },
+    {
+      "id": "tavao-de-atenas",
+      "title": "O Tavão de Atenas e o Daimonion",
+      "stephanus": "30e–31e",
+      "summary": "A metáfora mais célebre do papel social do filósofo: uma mosca incômoda que impede a cidade de adormecer.",
+      "pairs": [
+        {
+          "stephanus": "30e–31c",
+          "speaker": "Sócrates",
+          "original": "And now, Athenians, I am not going to argue for my own sake, as you may think, but for yours, that you may not sin against the God by condemning me, who am his gift to you. For if you kill me you will not easily find a successor to me, who, if I may use such a ludicrous figure of speech, am a sort of gadfly, given to the state by God; and the state is a great and noble steed who is tardy in his motions owing to his very size, and requires to be stirred into life. I am that gadfly which God has attached to the state, and all day long and in all places am always fastening upon you, arousing and persuading and reproaching you. You will not easily find another like me, and therefore I would advise you to spare me. I dare say that you may feel out of temper (like a person who is suddenly awakened from sleep), and you think that you might easily strike me dead as Anytus advises, and then you would sleep on for the remainder of your lives, unless God in his care of you sent you another gadfly. When I say that I am given to you by God, the proof of my mission is this:—if I had been like other men, I should not have neglected all my own concerns or patiently seen the neglect of them during all these years, and have been doing yours, coming to you individually like a father or elder brother, exhorting you to regard virtue; such conduct, I say, would be unlike human nature. If I had gained anything, or if my exhortations had been paid, there would have been some sense in my doing so; but now, as you will perceive, not even the impudence of my accusers dares to say that I have ever exacted or sought pay of any one; of that they have no witness. And I have a sufficient witness to the truth of what I say—my poverty.",
+          "pt": "E agora, atenienses, não vou argumentar por mim mesmo, como talvez penseis, mas por vós, para que não pequeis contra Deus condenando-me, a mim que sou uma dádiva dele para vós. Pois, se me matardes, não encontrareis facilmente um sucessor que — se me permitis uma figura risível — foi posto por Deus junto à cidade como um tavão junto a um cavalo grande e nobre, mas lerdo por seu próprio tamanho, que precisa ser despertado para a vida. Eu sou esse tavão que Deus deu à cidade, e durante todo o dia, em toda parte, estou sempre agarrado a vós, despertando, persuadindo e repreendendo cada um de vós. Não encontrareis facilmente outro como eu, e por isso vos aconselharia a poupar-me. Talvez vos sintais irritados (como quem é bruscamente despertado do sono) e penseis que podeis facilmente abater-me, como aconselha Ânito, para então continuar dormindo pelo resto de vossas vidas — a menos que Deus, em seu cuidado por vós, vos envie outro tavão. Quando digo que vos sou dado por Deus, a prova de minha missão é esta: se eu fosse como os outros homens, não teria negligenciado todos os meus próprios interesses nem assistido pacientemente ao seu descuido durante todos esses anos para ocupar-me dos vossos, abordando cada um individualmente como um pai ou irmão mais velho e exortando-vos à virtude; tal conduta, digo eu, não seria comum à natureza humana. Se eu tivesse lucrado algo ou cobrado pelas minhas exortações, haveria algum sentido nisso; mas agora, como podeis ver, nem mesmo a audácia dos meus acusadores ousa dizer que alguma vez exigi ou pedi pagamento a alguém — disso não têm testemunha alguma. E tenho uma testemunha suficiente da verdade do que digo: a minha pobreza.",
+          "note": "A metáfora do 'tavão' (mýōps) define o papel crítico e democrático da filosofia: manter o poder, a opinião pública e as instituições despertas. A pobreza voluntária refuta a equiparação com os sofistas pagos."
+        },
+        {
+          "stephanus": "31c–31e",
+          "speaker": "Sócrates",
+          "original": "Some one may wonder why I go about in private giving advice and busying myself with the concerns of others, but do not venture to come forward in public and advise the state. I will tell you why. You have heard me speak at sundry times and in divers places of an oracle or sign which comes to me, and is the divinity which Meletus ridicules in the indictment. This sign, which is a kind of voice, first began to come to me when I was a child; it always forbids but never commands me to do anything which I am going to do. This is what deters me from being a politician. And rightly, as I think. For I am certain, O men of Athens, that if I had engaged in politics, I should have perished long ago, and done no good either to you or to myself. And do not be offended at my telling you the truth: for the truth is, that no man who goes to war with you or any other multitude, honestly striving against the many lawless and unrighteous deeds which are done in a state, will save his life; he who will fight for the right, if he would live even for a brief space, must have a private station and not a public one.",
+          "pt": "Talvez alguém estranhe por que ando por aí em particular dando conselhos e ocupando-me das questões dos outros, mas não ouso apresentar-me em público para aconselhar o Estado. Dir-vos-ei a razão. Já me ouvistes falar em vários momentos e lugares de um oráculo ou sinal que me sobrevém — justamente a divindade que Meleto ridiculariza na acusação. Esse sinal, que é uma espécie de voz, começou a visitar-me quando eu era criança; ele sempre me proíbe, mas nunca me ordena fazer algo que estou prestes a realizar. É isso que me dissuade de ser político. E com razão, penso eu. Pois estou certo, homens de Atenas, de que se eu tivesse entrado na política, teria perecido há muito tempo e não teria feito bem algum nem a vós nem a mim mesmo. E não vos ofendais por vos dizer a verdade: a verdade é que nenhum homem que declare guerra contra vós ou qualquer outra multidão, lutando honestamente contra as muitas ilegalidades e injustiças que se praticam num Estado, salvará a própria vida; quem luta pelo justo, se quiser viver ao menos por um breve período, deve permanecer na esfera privada e não na pública.",
+          "note": "O daimonion atua como freio negativo da consciência. Sócrates lembra indiretamente episódios históricos reais em que resistiu à pressão popular e aos Trinta Tiranos em defesa da lei."
+        }
+      ]
+    },
+    {
+      "id": "vida-nao-examinada",
+      "title": "A Vida Não Examinada",
+      "stephanus": "37e–38b",
+      "summary": "Já declarado culpado, Sócrates recusa o silêncio e o exílio, cunhando a frase mais icônica da filosofia ocidental.",
+      "pairs": [
+        {
+          "stephanus": "37e–38b",
+          "speaker": "Sócrates",
+          "original": "Some one will say: Yes, Socrates, but cannot you hold your tongue, and then you may go into a foreign city, and no one will interfere with you? Now I have great difficulty in making you understand my answer to this. For if I tell you that to do as you say would be a disobedience to the God, and therefore that I cannot hold my tongue, you will not believe that I am serious; and if I say again that daily to discourse about virtue, and of those other things about which you hear me examining myself and others, is the greatest good of man, and that the unexamined life is not worth living, you are still less likely to believe me. Yet I say what is true, although a thing of which it is hard for me to persuade you. Also, I have never been accustomed to think that I deserve to suffer any harm. Had I money I might have estimated the offence at what I was able to pay, and not have been much the worse. But I have none, and therefore I must ask you to proportion the fine to my means. Well, perhaps I could afford a mina, and therefore I propose that penalty: Plato, Crito, Critobulus, and Apollodorus, my friends here, bid me say thirty minæ, and they will be the sureties. Let thirty minæ be the penalty; for which sum they will be ample security to you.",
+          "pt": "Alguém dirá: 'Sim, Sócrates, mas não poderias ficar calado e partir para uma cidade estrangeira, onde ninguém te incomodaria?' Tenho agora grande dificuldade em fazer-vos compreender minha resposta a isso. Pois se vos disser que fazer o que propondes seria desobedecer ao Deus e que por isso não posso ficar calado, não acreditareis que falo sério; e se disser ainda que conversar diariamente sobre a virtude e sobre as demais coisas a respeito das quais me ouvis examinar a mim mesmo e aos outros é o maior bem do ser humano, e que uma vida não examinada não vale a pena ser vivida, menos ainda acreditareis em mim. Contudo, digo o que é verdade, ainda que seja difícil persuadir-vos disso. Além disso, nunca me habituei a pensar que mereço sofrer algum mal. Se eu tivesse dinheiro, poderia ter estimado a multa segundo o que pudesse pagar, e não teria saído tão prejudicado. Mas não tenho nenhum, e por isso devo pedir-vos que proporcioneis a multa às minhas posses. Bem, talvez eu pudesse pagar uma mina, e portanto proponho essa pena; mas Platão, Críton, Critobulo e Apolodoro, meus amigos aqui presentes, pedem-me que diga trinta minas, e eles serão os fiadores. Que trinta minas seja, então, a pena; por essa soma eles vos serão garantia suficiente.",
+          "note": "'Ho dè anexétastos bíos ou biōtòs anthrṓpōi' — a vida sem exame não merece ser vivida por um ser humano. Essa sentença resume o espírito de todo o Klughub Codex: questionar premissas, ler diretamente os clássicos e cultivar autonomia intelectual."
+        }
+      ]
+    },
+    {
+      "id": "despedida",
+      "title": "Discurso Final e a Hora da Partida",
+      "stephanus": "41c–42a",
+      "summary": "Condenado à morte, Sócrates dirige-se serenamente aos juízes que o absolveram e encerra com um dos finais mais célebres da literatura.",
+      "pairs": [
+        {
+          "stephanus": "41c–41d",
+          "speaker": "Sócrates",
+          "original": "Wherefore, O judges, be of good cheer about death, and know of a certainty, that no evil can happen to a good man, either in life or after death. He and his are not neglected by the gods; nor has my own approaching end happened by mere chance. But I see clearly that the time had arrived when it was better for me to die and be released from trouble; wherefore the oracle gave no sign. For which reason, also, I am not angry with my condemners, or with my accusers; they have done me no harm, although they did not mean to do me any good; and for this I may gently blame them.",
+          "pt": "Por isso, ó juízes, tende bom ânimo diante da morte e sabei com certeza que nenhum mal pode acontecer a um homem bom, seja na vida, seja depois da morte. Ele e os seus não são negligenciados pelos deuses; tampouco meu fim iminente ocorreu por mero acaso. Mas vejo claramente que chegou o momento em que era melhor para mim morrer e libertar-me das fadigas; por isso o oráculo não deu sinal algum. Por essa razão, também não estou irado com os que me condenaram nem com os meus acusadores; não me fizeram mal algum, embora não pretendessem fazer-me bem algum — e por isso posso censurá-los brandamente.",
+          "note": "A ausência do sinal do daimonion durante todo o julgamento é interpretada como aprovação divina de sua postura ética."
+        },
+        {
+          "stephanus": "41e",
+          "speaker": "Sócrates",
+          "original": "Still I have a favour to ask of them. When my sons are grown up, I would ask you, O my friends, to punish them; and I would have you trouble them, as I have troubled you, if they seem to care about riches, or anything, more than about virtue; or if they pretend to be something when they are really nothing,—then reprove them, as I have reproved you, for not caring about that for which they ought to care, and thinking that they are something when they are really nothing. And if you do this, both I and my sons will have received justice at your hands.",
+          "pt": "Ainda assim, tenho um favor a pedir-lhes. Quando meus filhos crescerem, peço-vos, ó meus amigos, que os castigueis; e que os incomodeis exatamente como vos incomodei, se vos parecer que se preocupam mais com riquezas ou qualquer outra coisa do que com a virtude; ou se fingirem ser algo quando na verdade nada são — então repreendei-os como vos repreendi, por não cuidarem daquilo de que devem cuidar e por se julgarem algo quando nada são. E se fizerdes isso, tanto eu quanto meus filhos teremos recebido justiça de vossas mãos.",
+          "note": "Seu testamento moral aos filhos é a mesma missão filosófica que lhe custou a vida: priorizar o cuidado da alma sobre a riqueza e a aparência."
+        },
+        {
+          "stephanus": "42a",
+          "speaker": "Sócrates",
+          "original": "The hour of departure has arrived, and we go our ways—I to die, and you to live. Which is better God only knows.",
+          "pt": "Chegou a hora da partida, e seguimos nossos caminhos — eu para morrer, e vós para viver. Qual deles é melhor, só Deus sabe.",
+          "note": "Um encerramento de sublime modéstia epistêmica: mesmo diante da morte, Sócrates recusa dogmatismos fáceis."
+        }
+      ]
+    }
+  ]
+}

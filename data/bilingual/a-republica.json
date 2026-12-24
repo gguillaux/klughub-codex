@@ -1,0 +1,142 @@
+{
+  "slug": "a-republica",
+  "title": "A República",
+  "subtitle": "Edição Bilíngue Comentada — Trechos Canônicos dos 10 Livros",
+  "translationMethod": "Tradução por IA (PT-BR) a partir de Benjamin Jowett (domínio público)",
+  "sourceRef": "Project Gutenberg #1497",
+  "sections": [
+    {
+      "id": "trasimaco",
+      "title": "Livro I — A Justiça segundo Trasímaco",
+      "stephanus": "338c–338d",
+      "summary": "O sofista Trasímaco irrompe no debate com a definição provocadora que desencadeia toda a investigação de A República.",
+      "pairs": [
+        {
+          "stephanus": "338c",
+          "speaker": "Trasímaco",
+          "original": "Listen, then, he said; I proclaim that justice is nothing else than the interest of the stronger. And now why do you not praise me? But of course you won’t.",
+          "pt": "Ouve, então — disse ele —: proclamo que a justiça nada mais é do que a conveniência do mais forte. E agora, por que não me elogias? Mas é claro que não vais elogiar.",
+          "note": "Uma das teses mais influentes do realismo político — de Maquiavel e Hobbes a Nietzsche e Foucault. Toda A República nasce para responder a esse desafio: a justiça vale por si mesma ou é apenas máscara do poder?"
+        },
+        {
+          "stephanus": "338c–338d",
+          "speaker": "Sócrates",
+          "original": "Let me first understand you, I replied. Justice, as you say, is the interest of the stronger. What, Thrasymachus, is the meaning of this? You cannot mean to say that because Polydamas, the pancratiast, is stronger than we are, and finds the eating of beef conducive to his bodily strength, that to eat beef is therefore equally for our good who are weaker than he is, and right and just for us?",
+          "pt": "Deixa-me primeiro compreender-te, respondi. A justiça, como dizes, é o interesse do mais forte. Qual é o sentido disso, Trasímaco? Certamente não queres dizer que, porque Polidamas, o lutador de pancrácio, é mais forte do que nós e acha que comer carne de boi favorece sua força corporal, comer carne de boi seja igualmente bom e justo para nós, que somos mais fracos?",
+          "note": "Sócrates usa humor físico (o campeão olímpico Polidamas) para obrigar Trasímaco a precisar seu argumento em termos políticos (leis feitas pelos governantes em benefício próprio)."
+        }
+      ]
+    },
+    {
+      "id": "anel-giges",
+      "title": "Livro II — O Anel de Giges",
+      "stephanus": "359b–360d",
+      "summary": "Glauco desafia Sócrates com um experimento mental sobre invisibilidade, poder e moralidade.",
+      "pairs": [
+        {
+          "stephanus": "359b–360d",
+          "speaker": "Glauco",
+          "original": "Now that those who practise justice do so involuntarily and because they have not the power to be unjust will best appear if we imagine something of this kind: having given both to the just and the unjust power to do what they will, let us watch and see whither desire will lead them; then we shall discover in the very act the just and unjust man to be proceeding along the same road, following their interest, which all natures deem to be their good, and are only diverted into the path of justice by the force of law. The liberty which we are supposing may be most completely given to them in the form of such a power as is said to have been possessed by Gyges, the ancestor of Croesus the Lydian. According to the tradition, Gyges was a shepherd in the service of the king of Lydia; there was a great storm, and an earthquake made an opening in the earth at the place where he was feeding his flock. Amazed at the sight, he descended into the opening, where, among other marvels, he beheld a hollow brazen horse, having doors, at which he stooping and looking in saw a dead body of stature, as appeared to him, more than human, and having nothing on but a gold ring; this he took from the finger of the dead and reascended. Now the shepherds met together, according to custom, that they might send their monthly report about the flocks to the king; into their assembly he came having the ring on his finger, and as he was sitting among them he chanced to turn the collet of the ring inside his hand, when instantly he became invisible to the rest of the company and they began to speak of him as if he were no longer present. He was astonished at this, and again touching the ring he turned the collet outwards and reappeared; he made several trials of the ring, and always with the same result—when he turned the collet inwards he became invisible, when outwards he reappeared. Whereupon he contrived to be chosen one of the messengers who were sent to the court; whereas soon as he arrived he seduced the queen, and with her help conspired against the king and slew him, and took the kingdom. Suppose now that there were two such magic rings, and the just put on one of them and the unjust the other; no man can be imagined to be of such an iron nature that he would stand fast in justice. No man would keep his hands off what was not his own when he could safely take what he liked out of the market, or go into houses and lie with any one at his pleasure, or kill or release from prison whom he would, and in all respects be like a God among men. Then the actions of the just would be as the actions of the unjust; they would both come at last to the same point. And this we may truly affirm to be a great proof that a man is just, not willingly or because he thinks that justice is any good to him individually, but of necessity, for wherever any one thinks that he can safely be unjust, there he is unjust. For all men believe in their hearts that injustice is far more profitable to the individual than justice, and he who argues as I have been supposing, will say that they are right. If you could imagine any one obtaining this power of becoming invisible, and never doing any wrong or touching what was another’s, he would be thought by the lookers-on to be a most wretched idiot, although they would praise him to one another’s faces, and keep up appearances with one another from a fear that they too might suffer injustice. Enough of this.",
+          "pt": "Agora, que aqueles que praticam a justiça o fazem involuntariamente e por não terem o poder de ser injustos aparecerá com máxima clareza se imaginarmos o seguinte: dando tanto ao justo quanto ao injusto o poder de fazer o que quiserem, observemos para onde o desejo conduzirá cada um. Então surpreenderemos o justo seguindo o mesmo caminho do injusto, por causa da ambição natural... O poder que tenho em mente seria mais eficaz se ambos possuíssem o dom que, segundo dizem, coube ao ancestral de Giges, o lídio. Diz a lenda que ele era pastor a serviço do então rei da Lídia; houve uma grande tempestade e um terremoto abriu o solo no lugar onde ele apascentava o rebanho. Maravilhado, desceu pela fenda e viu, entre outras maravilhas, um cavalo de bronze oco, com pequenas portas; espiando para dentro, viu um cadáver de estatura sobre-humana que trazia apenas um anel de ouro no dedo — e o retirou. Reunindo-se os pastores para enviar ao rei o relatório mensal, ele compareceu usando o anel. Ao sentar-se com os outros, girou por acaso o engaste para dentro da palma e tornou-se invisível aos que estavam a seu lado, que passaram a falar dele como se tivesse partido. Assim descobriu o poder do anel: virou-o para dentro e sumiu; para fora e reapareceu. Certo disso, tratou de ser escolhido entre os mensageiros enviados à corte; ali seduziu a rainha, conspirou com ela contra o rei, matou-o e tomou o trono. Suponhamos agora dois anéis assim: um no dedo do justo e outro no dedo do injusto; nenhum homem teria força de caráter suficiente para permanecer firme na justiça quando pudesse impunemente pegar o que quisesse no mercado, entrar nas casas, matar ou libertar quem quisesse, agindo como um deus entre os homens.",
+          "note": "Experimento mental digno de ficção científica (e inspiração direta para 'O Senhor dos Anéis'): se ninguém estivesse olhando e não houvesse punição, você continuaria sendo justo? Sócrates precisa provar que a injustiça corrompe a própria alma de quem a pratica."
+        }
+      ]
+    },
+    {
+      "id": "alma-tripartite",
+      "title": "Livro IV — A Alma Tripartite",
+      "stephanus": "435b–435c",
+      "summary": "A correspondência estrutural entre a organização da pólis e a psicologia interior de cada indivíduo.",
+      "pairs": [
+        {
+          "stephanus": "435b–435c",
+          "speaker": "Sócrates e Glauco",
+          "original": "And so of the individual; we may assume that he has the same three principles in his own soul which are found in the State; and he may be rightly described in the same terms, because he is affected in the same manner?",
+          "pt": "E assim quanto ao indivíduo: podemos supor que ele possui em sua própria alma os mesmos três princípios que se encontram no Estado, e que pode ser justamente descrito nos mesmos termos por ser afetado da mesma maneira?",
+          "note": "Os três princípios — Logistikón (razão), Thymós (brio/honra) e Epithymía (apetite) — espelham Governantes, Guardiões e Produtores. A justiça nasce quando cada parte realiza sua tarefa sem usurpar a alheia."
+        }
+      ]
+    },
+    {
+      "id": "analogia-sol",
+      "title": "Livro VI — A Analogia do Sol e o Bem",
+      "stephanus": "508a–508c",
+      "summary": "Para explicar o que é a Ideia do Bem, Sócrates compara sua função no mundo inteligível à do Sol no mundo visível.",
+      "pairs": [
+        {
+          "stephanus": "508a",
+          "speaker": "Sócrates",
+          "original": "Then the sun is not sight, but the author of sight who is recognised by sight?",
+          "pt": "Então o sol não é a visão, mas o autor da visão, reconhecido por meio da própria visão?",
+          "note": "A visão exige três elementos: olhos, objetos e luz (gerada pelo Sol). Do mesmo modo, o conhecimento exige mente, Formas e a verdade iluminada pela Ideia do Bem."
+        },
+        {
+          "stephanus": "508b–508c",
+          "speaker": "Sócrates",
+          "original": "And this is he whom I call the child of the good, whom the good begat in his own likeness, to be in the visible world, in relation to sight and the things of sight, what the good is in the intellectual world in relation to mind and the things of mind:",
+          "pt": "E é a este que chamo filho do Bem, que o Bem gerou à sua própria semelhança para ser, no mundo visível em relação à visão e às coisas vistas, o que o Bem é no mundo inteligível em relação à mente e às coisas pensadas.",
+          "note": "A Ideia do Bem não é apenas mais uma Forma entre outras: é a fonte ontológica e epistêmica que torna todas as demais inteligíveis."
+        }
+      ]
+    },
+    {
+      "id": "alegoria-caverna",
+      "title": "Livro VII — A Alegoria da Caverna",
+      "stephanus": "514a–517c",
+      "summary": "A alegoria mais famosa da filosofia ocidental: educação (paideia) como conversão do olhar da sombra para a luz.",
+      "pairs": [
+        {
+          "stephanus": "514a–514b",
+          "speaker": "Sócrates",
+          "original": "And now, I said, let me show in a figure how far our nature is enlightened or unenlightened:—Behold! human beings living in a underground den, which has a mouth open towards the light and reaching all along the den; here they have been from their childhood, and have their legs and necks chained so that they cannot move, and can only see before them, being prevented by the chains from turning round their heads. Above and behind them a fire is blazing at a distance, and between the fire and the prisoners there is a raised way; and you will see, if you look, a low wall built along the way, like the screen which marionette players have in front of them, over which they show the puppets.",
+          "pt": "E agora — disse eu — deixa-me mostrar por meio de uma imagem até que ponto nossa natureza é esclarecida ou ignorante: imagina seres humanos vivendo numa caverna subterrânea com uma abertura voltada para a luz, estendendo-se por toda a largura da caverna; ali estão desde a infância, com as pernas e o pescoço acorrentados de modo que não podem mover-se nem virar a cabeça, vendo apenas o que está à sua frente. Acima e atrás deles arde um fogo à distância, e entre o fogo e os prisioneiros passa um caminho elevado; se olhares, verás um muro baixo erguido ao longo desse caminho, como o biombo que os manipuladores de marionetes colocam à sua frente para exibir os bonecos.",
+          "note": "Uma verdadeira sala de cinema antes do cinema: a Caverna retrata tanto a condição epistêmica humana (tomar aparências e algoritmos por realidade) quanto o poder político de quem projeta as imagens."
+        },
+        {
+          "stephanus": "514b–515a",
+          "speaker": "Sócrates",
+          "original": "And do you see, I said, men passing along the wall carrying all sorts of vessels, and statues and figures of animals made of wood and stone and various materials, which appear over the wall? Some of them are talking, others silent.",
+          "pt": "E vês, disse eu, homens passando ao longo do muro carregando toda espécie de utensílios, estátuas e figuras de animais feitas de madeira, pedra e vários materiais, que despontam acima do muro? Alguns falam, outros seguem em silêncio.",
+          "note": "Note que as sombras não são produzidas por coisas naturais, mas por artefatos humanos carregados sobre um muro — a opinião pública (doxa) é em grande parte mediada e fabricada."
+        },
+        {
+          "stephanus": "517a–517c",
+          "speaker": "Sócrates",
+          "original": "This entire allegory, I said, you may now append, dear Glaucon, to the previous argument; the prison-house is the world of sight, the light of the fire is the sun, and you will not misapprehend me if you interpret the journey upwards to be the ascent of the soul into the intellectual world according to my poor belief, which, at your desire, I have expressed—whether rightly or wrongly God knows. But, whether true or false, my opinion is that in the world of knowledge the idea of good appears last of all, and is seen only with an effort; and, when seen, is also inferred to be the universal author of all things beautiful and right, parent of light and of the lord of light in this visible world, and the immediate source of reason and truth in the intellectual; and that this is the power upon which he who would act rationally either in public or private life must have his eye fixed.",
+          "pt": "Toda essa alegoria, disse eu, podes agora ligar, caro Glauco, ao argumento anterior: a prisão é o mundo visível, a luz do fogo é o sol, e não te enganarás se interpretares a subida para o alto como a ascensão da alma ao mundo inteligível, segundo a minha modesta opinião que, a teu pedido, acabei de exprimir — certa ou errada, Deus o sabe. Mas, verdadeira ou falsa, meu parecer é que no mundo do conhecimento a Ideia do Bem aparece por último e só com grande esforço é avistada; e, uma vez vista, infere-se que é a causa universal de tudo o que é belo e reto, mãe da luz e do senhor da luz neste mundo visível, e fonte imediata da razão e da verdade no mundo inteligível; e que é para esse poder que deve ter os olhos fixos quem quer agir racionalmente, tanto na vida pública quanto na privada.",
+          "note": "A alegoria não termina fora da caverna: o filósofo tem o dever ético de retornar à escuridão para auxiliar os demais — mesmo correndo o risco de não ser compreendido, exatamente como Sócrates em 399 a.C."
+        }
+      ]
+    },
+    {
+      "id": "ciclo-regimes",
+      "title": "Livro VIII — A Degeneração dos Regimes",
+      "stephanus": "544c–545d",
+      "summary": "Platão traça a psicologia política de cinco regimes: da aristocracia dos sábios até a tirania.",
+      "pairs": [
+        {
+          "stephanus": "544c–545d",
+          "speaker": "Sócrates",
+          "original": "First, then, I said, let us enquire how timocracy (the government of honour) arises out of aristocracy (the government of the best). Clearly, all political changes originate in divisions of the actual governing power; a government which is united, however small, cannot be moved.",
+          "pt": "Primeiro, então, disse eu, investiguemos como a timocracia (o governo da honra) surge da aristocracia (o governo dos melhores). Claramente, todas as mudanças políticas originam-se em divisões no próprio poder governante; um governo unido, por menor que seja, não pode ser facilmente abalado.",
+          "note": "A análise de Platão antecipa a sociologia política moderna: todo regime cai não apenas por inimigos externos, mas pelas fissuras internas e pela mudança no tipo psicológico dominante (da sabedoria para a honra, da honra para o lucro, do lucro para a liberdade desenfreada e daí para o tirano)."
+        }
+      ]
+    },
+    {
+      "id": "mimese-camas",
+      "title": "Livro X — As Três Camas e a Crítica à Mímesis",
+      "stephanus": "597b",
+      "summary": "O famoso exemplo ontológico das três camas que fundamenta a crítica platônica à arte imitadora.",
+      "pairs": [
+        {
+          "stephanus": "597b",
+          "speaker": "Sócrates",
+          "original": "Well then, here are three beds: one existing in nature, which is made by God, as I think that we may say—for no one else can be the maker?",
+          "pt": "Pois bem, eis aqui três camas: uma existente na natureza, que é feita por Deus — como julgo que podemos dizer —, pois ninguém mais pode ser seu criador?",
+          "note": "1º grau: a Forma da cama (Deus). 2º grau: a cama de madeira (marceneiro). 3º grau: a pintura da cama (artista). Ao imitar apenas a aparência sensível, a mímesis está 'a três graus da verdade'."
+        }
+      ]
+    }
+  ]
+}
