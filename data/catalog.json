@@ -513,10 +513,10 @@
       "englishTitle": "Thus Spoke Zarathustra",
       "period": "Fase de Maturidade (Poema Filosófico)",
       "date": "1883–1885",
-      "structureLabel": "Prólogo + 4 Partes",
+      "structureLabel": "Prólogo + 4 Partes (81 capítulos · Integral Bilíngue)",
       "readTimeMinutes": 150,
       "difficulty": "Intermediário / Avançado",
-      "summary": "A obra-prima literária de Nietzsche: o profeta Zaratustra desce da montanha para anunciar o Além-do-Homem, as Três Metamorfoses do Espírito, o Último Homem e o Eterno Retorno.",
+      "summary": "A obra-prima literária de Nietzsche: o profeta Zaratustra desce da montanha para anunciar o Além-do-Homem, as Três Metamorfoses do Espírito, o Último Homem e o Eterno Retorno. Agora com os 81 capítulos integrais traduzidos para PT-BR lado a lado com o alemão original!",
       "themes": [
         "Übermensch",
         "Eterno Retorno",
@@ -538,8 +538,15 @@
       "bilingualPath": "./data/bilingual/assim-falou-zaratustra.json",
       "sourcePath": "./data/sources/assim-falou-zaratustra.json",
       "translationPath": "./data/translations/assim-falou-zaratustra.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
+        {
+          "title": "A Descida e o Santo na Floresta",
+          "stephanus": "Prólogo, §1–§2",
+          "tab": "leitura",
+          "snippet": "A saída da montanha e o anúncio de que 'Deus está morto'.",
+          "sectionId": "prologo-descida"
+        },
         {
           "title": "Eu vos ensino o Além-do-Homem",
           "stephanus": "Prólogo, §3",
@@ -567,6 +574,13 @@
           "tab": "leitura",
           "snippet": "A crítica profética ao conformismo anestesiado.",
           "sectionId": "ultimo-homem"
+        },
+        {
+          "title": "Da Visão e do Enigma (Eterno Retorno)",
+          "stephanus": "Parte III, §2",
+          "tab": "leitura",
+          "snippet": "O portal 'Instante' e o pastor mordido pela serpente.",
+          "sectionId": "visao-e-enigma"
         }
       ],
       "gutenbergId": 7205,

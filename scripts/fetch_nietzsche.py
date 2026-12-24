@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import re
+import unicodedata
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -132,7 +133,218 @@ def chunk_sections(paragraphs: list[str], size: int, label_prefix: str = "Seçã
     return sections
 
 
+ZARATHUSTRA_TITLES_PT: dict[str, tuple[str, str]] = {
+    # Prólogo
+    "Zarathustra’s Vorrede": ("Prólogo", "Prólogo de Zaratustra"),
+    # Parte I (22 discursos)
+    "Von den drei Verwandlungen": ("Parte I, §1", "Das Três Metamorfoses"),
+    "Von den Lehrstühlen der Tugend": ("Parte I, §2", "Das Cátedras da Virtude"),
+    "Von den Hinterweltlern": ("Parte I, §3", "Dos Transmundanos"),
+    "Von den Verächtern des Leibes": ("Parte I, §4", "Dos Desprezadores do Corpo"),
+    "Von den Freuden- und Leidenschaften": ("Parte I, §5", "Das Alegrias e Paixões"),
+    "Vom bleichen Verbrecher": ("Parte I, §6", "Do Criminoso Pálido"),
+    "Vom Lesen und Schreiben": ("Parte I, §7", "Do Ler e Escrever"),
+    "Vom Baum am Berge": ("Parte I, §8", "Da Árvore na Montanha"),
+    "Von den Predigern des Todes": ("Parte I, §9", "Dos Pregadores da Morte"),
+    "Vom Krieg und Kriegsvolke": ("Parte I, §10", "Da Guerra e dos Guerreiros"),
+    "Vom neuen Götzen": ("Parte I, §11", "Do Novo Ídolo"),
+    "Von den Fliegen des Marktes": ("Parte I, §12", "Das Moscas da Praça"),
+    "Von der Keuschheit": ("Parte I, §13", "Da Castidade"),
+    "Vom Freunde": ("Parte I, §14", "Do Amigo"),
+    "Von tausend und Einem Ziele": ("Parte I, §15", "De Mil e Um Fins"),
+    "Von der Nächstenliebe": ("Parte I, §16", "Do Amor ao Próximo"),
+    "Vom Wege des Schaffenden": ("Parte I, §17", "Do Caminho do Criador"),
+    "Von alten und jungen Weiblein": ("Parte I, §18", "Das Mulheres Velhas e Jovens"),
+    "Vom Biss der Natter": ("Parte I, §19", "Da Picada da Víbora"),
+    "Von Kind und Ehe": ("Parte I, §20", "Do Filho e do Casamento"),
+    "Vom freien Tode": ("Parte I, §21", "Da Morte Livre"),
+    "Von der schenkenden Tugend": ("Parte I, §22", "Da Virtude Dadivosa"),
+    # Parte II (22 discursos)
+    "Das Kind mit dem Spiegel": ("Parte II, §1", "A Criança com o Espelho"),
+    "Auf den glückseligen Inseln": ("Parte II, §2", "Nas Ilhas Bem-Aventuradas"),
+    "Von den Mitleidigen": ("Parte II, §3", "Dos Compassivos"),
+    "Von den Priestern": ("Parte II, §4", "Dos Sacerdotes"),
+    "Von den Tugendhaften": ("Parte II, §5", "Dos Virtuosos"),
+    "Vom Gesindel": ("Parte II, §6", "Da Gentalha"),
+    "Von den Taranteln": ("Parte II, §7", "Das Tarântulas"),
+    "Von den berühmten Weisen": ("Parte II, §8", "Dos Sábios Famosos"),
+    "Das Nachtlied": ("Parte II, §9", "O Canto da Noite"),
+    "Das Tanzlied": ("Parte II, §10", "O Canto da Dança"),
+    "Das Grablied": ("Parte II, §11", "O Canto dos Túmulos"),
+    "Von der Selbst-Überwindung": ("Parte II, §12", "Da Autossuperação"),
+    "Von den Erhabenen": ("Parte II, §13", "Dos Sublimes"),
+    "Vom Lande der Bildung": ("Parte II, §14", "Da Terra da Cultura"),
+    "Von der unbefleckten Erkenntniss": ("Parte II, §15", "Do Conhecimento Imaculado"),
+    "Von den Gelehrten": ("Parte II, §16", "Dos Eruditos"),
+    "Von den Dichtern": ("Parte II, §17", "Dos Poetas"),
+    "Von grossen Ereignissen": ("Parte II, §18", "Dos Grandes Acontecimentos"),
+    "Der Wahrsager": ("Parte II, §19", "O Adivinho"),
+    "Von der Erlösung": ("Parte II, §20", "Da Redenção"),
+    "Von der Menschen-Klugheit": ("Parte II, §21", "Da Prudência Humana"),
+    "Die stillste Stunde": ("Parte II, §22", "A Hora Mais Silenciosa"),
+    # Parte III (16 discursos)
+    "Der Wanderer": ("Parte III, §1", "O Andarilho"),
+    "Vom Gesicht und Räthsel": ("Parte III, §2", "Da Visão e do Enigma"),
+    "Von der Seligkeit wider Willen": ("Parte III, §3", "Da Bem-Aventurança Contra a Vontade"),
+    "Vor Sonnen-Aufgang": ("Parte III, §4", "Antes do Nascer do Sol"),
+    "Von der verkleinernden Tugend": ("Parte III, §5", "Da Virtude que Diminui"),
+    "Auf dem Ölberge": ("Parte III, §6", "No Monte das Oliveiras"),
+    "Vom Vorübergehen": ("Parte III, §7", "De Passar Adiante"),
+    "Von den Abtrünnigen": ("Parte III, §8", "Dos Apóstatas"),
+    "Die Heimkehr": ("Parte III, §9", "O Regresso"),
+    "Von den drei Bösen": ("Parte III, §10", "Dos Três Males"),
+    "Vom Geist der Schwere": ("Parte III, §11", "Do Espírito de Gravidade"),
+    "Von alten und neuen Tafeln": ("Parte III, §12", "Das Tábuas Velhas e Novas"),
+    "Der Genesende": ("Parte III, §13", "O Convalescente"),
+    "Von der grossen Sehnsucht": ("Parte III, §14", "Do Grande Anseio"),
+    "Das andere Tanzlied": ("Parte III, §15", "O Outro Canto da Dança"),
+    "Die sieben Siegel (Oder: das Ja- und Amen-Lied)": ("Parte III, §16", "Os Sete Selos (Canto do Sim e do Amém)"),
+    # Parte IV (20 discursos)
+    "Das Honig-Opfer": ("Parte IV, §1", "A Oferenda do Mel"),
+    "Der Nothschrei": ("Parte IV, §2", "O Grito de Socorro"),
+    "Gespräch mit den Königen": ("Parte IV, §3", "Diálogo com os Reis"),
+    "Der Blutegel": ("Parte IV, §4", "A Sanguessuga"),
+    "Der Zauberer": ("Parte IV, §5", "O Mago"),
+    "Ausser Dienst": ("Parte IV, §6", "Fora de Serviço"),
+    "Der hässlichste Mensch": ("Parte IV, §7", "O Homem Mais Feio"),
+    "Der freiwillige Bettler": ("Parte IV, §8", "O Mendigo Voluntário"),
+    "Der Schatten": ("Parte IV, §9", "A Sombra"),
+    "Mittags": ("Parte IV, §10", "Ao Meio-Dia"),
+    "Die Begrüssung": ("Parte IV, §11", "A Saudação"),
+    "Das Abendmahl": ("Parte IV, §12", "A Última Ceia"),
+    "Vom höheren Menschen": ("Parte IV, §13", "Do Homem Superior"),
+    "Das Lied der Schwermuth": ("Parte IV, §14", "A Canção da Melancolia"),
+    "Von der Wissenschaft": ("Parte IV, §15", "Da Ciência"),
+    "Unter Töchtern der Wüste": ("Parte IV, §16", "Entre as Filhas do Deserto"),
+    "Die Erweckung": ("Parte IV, §17", "O Despertar"),
+    "Das Eselsfest": ("Parte IV, §18", "A Festa do Burro"),
+    "Das Nachtwandler-Lied": ("Parte IV, §19", "O Canto do Sonâmbulo"),
+    "Das Zeichen": ("Parte IV, §20", "O Sinal"),
+}
+
+
+def slugify_ascii(text: str) -> str:
+    norm = unicodedata.normalize("NFD", text)
+    ascii_txt = norm.encode("ascii", "ignore").decode("ascii").lower()
+    ascii_txt = re.sub(r"[^a-z0-9\s-]", "", ascii_txt)
+    return re.sub(r"[\s-]+", "-", ascii_txt).strip("-")[:64]
+
+
+def build_zarathustra(meta: dict) -> dict:
+    gid = meta["gutenbergId"]
+    url = f"https://www.gutenberg.org/cache/epub/{gid}/pg{gid}.txt"
+    raw = download(url, f"pg{gid}.txt").replace("\r\n", "\n").replace("\r", "\n")
+    lines = raw.splitlines()
+
+    toc_lines = [l.strip() for l in lines[45:134] if l.strip()]
+    part_dividers = {
+        "Erster Theil",
+        "Zweiter Theil",
+        "Dritter Theil",
+        "Vierter und letzter Theil",
+        "Die Reden Zarathustra’s",
+        "Also sprach Zarathustra",
+        "Ein Buch für Alle und Keinen",
+    }
+    chapters = [t for t in toc_lines if t not in part_dividers]
+    assert len(chapters) == 81, f"Esperado 81 capítulos no sumário, obtido {len(chapters)}"
+
+    end_i = next(i for i, l in enumerate(lines) if "*** END OF THE PROJECT GUTENBERG EBOOK" in l)
+    body_text = "\n".join(lines[137:end_i])
+    raw_paras = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n+", body_text) if p.strip()]
+
+    def norm_head(s: str) -> str:
+        return re.sub(r"[\.\s]+$", "", s.strip())
+
+    # Localiza o índice inicial de cada um dos 81 capítulos em ordem
+    starts: list[tuple[str, int]] = []
+    pos = 0
+    for ch in chapters:
+        want = norm_head(ch)
+        idx = next((j for j in range(pos, len(raw_paras)) if norm_head(raw_paras[j]) == want), None)
+        if idx is None:
+            raise ValueError(f"Capítulo não encontrado em pg{gid}.txt: {ch!r}")
+        starts.append((ch, idx))
+        pos = idx + 1
+
+    # Constrói as 81 seções limpas (removendo divisores de parte soltos e rodapés "Ende des ...")
+    sections: list[dict] = []
+    for i, (ch, start_i) in enumerate(starts):
+        end_pos = starts[i + 1][1] if i + 1 < len(starts) else len(raw_paras)
+        paras: list[str] = []
+        for p in raw_paras[start_i + 1 : end_pos]:
+            if norm_head(p) in part_dividers:
+                continue
+            if re.fullmatch(r"[-_*=]+", p):
+                continue
+            if re.fullmatch(r"Also sprach Zarathustra\.?", p):
+                continue
+            if re.fullmatch(r"Ende des .+", p):
+                continue
+            if p.startswith("Vierter und letzter Theil") or p.startswith("Dritter Theil") or p.startswith("Zweiter Theil"):
+                continue
+            if p.startswith("Die sieben Siegel") and ch != "Die sieben Siegel (Oder: das Ja- und Amen-Lied)":
+                continue
+            if p.startswith("Was geht’s mich an!") and "Ende" in p:
+                continue
+            if p in ("Und in sieben Jahren — —",):
+                paras.append(p)
+                continue
+            if re.fullmatch(r"von Friedrich Wilhelm Nietzsche", p, re.I):
+                continue
+            # Pula subtítulos curtos de epígrafe "Ein Buch für Alle..." ou datação solta
+            if p in ("(Im vierten Theile:)", "Das andere Tanzlied."):
+                continue
+            if p.startswith("Nur wer sich wandelt"):
+                paras.append(p)
+                continue
+            paras.append(p)
+
+        # Limpa marcadores soltos tipo "Ende." no final absoluto se existir
+        while paras and norm_head(paras[-1]) in part_dividers | {"Ende", "Ende des vierten Theiles"}:
+            paras.pop()
+
+        part_label, pt_title = ZARATHUSTRA_TITLES_PT[ch]
+        if ch == "Zarathustra’s Vorrede":
+            sec_id = "prologo"
+            title = pt_title
+        else:
+            sec_id = f"{slugify_ascii(part_label)}-{slugify_ascii(pt_title)}"
+            title = f"{part_label} — {pt_title}"
+
+        sections.append(
+            {
+                "id": sec_id,
+                "title": title,
+                "subtitle": ch,
+                "paragraphs": paras,
+            }
+        )
+
+    total_paras = sum(len(s["paragraphs"]) for s in sections)
+    word_count = sum(len(p.split()) for s in sections for p in s["paragraphs"])
+    return {
+        "slug": "assim-falou-zaratustra",
+        "titlePt": meta["titlePt"],
+        "titleOriginal": meta["titleOriginal"],
+        "author": "Friedrich Nietzsche",
+        "language": "de",
+        "translator": "Original em Alemão",
+        "license": "Public Domain (Project Gutenberg / Projekt Gutenberg-DE)",
+        "gutenbergId": gid,
+        "gutenbergUrl": f"https://www.gutenberg.org/ebooks/{gid}",
+        "sourceUrl": f"https://www.gutenberg.org/ebooks/{gid}",
+        "englishRefUrl": meta["englishRefUrl"],
+        "wordCount": word_count,
+        "paragraphCount": total_paras,
+        "sectionCount": len(sections),
+        "sections": sections,
+    }
+
+
 def build_gutenberg_work(slug: str, meta: dict) -> dict:
+    if slug == "assim-falou-zaratustra":
+        return build_zarathustra(meta)
     gid = meta["gutenbergId"]
     url = f"https://www.gutenberg.org/cache/epub/{gid}/pg{gid}.txt"
     raw = download(url, f"pg{gid}.txt")

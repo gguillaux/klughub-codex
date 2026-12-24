@@ -1,6 +1,6 @@
 // Service Worker leve para leitura offline do Klughub Codex (compatível com subpaths do GitHub Pages)
 
-const CACHE_NAME = "klughub-codex-v2";
+const CACHE_NAME = "klughub-codex-v3";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -55,7 +55,7 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   event.respondWith(
-    fetch(req)
+    fetch(req, { cache: "no-cache" })
       .then((res) => {
         if (res && res.ok && res.type === "basic") {
           const clone = res.clone();

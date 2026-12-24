@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Traduz textos integrais de data/sources/<slug>.json para PT-BR usando a API Gemini.
+"""Traduz textos integrais de data/sources/<slug>.json para PT-BR usando a API REST do Gemini
+(sem exigir dependências externas além da biblioteca padrão do Python).
 
 Requer:
-    pip install google-genai
     export GEMINI_API_KEY="sua-chave"
 
 Uso:
-    python3 scripts/translate_gemini.py apologia-de-socrates
-    python3 scripts/translate_gemini.py fedro --model gemini-2.5-flash --max-sections 3
+    python3 -B scripts/translate_gemini.py assim-falou-zaratustra
+    python3 -B scripts/translate_gemini.py assim-falou-zaratustra --model gemini-2.5-flash --batch-size 25 --workers 6
 
 Saída:
     data/translations/<slug>.json  (detectado automaticamente pelo leitor do Klughub Codex)
@@ -16,10 +16,15 @@ Saída:
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
 import json
 import os
+import re
 import sys
+import threading
 import time
+import urllib.error
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -27,6 +32,8 @@ SOURCES_DIR = ROOT / "data" / "sources"
 TRANSLATIONS_DIR = ROOT / "data" / "translations"
 GLOSSARY_PATH = ROOT / "data" / "glossary.json"
 CATALOG_PATH = ROOT / "data" / "catalog.json"
+
+_SAVE_LOCK = threading.Lock()
 
 
 def mark_catalog_translated(slug: str) -> None:
@@ -51,72 +58,215 @@ def load_glossary_prompt() -> str:
         f"- {t['term']} ({t.get('greek', '')}): {t['short']}"
         for t in data.get("terms", [])
     ]
-    return "\n".join(lines[:30])
+    return "\n".join(lines)
 
 
-def translate_paragraphs(
-    client,
+def call_gemini_rest(
+    api_key: str,
+    model: str,
+    prompt: str,
+    temperature: float = 0.2,
+    json_mode: bool = True,
+) -> str:
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
+    gen_cfg: dict = {"temperature": temperature}
+    if json_mode:
+        gen_cfg["responseMimeType"] = "application/json"
+    payload = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": gen_cfg,
+    }
+    if "2.5-flash" in model:
+        payload["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 0}
+
+    data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=data,
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+
+    last_err: Exception | None = None
+    for attempt in range(1, 6):
+        try:
+            with urllib.request.urlopen(req, timeout=120) as resp:
+                body = json.loads(resp.read().decode("utf-8"))
+            candidates = body.get("candidates") or []
+            if not candidates:
+                raise RuntimeError(f"Resposta sem candidates: {body}")
+            parts = candidates[0].get("content", {}).get("parts") or []
+            text = "".join(p.get("text", "") for p in parts).strip()
+            if not text:
+                raise RuntimeError(f"Resposta vazia: {body}")
+            return text
+        except urllib.error.HTTPError as e:
+            raw_err = e.read().decode("utf-8", errors="replace")
+            last_err = RuntimeError(f"HTTP {e.code}: {raw_err[:300]}")
+            if e.code in (429, 500, 502, 503, 504):
+                wait = min(30.0, 1.5 * (2 ** (attempt - 1)))
+                time.sleep(wait)
+                continue
+            raise last_err
+        except Exception as e:
+            last_err = e
+            wait = min(20.0, 1.2 * (2 ** (attempt - 1)))
+            time.sleep(wait)
+
+    raise RuntimeError(f"Falha após tentativas repetidas no Gemini: {last_err}")
+
+
+def parse_json_paragraphs(raw_text: str) -> list[str]:
+    clean = raw_text.strip()
+    if clean.startswith("```"):
+        clean = re.sub(r"^```(?:json)?\s*", "", clean)
+        clean = re.sub(r"\s*```$", "", clean)
+    parsed = json.loads(clean)
+    if isinstance(parsed, dict):
+        return [str(x).strip() for x in parsed.get("paragraphs", [])]
+    if isinstance(parsed, list):
+        return [str(x).strip() for x in parsed]
+    raise ValueError(f"Formato JSON inesperado: {type(parsed)}")
+
+
+def translate_batch(
+    api_key: str,
     model: str,
     title: str,
     section_title: str,
     paragraphs: list[str],
     glossary_notes: str,
-    source_lang: str = "en",
+    source_lang: str = "de",
 ) -> list[str]:
-    from google.genai import types
+    if not paragraphs:
+        return []
 
-    lang_label = "alemão (texto original)" if source_lang == "de" else "inglês (tradução clássica de Benjamin Jowett)"
-    numbered = "\n\n".join(f"[{i + 1}] {p}" for i, p in enumerate(paragraphs))
-    prompt = f"""Você é um tradutor filosófico especializado em literatura clássica para o projeto Klughub Codex.
-Traduza os parágrafos abaixo da obra "{title}" ({section_title}) do {lang_label} para o português do Brasil (PT-BR).
-
-Diretrizes:
-1. Preserve o tom filosófico, elegante, claro e didático.
-2. Mantenha nomes próprios na forma consagrada em português (Sócrates, Fedro, Lísias, Alcibíades, Diotima, Trasímaco, Glauco, Adimanto etc.).
-3. Mantenha consistência terminológica com o glossário do projeto:
-{glossary_notes}
-4. Retorne EXATAMENTE um JSON com o formato {{"paragraphs": ["...", "..."]}} contendo exatamente {len(paragraphs)} strings na mesma ordem.
-
-Texto original:
-{numbered}
-"""
-
-    response = client.models.generate_content(
-        model=model,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.2,
-        ),
+    lang_label = (
+        "alemão (texto original em domínio público)"
+        if source_lang == "de"
+        else "inglês (tradução clássica de Benjamin Jowett)"
     )
-    parsed = json.loads(response.text)
-    translated = parsed.get("paragraphs", [])
-    if len(translated) != len(paragraphs):
-        raise ValueError(
-            f"Quantidade divergente de parágrafos na tradução: "
-            f"recebido {len(translated)}, esperado {len(paragraphs)}."
+
+    items_json = json.dumps(
+        [{"i": i + 1, "text": p} for i, p in enumerate(paragraphs)],
+        ensure_ascii=False,
+    )
+    prompt = (
+        f"Você é um tradutor literário e filosófico de excelência para o projeto Klughub Codex.\n"
+        f'Traduza TODOS os {len(paragraphs)} parágrafos abaixo da obra "{title}" ({section_title}) '
+        f"do {lang_label} para o português do Brasil (PT-BR).\n\n"
+        f"Regras obrigatórias:\n"
+        f"1. Tradução 100% integral, fiel e poética (NUNCA resuma, omita ou funda parágrafos).\n"
+        f"2. Mantenha o ritmo literário e filosófico de Nietzsche/Platão, removendo apenas marcas tipográficas arcaicas de itálico tipo `_palavra_` (use a palavra normal).\n"
+        f"3. Para marcadores curtos de número de seção como '1.', '2.', '3.', mantenha exatamente '1.', '2.', '3.'.\n"
+        f"4. Mantenha consistência com o glossário:\n{glossary_notes}\n"
+        f'5. Retorne EXATAMENTE um JSON {{"paragraphs": ["...", ...]}} com exatamente {len(paragraphs)} strings na mesma ordem, sem texto extra.\n\n'
+        f"Entrada (JSON):\n{items_json}"
+    )
+
+    if len(paragraphs) == 1:
+        single_prompt = (
+            f'Traduza fiel e integralmente o parágrafo abaixo da obra "{title}" ({section_title}) '
+            f"do {lang_label} para o português do Brasil (PT-BR). "
+            f"Retorne APENAS a tradução em texto simples, sem aspas extras, sem comentários.\n\n"
+            f"{paragraphs[0]}"
         )
-    return translated
+        translated_one = call_gemini_rest(api_key, model, single_prompt, temperature=0.2, json_mode=False).strip()
+        return [translated_one]
+
+    for attempt in range(1, 3):
+        try:
+            raw = call_gemini_rest(api_key, model, prompt, temperature=0.15 if attempt == 2 else 0.2)
+            translated = parse_json_paragraphs(raw)
+            if len(translated) == len(paragraphs) and all(
+                (t != "" or s.strip() == "") for t, s in zip(translated, paragraphs)
+            ):
+                return translated
+            if attempt == 2:
+                raise ValueError(
+                    f"Contagem divergente: recebido {len(translated)}, esperado {len(paragraphs)}."
+                )
+        except Exception as exc:
+            if attempt == 2:
+                if len(paragraphs) == 1:
+                    raise RuntimeError(f"Falha em parágrafo único ({section_title}): {exc}") from exc
+                mid = len(paragraphs) // 2
+                left = translate_batch(
+                    api_key, model, title, section_title, paragraphs[:mid], glossary_notes, source_lang
+                )
+                right = translate_batch(
+                    api_key, model, title, section_title, paragraphs[mid:], glossary_notes, source_lang
+                )
+                return left + right
+    return []
+
+
+def translate_section(
+    sec: dict,
+    api_key: str,
+    model: str,
+    title: str,
+    glossary_notes: str,
+    source_lang: str,
+    batch_size: int,
+) -> tuple[str, list[str]]:
+    paras = sec["paragraphs"]
+    out: list[str] = []
+    for i in range(0, len(paras), batch_size):
+        batch = paras[i : i + batch_size]
+        translated = translate_batch(
+            api_key=api_key,
+            model=model,
+            title=title,
+            section_title=sec["title"],
+            paragraphs=batch,
+            glossary_notes=glossary_notes,
+            source_lang=source_lang,
+        )
+        out.extend(translated)
+    return sec["id"], out
+
+
+def save_progress(out_path: Path, source: dict, model: str, translated_map: dict[str, list[str]]) -> None:
+    ordered_sections = []
+    for sec in source["sections"]:
+        sid = sec["id"]
+        if sid in translated_map:
+            ordered_sections.append(
+                {
+                    "id": sid,
+                    "title": sec["title"],
+                    "subtitle": sec.get("subtitle", ""),
+                    "paragraphs": translated_map[sid],
+                }
+            )
+    result = {
+        "slug": source["slug"],
+        "titlePt": source["titlePt"],
+        "language": "pt-BR",
+        "method": "IA Generativa (Google Gemini)",
+        "model": model,
+        "sourceTranslator": source["translator"],
+        "sourceUrl": source.get("sourceUrl") or source["gutenbergUrl"],
+        "updatedAt": time.strftime("%Y-%m-%d"),
+        "sectionCount": len(ordered_sections),
+        "paragraphCount": sum(len(s["paragraphs"]) for s in ordered_sections),
+        "sections": ordered_sections,
+    }
+    tmp = out_path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(out_path)
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
-        description="Traduz uma obra de data/sources/ para PT-BR com Gemini."
+        description="Traduz uma obra integral de data/sources/ para PT-BR com Gemini."
     )
-    parser.add_argument("slug", help="Ex.: apologia-de-socrates, fedro, o-banquete, a-republica")
-    parser.add_argument("--model", default="gemini-2.5-flash", help="Modelo Gemini a utilizar.")
-    parser.add_argument(
-        "--max-sections",
-        type=int,
-        default=0,
-        help="Limita a quantidade de seções traduzidas (0 = todas).",
-    )
-    parser.add_argument(
-        "--batch-size",
-        type=int,
-        default=10,
-        help="Parágrafos por requisição para evitar truncamento.",
-    )
+    parser.add_argument("slug", help="Ex.: assim-falou-zaratustra, genealogia-da-moral")
+    parser.add_argument("--model", default="gemini-2.5-flash", help="Modelo Gemini.")
+    parser.add_argument("--max-sections", type=int, default=0, help="Limite opcional (0 = todas).")
+    parser.add_argument("--batch-size", type=int, default=25, help="Parágrafos por requisição.")
+    parser.add_argument("--workers", type=int, default=6, help="Seções em paralelo.")
     args = parser.parse_args()
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -129,71 +279,87 @@ def main() -> None:
         print(f"Erro: fonte não encontrada em {source_path}", file=sys.stderr)
         sys.exit(1)
 
-    try:
-        from google import genai
-    except ImportError:
-        print("Erro: instale o SDK com 'pip install google-genai'.", file=sys.stderr)
-        sys.exit(1)
-
     source = json.loads(source_path.read_text(encoding="utf-8"))
     glossary_notes = load_glossary_prompt()
-    client = genai.Client(api_key=api_key)
-
     TRANSLATIONS_DIR.mkdir(parents=True, exist_ok=True)
     out_path = TRANSLATIONS_DIR / f"{args.slug}.json"
 
-    existing: dict[str, list[str]] = {}
+    translated_map: dict[str, list[str]] = {}
     if out_path.exists():
         prev = json.loads(out_path.read_text(encoding="utf-8"))
+        valid_lens = {s["id"]: len(s["paragraphs"]) for s in source["sections"]}
         for sec in prev.get("sections", []):
-            existing[sec["id"]] = sec["paragraphs"]
+            sid = sec["id"]
+            if sid in valid_lens and len(sec["paragraphs"]) == valid_lens[sid]:
+                translated_map[sid] = sec["paragraphs"]
 
-    sections_to_process = source["sections"]
+    targets = source["sections"]
     if args.max_sections > 0:
-        sections_to_process = sections_to_process[: args.max_sections]
+        targets = targets[: args.max_sections]
 
-    output_sections = []
-    for sec in sections_to_process:
-        sec_id = sec["id"]
-        if sec_id in existing and len(existing[sec_id]) == len(sec["paragraphs"]):
-            print(f"  ↺ Pulando {sec['title']} (já traduzida)")
-            output_sections.append({"id": sec_id, "title": sec["title"], "paragraphs": existing[sec_id]})
-            continue
+    pending = [s for s in targets if s["id"] not in translated_map]
+    print(
+        f"→ {args.slug}: {len(targets)} seções alvo | "
+        f"{len(translated_map)} já prontas | {len(pending)} pendentes "
+        f"(model={args.model}, batch={args.batch_size}, workers={args.workers})",
+        flush=True,
+    )
 
-        print(f"→ Traduzindo {sec['title']} ({len(sec['paragraphs'])} parágrafos)...")
-        translated_all: list[str] = []
-        for i in range(0, len(sec["paragraphs"]), args.batch_size):
-            batch = sec["paragraphs"][i : i + args.batch_size]
-            translated_batch = translate_paragraphs(
-                client=client,
-                model=args.model,
-                title=source["titlePt"],
-                section_title=sec["title"],
-                paragraphs=batch,
-                glossary_notes=glossary_notes,
-                source_lang=source.get("language", "en"),
-            )
-            translated_all.extend(translated_batch)
-            time.sleep(0.4)
+    if pending:
+        done_count = len(targets) - len(pending)
+        t0 = time.time()
+        with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
+            futs = {
+                pool.submit(
+                    translate_section,
+                    sec,
+                    api_key,
+                    args.model,
+                    source["titlePt"],
+                    glossary_notes,
+                    source.get("language", "de"),
+                    args.batch_size,
+                ): sec
+                for sec in pending
+            }
+            for fut in concurrent.futures.as_completed(futs):
+                sec = futs[fut]
+                sid, pt_paras = fut.result()
+                with _SAVE_LOCK:
+                    translated_map[sid] = pt_paras
+                    done_count += 1
+                    save_progress(out_path, source, args.model, translated_map)
+                    elapsed = time.time() - t0
+                    print(
+                        f"  [{done_count:3d}/{len(targets)}] ✓ {sec['title']} "
+                        f"({len(pt_paras)} parágrafos) [{elapsed:.1f}s]",
+                        flush=True,
+                    )
 
-        output_sections.append({"id": sec_id, "title": sec["title"], "paragraphs": translated_all})
+    # Auditoria final de integridade
+    total_src_chars = 0
+    total_pt_chars = 0
+    for sec in targets:
+        sid = sec["id"]
+        src_p = sec["paragraphs"]
+        pt_p = translated_map.get(sid, [])
+        assert len(pt_p) == len(src_p), f"Mismatch em {sid}: {len(pt_p)} vs {len(src_p)}"
+        for i, (s, p) in enumerate(zip(src_p, pt_p)):
+            if s.strip():
+                assert p.strip(), f"Parágrafo vazio em {sid}[{i}]"
+            total_src_chars += len(s)
+            total_pt_chars += len(p)
 
-        result = {
-            "slug": source["slug"],
-            "titlePt": source["titlePt"],
-            "language": "pt-BR",
-            "method": "IA Generativa (Google Gemini)",
-            "model": args.model,
-            "sourceTranslator": source["translator"],
-            "sourceUrl": source["gutenbergUrl"],
-            "updatedAt": time.strftime("%Y-%m-%d"),
-            "sections": output_sections,
-        }
-        out_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
-        print(f"  ✓ Salvo progresso em {out_path.name}")
+    ratio = total_pt_chars / max(total_src_chars, 1)
+    print(
+        f"✓ Auditoria OK: {len(targets)}/{len(targets)} seções, "
+        f"{sum(len(translated_map[s['id']]) for s in targets)} parágrafos, "
+        f"proporção PT/Orig = {ratio:.2f}",
+        flush=True,
+    )
 
-    mark_catalog_translated(args.slug)
-    print(f"Concluído: {out_path}")
+    if len(targets) == len(source["sections"]):
+        mark_catalog_translated(args.slug)
 
 
 if __name__ == "__main__":

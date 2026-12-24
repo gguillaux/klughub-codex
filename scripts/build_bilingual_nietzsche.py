@@ -240,78 +240,156 @@ def build_zarathustra() -> dict:
     d = meta_base(
         slug,
         "Assim Falou Zaratustra",
-        "Edição Bilíngue Comentada — Um Livro para Todos e para Ninguém (1883–1885)",
+        "Edição Bilíngue Comentada — 6 Discursos Integrais (e livro completo de 81 capítulos em Texto Integral)",
         "https://www.gutenberg.org/ebooks/7205",
-        "Project Gutenberg #7205 (DE) · Ref. EN #1998",
+        "Project Gutenberg #7205 (DE) · Tradução Integral Gemini PT-BR",
         "Domínio Público (Project Gutenberg / Projekt Gutenberg-DE)",
     )
+
+    src_data = json.loads((SOURCES_DIR / f"{slug}.json").read_text(encoding="utf-8"))
+    pt_path = ROOT / "data" / "translations" / f"{slug}.json"
+    pt_data = json.loads(pt_path.read_text(encoding="utf-8"))
+    src_by_id = {s["id"]: s["paragraphs"] for s in src_data["sections"]}
+    pt_by_id = {s["id"]: s["paragraphs"] for s in pt_data["sections"]}
+
+    def grouped_pairs(
+        sec_id: str,
+        start_i: int,
+        end_i: int,
+        n_groups: int,
+        label_base: str,
+        notes: list[str],
+        speaker: str = "Zaratustra",
+    ) -> list[dict]:
+        de_slice = src_by_id[sec_id][start_i:end_i]
+        pt_slice = pt_by_id[sec_id][start_i:end_i]
+        assert len(de_slice) == len(pt_slice) and len(de_slice) > 0
+        total = len(de_slice)
+        pairs: list[dict] = []
+        for gi in range(n_groups):
+            a = (gi * total) // n_groups
+            b = ((gi + 1) * total) // n_groups
+            steph = f"{label_base} (parte {gi + 1}/{n_groups})" if n_groups > 1 else label_base
+            pairs.append(
+                {
+                    "stephanus": steph,
+                    "speaker": speaker,
+                    "original": "\n\n".join(de_slice[a:b]),
+                    "pt": "\n\n".join(pt_slice[a:b]),
+                    "note": notes[gi] if gi < len(notes) else "",
+                }
+            )
+        return pairs
+
     d["sections"] = [
+        {
+            "id": "prologo-descida",
+            "title": "Prólogo: A Descida e o Santo na Floresta",
+            "stephanus": "Prólogo, §1–§2 (integral)",
+            "summary": "Após dez anos na montanha, Zaratustra decide descer aos homens e encontra o velho eremita — ouvindo pela primeira vez que 'Deus está morto'.",
+            "pairs": grouped_pairs(
+                "prologo",
+                0,
+                34,
+                3,
+                "Prólogo, §1–§2",
+                [
+                    "A saudação ao Sol abre a obra invertendo a Alegoria da Caverna de Platão: em vez de fugir para contemplar o astro, Zaratustra precisa descer (Untergang) para transbordar sua sabedoria aos humanos.",
+                    "O encontro com o santo da floresta marca o contraste entre a solidão devota e o amor afirmativo aos seres humanos que move Zaratustra.",
+                    "O clímax de Prólogo §2: 'Será possível! Este velho santo ainda não ouviu em sua floresta que Deus está morto!' — tema central da [[morte-de-deus|morte de Deus]] e do [[niilismo|niilismo]] moderno.",
+                ],
+                speaker="Narrador & Zaratustra",
+            ),
+        },
         {
             "id": "ubermensch",
             "title": "Prólogo: Eu vos ensino o Além-do-Homem",
-            "stephanus": "Prólogo, §3",
-            "summary": "Descendo de sua montanha após dez anos de solidão, Zaratustra anuncia na praça do mercado a superação do humano atual.",
-            "pairs": [
-                {
-                    "stephanus": "Prólogo, §3",
-                    "speaker": "Zaratustra",
-                    "original": find_para(slug, "Ich lehre euch den Übermenschen."),
-                    "pt": "Eu vos ensino o Além-do-Homem (Übermensch). O homem é algo que deve ser superado. Que fizestes para superá-lo?",
-                    "note": "O termo alemão [[ubermensch|Übermensch]] designa um ideal criador de sentido próprio após o ocaso dos valores absolutos tradicionais e a [[morte-de-deus|morte de Deus]]."
-                }
-            ],
+            "stephanus": "Prólogo, §3 (integral)",
+            "summary": "Discurso integral na praça do mercado anunciando o Além-do-Homem (Übermensch) e a fidelidade à terra.",
+            "pairs": grouped_pairs(
+                "prologo",
+                34,
+                62,
+                3,
+                "Prólogo, §3",
+                [
+                    "Parte 1/3: o anúncio do [[ubermensch|Übermensch]] como o 'sentido da terra' contra as esperanças supraterrenas e o dualismo platônico das [[eidos|Formas]].",
+                    "Parte 2/3: a metáfora do mar e do raio — o ser humano atual não é meta final, mas ponte e superação criadora após a [[morte-de-deus|morte de Deus]].",
+                    "Parte 3/3: a reação zombeteira da multidão que aguarda o equilibrista prepara o diálogo sobre o 'último homem' em Prólogo §5.",
+                ],
+            ),
+        },
+        {
+            "id": "ultimo-homem",
+            "title": "Prólogo: O Último Homem",
+            "stephanus": "Prólogo, §5 (integral)",
+            "summary": "A sátira integral de Nietzsche ao conformismo confortável que evita todo conflito, estrela e criação.",
+            "pairs": grouped_pairs(
+                "prologo",
+                86,
+                117,
+                3,
+                "Prólogo, §5",
+                [
+                    "Parte 1/3: 'É preciso ainda ter caos dentro de si para dar à luz uma estrela dançante.' O alerta contra uma cultura que perde toda tensão criadora.",
+                    "Parte 2/3: o retrato do 'último homem' — conforto anestesiado, ausência de risco e pequenas satisfações medidas ('nós inventamos a felicidade').",
+                    "Parte 3/3: o paradoxo final — a multidão prefere o último homem ao [[ubermensch|Além-do-Homem]], zombando da grandeza.",
+                ],
+            ),
         },
         {
             "id": "tres-metamorfoses",
             "title": "Das Três Metamorfoses do Espírito",
-            "stephanus": "Parte I, §1",
-            "summary": "Como o espírito passa do peso do dever (Camelo) para a recusa (Leão) até a criação inocente (Criança).",
-            "pairs": [
-                {
-                    "stephanus": "Parte I, §1",
-                    "speaker": "Zaratustra",
-                    "original": find_para(slug, "Drei Verwandlungen nenne ich euch des Geistes"),
-                    "pt": "Três metamorfoses vos nomeio do espírito: como o espírito se torna camelo, e o camelo leão, e o leão, por fim, criança.",
-                    "note": "Veja o diagrama interativo das Três Metamorfoses na aba de estudo!"
-                },
-                {
-                    "stephanus": "Parte I, §1",
-                    "speaker": "Zaratustra",
-                    "original": find_para(slug, "Unschuld ist das Kind und Vergessen"),
-                    "pt": "Inocência é a criança, e esquecimento; um novo começo, um jogo, uma roda que gira por si mesma, um primeiro movimento, um sagrado dizer-sim.",
-                    "note": "Apenas a criança — com sua inocência criativa e capacidade de brincar sem [[ressentimento|ressentimento]] — inaugura a [[transvaloracao|criação de novos valores]]."
-                },
-            ],
+            "stephanus": "Parte I, §1 (integral)",
+            "summary": "Discurso integral de abertura da Parte I: do peso do dever (Camelo) à recusa soberana (Leão) até a criação inocente (Criança).",
+            "pairs": grouped_pairs(
+                "parte-i-1-das-tres-metamorfoses",
+                0,
+                len(src_by_id["parte-i-1-das-tres-metamorfoses"]),
+                3,
+                "Parte I, §1",
+                [
+                    "Parte 1/3: o Camelo simboliza a paciência e o peso da tradição — quem pergunta 'o que é mais pesado?' para fortalecer o próprio espírito. Explore o diagrama interativo na aba de estudo!",
+                    "Parte 2/3: o Leão enfrenta o grande dragão 'Tu Deves' com o sagrado 'Eu Quero' — conquista a liberdade do [[espirito-livre|espírito livre]], mas ainda não cria valores novos.",
+                    "Parte 3/3: somente a Criança — esquecimento, jogo, primeiro movimento e sagrado dizer-sim — inaugura a [[transvaloracao|criação de novos valores]] livre do [[ressentimento|ressentimento]].",
+                ],
+            ),
         },
         {
             "id": "desprezadores-corpo",
             "title": "Dos Desprezadores do Corpo",
-            "stephanus": "Parte I, §4",
-            "summary": "Inversão direta do dualismo platônico: o corpo não é a prisão da alma, mas a própria 'grande razão'.",
-            "pairs": [
-                {
-                    "stephanus": "Parte I, §4",
-                    "speaker": "Zaratustra",
-                    "original": find_para(slug, "Aber der Erwachte, der Wissende sagt"),
-                    "pt": "Mas o desperto, o sabedor, diz: corpo sou eu por inteiro, e nada além disso; e alma é apenas uma palavra para algo no corpo.",
-                    "note": "Compare diretamente com o Fedro e A República de Platão: lá a alma imortal conduz o corpo mortal; aqui a consciência é instrumento da grande inteligência fisiológica do corpo."
-                }
-            ],
+            "stephanus": "Parte I, §4 (integral)",
+            "summary": "Capítulo integral que inverte o dualismo platônico: o corpo é a 'grande razão' e a alma/eu é apenas instrumento.",
+            "pairs": grouped_pairs(
+                "parte-i-4-dos-desprezadores-do-corpo",
+                0,
+                len(src_by_id["parte-i-4-dos-desprezadores-do-corpo"]),
+                2,
+                "Parte I, §4",
+                [
+                    "Parte 1/2: contraste direto com o Fedro e A República de Platão — lá a razão imortal governa o corpo mortal; aqui o 'eu' consciente é a pequena razão a serviço do Si-mesmo corporal.",
+                    "Parte 2/2: o desprezo pelo corpo nasce de uma incapacidade de criar para além de si, tema que ecoa na crítica aos ideais ascéticos e ao [[ressentimento|ressentimento]].",
+                ],
+            ),
         },
         {
-            "id": "ultimo-homem",
-            "title": "O Último Homem",
-            "stephanus": "Prólogo, §5",
-            "summary": "A sátira mordaz de Nietzsche ao conformismo confortável que evita todo risco, tragédia e grandeza criadora.",
-            "pairs": [
-                {
-                    "stephanus": "Prólogo, §5",
-                    "speaker": "Zaratustra",
-                    "original": find_para(slug, "Wir haben das Glück erfunden"),
-                    "pt": "“Nós inventamos a felicidade” — dizem os últimos homens, e piscam os olhos.",
-                    "note": "O 'último homem' retrata uma sociedade anestesiada por conforto e aversão a qualquer conflito interior."
-                }
-            ],
+            "id": "visao-e-enigma",
+            "title": "Da Visão e do Enigma (O Eterno Retorno)",
+            "stephanus": "Parte III, §2 (integral)",
+            "summary": "A primeira grande formulação narrativa do Eterno Retorno diante do anão, do portal 'Instante' e do pastor mordido pela serpente.",
+            "pairs": grouped_pairs(
+                "parte-iii-2-da-visao-e-do-enigma",
+                0,
+                len(src_by_id["parte-iii-2-da-visao-e-do-enigma"]),
+                4,
+                "Parte III, §2",
+                [
+                    "Parte 1/4: a escalada contra o 'Espírito de Gravidade' — só a coragem trágica vence a vertigem diante do abismo existencial.",
+                    "Parte 2/4: o portal 'Instante' (Augenblick), onde duas eternidades colidem — primeira grande imagem literária do [[eterno-retorno|Eterno Retorno]].",
+                    "Parte 3/4: o silêncio lunar e o uivo do cão levam à visão do pastor engasgado pela pesada serpente negra do niilismo.",
+                    "Parte 4/4: 'Morde! Arranca-lhe a cabeça!' — superar a náusea do [[niilismo|niilismo]] exige um ato decisivo de afirmação rumo ao [[amor-fati|Amor Fati]].",
+                ],
+            ),
         },
     ]
     return d

@@ -187,12 +187,14 @@ export async function renderBilingualReader(container, work, initialSectionId = 
   container.innerHTML = `
     <div class="bilingual-banner">
       <div>
-        <strong>Original em ${escapeHtml(origLangName)} + Tradução por IA (PT-BR):</strong>
+        <strong>Edição Bilíngue Comentada (Passagens e Discursos Canônicos) — ${escapeHtml(origLangName)} + PT-BR:</strong>
         ${escapeHtml(data.translationMethod)}
         ${data.originalLicense ? ` · <span style="opacity:0.9;">${escapeHtml(data.originalLicense)}</span>` : ""}
         ${sourceLinksHtml ? `<div style="margin-top:0.3rem; font-size:0.78rem;">${sourceLinksHtml}</div>` : ""}
       </div>
-      <a href="#/obra/${escapeHtml(work.slug)}/integral" class="btn btn-secondary btn-sm">Ver texto integral →</a>
+      <a href="#/obra/${escapeHtml(work.slug)}/integral" class="btn btn-secondary btn-sm">${
+        work.hasFullTranslation ? "Ler livro inteiro bilíngue →" : "Ver texto integral →"
+      }</a>
     </div>
 
     <div class="reader-toolbar">
@@ -481,7 +483,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     const foundIdx = source.sections.findIndex((s) => s.id === initialSectionId);
     if (foundIdx >= 0) activeSectionIdx = foundIdx;
   }
-  let langMode = "en";
+  let langMode = fullTranslation ? "both" : "en";
   let searchQuery = "";
   const ptSectionsById = new Map((fullTranslation?.sections || []).map((s) => [s.id, s]));
   const selectId = `source-sec-${work.slug}`;
@@ -522,7 +524,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
 
     ${
       fullTranslation
-        ? `<div class="bilingual-banner"><div><strong>Tradução integral por IA detectada!</strong> Alterne entre ${escapeHtml(defaultLangLabel)} e Português (PT-BR) abaixo.</div></div>`
+        ? `<div class="bilingual-banner"><div><strong>Livro inteiro traduzido por IA (PT-BR) + Original em ${escapeHtml(isGermanSource ? "Alemão" : "Inglês")}!</strong> Leia lado a lado ou alterne entre idiomas abaixo (${source.sectionCount} capítulos, alinhados parágrafo a parágrafo).</div></div>`
         : `<div class="bilingual-banner" style="background: var(--callout-nota-bg); border-color: color-mix(in srgb, var(--teal) 32%, transparent);">
             <div>
               <strong style="color: var(--teal);">Quer traduzir a obra inteira para PT-BR com IA?</strong>
@@ -544,8 +546,9 @@ export async function renderFullTextReader(container, work, initialSectionId = n
         ${
           fullTranslation
             ? `<div class="segmented" role="group" aria-label="Idioma">
-                <button type="button" data-lang="en" aria-pressed="true">${escapeHtml(defaultLangLabel)}</button>
+                <button type="button" data-lang="both" aria-pressed="true">Lado a Lado</button>
                 <button type="button" data-lang="pt" aria-pressed="false">PT-BR (IA)</button>
+                <button type="button" data-lang="en" aria-pressed="false">${escapeHtml(defaultLangLabel)}</button>
               </div>`
             : ""
         }
@@ -584,10 +587,22 @@ export async function renderFullTextReader(container, work, initialSectionId = n
       for (let si = 0; si < source.sections.length; si++) {
         const sec = source.sections[si];
         const ptSec = ptSectionsById.get(sec.id);
-        const paras = langMode === "pt" && ptSec ? ptSec.paragraphs : sec.paragraphs;
-        for (let pi = 0; pi < paras.length; pi++) {
-          if (paras[pi].toLowerCase().includes(qLower)) {
-            hits.push({ si, secTitle: sec.title, pi, text: paras[pi] });
+        const origParas = sec.paragraphs;
+        const ptParas = ptSec?.paragraphs || [];
+        const maxLen = Math.max(origParas.length, ptParas.length);
+        for (let pi = 0; pi < maxLen; pi++) {
+          const origP = origParas[pi] || "";
+          const ptP = ptParas[pi] || "";
+          const matchOrig = (langMode === "en" || langMode === "both") && origP.toLowerCase().includes(qLower);
+          const matchPt = (langMode === "pt" || langMode === "both") && ptP.toLowerCase().includes(qLower);
+          if (matchOrig || matchPt) {
+            hits.push({
+              si,
+              secTitle: sec.title,
+              pi,
+              text: matchPt ? ptP : origP,
+              origText: matchOrig && matchPt ? origP : "",
+            });
             if (hits.length >= 40) break;
           }
         }
@@ -610,6 +625,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
                           <button type="button" class="btn btn-ghost btn-sm" data-jump-sec="${h.si}">Abrir seção →</button>
                         </div>
                         <div>${highlightQuery(h.text, q)}</div>
+                        ${h.origText ? `<div style="font-size:0.86rem; color:var(--text-muted); margin-top:0.25rem;">${highlightQuery(h.origText, q)}</div>` : ""}
                       </div>
                     `
                   )
@@ -634,34 +650,77 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     const sec = source.sections[activeSectionIdx];
     syncDeepLink(work.slug, "integral", sec.id);
     const ptSec = ptSectionsById.get(sec.id);
-    const usePt = langMode === "pt" && ptSec && ptSec.paragraphs.length > 0;
+    const hasPt = Boolean(ptSec && ptSec.paragraphs.length > 0);
+    const useBoth = langMode === "both" && hasPt;
+    const usePt = langMode === "pt" && hasPt;
     const paragraphs = usePt ? ptSec.paragraphs : sec.paragraphs;
 
     stage.innerHTML = `
-      <article class="source-reader" lang="${usePt ? "pt-BR" : escapeHtml(srcLang)}">
-        <h2>${escapeHtml(sec.title)}</h2>
+      <article class="source-reader${useBoth ? " source-reader-bilingual" : ""}" lang="${usePt ? "pt-BR" : escapeHtml(srcLang)}">
+        <div class="section-head-row" style="margin-bottom:0.35rem;">
+          <h2 style="margin:0;">${escapeHtml(sec.title)}</h2>
+          <button type="button" class="copy-link-btn" data-copy-integral-link title="Copiar link direto para este capítulo">
+            Copiar link
+          </button>
+        </div>
         <div class="source-subtitle">
           ${escapeHtml(sec.subtitle || "")}
-          ${usePt ? " · Tradução por IA (PT-BR)" : ` · ${escapeHtml(defaultSubtitleLang)}`}
+          ${useBoth ? " · Edição Integral Bilíngue (PT-BR IA + Original)" : usePt ? " · Tradução Integral por IA (PT-BR)" : ` · ${escapeHtml(defaultSubtitleLang)}`}
         </div>
 
-        ${paragraphs
-          .map(
-            (p, idx) => `
-              <div class="source-para">
-                <span class="source-para-num">${idx + 1}</span>
-                <div>${escapeHtml(p)}</div>
-              </div>
-            `
-          )
-          .join("")}
+        ${
+          useBoth
+            ? `<div class="source-bilingual-head">
+                <span>Português (Tradução Integral por IA · Klughub Codex)</span>
+                <span>${escapeHtml(defaultSubtitleLang)}</span>
+              </div>` +
+              sec.paragraphs
+                .map(
+                  (origP, idx) => `
+                    <div class="source-para-bilingual">
+                      <div class="source-bilingual-pt" lang="pt-BR">
+                        <span class="source-para-num">${idx + 1}</span>
+                        <div>${escapeHtml(ptSec.paragraphs[idx] || "")}</div>
+                      </div>
+                      <div class="source-bilingual-orig" lang="${escapeHtml(srcLang)}">
+                        <div>${escapeHtml(origP)}</div>
+                      </div>
+                    </div>
+                  `
+                )
+                .join("")
+            : paragraphs
+                .map(
+                  (p, idx) => `
+                    <div class="source-para">
+                      <span class="source-para-num">${idx + 1}</span>
+                      <div>${escapeHtml(p)}</div>
+                    </div>
+                  `
+                )
+                .join("")
+        }
       </article>
 
       <div class="source-nav">
-        <button type="button" class="btn btn-secondary" data-nav="prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Seção anterior</button>
-        <button type="button" class="btn btn-primary" data-nav="next" ${activeSectionIdx >= source.sections.length - 1 ? "disabled" : ""}>Próxima seção →</button>
+        <button type="button" class="btn btn-secondary" data-nav="prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Capítulo anterior</button>
+        <button type="button" class="btn btn-primary" data-nav="next" ${activeSectionIdx >= source.sections.length - 1 ? "disabled" : ""}>Próximo capítulo →</button>
       </div>
     `;
+
+    stage.querySelector("[data-copy-integral-link]")?.addEventListener("click", async (e) => {
+      const btn = e.currentTarget;
+      const url = `${window.location.origin}${window.location.pathname}#/obra/${work.slug}/integral/${encodeURIComponent(sec.id)}`;
+      try {
+        await navigator.clipboard.writeText(url);
+        btn.textContent = "Link copiado ✓";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          btn.textContent = "Copiar link";
+          btn.classList.remove("copied");
+        }, 1800);
+      } catch (_) {}
+    });
 
     stage.querySelector('[data-nav="prev"]')?.addEventListener("click", () => {
       if (activeSectionIdx > 0) {
