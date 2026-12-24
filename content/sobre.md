@@ -35,6 +35,8 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 | **Edição I** | Platão | *Apologia*, *O Banquete*, *Fedro*, *A República* | Grego Antigo | Publicada |
 | **Edição II** | Friedrich Nietzsche | *O Nascimento da Tragédia*, *Humano, Demasiado Humano*, *Assim Falou Zaratustra*, *Além do Bem e do Mal*, *Genealogia da Moral*, *Ecce Homo* | Alemão | Publicada |
 | **Edição III** | Henri Bergson | *Matéria e Memória* (1896), *O Riso* (1900), *A Evolução Criadora* (1907) | Francês | Publicada |
+| **Edição IV** | Friedrich Schleiermacher | *Hermenêutica e Crítica* (1838), *Sobre os Diferentes Métodos de Tradução* (1813), *Sobre a Religião* (1799) | Alemão | Pipeline |
+| **Edição IV** | Wilhelm Dilthey | *O Surgimento da Hermenêutica* (1900), *Introdução às Ciências do Espírito* (1883), *A Construção do Mundo Histórico* (1910) | Alemão | Pipeline |
 | **Futuras** | Aristóteles, Descartes, Schopenhauer, Sexto Empírico | Ética a Nicômaco, Meditações, A Arte de Ter Razão, Hipotiposes | Grego / Francês / Alemão | Em curadoria |
 
 ## Por que Platão e Nietzsche juntos?

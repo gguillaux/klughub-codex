@@ -55,6 +55,90 @@
       "accent": "#3d6b59",
       "quote": "O tempo é invenção ou não é absolutamente nada.",
       "quoteSource": "A Evolução Criadora (1907)"
+    },
+    {
+      "slug": "schleiermacher",
+      "name": "Friedrich Schleiermacher",
+      "greekName": "Deutsch · Hermeneutik & Übersetzung",
+      "dates": "1768–1834",
+      "origin": "Breslau / Berlim, Prússia (Alemanha)",
+      "status": "coming_soon",
+      "era": "Filosofia Moderna (Hermenêutica)",
+      "plannedEdition": "Edição IV · Hermenêutica (Pipeline)",
+      "summary": "Teólogo, filólogo, tradutor de Platão e pai da hermenêutica moderna. No pipeline da Edição IV com suas obras centrais sobre interpretação, círculo hermenêutico e teoria da tradução.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/schleiermacher.md",
+      "accent": "#6c4f7d",
+      "quote": "Compreender o discurso primeiro tão bem quanto o seu autor e, depois, ainda melhor do que ele.",
+      "quoteSource": "Hermenêutica e Crítica (1838)",
+      "plannedWorks": [
+        {
+          "title": "Hermenêutica e Crítica",
+          "originalTitle": "Hermeneutik und Kritik",
+          "year": "1838 (póst.)",
+          "sourceLabel": "Alemão (Domínio Público)",
+          "summary": "Obra fundadora da hermenêutica geral: articula interpretação gramatical, interpretação psicológica/técnica e o círculo hermenêutico.",
+          "onChannel": false
+        },
+        {
+          "title": "Sobre os Diferentes Métodos de Tradução",
+          "originalTitle": "Über die verschiedenen Methoden des Übersetzens",
+          "year": "1813",
+          "sourceLabel": "Alemão (Domínio Público)",
+          "summary": "Conferência clássica na Academia de Berlim que formula o dilema fundamental de toda tradução: levar o leitor ao autor ou o autor ao leitor.",
+          "onChannel": false
+        },
+        {
+          "title": "Sobre a Religião (Discursos)",
+          "originalTitle": "Über die Religion: Reden an die Gebildeten unter ihren Verächtern",
+          "year": "1799",
+          "sourceLabel": "Alemão (Domínio Público)",
+          "summary": "Clássico do romantismo filosófico sobre intuição, sentimento do infinito e a autonomia da experiência interpretativa.",
+          "onChannel": false
+        }
+      ]
+    },
+    {
+      "slug": "dilthey",
+      "name": "Wilhelm Dilthey",
+      "greekName": "Deutsch · Verstehen & Geisteswissenschaften",
+      "dates": "1833–1911",
+      "origin": "Biebrich / Berlim, Alemanha",
+      "status": "coming_soon",
+      "era": "Filosofia Contemporânea (Hermenêutica)",
+      "plannedEdition": "Edição IV · Hermenêutica (Pipeline)",
+      "summary": "Filósofo e historiador alemão que fundamentou as Ciências do Espírito (Geisteswissenschaften) e contrapôs explicar (Erklären) a compreender (Verstehen). No pipeline da Edição IV.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/dilthey.md",
+      "accent": "#5b6642",
+      "quote": "Explicamos a natureza, mas compreendemos a vida psíquica.",
+      "quoteSource": "Ideias sobre uma Psicologia Descritiva e Analítica (1894)",
+      "plannedWorks": [
+        {
+          "title": "O Surgimento da Hermenêutica",
+          "originalTitle": "Die Entstehung der Hermeneutik",
+          "year": "1900",
+          "sourceLabel": "Alemão (Domínio Público)",
+          "summary": "Ensaio seminal que traça a história da arte da interpretação — da Antiguidade a Schleiermacher — e eleva a hermenêutica a método universal das humanidades.",
+          "onChannel": false
+        },
+        {
+          "title": "Introdução às Ciências do Espírito",
+          "originalTitle": "Einleitung in die Geisteswissenschaften",
+          "year": "1883",
+          "sourceLabel": "Alemão (Domínio Público)",
+          "summary": "Projeto de uma 'crítica da razão histórica' para dar autonomia epistemológica à história, filosofia, literatura e ciências humanas.",
+          "onChannel": false
+        },
+        {
+          "title": "A Construção do Mundo Histórico nas Ciências do Espírito",
+          "originalTitle": "Der Aufbau der geschichtlichen Welt in den Geisteswissenschaften",
+          "year": "1910",
+          "sourceLabel": "Alemão (Domínio Público)",
+          "summary": "Síntese madura sobre a tríade vivência (Erlebnis), expressão (Ausdruck) e compreensão (Verstehen) na interpretação da cultura.",
+          "onChannel": false
+        }
+      ]
     }
   ],
   "works": [

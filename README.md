@@ -70,7 +70,10 @@ klughub-codex/
 
 ## Backlog · Próximas Edições
 
-- **Edição IV (Sugestões):** Aristóteles, Descartes, Schopenhauer ou Sexto Empírico.
+- **Edição IV — Hermenêutica (Alemão · Domínio Público + Tradução por IA):**
+  - **Friedrich Schleiermacher:** *Hermenêutica e Crítica* (1838), *Sobre os Diferentes Métodos de Tradução* (1813), *Sobre a Religião* (1799).
+  - **Wilhelm Dilthey:** *O Surgimento da Hermenêutica* (1900), *Introdução às Ciências do Espírito* (1883), *A Construção do Mundo Histórico nas Ciências do Espírito* (1910).
+- **Futuras (Sugestões):** Aristóteles, Descartes, Schopenhauer ou Sexto Empírico.
 
 ## Como rodar localmente
 
