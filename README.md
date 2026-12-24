@@ -4,7 +4,7 @@
 
 Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem necessidade de bundler ou etapas complexas de compilação.
 
-## O que esta Edição II (Platão & Nietzsche) inclui
+## O que esta Edição III (Platão, Nietzsche & Bergson) inclui
 
 - **Edição I — Platão (4 diálogos · Original em Grego Antigo):**
   - **Apologia de Sócrates** (`17a–42a`, Gutenberg `#1656` + Perseus OCT)
@@ -14,18 +14,23 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **Edição II — Friedrich Nietzsche (6 obras · Original em Alemão):**
   - **O Nascimento da Tragédia** (1872, Gutenberg `#7206`)
   - **Humano, Demasiado Humano** (1878, Gutenberg `#7207`)
-  - **Assim Falou Zaratustra** (1883–1885, Gutenberg `#7205`)
+  - **Assim Falou Zaratustra** (1883–1885, Gutenberg `#7205` — **81 capítulos integrais bilíngues DE + PT-BR**)
   - **Além do Bem e do Mal** (1886, Gutenberg `#7204`)
   - **Genealogia da Moral** (1887, Nietzsche Source `eKGWB/GM`)
   - **Ecce Homo** (1888, Gutenberg `#7202`)
+- **Edição III — Henri Bergson (3 obras · Original em Francês):**
+  - **Matéria e Memória** (1896, Wikisource FR)
+  - **O Riso** (1900, Wikisource FR)
+  - **A Evolução Criadora** (1907, Wikisource FR)
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
-  2. **Leitura Bilíngue (IA + Original):** trechos canônicos lado a lado entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche) e tradução didática por IA em PT-BR, com notas analíticas.
-  3. **Texto Integral (Domínio Público):** obras completas (**~520 mil palavras** somadas) com seletor de seções/livros e busca interna.
-- **9 ilustrações / simuladores interativos em JS/SVG**:
+  2. **Leitura Bilíngue (IA + Original):** trechos canônicos lado a lado entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche; **Francês** para Bergson) e tradução integral por IA em PT-BR, com notas analíticas.
+  3. **Texto Integral (Domínio Público):** obras completas (**~750 mil palavras** somadas) com seletor de seções/livros e busca interna (e modo Lado a Lado automático quando há tradução integral em `data/translations/`).
+- **12 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
   - Nietzsche: Balança Apolíneo × Dionisíaco, As 3 Fases Filosóficas (1872–1888), As Três Metamorfoses do Espírito, Inversão Genealógica dos Valores.
-- **Glossário filosófico interativo** com **40 conceitos** (Grego Antigo, Alemão e Latim) com busca sem acentos, modais inline e referências clicáveis (`[[termo]]`) dentro dos artigos, das notas bilíngues e dos quizzes.
+  - Bergson: Cone da Memória (SAB), Mecânico Enxertado sobre o Vivo (*O Riso*), Duração × Relógio & Árvore do *Élan Vital*.
+- **Glossário filosófico interativo** com **50 conceitos** (Grego Antigo, Alemão, Francês e Latim) com busca sem acentos, modais inline e referências clicáveis (`[[termo]]`) dentro dos artigos, das notas bilíngues e dos quizzes.
 - **Recursos de estudo e leitura**:
   - **100% integral na Leitura Bilíngue:** todas as 77 passagens bilíngues de Platão e Nietzsche possuem tradução integral sem cortes e quebras de parágrafo espelhadas entre original e PT-BR.
   - **Deep-links por passagem:** links diretos `#/obra/<slug>/leitura/<sectionId>` com botão **Copiar link** (ideal para descrições de vídeos no `@klughub`).
@@ -65,10 +70,7 @@ klughub-codex/
 
 ## Backlog · Próximas Edições
 
-- **Edição III — Henri Bergson (Francês · Domínio Público + Tradução por IA):**
-  - *Matéria e Memória* (*Matière et Mémoire*, 1896)
-  - *O Riso* (*Le Rire*, 1900)
-  - *A Evolução Criadora* (*L’Évolution créatrice*, 1907)
+- **Edição IV (Sugestões):** Aristóteles, Descartes, Schopenhauer ou Sexto Empírico.
 
 ## Como rodar localmente
 

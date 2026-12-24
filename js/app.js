@@ -40,7 +40,7 @@ function loadTreeState() {
       };
     }
   } catch (_) {}
-  return { philosophers: { platao: true, nietzsche: true }, works: {} };
+  return { philosophers: { platao: true, nietzsche: true, bergson: true }, works: {} };
 }
 
 function saveTreeState() {
@@ -506,6 +506,7 @@ function renderHome(view) {
   const totalWords = state.catalog.works.reduce((sum, w) => sum + (w.wordCountEn || 0), 0);
   const platoWorks = state.catalog.works.filter((w) => w.philosopher === "platao");
   const nietzscheWorks = state.catalog.works.filter((w) => w.philosopher === "nietzsche");
+  const bergsonWorks = state.catalog.works.filter((w) => w.philosopher === "bergson");
 
   view.innerHTML = `
     <section class="hero">
@@ -513,18 +514,18 @@ function renderHome(view) {
       <h1>Filosofia clássica e moderna, lida na fonte e explicada com clareza.</h1>
       <p class="hero-lead">
         O <strong>Klughub Codex</strong> é uma wiki didática em português para ler clássicos em domínio público no idioma original
-        (<strong>Grego Antigo</strong> e <strong>Alemão</strong>), comparar com traduções geradas por IA, explorar notas analíticas
+        (<strong>Grego Antigo</strong>, <strong>Alemão</strong> e <strong>Francês</strong>), comparar com traduções geradas por IA, explorar notas analíticas
         e manipular diagramas filosóficos interativos.
       </p>
       <div class="hero-actions">
         <a href="#/obra/apologia-de-socrates" class="btn btn-primary">Começar por Platão →</a>
-        <a href="#/obra/genealogia-da-moral" class="btn btn-secondary">Explorar Nietzsche</a>
-        <a href="#/diagramas" class="btn btn-ghost">Laboratório de Diagramas</a>
+        <a href="#/obra/assim-falou-zaratustra/integral" class="btn btn-secondary">Zaratustra Integral</a>
+        <a href="#/filosofo/bergson" class="btn btn-ghost">Explorar Bergson</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
           <span class="stat-value">${state.catalog.works.length}</span>
-          <span class="stat-label">Obras integrais (Platão &amp; Nietzsche)</span>
+          <span class="stat-label">Obras integrais (Platão, Nietzsche &amp; Bergson)</span>
         </div>
         <div class="stat">
           <span class="stat-value">${Math.round(totalWords / 1000)} mil</span>
@@ -550,10 +551,17 @@ function renderHome(view) {
 
     <div class="section-head">
       <h2>Edição II · Friedrich Nietzsche (Alemão)</h2>
-      <p>Seis obras essenciais com original em alemão, tradução comentada e simuladores interativos.</p>
+      <p>Seis obras essenciais com original em alemão, tradução comentada e <em>Assim Falou Zaratustra</em> integral bilíngue.</p>
     </div>
 
     ${renderWorkCardsGrid(nietzscheWorks)}
+
+    <div class="section-head">
+      <h2>Edição III · Henri Bergson (Francês)</h2>
+      <p>Três obras centrais da filosofia do tempo, da memória e do cômico com originais em francês (Wikisource FR) e simuladores interativos.</p>
+    </div>
+
+    ${renderWorkCardsGrid(bergsonWorks)}
 
     <div class="feature-split">
       <section class="feature-card klughub">
@@ -571,14 +579,15 @@ function renderHome(view) {
 
       <section class="feature-card nietzsche">
         <span class="badge-eyebrow">Diálogo Crítico</span>
-        <h3>Platão × Nietzsche</h3>
+        <h3>Platão × Nietzsche × Bergson</h3>
         <p>
-          Compare diretamente o idealismo das Formas eternas com o "platonismo invertido" de Nietzsche —
-          da Apologia de Sócrates e A República até O Nascimento da Tragédia, Zaratustra e Genealogia da Moral.
+          Compare o idealismo das Formas eternas com o "platonismo invertido" de Nietzsche e a filosofia do tempo vivido (<em>durée</em>)
+          e da criação contínua em Henri Bergson.
         </p>
         <div style="display:flex; flex-wrap:wrap; gap:0.6rem; margin-top:auto;">
-          <a href="#/filosofo/nietzsche" class="btn btn-secondary btn-sm">Perfil de Nietzsche →</a>
-          <a href="#/filosofo/platao" class="btn btn-ghost btn-sm">Perfil de Platão</a>
+          <a href="#/filosofo/bergson" class="btn btn-secondary btn-sm">Perfil de Bergson →</a>
+          <a href="#/filosofo/nietzsche" class="btn btn-ghost btn-sm">Nietzsche</a>
+          <a href="#/filosofo/platao" class="btn btn-ghost btn-sm">Platão</a>
         </div>
       </section>
     </div>
@@ -673,7 +682,7 @@ async function renderWork(view, slug, tab, sectionId, seq) {
   const phil = state.catalog.philosophers.find((p) => p.slug === work.philosopher);
   const philName = phil ? phil.name : (work.authorName || "Filosofia");
   const refBadge = work.stephanusRange ? `Stephanus ${work.stephanusRange}` : (work.structureLabel || work.date);
-  const sourceBadge = work.gutenbergId ? `Gutenberg #${work.gutenbergId}` : "Edição Crítica (DE)";
+  const sourceBadge = work.sourceBadge || (work.gutenbergId ? `Gutenberg #${work.gutenbergId}` : "Edição Crítica (DE)");
   const origUrl = work.originalTextUrl || work.greekRepoUrl;
   const origLabel = work.originalTextLabel || "Texto original";
 

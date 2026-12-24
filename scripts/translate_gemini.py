@@ -144,6 +144,8 @@ def translate_batch(
     lang_label = (
         "alemão (texto original em domínio público)"
         if source_lang == "de"
+        else "francês (texto original em domínio público)"
+        if source_lang == "fr"
         else "inglês (tradução clássica de Benjamin Jowett)"
     )
 

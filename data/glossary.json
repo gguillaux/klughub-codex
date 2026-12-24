@@ -536,6 +536,138 @@
         "humano-demasiado-humano",
         "alem-do-bem-e-do-mal"
       ]
+    },
+    {
+      "id": "duree",
+      "term": "Duração (Durée)",
+      "greek": "Durée",
+      "translit": "Francês · Tempo & Metafísica",
+      "tradition": "Bergson",
+      "category": "Metafísica (Bergson)",
+      "short": "Tempo real, qualitativo, heterogêneo e contínuo vivido pela consciência — oposto ao tempo espacializado do relógio.",
+      "definition": "Conceito central de Bergson: enquanto a ciência divide o tempo em instantes idênticos lado a lado (como pontos numa reta), a durée é um fluxo indivisível em que o passado se prolonga e se funde criativamente no presente.",
+      "works": [
+        "a-evolucao-criadora",
+        "materia-e-memoria"
+      ]
+    },
+    {
+      "id": "elan-vital",
+      "term": "Élan Vital (Impulso Vital)",
+      "greek": "Élan vital",
+      "translit": "Francês · Filosofia da Vida",
+      "tradition": "Bergson",
+      "category": "Filosofia da Vida (Bergson)",
+      "short": "Força criadora e imanente que atravessa a evolução biológica, gerando formas sempre novas e imprevisíveis.",
+      "definition": "Apresentado em A Evolução Criadora (1907) como alternativa tanto ao mecanicismo cego quanto ao finalismo rígido. Não é um plano pré-escrito nem mero acaso físico, mas uma exigência de criação que se bifurca em torpor vegetal, instinto e inteligência.",
+      "works": [
+        "a-evolucao-criadora"
+      ]
+    },
+    {
+      "id": "intuicao-bergsoniana",
+      "term": "Intuição (Método Filosófico)",
+      "greek": "Intuition",
+      "translit": "Francês · Método",
+      "tradition": "Bergson",
+      "category": "Método (Bergson)",
+      "short": "Acesso simpático e direto à duração e à vida interior das coisas — complementar à inteligência analítica.",
+      "definition": "Longe de ser um palpite vago ou irracionalismo, a intuição bergsoniana é uma 'simpatia intelectual' exigente que permite apreender o movimento real e a continuidade do devir sem reduzi-los a recortes estáticos.",
+      "works": [
+        "a-evolucao-criadora",
+        "materia-e-memoria"
+      ]
+    },
+    {
+      "id": "inteligencia-pratica",
+      "term": "Inteligência Prática",
+      "greek": "Intelligence",
+      "translit": "Francês · Epistemologia",
+      "tradition": "Bergson",
+      "category": "Epistemologia (Bergson)",
+      "short": "Faculdade voltada à fabricação de ferramentas e ao domínio dos sólidos inertes — brilhante no espaço, limitada diante da vida.",
+      "definition": "Em A Evolução Criadora, Bergson mostra que o intelecto humano evoluiu para agir sobre a matéria descontínua. Por isso pensa o movimento como uma sequência de fotos paradas (como um cinematógrafo) e sofre para captar a criação viva.",
+      "works": [
+        "a-evolucao-criadora"
+      ]
+    },
+    {
+      "id": "cone-da-memoria",
+      "term": "Cone da Memória (SAB)",
+      "greek": "Cône SAB",
+      "translit": "Francês · Psicologia Filosófica",
+      "tradition": "Bergson",
+      "category": "Psicologia (Bergson)",
+      "short": "Esquema visual que liga o passado integral (base AB) ao ponto de ação presente no corpo (vértice S).",
+      "definition": "No Capítulo III de Matéria e Memória, Bergson ilustra a memória como um cone invertido cuja ponta S toca o plano P (o mundo atual). Quanto mais próximo de S, mais a lembrança se contrai para servir à ação imediata; quanto mais perto de AB, mais livre e detalhada se torna a recordação pura.",
+      "works": [
+        "materia-e-memoria"
+      ]
+    },
+    {
+      "id": "memoria-pura",
+      "term": "Memória Pura (Memória-Lembrança)",
+      "greek": "Mémoire pure",
+      "translit": "Francês · Psicologia",
+      "tradition": "Bergson",
+      "category": "Psicologia (Bergson)",
+      "short": "Conservação integral, única e irrepetível de cada experiência vivida em sua data singular.",
+      "definition": "Diferente do hábito corporal, a memória pura não se repete mecanicamente: ela retém cada instante do passado como um acontecimento único (por exemplo, a primeira vez em que você leu um poema).",
+      "works": [
+        "materia-e-memoria"
+      ]
+    },
+    {
+      "id": "memoria-habito",
+      "term": "Memória-Hábito",
+      "greek": "Mémoire-habitude",
+      "translit": "Francês · Psicologia",
+      "tradition": "Bergson",
+      "category": "Psicologia (Bergson)",
+      "short": "Mecanismo sensório-motor adquirido por repetição — mais 'agido' pelo corpo do que 'lembrado' pela consciência.",
+      "definition": "Recitar um poema decorado, andar de bicicleta ou digitar no teclado são exemplos de memória-hábito. Ela vive no presente como disposição corporal voltada à ação útil.",
+      "works": [
+        "materia-e-memoria"
+      ]
+    },
+    {
+      "id": "percepcao-pura",
+      "term": "Percepção Pura",
+      "greek": "Perception pure",
+      "translit": "Francês · Epistemologia",
+      "tradition": "Bergson",
+      "category": "Epistemologia (Bergson)",
+      "short": "Recorte seletivo das 'imagens' materiais operado pelo corpo com foco na ação possível.",
+      "definition": "Para Bergson, perceber não é criar uma cópia mental do mundo dentro do cérebro, mas subtrair da totalidade das imagens aquilo que interessa às nossas ações motoras. A memória colore e completa essa percepção.",
+      "works": [
+        "materia-e-memoria"
+      ]
+    },
+    {
+      "id": "mecanico-no-vivo",
+      "term": "Mecânico Enxertado no Vivo",
+      "greek": "Du mécanique plaqué sur du vivant",
+      "translit": "Francês · Estética do Cômico",
+      "tradition": "Bergson",
+      "category": "Estética (Bergson)",
+      "short": "Fórmula central de O Riso: rimos quando um comportamento humano rígido ou automático interrompe a elasticidade da vida.",
+      "definition": "Desde o tropeço de quem olha para o céu até a obsessão cômica de um avarento ou burocrata, o riso é a reação social que denuncia a distração, a rigidez e a perda de adaptação flexível.",
+      "works": [
+        "o-riso"
+      ]
+    },
+    {
+      "id": "tempo-espacializado",
+      "term": "Tempo Espacializado",
+      "greek": "Temps spatialisé",
+      "translit": "Francês · Crítica da Ciência",
+      "tradition": "Bergson",
+      "category": "Metafísica (Bergson)",
+      "short": "Representação abstrata do tempo como uma linha composta de instantes homogêneos e divisíveis — útil à física, falsa para a vida.",
+      "definition": "Ao confundir a duração real (durée) com o espaço percorrido pelo ponteiro do relógio ou com os quadros de um filme (ilusão cinematográfica), a metafísica tradicional e o determinismo perdem o caráter inventivo do tempo.",
+      "works": [
+        "a-evolucao-criadora"
+      ]
     }
   ]
 }

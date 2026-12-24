@@ -7,7 +7,7 @@
     "channelUrl": "https://www.youtube.com/@klughub",
     "channelBio": "Filosofia, literatura, economia, humanidades e finanças impulsionadas por Inteligência Artificial Generativa.",
     "repoUrl": "https://github.com/gguillaux/klughub-codex",
-    "edition": "Edição II · Platão & Nietzsche",
+    "edition": "Edição III · Platão, Nietzsche & Bergson",
     "language": "pt-BR"
   },
   "philosophers": [
@@ -47,41 +47,14 @@
       "greekName": "Français · Durée & Élan Vital",
       "dates": "1859–1941",
       "origin": "Paris, França",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Filosofia Contemporânea",
-      "plannedEdition": "Edição III · Backlog",
-      "summary": "Filósofo francês Nobel de Literatura (1927), pensador da duração (durée), da memória, do élan vital e do cômico. No backlog da Edição III com seus três livros centrais em francês original e tradução por IA.",
-      "worksCount": 0,
+      "summary": "Filósofo francês Nobel de Literatura (1927), pensador da duração (durée), da memória, do élan vital e do cômico. Suas três obras centrais com originais em francês, tradução comentada por IA e diagramas interativos.",
+      "worksCount": 3,
       "contentPath": "./content/filosofos/bergson.md",
       "accent": "#3d6b59",
       "quote": "O tempo é invenção ou não é absolutamente nada.",
-      "quoteSource": "A Evolução Criadora (1907)",
-      "plannedWorks": [
-        {
-          "title": "Matéria e Memória",
-          "originalTitle": "Matière et Mémoire",
-          "year": "1896",
-          "sourceLabel": "Francês (Domínio Público)",
-          "summary": "Ensaio sobre a relação do corpo com o espírito, a percepção pura e o célebre Cone da Memória.",
-          "onChannel": false
-        },
-        {
-          "title": "O Riso",
-          "originalTitle": "Le Rire",
-          "year": "1900",
-          "sourceLabel": "Francês (Domínio Público)",
-          "summary": "Ensaio sobre a significação do cômico: o riso como reação social ao mecânico enxertado no vivo.",
-          "onChannel": false
-        },
-        {
-          "title": "A Evolução Criadora",
-          "originalTitle": "L’Évolution créatrice",
-          "year": "1907",
-          "sourceLabel": "Francês (Domínio Público)",
-          "summary": "A obra-prima de Bergson sobre o tempo vivido (durée), o élan vital, intuição vs. inteligência e a crítica ao mecanicismo.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "A Evolução Criadora (1907)"
     }
   ],
   "works": [
@@ -843,6 +816,216 @@
       "accent": "#9c6615",
       "youtubeVideos": [],
       "channelSearchQuery": "Nietzsche Ecce Homo"
+    },
+    {
+      "slug": "materia-e-memoria",
+      "philosopher": "bergson",
+      "authorName": "Henri Bergson",
+      "order": 1,
+      "title": "Matéria e Memória",
+      "greekTitle": "Matière et Mémoire",
+      "englishTitle": "Matter and Memory",
+      "period": "Filosofia da Mente & Tempo",
+      "date": "1896",
+      "structureLabel": "Prefácio + 4 Capítulos + Conclusão",
+      "readTimeMinutes": 130,
+      "difficulty": "Intermediário / Avançado",
+      "summary": "Investigação clássica sobre a relação entre corpo e espírito por meio da memória: distingue memória-hábito de memória pura e apresenta o célebre Cone da Memória (SAB).",
+      "themes": [
+        "Memória",
+        "Corpo & Espírito",
+        "Percepção",
+        "Tempo",
+        "Consciência"
+      ],
+      "keyConcepts": [
+        "cone-da-memoria",
+        "memoria-pura",
+        "memoria-habito",
+        "percepcao-pura",
+        "duree"
+      ],
+      "diagrams": [
+        "memory-cone"
+      ],
+      "contentPath": "./content/obras/materia-e-memoria.md",
+      "bilingualPath": "./data/bilingual/materia-e-memoria.json",
+      "sourcePath": "./data/sources/materia-e-memoria.json",
+      "translationPath": "./data/translations/materia-e-memoria.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Espírito, Matéria e Memória",
+          "stephanus": "Prefácio, §1",
+          "tab": "leitura",
+          "snippet": "A abertura dualista sobre imagens, corpo e percepção.",
+          "sectionId": "dualismo-imagens"
+        },
+        {
+          "title": "Hábito e Lembrança Pura",
+          "stephanus": "Capítulo II, §14",
+          "tab": "leitura",
+          "snippet": "O contraste entre repetição motora e memória datada.",
+          "sectionId": "duas-memorias"
+        },
+        {
+          "title": "O Cone da Memória (SAB)",
+          "stephanus": "Capítulo III",
+          "tab": "leitura",
+          "snippet": "O esquema geométrico que une o passado integral à ação presente.",
+          "sectionId": "cone-da-memoria"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": null,
+      "sourceBadge": "Wikisource (FR)",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Mati%C3%A8re_et_M%C3%A9moire",
+      "originalTextLabel": "Original em Francês (Wikisource)",
+      "wordCountEn": 76365,
+      "accent": "#3d6b59",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Bergson Matéria e Memória"
+    },
+    {
+      "slug": "o-riso",
+      "philosopher": "bergson",
+      "authorName": "Henri Bergson",
+      "order": 2,
+      "title": "O Riso",
+      "greekTitle": "Le Rire",
+      "englishTitle": "Laughter",
+      "period": "Estética & Psicologia Social",
+      "date": "1900",
+      "structureLabel": "Prefácio + 3 Capítulos + Apêndice",
+      "readTimeMinutes": 75,
+      "difficulty": "Introdutório",
+      "summary": "Ensaio espirituoso sobre a significação do cômico: por que rimos quando o automático e o rígido substituem a elasticidade viva — e como o riso corrige a distração social.",
+      "themes": [
+        "Humor & Cômico",
+        "Sociedade",
+        "Arte",
+        "Psicologia",
+        "Teatro"
+      ],
+      "keyConcepts": [
+        "mecanico-no-vivo"
+      ],
+      "diagrams": [
+        "comic-mechanism"
+      ],
+      "contentPath": "./content/obras/o-riso.md",
+      "bilingualPath": "./data/bilingual/o-riso.json",
+      "sourcePath": "./data/sources/o-riso.json",
+      "translationPath": "./data/translations/o-riso.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "As Três Observações Fundamentais",
+          "stephanus": "Capítulo I, §1",
+          "tab": "leitura",
+          "snippet": "Humano, anestesia do coração e eco social do riso.",
+          "sectionId": "tres-observacoes"
+        },
+        {
+          "title": "O Mecânico Enxertado no Vivo",
+          "stephanus": "Capítulo I, §3",
+          "tab": "leitura",
+          "snippet": "A fórmula central de onde irradiam as formas do cômico.",
+          "sectionId": "mecanico-no-vivo"
+        },
+        {
+          "title": "A Rigidez contra a Vida Social",
+          "stephanus": "Capítulo III, §1",
+          "tab": "leitura",
+          "snippet": "O riso como reprimenda social suave contra o automatismo.",
+          "sectionId": "funcao-social-riso"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/4352",
+      "sourceBadge": "Wikisource (FR)",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Le_Rire._Essai_sur_la_signification_du_comique",
+      "originalTextLabel": "Original em Francês (Wikisource)",
+      "wordCountEn": 37873,
+      "accent": "#2d6a62",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Bergson O Riso"
+    },
+    {
+      "slug": "a-evolucao-criadora",
+      "philosopher": "bergson",
+      "authorName": "Henri Bergson",
+      "order": 3,
+      "title": "A Evolução Criadora",
+      "greekTitle": "L’Évolution créatrice",
+      "englishTitle": "Creative Evolution",
+      "period": "Obra-Prima Metafísica",
+      "date": "1907",
+      "structureLabel": "Introdução + 4 Capítulos",
+      "readTimeMinutes": 180,
+      "difficulty": "Avançado",
+      "summary": "A síntese maior de Bergson: defende o tempo como invenção (durée), propõe o élan vital contra o mecanicismo rígido e denuncia a ilusão cinematográfica do intelecto.",
+      "themes": [
+        "Durée (Tempo)",
+        "Élan Vital",
+        "Evolução",
+        "Intuição",
+        "Ciência & Vida"
+      ],
+      "keyConcepts": [
+        "duree",
+        "elan-vital",
+        "intuicao-bergsoniana",
+        "inteligencia-pratica",
+        "tempo-espacializado"
+      ],
+      "diagrams": [
+        "duree-elan"
+      ],
+      "contentPath": "./content/obras/a-evolucao-criadora.md",
+      "bilingualPath": "./data/bilingual/a-evolucao-criadora.json",
+      "sourcePath": "./data/sources/a-evolucao-criadora.json",
+      "translationPath": "./data/translations/a-evolucao-criadora.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Existir é Mudar e Criar a Si Mesmo",
+          "stephanus": "Capítulo I, §8",
+          "tab": "leitura",
+          "snippet": "A analogia do retrato pintado e a duração consciente.",
+          "sectionId": "existir-e-mudar"
+        },
+        {
+          "title": "A Hipótese do Impulso Originário",
+          "stephanus": "Capítulo I, §89",
+          "tab": "leitura",
+          "snippet": "O élan vital como causa profunda das variações vivas.",
+          "sectionId": "elan-vital"
+        },
+        {
+          "title": "Inteligência e Incompreensão da Vida",
+          "stephanus": "Capítulo II, §82",
+          "tab": "leitura",
+          "snippet": "Por que só nos sentimos à vontade no sólido e no imóvel.",
+          "sectionId": "inteligencia-e-vida"
+        },
+        {
+          "title": "O Tempo é Invenção ou Nada",
+          "stephanus": "Capítulo IV, §86",
+          "tab": "leitura",
+          "snippet": "A crítica ao método cinematográfico da física.",
+          "sectionId": "tempo-invencao"
+        }
+      ],
+      "gutenbergId": null,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/26163",
+      "sourceBadge": "Wikisource (FR)",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice",
+      "originalTextLabel": "Original em Francês (Wikisource)",
+      "wordCountEn": 115903,
+      "accent": "#467563",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Bergson A Evolução Criadora"
     }
   ]
 }

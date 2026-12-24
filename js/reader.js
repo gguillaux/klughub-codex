@@ -491,14 +491,19 @@ export async function renderFullTextReader(container, work, initialSectionId = n
 
   const srcLang = source.language || "en";
   const isGermanSource = srcLang === "de";
-  const defaultLangLabel = isGermanSource ? "DE (Original)" : "EN (Original)";
+  const isFrenchSource = srcLang === "fr";
+  const defaultLangLabel = isGermanSource ? "DE (Original)" : isFrenchSource ? "FR (Original)" : "EN (Original)";
+  const origLangLabelFull = isGermanSource ? "Alemão" : isFrenchSource ? "Francês" : "Inglês";
+  const origHintPhrase = isGermanSource ? "em alemão original" : isFrenchSource ? "em francês original" : "em inglês";
   const defaultSubtitleLang = isGermanSource
     ? `Original em Alemão (${source.license})`
+    : isFrenchSource
+    ? `Original em Francês (${source.license})`
     : `Domínio público em inglês (${source.translator})`;
 
   const metaLinks = [
     source.sourceUrl && source.sourceUrl !== source.gutenbergUrl
-      ? `<a href="${escapeHtml(source.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fonte original (Alemão) ↗</a>`
+      ? `<a href="${escapeHtml(source.sourceUrl)}" target="_blank" rel="noopener noreferrer">Fonte original (${escapeHtml(origLangLabelFull)}) ↗</a>`
       : "",
     source.gutenbergUrl
       ? `<a href="${escapeHtml(source.gutenbergUrl)}" target="_blank" rel="noopener noreferrer">Project Gutenberg${source.gutenbergId ? ` #${source.gutenbergId}` : ""} ↗</a>`
@@ -524,11 +529,11 @@ export async function renderFullTextReader(container, work, initialSectionId = n
 
     ${
       fullTranslation
-        ? `<div class="bilingual-banner"><div><strong>Livro inteiro traduzido por IA (PT-BR) + Original em ${escapeHtml(isGermanSource ? "Alemão" : "Inglês")}!</strong> Leia lado a lado ou alterne entre idiomas abaixo (${source.sectionCount} capítulos, alinhados parágrafo a parágrafo).</div></div>`
+        ? `<div class="bilingual-banner"><div><strong>Livro inteiro traduzido por IA (PT-BR) + Original em ${escapeHtml(origLangLabelFull)}!</strong> Leia lado a lado ou alterne entre idiomas abaixo (${source.sectionCount} capítulos, alinhados parágrafo a parágrafo).</div></div>`
         : `<div class="bilingual-banner" style="background: var(--callout-nota-bg); border-color: color-mix(in srgb, var(--teal) 32%, transparent);">
             <div>
               <strong style="color: var(--teal);">Quer traduzir a obra inteira para PT-BR com IA?</strong>
-              O texto integral abaixo está no domínio público ${isGermanSource ? "em alemão original" : "em inglês"}. Para gerar sua tradução completa localmente via Gemini, rode:
+              O texto integral abaixo está no domínio público ${escapeHtml(origHintPhrase)}. Para gerar sua tradução completa localmente via Gemini, rode:
               <code>python3 scripts/translate_gemini.py ${escapeHtml(work.slug)}</code>
             </div>
           </div>`

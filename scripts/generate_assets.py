@@ -107,8 +107,8 @@ def generate_og_image(out_path: Path) -> None:
 
     # Emblema + eyebrow
     draw_codex_mark(draw, 84, 90, 92)
-    draw.text((198, 108), "EDIÇÃO II  ·  PLATÃO & NIETZSCHE  ·  @KLUGHUB", font=f_eyebrow, fill="#deb05e")
-    draw.text((198, 140), "Πλάτων  ·  Λόγος  ·  Amor Fati", font=f_greek, fill="#9cb5d4")
+    draw.text((198, 108), "EDIÇÃO III  ·  PLATÃO, NIETZSCHE & BERGSON  ·  @KLUGHUB", font=f_eyebrow, fill="#deb05e")
+    draw.text((198, 140), "Πλάτων  ·  Amor Fati  ·  Durée & Élan Vital", font=f_greek, fill="#9cb5d4")
 
     # Título principal
     draw.text((84, 218), "Klughub Codex", font=f_title, fill="#faf8f3")
@@ -119,7 +119,7 @@ def generate_og_image(out_path: Path) -> None:
     # Descrição curta
     draw.text(
         (84, 392),
-        "Clássicos em domínio público no idioma original (Grego Antigo e Alemão),\n"
+        "Clássicos em domínio público no original (Grego Antigo, Alemão e Francês),\n"
         "tradução integral comentada por IA em PT-BR e diagramas interativos.",
         font=f_desc,
         fill="#a9bdd6",
@@ -127,7 +127,7 @@ def generate_og_image(out_path: Path) -> None:
     )
 
     # Faixa inferior de destaques
-    pills = ["10 OBRAS INTEGRAIS", "GREGO & ALEMÃO", "9 DIAGRAMAS", "40 CONCEITOS"]
+    pills = ["13 OBRAS INTEGRAIS", "GRC · DE · FR", "12 DIAGRAMAS", "50 CONCEITOS"]
     px = 84
     py = 492
     for label in pills:

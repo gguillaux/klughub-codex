@@ -1,0 +1,74 @@
+{
+  "slug": "a-evolucao-criadora",
+  "title": "A Evolução Criadora",
+  "subtitle": "Edição Bilíngue Comentada — Passagens Canônicas Integrais (1907)",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceLabel": "Francês (Original · Wikisource FR)",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/L%E2%80%99%C3%89volution_cr%C3%A9atrice",
+  "originalLicense": "Domínio Público (texto original em francês · Wikisource FR)",
+  "translationMethod": "Tradução integral por IA (PT-BR) acompanhada do texto original em Francês (domínio público) e notas analíticas",
+  "sourceRef": "Wikisource FR (L’Évolution créatrice, 1907) · Ref. EN Gutenberg #26163",
+  "sections": [
+    {
+      "id": "existir-e-mudar",
+      "title": "Existir é Mudar e Criar a Si Mesmo",
+      "stephanus": "Capítulo I, §8",
+      "summary": "A analogia do retrato pintado: assim como o artista se transforma ao criar a obra, nossa existência consciente é criação contínua.",
+      "pairs": [
+        {
+          "stephanus": "Capítulo I, §8",
+          "speaker": "Bergson",
+          "original": "Le portrait achevé s’explique par la physionomie du modèle, par la nature de l’artiste, par les couleurs délayées sur la palette; mais, même avec la connaissance de ce qui l’explique, personne, pas même l’artiste, n’eût pu prévoir exactement ce que serait le portrait, car le prédire eût été le produire avant qu’il fût produit, hypothèse absurde qui se détruit elle-même. Ainsi pour les moments de notre vie, dont nous sommes les artisans. Chacun d’eux est une espèce de création. Et de même que le talent du peintre se forme ou se déforme, en tous cas se modifie, sous l’influence même des œuvres qu’il produit, ainsi chacun de nos états, en même temps qu’il sort de nous, modifie notre personne, étant la forme nouvelle que nous venons de nous donner.\n\nOn a donc raison de dire que ce que nous faisons dépend de ce que nous sommes; mais il faut ajouter que nous sommes, dans une certaine mesure, ce que nous faisons, et que nous nous créons continuellement nous-mêmes. Cette création de soi par soi est d’autant plus complète, d’ailleurs, qu’on raisonne mieux sur ce qu’on fait. Car la raison ne procède pas ici comme en géométrie, où les prémisses sont données une fois pour toutes, impersonnelles, et où une conclusion impersonnelle s’impose. Ici, au contraire, les mêmes raisons pourront dicter à des personnes différentes, ou à la même personne à des moments différents, des actes profondément différents, quoique également raisonnables.\n\nÀ vrai dire, ce ne sont pas tout à fait les mêmes raisons, puisque ce ne sont pas celles de la même personne, ni du même moment. C’est pourquoi l’on ne peut pas opérer sur elles in abstracto, du dehors, comme en géométrie, ni résoudre pour autrui les problèmes que la vie lui pose. À chacun de les résoudre du dedans, pour son compte. Mais nous n’avons pas à approfondir ce point. Nous cherchons seulement quel sens précis notre conscience donne au mot « exister », et nous trouvons que, pour un être conscient, exister consiste à changer, changer à se mûrir, se mûrir à se créer indéfiniment soi-même. En dirait-on autant de l’existence en général ?",
+          "pt": "O retrato acabado explica-se pela fisionomia do modelo, pela natureza do artista, pelas cores diluídas na paleta; mas, mesmo com o conhecimento do que o explica, ninguém, nem mesmo o artista, teria podido prever exatamente o que seria o retrato, pois prevê-lo teria sido produzi-lo antes que fosse produzido — hipótese absurda que se destrói a si mesma. Assim também para os momentos de nossa vida, dos quais somos os artesãos. Cada um deles é uma espécie de criação. E do mesmo modo que o talento do pintor se forma ou se deforma — em todo caso se modifica — sob a própria influência das obras que produz, assim cada um de nossos estados, ao mesmo tempo em que sai de nós, modifica nossa pessoa, sendo a forma nova que acabamos de nos dar.\n\nTem-se portanto razão em dizer que o que fazemos depende do que somos; mas é preciso acrescentar que somos, em certa medida, o que fazemos, e que nos criamos continuamente a nós mesmos. Essa criação de si por si é tanto mais completa, aliás, quanto melhor se raciocina sobre o que se faz. Pois a razão não procede aqui como na geometria, onde as premissas são dadas de uma vez por todas, impessoais, e onde uma conclusão impessoal se impõe. Aqui, ao contrário, as mesmas razões poderão ditar a pessoas diferentes, ou à mesma pessoa em momentos diferentes, atos profundamente diferentes, ainda que igualmente razoáveis.\n\nA dizer verdade, não são totalmente as mesmas razões, visto que não são as da mesma pessoa, nem do mesmo momento. É por isso que não se pode operar sobre elas in abstracto, de fora, como na geometria, nem resolver para outrem os problemas que a vida lhe propõe. A cada um cabe resolvê-los por dentro, por sua própria conta. Mas não temos de aprofundar este ponto. Procuramos apenas que sentido preciso nossa consciência dá à palavra «existir», e descobrimos que, para um ser consciente, existir consiste em mudar, mudar em amadurecer, amadurecer em criar indefinidamente a si mesmo. Dir-se-ia o mesmo da existência em geral?",
+          "note": "Eis uma das definições mais belas da [[duree|duração (durée)]]: existir não é permanecer idêntico como uma pedra ou uma [[eidos|Forma]] eterna, mas amadurecer e inventar a si mesmo no tempo real."
+        }
+      ]
+    },
+    {
+      "id": "elan-vital",
+      "title": "A Hipótese do Impulso Originário (Élan Vital)",
+      "stephanus": "Capítulo I, §89",
+      "summary": "Como espécies divergentes — como moluscos e vertebrados — podem desenvolver órgãos semelhantes como o olho.",
+      "pairs": [
+        {
+          "stephanus": "Capítulo I, §89",
+          "speaker": "Bergson",
+          "original": "Nous revenons ainsi, par un long détour, à l’idée d’où nous étions partis, celle d’un élan originel de la vie, passant d’une génération de germes à la génération suivante de germes par l’intermédiaire des organismes développés qui forment entre les germes le trait d’union. Cet élan, se conservant sur les lignes d’évolution entre lesquelles il se partage, est la cause profonde des variations, du moins de celles qui se transmettent régulièrement, qui s’additionnent, qui créent des espèces nouvelles.\n\nEn général, quand des espèces ont commencé à diverger à partir d’une souche commune, elles accentuent leur divergence à mesure qu’elles progressent dans leur évolution. Pourtant, sur des points définis, elles pourront et devront même évoluer identiquement si l’on accepte l’hypothèse d’un élan commun. C’est ce qu’il nous reste à montrer d’une manière plus précise sur l’exemple même que nous avons choisi, la formation de l’œil chez les Mollusques et chez les Vertébrés. L’idée d’un « élan originel » pourra d’ailleurs devenir ainsi plus claire.",
+          "pt": "Voltamos assim, por um longo desvio, à ideia de onde havíamos partido: a de um impulso originário da vida, passando de uma geração de germes à geração seguinte de germes por intermédio dos organismos desenvolvidos que formam entre os germes o traço de união. Esse impulso, conservando-se nas linhas de evolução entre as quais se reparte, é a causa profunda das variações — ao menos daquelas que se transmitem regularmente, que se somam, que criam espécies novas.\n\nEm geral, quando espécies começaram a divergir a partir de um tronco comum, acentuam sua divergência à medida que progridem em sua evolução. Contudo, em pontos definidos, poderão e deverão mesmo evoluir identicamente se se aceita a hipótese de um impulso comum. É o que nos resta mostrar de maneira mais precisa sobre o próprio exemplo que escolhemos, a formação do olho nos Moluscos e nos Vertebrados. A ideia de um «impulso originário» poderá aliás tornar-se assim mais clara.",
+          "note": "O [[elan-vital|élan vital]] evita tanto o determinismo mecanicista puro quanto um roteiro teleológico fechado. Compare a árvore evolutiva na aba de estudo!"
+        }
+      ]
+    },
+    {
+      "id": "inteligencia-e-vida",
+      "title": "Incompreensão Natural da Vida pela Inteligência",
+      "stephanus": "Capítulo II, §82",
+      "summary": "Por que nossa inteligência analítica, brilhante para sólidos e ferramentas, se atrapalha ao tentar apreender o fluido e o vivo.",
+      "pairs": [
+        {
+          "stephanus": "Capítulo II, §82",
+          "speaker": "Bergson",
+          "original": "Toutes nos analyses nous ramènent à cette conclusion. Mais point n’était besoin d’entrer dans d’aussi longs détails sur le mécanisme du travail intellectuel: il suffirait d’en considérer les résultats. On verrait que l’intelligence, si habile à manipuler l’inerte, étale sa maladresse dès qu’elle touche au vivant. Qu’il s’agisse de traiter la vie du corps ou celle de l’esprit, elle procède avec la rigueur, la raideur et la brutalité d’un instrument qui n’était pas destiné à un pareil usage.\n\nL’histoire de l’hygiène et de la pédagogie en dirait long à cet égard. Quand on songe à l’intérêt capital, pressant et constant, que nous avons à conserver nos corps et à élever nos âmes, aux facilités spéciales qui sont données ici à chacun pour expérimenter sans cesse sur lui-même et sur autrui, au dommage palpable par lequel se manifeste et se paie la défectuosité d’une pratique médicale ou pédagogique, on demeure confondu de la grossièreté et surtout de la persistance des erreurs.\n\nAisément on en découvrirait l’origine dans notre obstination à traiter le vivant comme l’inerte et à penser toute réalité, si fluide soit-elle, sous forme de solide définitivement arrêté. Nous ne sommes à notre aise que dans le discontinu, dans l’immobile, dans le mort. L’intelligence est caractérisée par une incompréhension naturelle de la vie.",
+          "pt": "Todas as nossas análises nos reconduzem a esta conclusão. Mas não era necessário entrar em tão longos detalhes sobre o mecanismo do trabalho intelectual: bastaria considerar seus resultados. Ver-se-ia que a inteligência, tão hábil em manipular o inerte, exibe sua inabilidade assim que toca no vivo. Quer se trate de tratar a vida do corpo ou a do espírito, ela procede com o rigor, a rigidez e a brutalidade de um instrumento que não fora destinado a semelhante uso.\n\nA história da higiene e da pedagogia diria muito a esse respeito. Quando se pensa no interesse capital, urgente e constante que temos em conservar nossos corpos e em educar nossas almas, nas facilidades especiais que aqui são dadas a cada um para experimentar sem cessar em si mesmo e em outrem, no dano palpável pelo qual se manifesta e se paga a defeituosidade de uma prática médica ou pedagógica, fica-se confundido diante da grosseria e sobretudo da persistência dos erros.\n\nFacilmente descobriríamos sua origem em nossa obstinação em tratar o vivo como o inerte e em pensar toda realidade, por mais fluida que seja, sob a forma de sólido definitivamente fixado. Só nos sentimos à vontade no descontínuo, no imóvel, no morto. A inteligência é caracterizada por uma incompreensão natural da vida.",
+          "note": "Por isso a [[inteligencia-pratica|inteligência prática]] precisa ser complementada pela [[intuicao-bergsoniana|intuição filosófica]], capaz de acompanhar o movimento fluido da [[duree|duração]]."
+        }
+      ]
+    },
+    {
+      "id": "tempo-invencao",
+      "title": "O Tempo é Invenção ou Não é Nada",
+      "stephanus": "Capítulo IV, §86",
+      "summary": "A fórmula máxima de Bergson contra a redução do tempo real a uma linha espacializada de quadros imóveis.",
+      "pairs": [
+        {
+          "stephanus": "Capítulo IV, §86",
+          "speaker": "Bergson",
+          "original": "Le temps est invention ou il n’est rien du tout. Mais du temps-invention la physique ne peut pas tenir compte, astreinte qu’elle est à la méthode cinématographique. Elle se borne à compter les simultanéités entre les événements constitutifs de ce temps et les positions du mobile T sur sa trajectoire. Elle détache ces événements du tout qui revêt à chaque instant une nouvelle forme et qui leur communique quelque chose de sa nouveauté.\n\nElle les considère à l’état abstrait, tels qu’ils seraient en dehors du tout vivant, c’est-à-dire dans un temps déroulé en espace. Elle ne retient que les événements ou systèmes d’événements qu’on peut isoler ainsi sans leur faire subir une déformation trop profonde, parce que ceux-là seuls se prêtent à l’application de sa méthode. Notre physique date du jour où l’on a su isoler de semblables systèmes. En résumé, si la physique moderne se distingue de l’ancienne en ce qu’elle considère n’importe quel moment du temps, elle repose tout entière sur une substitution du temps-longueur au temps-invention.",
+          "pt": "O tempo é invenção ou não é absolutamente nada. Mas do tempo-invenção a física não pode dar conta, constrangida que está ao método cinematográfico. Ela limita-se a contar as simultaneidades entre os acontecimentos constitutivos desse tempo e as posições do móvel T em sua trajetória. Ela destaca esses acontecimentos do todo que reveste a cada instante uma forma nova e que lhes comunica algo de sua novidade.\n\nEla os considera em estado abstrato, tais como seriam fora do todo vivo, isto é, num tempo desenrolado em espaço. Ela retém apenas os acontecimentos ou sistemas de acontecimentos que se pode isolar assim sem lhes impor uma deformação demasiado profunda, porque somente esses se prestam à aplicação de seu método. Nossa física data do dia em que se soube isolar semelhantes sistemas. Em resumo, se a física moderna se distingue da antiga pelo fato de considerar qualquer momento do tempo, ela repousa inteiramente sobre uma substituição do tempo-comprimento ao tempo-invenção.",
+          "note": "A frase célebre sintetiza o confronto entre [[tempo-espacializado|tempo espacializado]] (método cinematográfico) e a [[duree|duração criadora]]. Veja a comparação animada na aba de estudo!"
+        }
+      ]
+    }
+  ]
+}

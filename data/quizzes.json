@@ -360,6 +360,111 @@
         "correctIndex": 0,
         "explanation": "Escrita em 1888, a autobiografia filosófica busca separar o autor real das caricaturas e dogmatismos que ele temia ver associados ao seu nome."
       }
+    ],
+    "materia-e-memoria": [
+      {
+        "question": "Qual é a diferença fundamental entre memória-hábito e memória pura em Matéria e Memória?",
+        "options": [
+          "A memória-hábito é repetição corporal orientada à ação; a memória pura conserva cada lembrança única e irrepetível.",
+          "A memória pura serve apenas para andar de bicicleta e tocar piano.",
+          "A memória-hábito existe apenas nos sonhos noturnos.",
+          "Não há nenhuma diferença: ambas são simples armazenamento elétrico no cérebro."
+        ],
+        "correctIndex": 0,
+        "explanation": "A [[memoria-habito|memória-hábito]] é um mecanismo motor adquirido por repetição e agido no presente, enquanto a [[memoria-pura|memória pura]] retém cada acontecimento singular em sua data própria."
+      },
+      {
+        "question": "No esquema do Cone da Memória (SAB), o que representa o vértice S que toca o plano P?",
+        "options": [
+          "O passado mais distante e esquecido da infância.",
+          "A ação presente e o equilíbrio sensório-motor do corpo no mundo atual.",
+          "Um conceito matemático abstrato sem relação com a percepção.",
+          "A divisão entre o bem e o mal na cidade ideal."
+        ],
+        "correctIndex": 1,
+        "explanation": "No [[cone-da-memoria|Cone da Memória]], a base AB guarda o passado integral e o vértice S concentra as lembranças úteis para a ação imediata do corpo e da [[percepcao-pura|percepção pura]]."
+      },
+      {
+        "question": "Como Bergson define a percepção no início de Matéria e Memória?",
+        "options": [
+          "Como um espelho passivo que fotografa tudo o que existe no universo.",
+          "Como um recorte seletivo das 'imagens' materiais voltado à ação possível do corpo.",
+          "Como uma alucinação interna desconectada da realidade material.",
+          "Como um produto exclusivo da linguagem escrita."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[percepcao-pura|percepção pura]] subtrai da totalidade do real aquilo que interessa ao agir corporal, antes de ser enriquecida e interpretada pela memória."
+      }
+    ],
+    "o-riso": [
+      {
+        "question": "Qual fórmula sintetiza a teoria do cômico em O Riso (1900)?",
+        "options": [
+          "O cômico nasce sempre da compaixão trágica pelo sofrimento alheio.",
+          "Du mécanique plaqué sur du vivant — o mecânico enxertado sobre o vivo.",
+          "O riso é uma reação puramente biológica comum a todos os mamíferos.",
+          "Rimos apenas quando ouvimos argumentos lógicos perfeitos."
+        ],
+        "correctIndex": 1,
+        "explanation": "A fórmula [[mecanico-no-vivo|mecânico enxertado no vivo]] explica por que a distração, a rigidez e o automatismo em pessoas vivas despertam o riso."
+      },
+      {
+        "question": "Segundo Bergson, qual condição emocional é indispensável para que algo pareça engraçado?",
+        "options": [
+          "Uma intensa comoção de piedade e tristeza.",
+          "Uma momentânea anestesia do coração — suspensão da emoção para julgar com pura inteligência.",
+          "Um estado de raiva moral profunda.",
+          "Isolamento completo em relação à sociedade."
+        ],
+        "correctIndex": 1,
+        "explanation": "O riso exige distanciamento afetivo e eco social: se sentimos pena ou medo imediato, o cômico desaparece. Por isso Bergson sublinha que o riso precisa de um grupo (mesmo imaginário)."
+      },
+      {
+        "question": "Qual é a função social do riso para Bergson?",
+        "options": [
+          "Eliminar completamente o humor da vida urbana.",
+          "Atuar como um corretivo social suave que desperta quem caiu em rigidez ou automatismo.",
+          "Provar a superioridade física de um povo sobre outro.",
+          "Substituir as leis jurídicas pelos jogos de palavras."
+        ],
+        "correctIndex": 1,
+        "explanation": "Como um gesto social, o riso pune levemente a distração e a falta de elasticidade, incentivando a flexibilidade da vida coletiva."
+      }
+    ],
+    "a-evolucao-criadora": [
+      {
+        "question": "O que Bergson quer dizer com 'O tempo é invenção ou não é absolutamente nada'?",
+        "options": [
+          "Que o relógio foi inventado apenas para medir salários na indústria.",
+          "Que o tempo real (durée) gera continuamente novidade imprevisível — não é mera repetição mecânica.",
+          "Que o futuro já está inteiramente escrito desde o Big Bang.",
+          "Que o tempo não tem qualquer realidade fora da geometria euclidiana."
+        ],
+        "correctIndex": 1,
+        "explanation": "Contra o [[tempo-espacializado|tempo espacializado]] da física determinista, a [[duree|duração (durée)]] afirma a criação contínua e irrepetível do devir."
+      },
+      {
+        "question": "Por que Bergson critica tanto o mecanicismo quanto o finalismo radical na biologia?",
+        "options": [
+          "Porque ambos tratam o futuro como já dado de antemão, anulando a criação real da evolução.",
+          "Porque ambos defendem a intuição filosófica contra a matemática.",
+          "Porque nenhum dos dois reconhece a existência de órgãos vivos.",
+          "Porque ambos surgiram apenas após a Primeira Guerra Mundial."
+        ],
+        "correctIndex": 0,
+        "explanation": "Para evitar tanto o puro determinismo físico quanto um roteiro teleológico fechado, Bergson propõe o [[elan-vital|élan vital]] — um impulso criador que inventa soluções ao atravessar a matéria."
+      },
+      {
+        "question": "Qual é a relação entre inteligência prática e intuição em A Evolução Criadora?",
+        "options": [
+          "São inimigas absolutas; a ciência deve ser abandonada por completo.",
+          "A inteligência domina os sólidos e o espaço com recortes estáticos; a intuição apreende a duração viva por dentro.",
+          "A intuição serve apenas para fabricar ferramentas de metal.",
+          "A inteligência evoluiu unicamente para compreender a poesia lírica."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[inteligencia-pratica|inteligência prática]] recorta a realidade como um cinematógrafo para agir; a [[intuicao-bergsoniana|intuição]] complementa esse olhar mergulhando diretamente no fluxo da [[duree|duração]]."
+      }
     ]
   }
 }

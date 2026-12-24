@@ -12,9 +12,9 @@ O **Klughub Codex** é uma wiki moderna, gratuita e didática de filosofia em l�
 Cada obra do Codex combina **quatro camadas complementares** para tornar o estudo dos clássicos rigoroso e acessível:
 
 1. **Estudo & Análise (Wiki):** artigos em Markdown com contexto histórico, arquitetura argumentativa, tabelas comparativas e links para o glossário conceitual.
-2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche) e uma **tradução didática por IA em português do Brasil**, com notas analíticas e referências precisas.
+2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche; **Francês** para Bergson) e uma **tradução didática por IA em português do Brasil**, com notas analíticas e referências precisas.
 3. **Texto Integral (Domínio Público):** a obra completa carregada localmente a partir de acervos abertos, pronta para busca instantânea e leitura por seções/livros.
-4. **Ilustrações Interativas:** **9 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada e Alegoria da Caverna às Três Metamorfoses e à Inversão Genealógica dos Valores) em modelos exploráveis.
+4. **Ilustrações Interativas:** **12 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada e Alegoria da Caverna às Três Metamorfoses, ao Cone da Memória e ao Élan Vital) em modelos exploráveis.
 
 > [!NOTA] Transparência sobre fontes e traduções
 > A filosofia exige rigor com as fontes:
@@ -23,8 +23,10 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 > - **Nietzsche — Alemão (Original na Leitura Bilíngue e no Texto Integral):**
 >   - *O Nascimento da Tragédia* (`#7206`), *Humano, Demasiado Humano* (`#7207`), *Assim Falou Zaratustra* (`#7205`), *Além do Bem e do Mal* (`#7204`) e *Ecce Homo* (`#7202`) via **Project Gutenberg / Projekt Gutenberg-DE** (domínio público).
 >   - *Genealogia da Moral* (1887) via **[Nietzsche Source — Digitale Kritische Gesamtausgabe (eKGWB/GM)](https://www.nietzschesource.org/eKGWB/GM)** (com referência em inglês no Project Gutenberg `#52319`).
+> - **Henri Bergson — Francês (Original na Leitura Bilíngue e no Texto Integral):**
+>   - *Matéria e Memória* (1896), *O Riso* (1900) e *A Evolução Criadora* (1907) via **[Wikisource em Francês](https://fr.wikisource.org/)** (domínio público; referências em inglês no Project Gutenberg `#4352` e `#26163`).
 >
-> As traduções para o português apresentadas na aba **Leitura Bilíngue** são produzidas com auxílio de **IA Generativa**, sempre com foco didático e sinalização explícita de seu método. O repositório também inclui `scripts/translate_gemini.py` (com suporte automático a fontes em inglês e alemão) para gerar traduções integrais locais via Google Gemini.
+> As traduções para o português apresentadas na aba **Leitura Bilíngue** são produzidas com auxílio de **IA Generativa**, sempre com foco didático e sinalização explícita de seu método. O repositório também inclui `scripts/translate_gemini.py` (com suporte automático a fontes em inglês, alemão e francês) para gerar traduções integrais locais via Google Gemini.
 
 ## Edições Publicadas & Roteiro
 
@@ -32,7 +34,7 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 | --- | --- | --- | --- | --- |
 | **Edição I** | Platão | *Apologia*, *O Banquete*, *Fedro*, *A República* | Grego Antigo | Publicada |
 | **Edição II** | Friedrich Nietzsche | *O Nascimento da Tragédia*, *Humano, Demasiado Humano*, *Assim Falou Zaratustra*, *Além do Bem e do Mal*, *Genealogia da Moral*, *Ecce Homo* | Alemão | Publicada |
-| **Edição III** | Henri Bergson | *Matéria e Memória* (1896), *O Riso* (1900), *A Evolução Criadora* (1907) | Francês | Backlog |
+| **Edição III** | Henri Bergson | *Matéria e Memória* (1896), *O Riso* (1900), *A Evolução Criadora* (1907) | Francês | Publicada |
 | **Futuras** | Aristóteles, Descartes, Schopenhauer, Sexto Empírico | Ética a Nicômaco, Meditações, A Arte de Ter Razão, Hipotiposes | Grego / Francês / Alemão | Em curadoria |
 
 ## Por que Platão e Nietzsche juntos?

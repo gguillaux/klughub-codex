@@ -1,4 +1,4 @@
-// Registro unificado das 9 ilustrações interativas em JavaScript/SVG (Platão & Nietzsche)
+// Registro unificado das 12 ilustrações interativas em JavaScript/SVG (Platão, Nietzsche & Bergson)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -9,6 +9,9 @@ import { mountApolloDionysusDiagram } from "./apollo-dionysus.js";
 import { mountMetamorphosesDiagram } from "./metamorphoses.js";
 import { mountGenealogyMoralsDiagram } from "./genealogy-morals.js";
 import { mountFreeSpiritDiagram } from "./free-spirit.js";
+import { mountMemoryConeDiagram } from "./memory-cone.js";
+import { mountComicMechanismDiagram } from "./comic-mechanism.js";
+import { mountDureeElanDiagram } from "./duree-elan.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -20,6 +23,9 @@ export const DIAGRAM_MOUNTERS = {
   metamorphoses: mountMetamorphosesDiagram,
   "genealogy-morals": mountGenealogyMoralsDiagram,
   "free-spirit": mountFreeSpiritDiagram,
+  "memory-cone": mountMemoryConeDiagram,
+  "comic-mechanism": mountComicMechanismDiagram,
+  "duree-elan": mountDureeElanDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -85,6 +91,27 @@ export const DIAGRAM_CATALOG = [
     workSlug: "genealogia-da-moral",
     workTitle: "Nietzsche · Genealogia da Moral",
     description: "Comparador entre moral dos senhores e moral dos escravos (ressentimento), além das 3 dissertações.",
+  },
+  {
+    id: "memory-cone",
+    title: "O Cone da Memória (SAB)",
+    workSlug: "materia-e-memoria",
+    workTitle: "Bergson · Matéria e Memória",
+    description: "Simulador do nível de tensão psicológica entre a ação corporal imediata (vértice S) e a memória pura (base AB).",
+  },
+  {
+    id: "comic-mechanism",
+    title: "O Mecânico Enxertado sobre o Vivo",
+    workSlug: "o-riso",
+    workTitle: "Bergson · O Riso",
+    description: "Simulador de rigidez e elasticidade com os 5 arquétipos clássicos do cômico segundo Bergson.",
+  },
+  {
+    id: "duree-elan",
+    title: "Duração × Relógio & Árvore do Élan Vital",
+    workSlug: "a-evolucao-criadora",
+    workTitle: "Bergson · A Evolução Criadora",
+    description: "Comparação visual entre tempo espacializado (cinematógrafo) e durée, mais as bifurcações evolutivas da vida.",
   },
 ];
 
