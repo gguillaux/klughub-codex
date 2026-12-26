@@ -352,6 +352,19 @@ function renderSidebar(route) {
     .join("");
 
   sidebar.innerHTML = `
+    <button
+      type="button"
+      class="sidebar-install-btn"
+      id="pwa-install-btn"
+      ${state.isAppInstalled ? "disabled" : ""}
+      title="Instalar o Klughub Codex como aplicativo (PWA)"
+    >
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
+      </svg>
+      <span>${state.isAppInstalled ? "App instalado ✓" : "Instalar o app"}</span>
+    </button>
+
     <div>
       <div class="nav-group-label">Explorar</div>
       <ul class="nav-list">
@@ -375,19 +388,6 @@ function renderSidebar(route) {
         <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer">Visitar canal no YouTube ↗</a>
       </div>
     </div>
-
-    <button
-      type="button"
-      class="sidebar-install-btn"
-      id="pwa-install-btn"
-      ${state.isAppInstalled ? "disabled" : ""}
-      title="Instalar o Klughub Codex como aplicativo (PWA)"
-    >
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M12 3v12m0 0-4-4m4 4 4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/>
-      </svg>
-      <span>${state.isAppInstalled ? "App instalado ✓" : "Instalar o app"}</span>
-    </button>
   `;
 
   sidebar.querySelector("#pwa-install-btn")?.addEventListener("click", async () => {
