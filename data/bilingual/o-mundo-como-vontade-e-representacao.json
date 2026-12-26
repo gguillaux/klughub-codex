@@ -1,0 +1,73 @@
+{
+  "slug": "o-mundo-como-vontade-e-representacao",
+  "titlePt": "O Mundo como Vontade e Representação (Vol. I)",
+  "subtitle": "Edição Bilíngue Comentada — Alemão (Zeno.org) + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Schopenhauer,+Arthur/Die+Welt+als+Wille+und+Vorstellung/Erster+Band",
+  "originalSourceLabel": "Alemão (Zeno.org · Vol. I, 1819)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "o-mundo-e-minha-representacao",
+      "title": "A Verdade Idealista: Descartes e Berkeley",
+      "stephanus": "Livro I, §1",
+      "summary": "Schopenhauer reconhece que a tese de que o mundo é representação já germinava na dúvida cartesiana e em Berkeley.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, §1",
+          "speaker": "Schopenhauer",
+          "original": "Neu ist diese Wahrheit keineswegs. Sie lag schon in den skeptischen Betrachtungen, von welchen Cartesius ausgieng. Berkeley aber war der erste, welcher sie entschieden aussprach: er hat sich dadurch ein unsterbliches Ver",
+          "pt": "Essa verdade não é de modo algum nova. Ela já residia nas considerações céticas das quais partiu Descartes. Berkeley, porém, foi o primeiro a enunciá-la decididamente: com isso adquiriu um mérito imortal",
+          "note": "Abertura do Livro I sobre a [[representacao|representação]] (*Vorstellung*): o mundo fenomênico é inseparável do sujeito cognoscente."
+        }
+      ]
+    },
+    {
+      "id": "o-corpo-e-a-vontade",
+      "title": "O Corpo Dado de Modo Duplo: Representação e Vontade",
+      "stephanus": "Livro II, §19",
+      "summary": "A chave metafísica de Schopenhauer: o que nos outros corpos vemos apenas de fora, em nós mesmos conhecemos por dentro como Vontade.",
+      "pairs": [
+        {
+          "stephanus": "Livro II, §19",
+          "speaker": "Schopenhauer",
+          "original": "doppelte Weise, sondern allein als Vorstellungen unserm Bewußtseyn gegeben sind, eben nach Analogie jenes Leibes beurtheilen und daher annehmen, daß, wie sie einerseits, ganz so wie er, Vorstellung und darin mit ihm gleichartig sind, auch andererseits, wenn man ihr Daseyn als Vorstellung des Subjekts bei Seite setzt, das dann noch übrig Bleibende, seinem innern Wesen nach, das selbe seyn muß, als was wir an uns Wille nennen.",
+          "pt": "[...não nos são dados de] maneira dupla, mas apenas como representações à nossa consciência, julgá-los exatamente por analogia com aquele corpo e, por isso, admitir que, assim como por um lado são, tal como ele, representação e nisso lhe são homogêneos, também por outro lado, se pusermos de lado sua existência como representação do sujeito, o que então ainda resta deve ser, segundo sua essência íntima, o mesmo que em nós chamamos de Vontade.",
+          "note": "Eis o salto genial de Schopenhauer: a [[vontade-schopenhauer|Vontade]] (*Wille*) é a face interior e invisível daquilo que por fora chamamos de matéria e corpo."
+        }
+      ]
+    },
+    {
+      "id": "arte-e-contemplacao",
+      "title": "O Puro Sujeito da Contemplação Estética",
+      "stephanus": "Livro III, §34",
+      "summary": "Na arte e na contemplação desinteressada, o indivíduo cala a Vontade — em diálogo explícito com Spinoza.",
+      "pairs": [
+        {
+          "stephanus": "Livro III, §34",
+          "speaker": "Schopenhauer",
+          "original": "reines, willenloses, schmerzloses, zeitloses Subjekt der Erkenntniß. Dieses für jetzt so Auffallende, (von dem ich sehr wohl weiß, daß es den von Thomas Paine herrührenden Ausspruch, du sublime au ridicule il n'y a qu'un pas, bestätigt) wird durch das Folgende nach und nach deutlicher und weniger befremdend werden.\n\nEs war es auch, was dem Spinoza vorschwebte, als er niederschrieb: mens aeterna est, quatenus res sub aeternitatis specie concipit (Eth. V, pr. 31, schol.)51. In solcher Kontemplation nun wird mit Einem Schlage das einzelne Ding zur Idee seiner Gattung und das anschauende Individuum zum reinen Subjekt des Erkennens.",
+          "pt": "[...como um] sujeito puro, desprovido de vontade, sem dor e atemporal do conhecimento. Isto que por agora parece tão surpreendente (e bem sei que confirma a sentença de Thomas Paine: do sublime ao ridículo há apenas um passo) tornar-se-á gradualmente mais claro e menos estranho.\n\nEra também isso o que Spinoza tinha diante dos olhos quando escreveu: a mente é eterna na medida em que concebe as coisas sob a perspectiva da eternidade (Ética V, prop. 31, escólio). Em tal contemplação, pois, com um só golpe a coisa individual torna-se a Ideia de seu gênero e o indivíduo que intui torna-se o puro sujeito do conhecimento.",
+          "note": "Repare na ponte explícita com Spinoza e Platão: a [[contemplacao-estetica|contemplação estética]] liberta temporariamente da dor e aproxima o espírito das Ideias eternas."
+        }
+      ]
+    },
+    {
+      "id": "pendulo-dor-e-tedio",
+      "title": "O Pêndulo da Vida: Entre a Dor e o Tédio",
+      "stephanus": "Livro IV, §57",
+      "summary": "Uma das imagens mais célebres da história da filosofia sobre o movimento incessante da Vontade.",
+      "pairs": [
+        {
+          "stephanus": "Livro IV, §57",
+          "speaker": "Schopenhauer",
+          "original": "Sein Leben schwingt also, gleich einem Pendel, hin und her, zwischen dem Schmerz und der Langenweile, welche Beide in der That dessen letzte Bestandtheile sind. Dieses hat sich sehr seltsam auch dadurch aussprechen müssen, daß, nachdem der Mensch alle Leiden und Quaalen in die Hölle versetzt hatte, für den Himmel nun nichts übrig blieb, als eben Langeweile.",
+          "pt": "Sua vida oscila, portanto, como um pêndulo, para cá e para lá, entre a dor e o tédio, que são na verdade seus dois últimos componentes. Isso teve de exprimir-se de modo muito curioso também no fato de que, depois de o ser humano ter transferido todos os sofrimentos e tormentos para o inferno, para o céu nada mais restou senão justamente o tédio.",
+          "note": "O diagnóstico sombrio de Schopenhauer — respondido mais tarde por Nietzsche em *Assim Falou Zaratustra* e *Ecce Homo* com o [[amor-fati|amor fati]]."
+        }
+      ]
+    }
+  ]
+}

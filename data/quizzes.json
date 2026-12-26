@@ -815,6 +815,76 @@
         "correctIndex": 1,
         "explanation": "No pacto social democrático, cede-se parte do direito de agir sem lei comum, mas jamais a liberdade interior de julgar pela razão."
       }
+    ],
+    "o-mundo-como-vontade-e-representacao": [
+      {
+        "question": "Qual é a famosa frase de abertura do Livro I de O Mundo como Vontade e Representação?",
+        "options": [
+          "'Penso, logo existo.'",
+          "'O mundo é minha representação.'",
+          "'Deus está morto.'",
+          "'A virtude é o justo meio.'"
+        ],
+        "correctIndex": 1,
+        "explanation": "Schopenhauer abre o tratado afirmando que o mundo fenomênico é [[representacao|representação]] (*Vorstellung*) condicionada pelo sujeito."
+      },
+      {
+        "question": "Como Schopenhauer descreve a oscilação constante da vida humana sob o impulso da Vontade?",
+        "options": [
+          "Como uma escada contínua de prazer sem fim.",
+          "Como um pêndulo entre a dor (carência) e o tédio (saturação).",
+          "Como um cálculo matemático perfeito.",
+          "Como uma mera ilusão política."
+        ],
+        "correctIndex": 1,
+        "explanation": "Enquanto falta algo, sofremos dor; quando a [[vontade-schopenhauer|Vontade]] é saciada sem novo objetivo, sobrevém o tédio."
+      },
+      {
+        "question": "Qual experiência oferece uma pausa libertadora momentânea do jogo cego da Vontade?",
+        "options": [
+          "A disputa por status e reputação.",
+          "A contemplação estética desinteressada (arte e música).",
+          "A acumulação ilimitada de desejos.",
+          "O isolamento por ressentimento."
+        ],
+        "correctIndex": 1,
+        "explanation": "Na [[contemplacao-estetica|contemplação estética]], tornamo-nos puro sujeito do conhecimento livre da dor — e na ética, a [[compaixao-mitleid|compaixão]] rasga o [[veu-de-maia|véu de Maia]]."
+      }
+    ],
+    "aforismos-para-a-sabedoria-de-vida": [
+      {
+        "question": "Dos três pilares dos Aforismos ('o que se é', 'o que se tem' e 'o que se representa'), qual tem o peso decisivo para a felicidade?",
+        "options": [
+          "O que se representa (opinião dos outros).",
+          "O que se tem (bens materiais).",
+          "O que se é (personalidade, saúde e espírito).",
+          "Todos dependem exclusivamente da fama."
+        ],
+        "correctIndex": 2,
+        "explanation": "Na [[eudemonologia|eudemonologia]] schopenhaueriana, a riqueza interior é o único bem verdadeiramente inseparável de nós mesmos."
+      },
+      {
+        "question": "Por que Schopenhauer critica colocar a felicidade no pilar 'o que se representa'?",
+        "options": [
+          "Porque a opinião alheia vive na cabeça de outras pessoas, fora do nosso controle.",
+          "Porque todos os seres humanos pensam exatamente igual.",
+          "Porque a fama elimina instantaneamente o tédio.",
+          "Porque os bens materiais não importam em nada."
+        ],
+        "correctIndex": 0,
+        "explanation": "Colocar a paz de espírito na vaidade e no julgamento alheio torna o indivíduo refém perpétuo de caprichos externos."
+      },
+      {
+        "question": "O que a solidão revela segundo os conselhos práticos de Schopenhauer?",
+        "options": [
+          "Que ninguém deve ler ou refletir.",
+          "A real riqueza ou pobreza interior de cada pessoa.",
+          "Que a riqueza material substitui a serenidade.",
+          "Que o tédio atinge apenas os filósofos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Quem possui espírito rico encontra companhia fecunda em si mesmo; quem é vazio interiormente foge da solidão por medo do tédio."
+      }
     ]
   }
 }

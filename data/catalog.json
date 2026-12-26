@@ -138,6 +138,24 @@
       "quoteSource": "Tratado Teológico-Político, Cap. XX (1670)"
     },
     {
+      "slug": "schopenhauer",
+      "name": "Arthur Schopenhauer",
+      "greekName": "Deutsch · Wille & Vorstellung",
+      "dates": "1788–1860",
+      "origin": "Danzig / Frankfurt, Alemanha",
+      "status": "active",
+      "era": "Filosofia Contemporânea",
+      "languageLabel": "Alemão",
+      "languageCode": "de",
+      "summary": "Filósofo alemão da Vontade (Wille), da estética contemplativa e da sabedoria de vida prática. Influência decisiva sobre Nietzsche, Wagner, Freud e Borges.",
+      "homeSummary": "Vontade e Representação, pêndulo dor–tédio e sabedoria de vida prática em alemão original.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/schopenhauer.md",
+      "accent": "#4a4e69",
+      "quote": "A vida oscila, como um pêndulo, para cá e para lá, entre a dor e o tédio.",
+      "quoteSource": "O Mundo como Vontade e Representação, Vol. I, §57 (1819)"
+    },
+    {
       "slug": "montaigne",
       "name": "Michel de Montaigne",
       "greekName": "Français · Essais & Que sais-je?",
@@ -1845,6 +1863,140 @@
       "originalTextLabel": "Original em latim (Wikisource)",
       "youtubeVideos": [],
       "channelSearchQuery": "Spinoza Tratado Teológico-Político"
+    },
+    {
+      "slug": "o-mundo-como-vontade-e-representacao",
+      "philosopher": "schopenhauer",
+      "order": 1,
+      "title": "O Mundo como Vontade e Representação (Vol. I)",
+      "greekTitle": "Die Welt als Wille und Vorstellung",
+      "englishTitle": "The World as Will and Representation",
+      "period": "Metafísica da Vontade",
+      "date": "1819",
+      "structureLabel": "4 Livros + Crítica a Kant",
+      "readTimeMinutes": 110,
+      "difficulty": "Avançado",
+      "summary": "A obra-prima de Schopenhauer: o mundo como representação fenomênica, a descoberta da Vontade cega, a libertação momentânea pela arte e a compaixão (Mitleid).",
+      "themes": [
+        "Vontade",
+        "Representação",
+        "Arte",
+        "Compaixão",
+        "Sofrimento"
+      ],
+      "keyConcepts": [
+        "vontade-schopenhauer",
+        "representacao",
+        "veu-de-maia",
+        "contemplacao-estetica",
+        "compaixao-mitleid"
+      ],
+      "diagrams": [
+        "schopenhauer-will"
+      ],
+      "contentPath": "./content/obras/o-mundo-como-vontade-e-representacao.md",
+      "bilingualPath": "./data/bilingual/o-mundo-como-vontade-e-representacao.json",
+      "sourcePath": "./data/sources/o-mundo-como-vontade-e-representacao.json",
+      "translationPath": "./data/translations/o-mundo-como-vontade-e-representacao.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Descartes, Berkeley e a Representação",
+          "stephanus": "Livro I, §1",
+          "tab": "leitura",
+          "snippet": "Abertura da tese idealista.",
+          "sectionId": "o-mundo-e-minha-representacao"
+        },
+        {
+          "title": "O Corpo e a Vontade",
+          "stephanus": "Livro II, §19",
+          "tab": "leitura",
+          "snippet": "Conhecemos a Vontade por dentro.",
+          "sectionId": "o-corpo-e-a-vontade"
+        },
+        {
+          "title": "O Pêndulo Dor ↔ Tédio",
+          "stephanus": "Livro IV, §57",
+          "tab": "leitura",
+          "snippet": "A oscilação incessante do desejo.",
+          "sectionId": "pendulo-dor-e-tedio"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 215690,
+      "accent": "#4a4e69",
+      "authorName": "Arthur Schopenhauer",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Schopenhauer,+Arthur/Die+Welt+als+Wille+und+Vorstellung/Erster+Band",
+      "originalTextLabel": "Original em alemão (Zeno.org)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Schopenhauer O Mundo como Vontade e Representação"
+    },
+    {
+      "slug": "aforismos-para-a-sabedoria-de-vida",
+      "philosopher": "schopenhauer",
+      "order": 2,
+      "title": "Aforismos para a Sabedoria de Vida",
+      "greekTitle": "Aphorismen zur Lebensweisheit",
+      "englishTitle": "The Wisdom of Life & Counsels",
+      "period": "Eudemonologia Prática",
+      "date": "1851",
+      "structureLabel": "Introdução + 6 Capítulos",
+      "readTimeMinutes": 75,
+      "difficulty": "Introdutório",
+      "summary": "Guia lúcido e irônico de sabedoria prática: a divisão entre o que se é, o que se tem e o que se representa, além de conselhos sobre solidão, prudência e envelhecimento.",
+      "themes": [
+        "Sabedoria",
+        "Solidão",
+        "Felicidade",
+        "Prudência",
+        "Autonomia"
+      ],
+      "keyConcepts": [
+        "eudemonologia",
+        "vontade-schopenhauer",
+        "eudaimonia"
+      ],
+      "diagrams": [
+        "schopenhauer-will"
+      ],
+      "contentPath": "./content/obras/aforismos-para-a-sabedoria-de-vida.md",
+      "bilingualPath": "./data/bilingual/aforismos-para-a-sabedoria-de-vida.json",
+      "sourcePath": "./data/sources/aforismos-para-a-sabedoria-de-vida.json",
+      "translationPath": "./data/translations/aforismos-para-a-sabedoria-de-vida.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Os 3 Pilares",
+          "stephanus": "Cap. I",
+          "tab": "leitura",
+          "snippet": "O que se é, o que se tem e o que se representa.",
+          "sectionId": "o-que-se-e"
+        },
+        {
+          "title": "Opinião Alheia",
+          "stephanus": "Cap. IV",
+          "tab": "leitura",
+          "snippet": "A ilusão da vaidade e do elogio.",
+          "sectionId": "opiniao-alheia-vaidade"
+        },
+        {
+          "title": "Solidão e Liberdade",
+          "stephanus": "Cap. V",
+          "tab": "leitura",
+          "snippet": "Só na solidão somos verdadeiramente livres.",
+          "sectionId": "solidao-e-riqueza-interior"
+        }
+      ],
+      "gutenbergId": 47406,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/47406",
+      "sourceBadge": "Gutenberg #47406 (DE)",
+      "wordCountEn": 66921,
+      "accent": "#5f6482",
+      "authorName": "Arthur Schopenhauer",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/47406",
+      "originalTextLabel": "Original em alemão (Gutenberg)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Schopenhauer Aforismos para a Sabedoria de Vida"
     }
   ]
 }

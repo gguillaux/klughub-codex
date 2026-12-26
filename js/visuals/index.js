@@ -1,5 +1,5 @@
-// Registro unificado das 17 ilustrações interativas em JavaScript/SVG
-// (Platão, Aristóteles, Spinoza, Nietzsche, Bergson, Schleiermacher & Dilthey)
+// Registro unificado das 18 ilustrações interativas em JavaScript/SVG
+// (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher & Dilthey)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -18,6 +18,7 @@ import { mountSchleiermacherIntuitionDiagram } from "./schleiermacher-intuition.
 import { mountErklarenVerstehenDiagram } from "./erklaren-verstehen.js";
 import { mountAristotleGoldenMeanDiagram } from "./aristotle-golden-mean.js";
 import { mountSpinozaSubstanceDiagram } from "./spinoza-substance.js";
+import { mountSchopenhauerWillDiagram } from "./schopenhauer-will.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -37,6 +38,7 @@ export const DIAGRAM_MOUNTERS = {
   "erklaren-verstehen": mountErklarenVerstehenDiagram,
   "golden-mean": mountAristotleGoldenMeanDiagram,
   "spinoza-substance": mountSpinozaSubstanceDiagram,
+  "schopenhauer-will": mountSchopenhauerWillDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -158,6 +160,13 @@ export const DIAGRAM_CATALOG = [
     workSlug: "etica-spinoza",
     workTitle: "Spinoza · Ética & TTP",
     description: "Mapa interativo da substância única, paralelismo mente–corpo, conatus e contraste entre superstição e república livre.",
+  },
+  {
+    id: "schopenhauer-will",
+    title: "O Pêndulo da Vontade & 3 Pilares da Sabedoria",
+    workSlug: "o-mundo-como-vontade-e-representacao",
+    workTitle: "Schopenhauer · Vontade & Aforismos",
+    description: "Simulador do pêndulo Dor ↔ Tédio (com pausa na contemplação estética) e comparador dos 3 pilares dos Aforismos.",
   },
 ];
 

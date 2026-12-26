@@ -107,8 +107,8 @@ def generate_og_image(out_path: Path) -> None:
 
     # Emblema + eyebrow
     draw_codex_mark(draw, 84, 90, 92)
-    draw.text((198, 108), "ACERVO FILOSÓFICO  ·  7 FILÓSOFOS · 4 IDIOMAS", font=f_eyebrow, fill="#deb05e")
-    draw.text((198, 140), "Πλάτων · Ἀριστοτέλης · Spinoza · Nietzsche · Bergson", font=f_greek, fill="#9cb5d4")
+    draw.text((198, 108), "ACERVO FILOSÓFICO  ·  8 FILÓSOFOS · 4 IDIOMAS", font=f_eyebrow, fill="#deb05e")
+    draw.text((198, 140), "Πλάτων · Ἀριστοτέλης · Spinoza · Schopenhauer · Nietzsche", font=f_greek, fill="#9cb5d4")
 
     # Título principal
     draw.text((84, 218), "Klughub Codex", font=f_title, fill="#faf8f3")
@@ -127,7 +127,7 @@ def generate_og_image(out_path: Path) -> None:
     )
 
     # Faixa inferior de destaques
-    pills = ["23 OBRAS", "7 FILÓSOFOS", "17 DIAGRAMAS", "72 CONCEITOS"]
+    pills = ["25 OBRAS", "8 FILÓSOFOS", "18 DIAGRAMAS", "78 CONCEITOS"]
     px = 84
     py = 492
     for label in pills:

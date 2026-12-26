@@ -1,0 +1,73 @@
+{
+  "slug": "aforismos-para-a-sabedoria-de-vida",
+  "titlePt": "Aforismos para a Sabedoria de Vida",
+  "subtitle": "Edição Bilíngue Comentada — Alemão (Gutenberg #47406) + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/47406",
+  "originalSourceLabel": "Alemão (Project Gutenberg #47406 · 1851)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "eudemonologia-introducao",
+      "title": "Introdução: O Conceito de Eudemonologia",
+      "stephanus": "Einleitung",
+      "summary": "Schopenhauer define a sabedoria de vida como a arte prática de conduzir a existência da forma mais feliz possível.",
+      "pairs": [
+        {
+          "stephanus": "Einleitung, §1",
+          "speaker": "Schopenhauer",
+          "original": "Eudämonologie genannt werden könnte: sie wäre demnach die Anweisung zu einem glücklichen Dasein. Dieses nun wieder ließe sich allenfalls definieren als ein solches, welches, rein objektiv betrachtet, oder vielmehr (da es hier auf ein subjektives Urteil ankommt) bei kalter und reiflicher Überlegung, dem Nichtsein entschieden vorzuziehn wäre.\n\nAus diesem Begriffe desselben folgt, daß wir daran hingen, seiner selbst wegen, nicht aber bloß aus Furcht vor dem Tode; und hieraus wieder, daß wir es von endloser Dauer sehn möchten.",
+          "pt": "[...uma doutrina que poderia ser] chamada de eudemonologia: ela seria, portanto, a instrução para uma existência feliz. Esta, por sua vez, poderia quando muito ser definida como uma existência que, considerada de modo puramente objetivo — ou melhor (já que aqui se trata de um juízo subjetivo), mediante fria e madura reflexão —, seria decididamente preferível ao não ser.\n\nDesse conceito decorre que nos apegássemos a ela por si mesma, e não apenas por temor da morte; e disso decorre novamente que desejássemos vê-la de duração infinita.",
+          "note": "A [[eudemonologia|eudemonologia]] dos *Aforismos* suspende provisoriamente o pessimismo metafísico para orientar a vida cotidiana com lucidez."
+        }
+      ]
+    },
+    {
+      "id": "o-que-se-e",
+      "title": "Os 3 Pilares: O Que Se É, Tem e Representa",
+      "stephanus": "Cap. I",
+      "summary": "Partindo da Ética a Nicômaco (I, 8) de Aristóteles, Schopenhauer classifica os três fatores da sorte humana.",
+      "pairs": [
+        {
+          "stephanus": "Cap. I, §1",
+          "speaker": "Schopenhauer",
+          "original": "Aristoteles hat (_Eth. Nicom. I, 8_) die Güter des menschlichen Lebens in drei Klassen geteilt, -- die äußeren, die der Seele und die des Leibes. Hievon nun nichts als die Dreizahl beibehaltend, sage ich, daß was den Unterschied im Lose der Sterblichen begründet sich auf drei Grundbestimmungen zurückführen läßt.\n\nSie sind: 1. Was einer *ist*: also die Persönlichkeit, im weitesten Sinne. Sonach ist hierunter Gesundheit, Kraft, Schönheit, Temperament, moralischer Charakter, Intelligenz und Ausbildung derselben begriffen. 2. Was einer *hat*: also Eigentum und Besitz in jeglichem Sinne.",
+          "pt": "Aristóteles (Ética a Nicômaco, I, 8) dividiu os bens da vida humana em três classes: os exteriores, os da alma e os do corpo. Conservando disso apenas a tríade, digo que aquilo que funda a diferença na sorte dos mortais deixa-se reconduzir a três determinações fundamentais.\n\nElas são: 1. O que alguém é: isto é, a personalidade no sentido mais amplo. Assim estão aqui compreendidos saúde, força, beleza, temperamento, caráter moral, inteligência e seu cultivo. 2. O que alguém tem: isto é, propriedade e posse em todo sentido.",
+          "note": "Compare com a seção de **Aristóteles** no Codex: Schopenhauer dialoga diretamente com a busca da [[eudaimonia|eudaimonia]] clássica."
+        }
+      ]
+    },
+    {
+      "id": "opiniao-alheia-vaidade",
+      "title": "A Ilusão da Opinião Alheia",
+      "stephanus": "Cap. IV",
+      "summary": "Por que superestimamos o elogio e depositamos nossa paz em algo fora do nosso controle.",
+      "pairs": [
+        {
+          "stephanus": "Cap. IV, §1",
+          "speaker": "Schopenhauer",
+          "original": "Meinung anderer, wird, infolge einer besonderen Schwäche unserer Natur, durchgängig viel zu hoch angeschlagen; obgleich schon die leichteste Besinnung lehren könnte, daß es, an sich selbst, für unser Glück, unwesentlich ist. Es ist demnach kaum erklärlich, wie sehr jeder Mensch sich innerlich freut, so oft er Zeichen der günstigen Meinung anderer merkt und seiner Eitelkeit irgendwie geschmeichelt wird.\n\nSo unausbleiblich wie die Katze spinnt, wenn man sie streichelt, malt süße Wonne sich auf das Gesicht des Menschen, den man lobt und zwar in dem Felde seiner Prätension, sei das Lob auch handgreiflich lügenhaft.",
+          "pt": "A opinião dos outros é, em consequência de uma fraqueza peculiar de nossa natureza, quase sempre avaliada alto demais; embora já a mais leve reflexão pudesse ensinar que ela é, em si mesma, não essencial para a nossa felicidade. Por isso é quase inexplicável o quanto cada pessoa se alegra interiormente todas as vezes que nota sinais de opinião favorável dos outros e sua vaidade é de algum modo lisonjeada.\n\nTão inevitavelmente quanto o gato ronrona quando o acariciamos, pinta-se uma doce ventura no rosto do ser humano a quem elogiamos — e justamente no campo de sua pretensão, ainda que o elogio seja palpavelmente mentiroso.",
+          "note": "Ironia inconfundível de Schopenhauer: o terceiro pilar (*o que se representa*) costuma ser fonte de dependência psicológica."
+        }
+      ]
+    },
+    {
+      "id": "solidao-e-riqueza-interior",
+      "title": "Solidão e Liberdade Interior",
+      "stephanus": "Cap. V",
+      "summary": "A máxima clássica sobre por que o valor do espírito determina como vivemos a própria solidão.",
+      "pairs": [
+        {
+          "stephanus": "Cap. V, §1",
+          "speaker": "Schopenhauer",
+          "original": "Einsamkeit liebt, der liebt auch nicht die Freiheit: denn nur wann man allein ist, ist man frei. Zwang ist der unzertrennliche Gefährte jeder Gesellschaft, und jede fordert Opfer, die um so schwerer fallen, je bedeutender die eigene Individualität ist.\n\nDemgemäß wird jeder in genauer Proportion zum Werte seines eigenen Selbst die Einsamkeit fliehen, ertragen oder lieben. Denn in ihr fühlt der Jämmerliche seine ganze Jämmerlichkeit, der große Geist seine ganze Größe, kurz, jeder sich als was er ist.",
+          "pt": "[Quem não] ama a solidão também não ama a liberdade: pois somente quando se está só é que se é livre. A coerção é a companheira inseparável de toda sociedade, e toda ela exige sacrifícios que pesam tanto mais quanto mais significativa é a própria individualidade.\n\nPor conseguinte, cada qual fugirá, suportará ou amará a solidão em exata proporção ao valor de seu próprio eu. Pois nela o miserável sente toda a sua miséria e o grande espírito toda a sua grandeza — em suma, cada um sente a si mesmo tal como é.",
+          "note": "Eco direto da autonomia interior que também encontramos nos *Monólogos* de Schleiermacher e em *Humano, Demasiado Humano* de Nietzsche."
+        }
+      ]
+    }
+  ]
+}

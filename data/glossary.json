@@ -967,6 +967,84 @@
       "works": [
         "etica-spinoza"
       ]
+    },
+    {
+      "id": "vontade-schopenhauer",
+      "term": "Vontade (Wille)",
+      "greek": "Wille",
+      "translit": "Alemão · Força Cega",
+      "tradition": "Schopenhauer",
+      "category": "Metafísica",
+      "short": "A essência íntima e irracional do mundo: um impulso cego, incessante e sem finalidade última.",
+      "definition": "Inspirado na coisa-em-si de Kant, Schopenhauer identifica o núcleo de toda a realidade — da gravidade ao desejo humano — com a Vontade (Wille), força insaciável que produz conflito e sofrimento.",
+      "works": [
+        "o-mundo-como-vontade-e-representacao"
+      ]
+    },
+    {
+      "id": "representacao",
+      "term": "Representação (Vorstellung)",
+      "greek": "Vorstellung",
+      "translit": "Alemão · Fenômeno",
+      "tradition": "Schopenhauer",
+      "category": "Epistemologia",
+      "short": "O mundo tal como aparece à consciência humana através do espaço, do tempo e da causalidade.",
+      "definition": "Na abertura de sua obra-prima, 'O mundo é minha representação': nenhum objeto existe independentemente de um sujeito que o percebe.",
+      "works": [
+        "o-mundo-como-vontade-e-representacao"
+      ]
+    },
+    {
+      "id": "veu-de-maia",
+      "term": "Véu de Maia (Schleier der Maja)",
+      "greek": "Maja",
+      "translit": "Sânscrito / Alemão · Ilusão",
+      "tradition": "Schopenhauer",
+      "category": "Metafísica & Ética",
+      "short": "A ilusão de individuação que nos faz acreditar que somos inteiramente separados uns dos outros.",
+      "definition": "Tomando o termo da tradição indiana (Upanishads), Schopenhauer chama de véu de Maia a aparência múltipla do mundo fenomênico que esconde a unidade profunda da Vontade.",
+      "works": [
+        "o-mundo-como-vontade-e-representacao"
+      ]
+    },
+    {
+      "id": "contemplacao-estetica",
+      "term": "Contemplação Estética",
+      "greek": "reines Subjekt",
+      "translit": "Alemão · Puro Sujeito",
+      "tradition": "Schopenhauer",
+      "category": "Estética",
+      "short": "O instante em que a arte suspende o desejo egoísta e nos transforma em 'puro sujeito do conhecimento'.",
+      "definition": "Na experiência estética genuína — e especialmente na música — deixamos de perguntar pelo útil e contemplamos as Ideias eternas em silêncio da Vontade.",
+      "works": [
+        "o-mundo-como-vontade-e-representacao"
+      ]
+    },
+    {
+      "id": "compaixao-mitleid",
+      "term": "Compaixão (Mitleid)",
+      "greek": "Mitleid",
+      "translit": "Alemão · Sofrer-com",
+      "tradition": "Schopenhauer",
+      "category": "Ética",
+      "short": "O sentimento moral originário de reconhecer no sofrimento do outro o próprio sofrimento.",
+      "definition": "Para Schopenhauer, a ética não nasce de imperativos abstratos, mas da compaixão (Mitleid), que rasga o véu de Maia e dissolve a ilusão do egoísmo isolado.",
+      "works": [
+        "o-mundo-como-vontade-e-representacao"
+      ]
+    },
+    {
+      "id": "eudemonologia",
+      "term": "Eudemonologia",
+      "greek": "εὐδαιμονολογία",
+      "translit": "Arte de viver bem",
+      "tradition": "Schopenhauer",
+      "category": "Ética Prática",
+      "short": "A arte prudente de conduzir a existência da forma mais suportável e serena possível.",
+      "definition": "Nos Aforismos para a Sabedoria de Vida (1851), Schopenhauer suspende provisoriamente seu pessimismo metafísico para oferecer conselhos práticos sobre personalidade, bens e opinião alheia.",
+      "works": [
+        "aforismos-para-a-sabedoria-de-vida"
+      ]
     }
   ]
 }
