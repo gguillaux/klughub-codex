@@ -1,0 +1,73 @@
+{
+  "slug": "tratado-teologico-politico",
+  "titlePt": "Tratado Teológico-Político",
+  "subtitle": "Edição Bilíngue Comentada — Latim (Wikisource LA) + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus",
+  "originalSourceLabel": "Latim (Wikisource LA · 1670)",
+  "originalLicense": "Domínio Público · Wikisource LA",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "supersticao-e-medo",
+      "title": "Prefácio: A Raiz da Superstição",
+      "stephanus": "Praefatio, §1",
+      "summary": "Por que os seres humanos flutuam entre medo e esperança e caem na credulidade.",
+      "pairs": [
+        {
+          "stephanus": "Praefatio, §1",
+          "speaker": "Spinoza",
+          "original": "Si homines res omnes suas certo consilio regere possent, vel si fortuna ipsis prospera semper foret, nulla superstitione tenerentur. Sed quoniam eo saepe angustiarum rediguntur, ut consilium nullum adferre queant, et plerumque ob incerta fortunae bona, quae sine modo cupiunt, inter spem metumque misere fluctuant, ideo animum ut plurimum ad quidvis credendum pronissimum habent;\n\nqui dum in dubio facili momento huc, atque illuc pellitur, et multo facilius, dum spe, et metu agitatus haeret, praesidens alias, jactabundus, ac tumidus.",
+          "pt": "Se os seres humanos pudessem reger todos os seus negócios com conselho seguro, ou se a fortuna lhes fosse sempre próspera, não seriam dominados por superstição alguma. Mas, porque frequentemente são reduzidos a tais apertos que não conseguem encontrar conselho algum, e na maior parte do tempo flutuam miseravelmente entre a esperança e o medo por causa dos bens incertos da fortuna que desejam sem medida, têm por isso o espírito quase sempre prontíssimo a acreditar em qualquer coisa.\n\nEnquanto está em dúvida, o espírito é empurrado com um leve impulso para cá e para lá — e muito mais facilmente quando permanece agitado pela esperança e pelo medo —, sendo em outras ocasiões arrogante, jactancioso e inchado.",
+          "note": "Um dos diagnósticos políticos mais agudos da filosofia: regimes autoritários exploram medo e superstição para substituir a razão pela servidão."
+        }
+      ]
+    },
+    {
+      "id": "metodo-interpretacao-escritura",
+      "title": "Método Histórico de Interpretação",
+      "stephanus": "Caput VII",
+      "summary": "Spinoza antecipa a hermenêutica moderna: compreender o texto a partir de sua própria história.",
+      "pairs": [
+        {
+          "stephanus": "Caput VII",
+          "speaker": "Spinoza",
+          "original": "ex ipsa Scriptura ejusque historia depromuntur) sine ullo periculo errandi semper procedet, et de iis, quae nostrum captum superant, aequè securè differere poterit, ac de iis, quae lumine naturali cognoscimus.",
+          "pt": "[...extraindo os princípios] da própria Escritura e de sua história, procederá sempre sem perigo algum de errar, e poderá discorrer sobre aquilo que supera nossa compreensão com a mesma segurança com que tratamos das coisas que conhecemos pela luz natural.",
+          "note": "Ponte histórica direta com a [[hermeneutica|hermenêutica]] de Schleiermacher e Dilthey no Codex."
+        }
+      ]
+    },
+    {
+      "id": "fundamentos-democracia",
+      "title": "Direito Natural e Potência",
+      "stephanus": "Caput XVI",
+      "summary": "A concepção naturalista do direito: cada ser tem direito até onde se estende sua potência.",
+      "pairs": [
+        {
+          "stephanus": "Caput XVI",
+          "speaker": "Spinoza",
+          "original": "Per jus et institutum naturae nihil aliud intelligo, quam regulas naturae uniuscujusque individui, secundum quas unumquodque naturaliter determinatum concipimus ad certo modo existendum et operandum. Ex. gr. pisces a natura determinati sunt ad natandum, magni ad minores comedendum, adeoque pisces summo naturali jure aqua potiuntur, et magni minores comedunt.\n\nNam certum est naturam absolute consideratam jus summum habere ad omnia, quae potest, hoc est, jus naturae eo usque se extendere, quo usque ejus potentia se extendit;",
+          "pt": "Por direito e instituição da natureza nada mais entendo do que as regras da natureza de cada indivíduo, segundo as quais concebemos cada coisa como naturalmente determinada a existir e agir de certo modo. Por exemplo, os peixes são determinados pela natureza a nadar, e os grandes a devorar os menores; e assim os peixes se apossam da água por sumo direito natural, e os grandes devoram os menores.\n\nPois é certo que a natureza, considerada absolutamente, tem sumo direito a tudo o que pode; isto é, o direito da natureza estende-se até onde se estende a sua potência.",
+          "note": "Repare na coerência com o [[conatus|conatus]] da *Ética*: a democracia nasce para unir potências individuais em razão comum."
+        }
+      ]
+    },
+    {
+      "id": "liberdade-de-filosofar",
+      "title": "O Verdadeiro Fim do Estado é a Liberdade",
+      "stephanus": "Caput XX",
+      "summary": "A defesa clássica da liberdade de pensar e julgar na república livre.",
+      "pairs": [
+        {
+          "stephanus": "Caput XX",
+          "speaker": "Spinoza",
+          "original": "Finis ergo Reipublicae revera libertas est. Porro ad formandam Rempublicam hoc unum necesse fuisse vidimus, nempe ut omnis decretandi potestas penes omnes, vel aliquot, vel penes unum esset. Nam quandoquidem liberum hominum judicium varium admodum est, et unusquisque solus omnia scire putat, nec fieri potest, ut omnes aeque eadem sentiant, et uno ore loquantur, pacifice vivere non poterant, nisi unusquisque jure agendi ex solo decreto suae mentis cederet.\n\nJure igitur agendi ex proprio decreto unusquisque tantum cessit, non autem ratiocinandi,",
+          "pt": "O fim verdadeiro da República é, portanto, realmente a liberdade. Além disso, vimos que para formar a República foi necessário apenas isto: que todo o poder de decretar estivesse nas mãos de todos, ou de alguns, ou de um só. Pois, como o livre juízo dos seres humanos é extremamente variado e cada um julga saber tudo sozinho, nem sendo possível que todos sintam igualmente o mesmo e falem por uma só boca, não poderiam viver em paz se cada um não cedesse o direito de agir segundo o decreto isolado de sua própria mente.\n\nPortanto, cada um cedeu apenas o direito de agir segundo o próprio decreto — não, porém, o de raciocinar.",
+          "note": "O cume do *TTP*: nenhum pacto político pode exigir a abdicação da razão autônoma e da liberdade de pensamento."
+        }
+      ]
+    }
+  ]
+}

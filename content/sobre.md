@@ -14,7 +14,7 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 1. **Estudo & Análise (Wiki):** artigos em Markdown com contexto histórico, arquitetura argumentativa, tabelas comparativas e links para o glossário conceitual.
 2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche, Schleiermacher e Dilthey; **Francês** para Bergson) e uma **tradução didática por IA em português do Brasil**, com notas analíticas e referências precisas.
 3. **Texto Integral / Fontes Originais (Domínio Público):** obras completas e trechos canônicos carregados localmente a partir de acervos abertos, prontos para busca instantânea e leitura por seções/livros.
-4. **Ilustrações Interativas:** **15 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada e Alegoria da Caverna ao Cone da Memória, ao Círculo Hermenêutico, à tríade *Intuição–Sentimento–Individualidade* e ao ciclo *Erlebnis–Ausdruck–Verstehen*) em modelos exploráveis.
+4. **Ilustrações Interativas:** **17 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada, Justa Medida e Substância Única ao Cone da Memória, ao Círculo Hermenêutico e ao ciclo *Erlebnis–Ausdruck–Verstehen*) em modelos exploráveis.
 
 > [!NOTA] Transparência sobre fontes e traduções
 > A filosofia exige rigor com as fontes:
@@ -39,9 +39,11 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 | Henri Bergson | *Matéria e Memória* (1896) ★, *O Riso* (1900) ★, *A Evolução Criadora* (1907) | Francês | Publicada |
 | Friedrich Schleiermacher | *Hermenêutica e Métodos de Tradução* (1813/1838, trechos), *Sobre a Religião* (1799), *Monólogos* (1800) | Alemão | Publicada |
 | Wilhelm Dilthey | *O Surgimento da Hermenêutica* (1900, trechos), *Introdução às Ciências do Espírito* (1883), *A Construção do Mundo Histórico* (1910) ★ | Alemão | Publicada |
+| Aristóteles | *Ética a Nicômaco* (10 livros), *Política* (8 livros) | Grego Antigo | Publicada |
+| Baruch Spinoza | *Ética* (5 partes), *Tratado Teológico-Político* (Prefácio + 20 cap.) | Latim | Publicada |
 | Michel de Montaigne | *Ensaios* — Livros I, II (*Apologia de Raymond Sebond*) e III (1580–1588) | Francês | No pipeline |
 | René Descartes | *Discurso do Método* (1637), *Meditações Metafísicas* (1641), *As Paixões da Alma* (1649) | Francês | No pipeline |
-| Aristóteles, Schopenhauer, Sexto Empírico | Ética a Nicômaco, A Arte de Ter Razão, Hipotiposes | Grego / Alemão | Em curadoria |
+| Schopenhauer, Sexto Empírico | A Arte de Ter Razão, Hipotiposes | Alemão / Grego | Em curadoria |
 
 *(Obras marcadas com ★ possuem o livro inteiro traduzido lado a lado em PT-BR + idioma original.)*
 

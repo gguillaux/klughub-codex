@@ -144,6 +144,8 @@ def translate_batch(
     lang_label = (
         "grego antigo politônico (edição crítica de John Burnet / Perseus Digital Library)"
         if source_lang == "grc"
+        else "latim clássico/moderno (texto original em domínio público)"
+        if source_lang == "la"
         else "alemão (texto original em domínio público)"
         if source_lang == "de"
         else "francês (texto original em domínio público)"

@@ -1,5 +1,5 @@
-// Registro unificado das 15 ilustrações interativas em JavaScript/SVG
-// (Platão, Nietzsche, Bergson, Schleiermacher & Dilthey)
+// Registro unificado das 17 ilustrações interativas em JavaScript/SVG
+// (Platão, Aristóteles, Spinoza, Nietzsche, Bergson, Schleiermacher & Dilthey)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -16,6 +16,8 @@ import { mountDureeElanDiagram } from "./duree-elan.js";
 import { mountHermeneuticCircleDiagram } from "./hermeneutic-circle.js";
 import { mountSchleiermacherIntuitionDiagram } from "./schleiermacher-intuition.js";
 import { mountErklarenVerstehenDiagram } from "./erklaren-verstehen.js";
+import { mountAristotleGoldenMeanDiagram } from "./aristotle-golden-mean.js";
+import { mountSpinozaSubstanceDiagram } from "./spinoza-substance.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -33,6 +35,8 @@ export const DIAGRAM_MOUNTERS = {
   "hermeneutic-circle": mountHermeneuticCircleDiagram,
   "intuition-feeling": mountSchleiermacherIntuitionDiagram,
   "erklaren-verstehen": mountErklarenVerstehenDiagram,
+  "golden-mean": mountAristotleGoldenMeanDiagram,
+  "spinoza-substance": mountSpinozaSubstanceDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -140,6 +144,20 @@ export const DIAGRAM_CATALOG = [
     workSlug: "construcao-do-mundo-historico",
     workTitle: "Dilthey · Ciências do Espírito",
     description: "Comparador entre ciências naturais e humanas, além do ciclo Erlebnis → Ausdruck → Verstehen.",
+  },
+  {
+    id: "golden-mean",
+    title: "Justa Medida (Mesótes) & 6 Regimes Políticos",
+    workSlug: "etica-a-nicomaco",
+    workTitle: "Aristóteles · Ética & Política",
+    description: "Simulador da justa medida entre falta e excesso e tabela comparativa dos regimes retos e desviados.",
+  },
+  {
+    id: "spinoza-substance",
+    title: "Deus sive Natura, Conatus & Liberdade",
+    workSlug: "etica-spinoza",
+    workTitle: "Spinoza · Ética & TTP",
+    description: "Mapa interativo da substância única, paralelismo mente–corpo, conatus e contraste entre superstição e república livre.",
   },
 ];
 

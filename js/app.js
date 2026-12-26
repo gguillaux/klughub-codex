@@ -47,7 +47,7 @@ function loadTreeState() {
     }
   } catch (_) {}
   return {
-    philosophers: { platao: true, nietzsche: true, bergson: true, schleiermacher: true, dilthey: true },
+    philosophers: { platao: true, aristoteles: true, spinoza: true, nietzsche: true, bergson: true, schleiermacher: true, dilthey: true },
     works: {},
   };
 }
@@ -637,6 +637,7 @@ function renderHome(view) {
     { key: "all", label: `Todos (${state.catalog.works.length})` },
     { key: "full", label: `Integral Bilíngue (${fullTranslatedCount})` },
     { key: "lang:grc", label: "Grego Antigo" },
+    { key: "lang:la", label: "Latim" },
     { key: "lang:de", label: "Alemão" },
     { key: "lang:fr", label: "Francês" },
     ...activePhils.map((p) => ({
@@ -651,18 +652,18 @@ function renderHome(view) {
       <h1>Filosofia clássica e moderna, lida na fonte e explicada com clareza.</h1>
       <p class="hero-lead">
         O <strong>Klughub Codex</strong> é uma wiki didática em português para ler clássicos em domínio público no idioma original
-        (<strong>Grego Antigo</strong>, <strong>Alemão</strong> e <strong>Francês</strong>), comparar com traduções geradas por IA, explorar notas analíticas
+        (<strong>Grego Antigo</strong>, <strong>Latim</strong>, <strong>Alemão</strong> e <strong>Francês</strong>), comparar com traduções geradas por IA, explorar notas analíticas
         e manipular diagramas filosóficos interativos.
       </p>
       <div class="hero-actions">
         <a href="#/obra/apologia-de-socrates/integral" class="btn btn-primary">Apologia Integral (GRC + PT) →</a>
         <a href="#/obra/assim-falou-zaratustra/integral" class="btn btn-secondary">Zaratustra Integral</a>
-        <a href="#/filosofo/bergson" class="btn btn-ghost">Explorar Bergson</a>
+        <a href="#/filosofo/spinoza" class="btn btn-ghost">Explorar Spinoza</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
           <span class="stat-value">${state.catalog.works.length}</span>
-          <span class="stat-label">Obras (${activePhils.length} filósofos, 3 idiomas)</span>
+          <span class="stat-label">Obras (${activePhils.length} filósofos, 4 idiomas)</span>
         </div>
         <div class="stat">
           <span class="stat-value">${Math.round(totalWords / 1000)} mil</span>

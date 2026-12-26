@@ -1,0 +1,80 @@
+{
+  "slug": "etica-a-nicomaco",
+  "titlePt": "Ética a Nicômaco",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo (Perseus OCT) + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (Perseus OCT · Bekker/Bywater)",
+  "originalLicense": "Domínio Público / Perseus CC BY-SA 4.0",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Grego Antigo.",
+  "sections": [
+    {
+      "id": "sumo-bem-eudaimonia",
+      "title": "Abertura: Todo Agir Tende a um Bem",
+      "stephanus": "Livro I, 1094a",
+      "summary": "A célebre frase inaugural da Ética a Nicômaco: toda técnica, investigação e ação visa algum bem ou finalidade (télos).",
+      "pairs": [
+        {
+          "stephanus": "I, 1094a1–10",
+          "speaker": "Aristóteles",
+          "original": "πᾶσα τέχνη καὶ πᾶσα μέθοδος, ὁμοίως δὲ πρᾶξίς τε καὶ προαίρεσις, ἀγαθοῦ τινὸς ἐφίεσθαι δοκεῖ· διὸ καλῶς ἀπεφήναντο τἀγαθόν, οὗ πάντʼ ἐφίεται. διαφορὰ δέ τις φαίνεται τῶν τελῶν· τὰ μὲν γάρ εἰσιν ἐνέργειαι, τὰ δὲ παρʼ αὐτὰς ἔργα τινά. ὧν δʼ εἰσὶ τέλη τινὰ παρὰ τὰς πράξεις, ἐν τούτοις βελτίω πέφυκε τῶν ἐνεργειῶν τὰ ἔργα.\n\nπολλῶν δὲ πράξεων οὐσῶν καὶ τεχνῶν καὶ ἐπιστημῶν πολλὰ γίνεται καὶ τὰ τέλη· ἰατρικῆς μὲν γὰρ ὑγίεια, ναυπηγικῆς δὲ πλοῖον, στρατηγικῆς δὲ νίκη, οἰκονομικῆς δὲ πλοῦτος.",
+          "pt": "Toda arte e toda investigação, e do mesmo modo toda ação e toda escolha deliberada, parecem visar algum bem; por isso, declarou-se com razão que o bem é aquilo a que todas as coisas tendem. Mas percebe-se certa diferença entre os fins: alguns são atividades em si mesmas, enquanto outros são certas obras além dessas atividades. Nas ações em que existem fins além da própria prática, as obras são por natureza superiores às atividades.\n\nComo são muitas as ações, as artes e as ciências, muitos também são os fins: da medicina o fim é a saúde; da construção naval, a embarcação; da estratégia, a vitória; e da economia doméstica, a riqueza.",
+          "note": "Abertura clássica da ética teleológica de Aristóteles: o bem supremo que unifica todos os fins particulares é a [[eudaimonia|eudaimonia]] ([[telos|télos]] último)."
+        }
+      ]
+    },
+    {
+      "id": "justa-medida-virtude",
+      "title": "A Virtude como Justa Medida (Mesótes)",
+      "stephanus": "Livro II, 1106b–1107a",
+      "summary": "A definição precisa da virtude ética como hábito de escolha no justo meio entre falta e excesso.",
+      "pairs": [
+        {
+          "stephanus": "II, 1106b36–1107a8",
+          "speaker": "Aristóteles",
+          "original": "ἔστιν ἄρα ἡ ἀρετὴ ἕξις προαιρετική, ἐν μεσότητι οὖσα τῇ πρὸς ἡμᾶς, ὡρισμένῃ λόγῳ καὶ ᾧ ἂν ὁ φρόνιμος ὁρίσειεν. μεσότης δὲ δύο κακιῶν, τῆς μὲν καθʼ ὑπερβολὴν τῆς δὲ κατʼ ἔλλειψιν· καὶ ἔτι τῷ τὰς μὲν ἐλλείπειν τὰς δʼ ὑπερβάλλειν τοῦ δέοντος ἔν τε τοῖς πάθεσι καὶ ἐν ταῖς πράξεσι, τὴν δʼ ἀρετὴν τὸ μέσον καὶ εὑρίσκειν καὶ αἱρεῖσθαι.\n\nδιὸ κατὰ μὲν τὴν οὐσίαν καὶ τὸν λόγον τὸν τὸ τί ἦν εἶναι λέγοντα μεσότης ἐστὶν ἡ ἀρετή, κατὰ δὲ τὸ ἄριστον καὶ τὸ εὖ ἀκρότης.",
+          "pt": "A virtude é, portanto, uma disposição habitual de escolha deliberada, situada numa justa medida relativa a nós, determinada pela razão e pelo modo como o homem prudente a determinaria. Trata-se de uma justa medida entre dois vícios, um por excesso e outro por falta; e ainda porque esses vícios ficam aquém ou vão além do que convém tanto nas paixões quanto nas ações, enquanto a virtude encontra e escolhe o meio.\n\nPor isso, segundo sua essência e segundo a definição que diz o que ela é, a virtude é uma justa medida; mas, segundo o ótimo e o bem, ela é um cume.",
+          "note": "Veja no diagrama interativo a [[mesotes|mesótes]]: ela não é mediocridade aritmética, mas excelência prática guiada pelo homem prudente ([[phronesis|phrónimos]])."
+        }
+      ]
+    },
+    {
+      "id": "phronesis-sabedoria-pratica",
+      "title": "Phrónesis: A Sabedoria Prática",
+      "stephanus": "Livro VI, 1140b",
+      "summary": "Aristóteles distingue a prudência prática (voltada ao agir bem) da mera técnica produtiva.",
+      "pairs": [
+        {
+          "stephanus": "VI, 1140b4–11",
+          "speaker": "Aristóteles",
+          "original": "λείπεται ἄρα αὐτὴν εἶναι ἕξιν ἀληθῆ μετὰ λόγου πρακτικὴν περὶ τὰ ἀνθρώπῳ ἀγαθὰ καὶ κακά. τῆς μὲν γὰρ ποιήσεως ἕτερον τὸ τέλος, τῆς δὲ πράξεως οὐκ ἂν εἴη· ἔστι γὰρ αὐτὴ ἡ εὐπραξία τέλος.\n\nδιὰ τοῦτο Περικλέα καὶ τοὺς τοιούτους φρονίμους οἰόμεθα εἶναι, ὅτι τὰ αὑτοῖς ἀγαθὰ καὶ τὰ τοῖς ἀνθρώποις δύνανται θεωρεῖν· εἶναι δὲ τοιούτους ἡγούμεθα τοὺς οἰκονομικοὺς καὶ τοὺς πολιτικούς.",
+          "pt": "Resta, portanto, que ela [a prudência / phrónesis] seja uma disposição verdadeira, acompanhada de razão prática, a respeito das coisas boas e más para o ser humano. Pois o fim da produção técnica é diferente dela mesma, mas o fim da ação moral não poderia sê-lo: a própria boa ação (eupraxía) é o fim.\n\nPor essa razão consideramos prudentes Péricles e os homens semelhantes a ele, porque sabem contemplar o que é bom para si mesmos e para os seres humanos; e julgamos que assim são os que administram a casa e os assuntos políticos.",
+          "note": "A [[phronesis|phrónesis]] é a ponte entre o caráter individual e a vida cívica da pólis."
+        }
+      ]
+    },
+    {
+      "id": "amizade-e-contemplacao",
+      "title": "Amizade e a Felicidade Contemplativa",
+      "stephanus": "Livros VIII & X",
+      "summary": "A amizade como virtude necessária à vida e a contemplação (theoría) como forma suprema de eudaimonia.",
+      "pairs": [
+        {
+          "stephanus": "VIII, 1155a4–16",
+          "speaker": "Aristóteles",
+          "original": "ἔστι γὰρ ἀρετή τις ἢ μετʼ ἀρετῆς, ἔτι δʼ ἀναγκαιότατον εἰς τὸν βίον. ἄνευ γὰρ φίλων οὐδεὶς ἕλοιτʼ ἂν ζῆν, ἔχων τὰ λοιπὰ ἀγαθὰ πάντα· καὶ γὰρ πλουτοῦσι καὶ ἀρχὰς καὶ δυναστείας κεκτημένοις δοκεῖ φίλων μάλιστʼ εἶναι χρεία· τί γὰρ ὄφελος τῆς τοιαύτης εὐετηρίας ἀφαιρεθείσης εὐεργεσίας, ἣ γίγνεται μάλιστα καὶ ἐπαινετωτάτη πρὸς φίλους; ἢ πῶς ἂν τηρηθείη καὶ σῴζοιτʼ ἄνευ φίλων; ὅσῳ γὰρ πλείων, τοσούτῳ ἐπισφαλεστέρα.",
+          "pt": "Pois ela [a amizade] é uma certa virtude ou vem acompanhada de virtude, e é ainda o que há de mais necessário para a vida. Sem amigos ninguém escolheria viver, mesmo possuindo todos os outros bens; pois até mesmo aos que detêm riquezas, cargos e poderes parece ser especialmente necessário o convívio dos amigos: de que serve tal prosperidade se dela se retira a beneficência, que se exerce sobretudo e do modo mais louvável para com os amigos? Ou como ela se preservaria e salvaria sem amigos? Pois quanto maior ela é, mais precária se torna.",
+          "note": "Para Aristóteles, a felicidade ([[eudaimonia|eudaimonia]]) é intrinsecamente relacional: até os mais poderosos precisam de amizade (philía)."
+        },
+        {
+          "stephanus": "X, 1177a12–19",
+          "speaker": "Aristóteles",
+          "original": "εἰ δʼ ἐστὶν ἡ εὐδαιμονία κατʼ ἀρετὴν ἐνέργεια, εὔλογον κατὰ τὴν κρατίστην· αὕτη δʼ ἂν εἴη τοῦ ἀρίστου. εἴτε δὴ νοῦς τοῦτο εἴτε ἄλλο τι, ὃ δὴ κατὰ φύσιν δοκεῖ ἄρχειν καὶ ἡγεῖσθαι καὶ ἔννοιαν ἔχειν περὶ καλῶν καὶ θείων, εἴτε θεῖον ὂν καὶ αὐτὸ εἴτε τῶν ἐν ἡμῖν τὸ θειότατον, ἡ τούτου ἐνέργεια κατὰ τὴν οἰκείαν ἀρετὴν εἴη ἂν ἡ τελεία εὐδαιμονία.\n\nὅτι δʼ ἐστὶ θεωρητική, εἴρηται. ὁμολογούμενον δὲ τοῦτʼ ἂν δόξειεν εἶναι καὶ τοῖς πρότερον καὶ τῷ ἀληθεῖ.",
+          "pt": "Mas se a felicidade é uma atividade conforme a virtude, é razoável que seja conforme a mais elevada; e esta seria a da melhor parte de nós. Quer seja o intelecto (noûs) quer seja outra coisa o que por natureza parece governar, guiar e possuir noção das coisas belas e divinas — sendo ele mesmo divino ou o que há de mais divino em nós —, a atividade dessa parte segundo a virtude que lhe é própria seria a felicidade perfeita.\n\nQue essa atividade é contemplativa, já foi dito. E isso parece estar de acordo tanto com o que afirmamos anteriormente quanto com a verdade.",
+          "note": "No Livro X, a [[theoria|theoría]] (contemplação) coroa a [[eudaimonia|eudaimonia]] — ecoando a [[noesis|noesis]] platônica, mas integrada à vida prática."
+        }
+      ]
+    }
+  ]
+}

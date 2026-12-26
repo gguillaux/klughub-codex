@@ -102,6 +102,42 @@
       "homeSummary": "As Ciências do Espírito (Geisteswissenschaften), a distinção Erklären × Verstehen e a razão histórica."
     },
     {
+      "slug": "aristoteles",
+      "name": "Aristóteles",
+      "greekName": "Ἀριστοτέλης",
+      "dates": "384–322 a.C.",
+      "origin": "Estagira / Atenas, Grécia Antiga",
+      "status": "active",
+      "era": "Filosofia Clássica",
+      "languageLabel": "Grego Antigo",
+      "languageCode": "grc",
+      "summary": "Discípulo de Platão e fundador do Liceu. Criador da ética das virtudes (eudaimonia e justa medida) e da análise comparativa das constituições políticas.",
+      "homeSummary": "Ética das virtudes, justa medida (mesótes) e teoria política em grego antigo (Perseus OCT).",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/aristoteles.md",
+      "accent": "#7a5c2e",
+      "quote": "Todos os seres humanos desejam por natureza conhecer.",
+      "quoteSource": "Metafísica, Livro I, 980a"
+    },
+    {
+      "slug": "spinoza",
+      "name": "Baruch Spinoza",
+      "greekName": "Latim · Deus sive Natura",
+      "dates": "1632–1677",
+      "origin": "Amsterdã / Haia, Países Baixos",
+      "status": "active",
+      "era": "Filosofia Moderna",
+      "languageLabel": "Latim",
+      "languageCode": "la",
+      "summary": "Filósofo racionalista da imanência radical: substância única (Deus sive Natura), conatus, geometria dos afetos e defesa clássica da liberdade de pensar.",
+      "homeSummary": "Imanência radical, conatus, afetos e liberdade de pensar em latim original (Wikisource LA).",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/spinoza.md",
+      "accent": "#2e6b62",
+      "quote": "O verdadeiro fim do Estado é, na verdade, a liberdade.",
+      "quoteSource": "Tratado Teológico-Político, Cap. XX (1670)"
+    },
+    {
       "slug": "montaigne",
       "name": "Michel de Montaigne",
       "greekName": "Français · Essais & Que sais-je?",
@@ -1542,6 +1578,273 @@
       "accent": "#667048",
       "youtubeVideos": [],
       "channelSearchQuery": "Dilthey Mundo Histórico"
+    },
+    {
+      "slug": "etica-a-nicomaco",
+      "philosopher": "aristoteles",
+      "order": 1,
+      "title": "Ética a Nicômaco",
+      "greekTitle": "Ἠθικὰ Νικομάχεια",
+      "englishTitle": "Nicomachean Ethics",
+      "period": "Obras Éticas (Liceu)",
+      "date": "c. 340 a.C.",
+      "stephanusRange": "1094a–1181b",
+      "readTimeMinutes": 85,
+      "difficulty": "Intermediário",
+      "summary": "Tratado fundador da ética das virtudes em 10 livros: a busca pela eudaimonia, o hábito, a justa medida (mesótes), a prudência (phrónesis), a amizade e a vida contemplativa.",
+      "themes": [
+        "Ética",
+        "Virtude",
+        "Eudaimonia",
+        "Amizade",
+        "Sabedoria Prática"
+      ],
+      "keyConcepts": [
+        "eudaimonia",
+        "mesotes",
+        "phronesis",
+        "theoria",
+        "telos"
+      ],
+      "diagrams": [
+        "golden-mean"
+      ],
+      "contentPath": "./content/obras/etica-a-nicomaco.md",
+      "bilingualPath": "./data/bilingual/etica-a-nicomaco.json",
+      "sourcePath": "./data/sources/etica-a-nicomaco.json",
+      "translationPath": "./data/translations/etica-a-nicomaco.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Todo agir tende a um bem",
+          "stephanus": "I, 1094a",
+          "tab": "leitura",
+          "snippet": "Abertura teleológica da ética aristotélica.",
+          "sectionId": "sumo-bem-eudaimonia"
+        },
+        {
+          "title": "Justa Medida (Mesótes)",
+          "stephanus": "II, 1106b",
+          "tab": "leitura",
+          "snippet": "A virtude entre falta e excesso.",
+          "sectionId": "justa-medida-virtude"
+        },
+        {
+          "title": "Phrónesis (Prudência)",
+          "stephanus": "VI, 1140b",
+          "tab": "leitura",
+          "snippet": "Sabedoria prática na ação concreta.",
+          "sectionId": "phronesis-sabedoria-pratica"
+        }
+      ],
+      "sourceBadge": "Perseus OCT (GRC)",
+      "wordCountEn": 56570,
+      "accent": "#7a5c2e",
+      "authorName": "Aristóteles",
+      "originalTextUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml",
+      "originalTextLabel": "Texto grego (Perseus)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Aristóteles Ética a Nicômaco"
+    },
+    {
+      "slug": "politica-aristoteles",
+      "philosopher": "aristoteles",
+      "order": 2,
+      "title": "Política",
+      "greekTitle": "Πολιτικά",
+      "englishTitle": "Politics",
+      "period": "Obras Políticas (Liceu)",
+      "date": "c. 335–323 a.C.",
+      "stephanusRange": "1252a–1342b",
+      "readTimeMinutes": 90,
+      "difficulty": "Intermediário",
+      "summary": "Em 8 livros, Aristóteles define o ser humano como zoon politikon, analisa a cidadania ativa, classifica os 6 regimes políticos e defende a estabilidade da classe média.",
+      "themes": [
+        "Política",
+        "Cidadania",
+        "Regimes",
+        "Justiça",
+        "Educação"
+      ],
+      "keyConcepts": [
+        "zoon-politikon",
+        "eudaimonia",
+        "mesotes",
+        "phronesis",
+        "telos"
+      ],
+      "diagrams": [
+        "golden-mean"
+      ],
+      "contentPath": "./content/obras/politica-aristoteles.md",
+      "bilingualPath": "./data/bilingual/politica-aristoteles.json",
+      "sourcePath": "./data/sources/politica-aristoteles.json",
+      "translationPath": "./data/translations/politica-aristoteles.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Zoon Politikon",
+          "stephanus": "I, 1253a",
+          "tab": "leitura",
+          "snippet": "O ser humano como animal político dotado de lógos.",
+          "sectionId": "zoon-politikon"
+        },
+        {
+          "title": "Os 6 Regimes Políticos",
+          "stephanus": "III, 1279a",
+          "tab": "leitura",
+          "snippet": "Formas retas vs. desviadas.",
+          "sectionId": "cidadao-e-constituicao"
+        },
+        {
+          "title": "A Classe Média",
+          "stephanus": "IV, 1295b",
+          "tab": "leitura",
+          "snippet": "Moderação material e estabilidade cívica.",
+          "sectionId": "classe-media-politeia"
+        }
+      ],
+      "sourceBadge": "Perseus OCT (GRC)",
+      "wordCountEn": 65517,
+      "accent": "#8c6d3b",
+      "authorName": "Aristóteles",
+      "originalTextUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml",
+      "originalTextLabel": "Texto grego (Perseus)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Aristóteles Política"
+    },
+    {
+      "slug": "etica-spinoza",
+      "philosopher": "spinoza",
+      "order": 1,
+      "title": "Ética",
+      "greekTitle": "Ethica, ordine geometrico demonstrata",
+      "englishTitle": "Ethics",
+      "period": "Racionalismo Imanente",
+      "date": "1677 (póst.)",
+      "structureLabel": "5 Partes · Ordem Geométrica",
+      "readTimeMinutes": 95,
+      "difficulty": "Avançado",
+      "summary": "A obra-prima de Spinoza em 5 partes: substância única (Deus sive Natura), paralelismo mente–corpo, conatus, geometria dos afetos e beatitude racional.",
+      "themes": [
+        "Metafísica",
+        "Imanência",
+        "Afetos",
+        "Liberdade",
+        "Ética"
+      ],
+      "keyConcepts": [
+        "deus-sive-natura",
+        "substancia-spinoza",
+        "conatus",
+        "afeto-spinoza",
+        "natura-naturans",
+        "amor-dei-intellectualis"
+      ],
+      "diagrams": [
+        "spinoza-substance"
+      ],
+      "contentPath": "./content/obras/etica-spinoza.md",
+      "bilingualPath": "./data/bilingual/etica-spinoza.json",
+      "sourcePath": "./data/sources/etica-spinoza.json",
+      "translationPath": "./data/translations/etica-spinoza.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Deus sive Natura",
+          "stephanus": "Parte I, Prop. XV",
+          "tab": "leitura",
+          "snippet": "Tudo o que existe está em Deus.",
+          "sectionId": "deus-sive-natura"
+        },
+        {
+          "title": "Paralelismo Mente–Corpo",
+          "stephanus": "Parte II, Prop. VII",
+          "tab": "leitura",
+          "snippet": "A ordem das ideias é a mesma das coisas.",
+          "sectionId": "paralelismo-mente-corpo"
+        },
+        {
+          "title": "Conatus",
+          "stephanus": "Parte III, Prop. VI",
+          "tab": "leitura",
+          "snippet": "Esforço de perseverar no ser.",
+          "sectionId": "conatus-e-afetos"
+        }
+      ],
+      "sourceBadge": "Wikisource (LA)",
+      "wordCountEn": 65067,
+      "accent": "#2e6b62",
+      "authorName": "Baruch Spinoza",
+      "originalTextUrl": "https://la.wikisource.org/wiki/Ethica",
+      "originalTextLabel": "Original em latim (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Spinoza Ética"
+    },
+    {
+      "slug": "tratado-teologico-politico",
+      "philosopher": "spinoza",
+      "order": 2,
+      "title": "Tratado Teológico-Político",
+      "greekTitle": "Tractatus theologico-politicus",
+      "englishTitle": "Theological-Political Treatise",
+      "period": "Filosofia Política & Hermenêutica",
+      "date": "1670",
+      "structureLabel": "Prefácio + 20 Capítulos",
+      "readTimeMinutes": 100,
+      "difficulty": "Intermediário",
+      "summary": "Crítica da superstição, método histórico de interpretação bíblica (precursor da hermenêutica moderna), direito natural democrático e defesa da liberdade de pensamento.",
+      "themes": [
+        "Liberdade",
+        "Democracia",
+        "Hermenêutica",
+        "Superstição",
+        "Estado"
+      ],
+      "keyConcepts": [
+        "conatus",
+        "hermeneutica",
+        "deus-sive-natura"
+      ],
+      "diagrams": [
+        "spinoza-substance"
+      ],
+      "contentPath": "./content/obras/tratado-teologico-politico.md",
+      "bilingualPath": "./data/bilingual/tratado-teologico-politico.json",
+      "sourcePath": "./data/sources/tratado-teologico-politico.json",
+      "translationPath": "./data/translations/tratado-teologico-politico.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Raiz da Superstição",
+          "stephanus": "Prefácio, §1",
+          "tab": "leitura",
+          "snippet": "Como medo e esperança geram credulidade.",
+          "sectionId": "supersticao-e-medo"
+        },
+        {
+          "title": "Interpretação Histórica",
+          "stephanus": "Caput VII",
+          "tab": "leitura",
+          "snippet": "Ponte com a hermenêutica moderna.",
+          "sectionId": "metodo-interpretacao-escritura"
+        },
+        {
+          "title": "O Fim do Estado é a Liberdade",
+          "stephanus": "Caput XX",
+          "tab": "leitura",
+          "snippet": "Ninguém cede o direito de julgar pela razão.",
+          "sectionId": "liberdade-de-filosofar"
+        }
+      ],
+      "sourceBadge": "Wikisource (LA)",
+      "wordCountEn": 76126,
+      "accent": "#2c5d63",
+      "authorName": "Baruch Spinoza",
+      "originalTextUrl": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus",
+      "originalTextLabel": "Original em latim (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Spinoza Tratado Teológico-Político"
     }
   ]
 }

@@ -1,0 +1,80 @@
+{
+  "slug": "politica-aristoteles",
+  "titlePt": "Política",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo (Perseus OCT) + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (Perseus OCT · W. D. Ross)",
+  "originalLicense": "Domínio Público / Perseus CC BY-SA 4.0",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Grego Antigo.",
+  "sections": [
+    {
+      "id": "zoon-politikon",
+      "title": "O Ser Humano como Animal Político",
+      "stephanus": "Livro I, 1253a",
+      "summary": "A distinção entre a voz animal (dor e prazer) e o lógos humano (justo e injusto).",
+      "pairs": [
+        {
+          "stephanus": "I, 1253a7–18",
+          "speaker": "Aristóteles",
+          "original": "πολιτικὸν ὁ ἄνθρωπος ζῷον πάσης μελίττης καὶ παντὸς ἀγελαίου ζῴου μᾶλλον, δῆλον. οὐθὲν γάρ, ὡς φαμέν, μάτην ἡ φύσις ποιεῖ· λόγον δὲ μόνον ἄνθρωπος ἔχει τῶν ζῴων·\n\nἡ μὲν οὖν φωνὴ τοῦ λυπηροῦ καὶ ἡδέος ἐστὶ σημεῖον, διὸ καὶ τοῖς ἄλλοις ὑπάρχει ζῴοις (μέχρι γὰρ τούτου ἡ φύσις αὐτῶν ἐλήλυθε, τοῦ ἔχειν αἴσθησιν λυπηροῦ καὶ ἡδέος καὶ ταῦτα σημαίνειν ἀλλήλοις), ὁ δὲ λόγος ἐπὶ τῷ δηλοῦν ἐστι τὸ συμφέρον καὶ τὸ βλαβερόν, ὥστε καὶ τὸ δίκαιον καὶ τὸ ἄδικον· τοῦτο γὰρ πρὸς τὰ ἄλλα ζῷα τοῖς ἀνθρώποις ἴδιον, τὸ μόνον ἀγαθοῦ καὶ κακοῦ καὶ δικαίου καὶ ἀδίκου",
+          "pt": "Que o ser humano é um animal político em grau maior do que qualquer abelha e qualquer animal gregário, é evidente. Pois a natureza, como afirmamos, nada faz em vão; e o ser humano é o único dos animais que possui a linguagem racional (lógos).\n\nA voz é sinal do doloroso e do agradável, e por isso existe também nos outros animais (pois até aí chegou a natureza deles, a ter sensação de dor e prazer e comunicá-las entre si); mas o lógos existe para manifestar o útil e o nocivo e, portanto, também o justo e o injusto: pois isto é próprio do ser humano em comparação aos outros animais, ser o único a ter percepção do bem e do mal, do justo e do injusto",
+          "note": "A definição clássica do [[zoon-politikon|zoon politikon]]: a política nasce da linguagem deliberativa sobre justiça, não do mero instinto de bando."
+        }
+      ]
+    },
+    {
+      "id": "cidadao-e-constituicao",
+      "title": "O Cidadão e os 6 Regimes Políticos",
+      "stephanus": "Livro III, 1275a & 1279a",
+      "summary": "A definição participativa de cidadania e a distinção entre regimes retos e desviados.",
+      "pairs": [
+        {
+          "stephanus": "III, 1275a22–32",
+          "speaker": "Aristóteles",
+          "original": "πολίτης δʼ ἁπλῶς οὐδενὶ τῶν ἄλλων ὁρίζεται μᾶλλον ἢ τῷ μετέχειν κρίσεως καὶ ἀρχῆς. τῶν δʼ ἀρχῶν αἱ μέν εἰσι διῃρημέναι κατὰ χρόνον, ὥστʼ ἐνίας μὲν ὅλως δὶς τὸν αὐτὸν οὐκ ἔξεστιν ἄρχειν, ἢ διὰ τινῶν ὡρισμένων χρόνων· ὁ δʼ ἀόριστος, οἷον ὁ δικαστὴς καὶ ὁ ἐκκλησιαστής. τάχα μὲν οὖν ἂν φαίη τις οὐδʼ ἄρχοντας εἶναι τοὺς τοιούτους, οὐδὲ μετέχειν διὰ ταῦτʼ ἀρχῆς· καίτοι γελοῖον τοὺς κυριωτάτους ἀποστερεῖν ἀρχῆς.",
+          "pt": "O cidadão em sentido absoluto não se define por nada melhor do que por participar do julgamento e da magistratura (do poder deliberativo). Dentre os cargos, alguns são limitados no tempo, de modo que certas funções não podem de forma alguma ser exercidas duas vezes pela mesma pessoa, ou apenas após determinados intervalos; outros são indeterminados, como os de juiz e membro da assembleia. Talvez alguém diga que tais pessoas não são magistrados nem participam, por isso, do poder; contudo, seria ridículo privar de autoridade aqueles que detêm o poder mais decisivo.",
+          "note": "Cidadania em Aristóteles é prática ativa de deliberação e justiça na pólis, não apenas posse passiva de documento."
+        },
+        {
+          "stephanus": "III, 1279a28–39",
+          "speaker": "Aristóteles",
+          "original": "ὅταν μὲν ὁ εἷς ἢ οἱ ὀλίγοι ἢ οἱ πολλοὶ πρὸς τὸ κοινὸν συμφέρον ἄρχωσι, ταύτας μὲν ὀρθὰς ἀναγκαῖον εἶναι τὰς πολιτείας, τὰς δὲ πρὸς τὸ ἴδιον ἢ τοῦ ἑνὸς ἢ τῶν ὀλίγων ἢ τοῦ πλήθους παρεκβάσεις. ἢ γὰρ οὐ πολίτας φατέον εἶναι τοὺς μετέχοντας, ἢ δεῖ κοινωνεῖν τοῦ συμφέροντος. καλεῖν δʼ εἰώθαμεν τῶν μὲν μοναρχιῶν τὴν πρὸς τὸ κοινὸν ἀποβλέπουσαν συμφέρον βασιλείαν, τὴν δὲ τῶν ὀλίγων μὲν πλειόνων δʼ ἑνὸς ἀριστοκρατίαν",
+          "pt": "Sempre que um só, ou os poucos, ou os muitos governam visando o interesse comum, essas constituições são necessariamente retas; mas as que visam o interesse próprio — seja do um, dos poucos ou da multidão — são desvios. Pois ou se há de dizer que os que participam não são cidadãos, ou é preciso que compartilhem do interesse comum. Costumamos chamar a monarquia que mira o interesse comum de realeza, e o governo dos poucos — mas mais de um — de aristocracia",
+          "note": "Explore a matriz completa dos 6 regimes no diagrama interativo na aba *Estudo & Análise*."
+        }
+      ]
+    },
+    {
+      "id": "classe-media-politeia",
+      "title": "A Estabilidade da Classe Média",
+      "stephanus": "Livro IV, 1295b",
+      "summary": "Como o equilíbrio material entre ricos e pobres permite à cidade obedecer à razão.",
+      "pairs": [
+        {
+          "stephanus": "IV, 1295b1–14",
+          "speaker": "Aristóteles",
+          "original": "τρία μέρη τῆς πόλεως, οἱ μὲν εὔποροι σφόδρα, οἱ δὲ ἄποροι σφόδρα, οἱ δὲ τρίτοι οἱ μέσοι τούτων. ἐπεὶ τοίνυν ὁμολογεῖται τὸ μέτριον ἄριστον καὶ τὸ μέσον, φανερὸν ὅτι καὶ τῶν εὐτυχημάτων ἡ κτῆσις ἡ μέση βελτίστη πάντων. ῥᾴστη γὰρ τῷ λόγῳ πειθαρχεῖν, ὑπέρκαλον δὲ ἢ ὑπερίσχυρον ἢ ὑπερευγενῆ ἢ ὑπερπλούσιον ὄντα, ἢ τἀναντία τούτοις, ὑπέρπτωχον ἢ ὑπερασθενῆ ἢ σφόδρα ἄτιμον, χαλεπὸν τῷ λόγῳ ἀκολουθεῖν·",
+          "pt": "Há três partes na cidade: os extremamente ricos, os extremamente pobres e, em terceiro lugar, os que estão no meio entre estes. Ora, como se reconhece que o moderado e o médio são o melhor, é evidente que também a posse mediana dos bens de fortuna é a melhor de todas. Pois é a mais fácil de obedecer à razão; ao passo que quem é excessivamente belo, forte, nobre ou rico — ou, no extremo oposto, excessivamente pobre, fraco ou desonrado — tem dificuldade em seguir a razão.",
+          "note": "A tradução política da [[mesotes|justa medida]] ética: sociedades menos polarizadas delibera melhor."
+        }
+      ]
+    },
+    {
+      "id": "educacao-e-virtude-civica",
+      "title": "A Educação Pública na Pólis",
+      "stephanus": "Livro VIII, 1337b",
+      "summary": "Letras, ginástica, música e desenho como formação integral do caráter cidadão.",
+      "pairs": [
+        {
+          "stephanus": "VIII, 1337b23–31",
+          "speaker": "Aristóteles",
+          "original": "παιδεύειν εἰώθασι, γράμματα καὶ γυμναστικὴν καὶ μουσικὴν καὶ τέταρτον ἔνιοι γραφικήν, τὴν μὲν γραμματικὴν καὶ γραφικὴν ὡς χρησίμους πρὸς τὸν βίον οὔσας καὶ πολυχρήστους, τὴν δὲ γυμναστικὴν ὡς συντείνουσαν πρὸς ἀνδρείαν· τὴν δὲ μουσικὴν ἤδη διαπορήσειεν ἄν τις. νῦν μὲν γὰρ ὡς ἡδονῆς χάριν οἱ πλεῖστοι μετέχουσιν αὐτῆς·",
+          "pt": "Costuma-se educar em quatro disciplinas: as letras, a ginástica, a música e, em quarto lugar, alguns acrescentam o desenho — as letras e o desenho por serem úteis à vida e de múltiplas aplicações, e a ginástica por contribuir para a coragem; quanto à música, porém, alguém poderia já ficar em dúvida. Hoje, com efeito, a maioria participa dela apenas por prazer.",
+          "note": "Para Aristóteles, a educação pública não forma apenas para a utilidade técnica, mas para o ócio nobre (*scholé*) e a virtude cívica."
+        }
+      ]
+    }
+  ]
+}

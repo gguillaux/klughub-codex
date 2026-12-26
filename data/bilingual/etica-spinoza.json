@@ -1,0 +1,87 @@
+{
+  "slug": "etica-spinoza",
+  "titlePt": "Ética",
+  "subtitle": "Edição Bilíngue Comentada — Latim (Wikisource LA) + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://la.wikisource.org/wiki/Ethica",
+  "originalSourceLabel": "Latim (Wikisource LA · Ordem Geométrica)",
+  "originalLicense": "Domínio Público · Wikisource LA",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "deus-sive-natura",
+      "title": "Definições Iniciais e Imanência (Deus sive Natura)",
+      "stephanus": "Parte I, Def. I–VI & Prop. XV",
+      "summary": "Os alicerces geométricos da substância única: tudo o que existe está em Deus.",
+      "pairs": [
+        {
+          "stephanus": "I, Def. III–VI",
+          "speaker": "Spinoza",
+          "original": "Per substantiam intelligo id, quod in se est, et per se concipitur, hoc est id, cujus conceptus non indiget conceptus alterius rei, a quo formari debeat. IV. Per attributum intelligo id, quod intellectus de substantia percipit tanquam ejusdem essentiam constituens.\n\nV. Per modum intelligo substantiæ affectiones, sive id, quod in alio est, per quod etiam concipitur. VI. Per Deum intelligo ens absolute infinitum, hoc est, substantiam constantem infinitis attributis, quorum unumquodque æternam et infinitam essentiam",
+          "pt": "Por substância entendo aquilo que existe em si e é concebido por si, isto é, aquilo cujo conceito não necessita do conceito de outra coisa para poder ser formado. Por atributo entendo aquilo que o intelecto percebe da substância como constituindo a sua própria essência.\n\nPor modo entendo as afecções da substância, ou seja, aquilo que existe em outra coisa, pela qual é também concebido. Por Deus entendo um ente absolutamente infinito, isto é, uma substância constituída de infinitos atributos, cada um dos quais exprime uma essência eterna e infinita.",
+          "note": "Eis a base de toda a metafísica imanente de Spinoza: [[substancia-spinoza|substância]], atributo, modo e [[deus-sive-natura|Deus sive Natura]]."
+        },
+        {
+          "stephanus": "I, Prop. XV",
+          "speaker": "Spinoza",
+          "original": "Quicquid est, in Deo est, et nihil sine Deo esse neque concipi potest. Præter Deum nulla datur neque concipi potest substantia (per Prop. 14), hoc est (per Defin. 3) res, quæ in se est et per se concipitur.\n\nModi autem (per Defin. 5) sine substantia nec esse nec concipi possunt; quare hi in sola divina natura esse, et per ipsam solam concipi possunt- Atqui præter substantias et modos nil datur (per Axioma 1). Ergo nihil sine Deo esse neque concipi potest. Q. E. D.",
+          "pt": "Tudo o que existe, existe em Deus, e nada sem Deus pode existir nem ser concebido. Além de Deus não existe nem pode ser concebida substância alguma (pela Prop. 14), isto é (pela Def. 3), uma coisa que existe em si e é concebida por si.\n\nOra, os modos (pela Def. 5) não podem existir nem ser concebidos sem a substância; por isso só podem existir na natureza divina e ser concebidos apenas por ela. Mas nada existe além das substâncias e dos modos (pelo Axioma 1). Logo, nada sem Deus pode existir nem ser concebido. C. Q. D.",
+          "note": "Famosa demonstração da imanência radical: o universo não está 'fora' de Deus, mas exprime a potência de [[natura-naturans|Natura naturans]]."
+        }
+      ]
+    },
+    {
+      "id": "paralelismo-mente-corpo",
+      "title": "O Paralelismo Mente–Corpo",
+      "stephanus": "Parte II, Prop. VII",
+      "summary": "A resposta fulminante de Spinoza ao dualismo cartesiano.",
+      "pairs": [
+        {
+          "stephanus": "II, Prop. VII",
+          "speaker": "Spinoza",
+          "original": "Ordo et connexio idearum idem est, ac ordo et connexio rerum. patet ex Ax. 4 p. I. Nam cujuscunque causati idea a cognitione causæ, cujus est effectus, dependet.\n\nHinc sequitur, quod Dei cogitandi potentia æqualis est ipsius actuali agendi potentiæ. Hoc est, quicquid ex infinita Dei natura sequitur formaliter, id omne ex Dei idea eodem ordine eademque connexione sequitur in Deo objective.",
+          "pt": "A ordem e a conexão das ideias é a mesma que a ordem e a conexão das coisas. Isso é patente pelo Axioma 4 da Parte I, pois a ideia de qualquer efeito depende do conhecimento da causa da qual ele é efeito.\n\nDisso segue que a potência de pensar de Deus é igual à sua potência atual de agir. Isto é, tudo o que decorre formalmente da natureza infinita de Deus decorre, pela mesma ordem e pela mesma conexão, objetivamente da ideia de Deus.",
+          "note": "Contra a separação cartesiana entre alma e corpo, Spinoza pensa mente e corpo como expressões simultâneas da mesma realidade."
+        }
+      ]
+    },
+    {
+      "id": "conatus-e-afetos",
+      "title": "Conatus: A Força de Perseverar no Ser",
+      "stephanus": "Parte III, Prop. VI",
+      "summary": "Cada ser singular exprime a potência da Natureza buscando preservar e ampliar sua existência.",
+      "pairs": [
+        {
+          "stephanus": "III, Prop. VI",
+          "speaker": "Spinoza",
+          "original": "Unaquæque res, quantum in se est, in suo esse perseverare conatur. Res enim singulares modi sunt, quibus Dei attributa certo et determinato modo exprimuntur (per Coroll. Prop. 25 p. I); hoc est (per Prop. 34 p. I) res, quæ Dei potentiam, qua Deus est et agit, certo et determinato modo exprimunt;\n\nneque ulla res aliquid in se habet, a quo possit destrui, sive quod ejus existentiam tollat (per Prop. 4 hujus); sed contra ei omni, quod ejusdem existentiam potest tollere, opponitur (per Prop. præced.)",
+          "pt": "Cada coisa, na medida em que está em si, esforça-se por perseverar em seu próprio ser. Com efeito, as coisas singulares são modos pelos quais os atributos de Deus se exprimem de modo certo e determinado (pelo Corolário da Prop. 25 da Parte I); isto é (pela Prop. 34 da Parte I), coisas que exprimem de modo certo e determinado a potência de Deus pela qual Deus existe e age.\n\nE nenhuma coisa tem em si algo pelo qual possa ser destruída, ou que suprima a sua existência (pela Prop. 4 desta Parte); mas, ao contrário, opõe-se a tudo o que pode suprimir a sua existência (pela Prop. precedente).",
+          "note": "O [[conatus|conatus]] funda a teoria dos [[afeto-spinoza|afetos]] — Desejo, Alegria e Tristeza — como variações de potência de agir."
+        }
+      ]
+    },
+    {
+      "id": "liberdade-e-amor-dei",
+      "title": "Beatitude: A Própria Virtude",
+      "stephanus": "Parte V, Prop. XLII",
+      "summary": "O desfecho luminoso da Ética sobre a liberdade racional e a raridade do que é excelso.",
+      "pairs": [
+        {
+          "stephanus": "V, Prop. XLII",
+          "speaker": "Spinoza",
+          "original": "Beatitudo non est virtutis præmium, sed ipsa virtus; nec eadem gaudemus, quia libidines coercemus, sed contra, quia eadem gaudemus, ideo libidines coercere possumus.",
+          "pt": "A beatitude não é o prêmio da virtude, mas a própria virtude; e não gozamos dela porque refreamos os desejos, mas, ao contrário, porque gozamos dela é que podemos refrear os desejos.",
+          "note": "Frase-coroamento de toda a Ética: o [[amor-dei-intellectualis|Amor Dei Intellectualis]] não é recompensa futura, mas potência alegre presente."
+        },
+        {
+          "stephanus": "V, Prop. XLII (fecho)",
+          "speaker": "Spinoza",
+          "original": "Sed omnia præclara tam difficilia quam rara sunt.",
+          "pt": "Mas tudo o que é excelso é tão difícil quanto raro.",
+          "note": "A última sentença da *Ética* — um convite sereno à lucidez, à paciência e à liberdade do pensamento."
+        }
+      ]
+    }
+  ]
+}

@@ -675,6 +675,146 @@
         "correctIndex": 0,
         "explanation": "Tanto a [[erlebnis|Erlebnis]] de Dilthey quanto a [[duree|durée]] de Bergson partem da experiência temporal viva antes dos recortes espaciais da ciência."
       }
+    ],
+    "etica-a-nicomaco": [
+      {
+        "question": "Qual é o bem supremo e autossuficiente que, segundo Aristóteles, orienta toda ação humana?",
+        "options": [
+          "A acumulação de riquezas e honras políticas.",
+          "A eudaimonia — atividade da alma conforme a virtude.",
+          "A anulação completa dos desejos corporais.",
+          "A obediência passiva às leis sem deliberação."
+        ],
+        "correctIndex": 1,
+        "explanation": "No Livro I da Ética a Nicômaco, a [[eudaimonia|eudaimonia]] é o [[telos|télos]] último buscado por si mesmo, nunca como mero meio para outra coisa."
+      },
+      {
+        "question": "Como Aristóteles define a virtude ética em termos de justa medida (mesótes)?",
+        "options": [
+          "Uma média matemática idêntica para todas as pessoas.",
+          "Um hábito escolhido pela razão entre um vício por falta e outro por excesso.",
+          "A supressão completa das emoções e paixões.",
+          "Um talento inato que dispensa prática habitual."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[mesotes|mesótes]] é relativa a nós e orientada pela [[phronesis|phrónesis]] — como a coragem situada entre covardia e temeridade."
+      },
+      {
+        "question": "Qual virtude intelectual capacita o ser humano a deliberar bem sobre casos concretos do viver?",
+        "options": [
+          "Phrónesis (sabedoria prática).",
+          "Téchne (técnica produtiva).",
+          "Eikasia (imaginação de sombras).",
+          "Mímesis (imitação artística)."
+        ],
+        "correctIndex": 0,
+        "explanation": "A [[phronesis|phrónesis]] conecta a razão ética à experiência concreta, guiando escolhas prudentes na vida pessoal e política."
+      }
+    ],
+    "politica-aristoteles": [
+      {
+        "question": "Por que Aristóteles afirma que o ser humano é por natureza um 'zoon politikon'?",
+        "options": [
+          "Porque vive em colmeias como as abelhas, movido apenas por instinto.",
+          "Porque é o único animal dotado de lógos para discernir o justo e o injusto na pólis.",
+          "Porque depende exclusivamente do comércio marítimo.",
+          "Porque a guerra é o único fim da cidade."
+        ],
+        "correctIndex": 1,
+        "explanation": "No Livro I da Política, o [[zoon-politikon|zoon politikon]] distingue-se pela fala racional (lógos), que funda a justiça e a comunidade cívica."
+      },
+      {
+        "question": "Na classificação dos 6 regimes políticos, qual é a diferença entre forma reta e forma desviada?",
+        "options": [
+          "O tamanho territorial da cidade.",
+          "Se o governo visa o bem comum ou apenas o interesse próprio dos governantes.",
+          "A idade média dos cidadãos.",
+          "A existência de teatro e música públicos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Monarquia, aristocracia e politeia são formas retas porque buscam o bem comum; tirania, oligarquia e democracia demagógica visam o proveito próprio."
+      },
+      {
+        "question": "Qual grupo social Aristóteles aponta como decisivo para a estabilidade da politeia?",
+        "options": [
+          "Uma minoria extremamente rica acima da lei.",
+          "A classe média, que modera os extremos entre ricos e pobres.",
+          "Os governantes hereditários vitalícios.",
+          "Os mercenários estrangeiros."
+        ],
+        "correctIndex": 1,
+        "explanation": "A estabilidade política reflete a [[mesotes|justa medida]] ética: uma ampla classe média evita a polarização entre oligarquia e demagogia."
+      }
+    ],
+    "etica-spinoza": [
+      {
+        "question": "O que significa a célebre expressão 'Deus sive Natura' em Spinoza?",
+        "options": [
+          "Deus criou a natureza do nada e vive separado dela.",
+          "Deus e a Natureza infinita são a mesma substância única e imanente.",
+          "A natureza é apenas uma ilusão enganosa dos sentidos.",
+          "A razão humana deve abandonar o estudo da natureza."
+        ],
+        "correctIndex": 1,
+        "explanation": "Com [[deus-sive-natura|Deus sive Natura]], Spinoza recusa o dualismo criador/criatura e defende uma única [[substancia-spinoza|substância]] infinita."
+      },
+      {
+        "question": "Como Spinoza define o 'conatus' na Parte III da Ética?",
+        "options": [
+          "O medo racional da punição divina.",
+          "O esforço de cada coisa para perseverar em seu próprio ser.",
+          "A obediência cega aos costumes sociais.",
+          "A separação entre mente imortal e corpo mortal."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[conatus|conatus]] é a própria essência atual de cada ser; nos seres humanos, expressa-se pelos [[afeto-spinoza|afetos]] de Desejo, Alegria e Tristeza."
+      },
+      {
+        "question": "No final da Parte V, o que é a beatitude segundo Spinoza?",
+        "options": [
+          "Uma recompensa futura concedida fora desta vida.",
+          "A própria virtude e liberdade nascidas do conhecimento racional.",
+          "A renúncia total a todo tipo de alegria.",
+          "O domínio político sobre outros cidadãos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Spinoza, a beatitude é o [[amor-dei-intellectualis|Amor Dei Intellectualis]]: compreendendo as causas dos afetos, não somos mais escravos das paixões tristes."
+      }
+    ],
+    "tratado-teologico-politico": [
+      {
+        "question": "Segundo o Prefácio do TTP, qual é a raiz psicológica da superstição?",
+        "options": [
+          "O excesso de rigor matemático.",
+          "A flutuação entre medo e esperança diante da incerteza da fortuna.",
+          "A leitura crítica de textos antigos.",
+          "A liberdade de expressão nas cidades."
+        ],
+        "correctIndex": 1,
+        "explanation": "Spinoza mostra que o medo alimenta a superstição e permite que regimes despóticos explorem a credulidade para manter a servidão."
+      },
+      {
+        "question": "Qual princípio do Capítulo VII do TTP antecipa a hermenêutica moderna de Schleiermacher e Dilthey?",
+        "options": [
+          "Interpretar a Escritura exclusivamente a partir de dogmas externos.",
+          "Compreender a Escritura a partir dela mesma, por sua língua, história e gênero.",
+          "Substituir toda leitura histórica por alegorias livres.",
+          "Proibir a tradução de textos antigos."
+        ],
+        "correctIndex": 1,
+        "explanation": "O método histórico-crítico do TTP estabelece uma ponte direta com a [[hermeneutica|hermenêutica]] moderna ao exigir fidelidade ao contexto textual."
+      },
+      {
+        "question": "Qual é, para Spinoza no Capítulo XX do TTP, o verdadeiro fim do Estado?",
+        "options": [
+          "Converter os cidadãos em autômatos obedientes.",
+          "Garantir a liberdade de pensar, julgar e expressar sem medo.",
+          "Impor uma única filosofia oficial por decreto.",
+          "Eliminar toda diversidade de opiniões."
+        ],
+        "correctIndex": 1,
+        "explanation": "No pacto social democrático, cede-se parte do direito de agir sem lei comum, mas jamais a liberdade interior de julgar pela razão."
+      }
     ]
   }
 }

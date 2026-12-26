@@ -25,16 +25,24 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **Hermenêutica: Schleiermacher & Dilthey (6 obras · Original em Alemão):**
   - **Schleiermacher:** *Hermenêutica e Métodos de Tradução* (1813/1838, trechos canônicos), *Sobre a Religião* (1799, Zeno.org), *Monólogos* (1800, Zeno.org)
   - **Dilthey:** *O Surgimento da Hermenêutica* (1900, trechos canônicos), *Introdução às Ciências do Espírito* (1883, Zeno.org), *A Construção do Mundo Histórico* (1910, Zeno.org — **Texto Integral Bilíngue DE + PT-BR**)
+- **Aristóteles (2 obras · Original em Grego Antigo — Perseus OCT):**
+  - **Ética a Nicômaco** (10 Livros, `1094a–1181b`)
+  - **Política** (8 Livros, `1252a–1342b`)
+- **Baruch Spinoza (2 obras · Original em Latim — Wikisource LA):**
+  - **Ética** (1677, 5 Partes · Ordem Geométrica)
+  - **Tratado Teológico-Político** (1670, Prefácio + 20 Capítulos)
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
   3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 10 obras com tradução integral em `data/translations/`).
-- **15 ilustrações / simuladores interativos em JS/SVG**:
+- **17 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
+  - Aristóteles: Balança da Justa Medida (*Mesótes*) & Matriz dos 6 Regimes Políticos.
+  - Spinoza: *Deus sive Natura*, *Conatus* & Liberdade de Filosofar (*TTP*).
   - Nietzsche: Balança Apolíneo × Dionisíaco, As 3 Fases Filosóficas (1872–1888), As Três Metamorfoses do Espírito, Inversão Genealógica dos Valores.
   - Bergson: Cone da Memória (SAB), Mecânico Enxertado sobre o Vivo (*O Riso*), Duração × Relógio & Árvore do *Élan Vital*.
   - Hermenêutica: Círculo Hermenêutico & Métodos de Tradução, Intuição–Sentimento–Individualidade (Schleiermacher), *Erklären* × *Verstehen* & Tríade *Erlebnis–Ausdruck–Verstehen* (Dilthey).
-- **Glossário filosófico interativo** com **60 conceitos** (Grego Antigo, Alemão, Francês e Latim) com busca sem acentos, modais inline e referências clicáveis (`[[termo]]`) dentro dos artigos, das notas bilíngues e dos quizzes.
+- **Glossário filosófico interativo** com **72 conceitos** (Grego Antigo, Latim, Alemão e Francês) com busca sem acentos, modais inline e referências clicáveis (`[[termo]]`) dentro dos artigos, das notas bilíngues e dos quizzes.
 - **Instalar o app (PWA):** botão **Instalar o app** no final do menu à esquerda (dispara `beforeinstallprompt` em navegadores compatíveis ou exibe instruções passo a passo para Safari/iOS, Android e Desktop).
 - **Recursos de estudo e leitura**:
   - **100% integral na Leitura Bilíngue:** todas as 77 passagens bilíngues de Platão e Nietzsche possuem tradução integral sem cortes e quebras de parágrafo espelhadas entre original e PT-BR.
@@ -80,7 +88,7 @@ klughub-codex/
 - **No pipeline (próxima fase · Francês / Wikisource FR):**
   - **Michel de Montaigne:** *Ensaios* — Livro I (1580), Livro II / *Apologia de Raymond Sebond* (1580) e Livro III (1588).
   - **René Descartes:** *Discurso do Método* (1637), *Meditações Metafísicas* (1641) e *As Paixões da Alma* (1649).
-- **Em curadoria:** Aristóteles, Schopenhauer e Sexto Empírico.
+- **Em curadoria:** Schopenhauer e Sexto Empírico.
 
 ## Como rodar localmente
 

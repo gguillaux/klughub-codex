@@ -107,8 +107,8 @@ def generate_og_image(out_path: Path) -> None:
 
     # Emblema + eyebrow
     draw_codex_mark(draw, 84, 90, 92)
-    draw.text((198, 108), "ACERVO FILOSÓFICO  ·  PLATÃO · NIETZSCHE · BERGSON · HERMENÊUTICA", font=f_eyebrow, fill="#deb05e")
-    draw.text((198, 140), "Πλάτων · Amor Fati · Durée · Verstehen", font=f_greek, fill="#9cb5d4")
+    draw.text((198, 108), "ACERVO FILOSÓFICO  ·  7 FILÓSOFOS · 4 IDIOMAS", font=f_eyebrow, fill="#deb05e")
+    draw.text((198, 140), "Πλάτων · Ἀριστοτέλης · Spinoza · Nietzsche · Bergson", font=f_greek, fill="#9cb5d4")
 
     # Título principal
     draw.text((84, 218), "Klughub Codex", font=f_title, fill="#faf8f3")
@@ -119,7 +119,7 @@ def generate_og_image(out_path: Path) -> None:
     # Descrição curta
     draw.text(
         (84, 392),
-        "Clássicos em domínio público no original (Grego Antigo, Alemão e Francês),\n"
+        "Clássicos em domínio público no original (Grego, Latim, Alemão e Francês),\n"
         "tradução integral comentada por IA em PT-BR e diagramas interativos.",
         font=f_desc,
         fill="#a9bdd6",
@@ -127,7 +127,7 @@ def generate_og_image(out_path: Path) -> None:
     )
 
     # Faixa inferior de destaques
-    pills = ["19 OBRAS", "5 FILÓSOFOS", "15 DIAGRAMAS", "60 CONCEITOS"]
+    pills = ["23 OBRAS", "7 FILÓSOFOS", "17 DIAGRAMAS", "72 CONCEITOS"]
     px = 84
     py = 492
     for label in pills:

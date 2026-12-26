@@ -807,6 +807,166 @@
         "construcao-do-mundo-historico",
         "surgimento-da-hermeneutica"
       ]
+    },
+    {
+      "id": "eudaimonia",
+      "term": "Eudaimonia",
+      "greek": "εὐδαιμονία",
+      "translit": "eudaimonía · Florescimento",
+      "tradition": "Aristóteles",
+      "category": "Ética",
+      "short": "A felicidade plena e duradoura como atividade da alma conforme a virtude completa.",
+      "definition": "Em Aristóteles, eudaimonia não é um prazer passageiro, mas o fim último (télos) e autossuficiente da vida humana: viver e agir bem exercitando a razão e as virtudes ao longo de uma vida inteira.",
+      "works": [
+        "etica-a-nicomaco",
+        "politica-aristoteles"
+      ]
+    },
+    {
+      "id": "mesotes",
+      "term": "Mesótes (Justa Medida)",
+      "greek": "μεσότης",
+      "translit": "mesótes · Justo Meio",
+      "tradition": "Aristóteles",
+      "category": "Ética",
+      "short": "O equilíbrio racional entre dois vícios opostos: um por falta e outro por excesso.",
+      "definition": "A virtude ética (como a coragem entre covardia e temeridade) consiste em encontrar o ponto adequado em relação a nós mesmos, determinado pela razão prática (phrónesis), nunca por uma média aritmética rígida.",
+      "works": [
+        "etica-a-nicomaco"
+      ]
+    },
+    {
+      "id": "phronesis",
+      "term": "Phrónesis (Sabedoria Prática)",
+      "greek": "φρόνησις",
+      "translit": "phrónesis · Prudência",
+      "tradition": "Aristóteles",
+      "category": "Epistemologia & Ética",
+      "short": "A virtude intelectual que permite deliberar bem sobre o que é bom e conveniente para o viver.",
+      "definition": "Diferente da ciência teórica (epistéme) e da técnica produtiva (téchne), a phrónesis orienta a ação moral em situações concretas e mutáveis.",
+      "works": [
+        "etica-a-nicomaco",
+        "politica-aristoteles"
+      ]
+    },
+    {
+      "id": "zoon-politikon",
+      "term": "Zoon Politikon",
+      "greek": "ζῷον πολιτικόν",
+      "translit": "zōon politikón · Animal Político",
+      "tradition": "Aristóteles",
+      "category": "Política",
+      "short": "O ser humano como ser naturalmente voltado à vida em comunidade cívica (pólis).",
+      "definition": "Porque é o único animal dotado de lógos (linguagem racional capaz de distinguir o justo e o injusto), o ser humano só realiza plenamente sua natureza na comunidade política.",
+      "works": [
+        "politica-aristoteles"
+      ]
+    },
+    {
+      "id": "theoria",
+      "term": "Theoría (Vida Contemplativa)",
+      "greek": "θεωρία",
+      "translit": "theōría · Contemplação",
+      "tradition": "Aristóteles",
+      "category": "Ética & Metafísica",
+      "short": "A atividade suprema do intelecto voltada ao conhecimento do eterno e do verdadeiro.",
+      "definition": "No Livro X da Ética a Nicômaco, Aristóteles identifica a contemplação filosófica como a forma mais elevada e autossuficiente de eudaimonia.",
+      "works": [
+        "etica-a-nicomaco"
+      ]
+    },
+    {
+      "id": "telos",
+      "term": "Télos (Finalidade)",
+      "greek": "τέλος",
+      "translit": "télos · Fim / Propósito",
+      "tradition": "Aristóteles",
+      "category": "Metafísica & Ética",
+      "short": "A finalidade ou plenitude natural para a qual toda coisa e toda ação humana tendem.",
+      "definition": "A ética e a física aristotélicas são teleológicas: compreender algo exige perguntar qual é o seu fim próprio — na vida humana, a eudaimonia.",
+      "works": [
+        "etica-a-nicomaco",
+        "politica-aristoteles"
+      ]
+    },
+    {
+      "id": "conatus",
+      "term": "Conatus",
+      "greek": "conatus",
+      "translit": "Latim · Esforço de Perseverar",
+      "tradition": "Spinoza",
+      "category": "Ética & Psicologia",
+      "short": "A força vital pela qual cada coisa esforça-se por perseverar em seu próprio ser.",
+      "definition": "Na Parte III da Ética, o conatus define a essência atual de cada ser singular — nos seres humanos, manifesta-se como desejo consciente (cupiditas).",
+      "works": [
+        "etica-spinoza",
+        "tratado-teologico-politico"
+      ]
+    },
+    {
+      "id": "deus-sive-natura",
+      "term": "Deus sive Natura",
+      "greek": "Deus sive Natura",
+      "translit": "Latim · Deus ou a Natureza",
+      "tradition": "Spinoza",
+      "category": "Metafísica",
+      "short": "A identificação radical entre Deus e a totalidade imanente da Natureza infinita.",
+      "definition": "Em vez de um criador transcendente fora do universo, Spinoza concebe Deus como a própria substância única e eterna na qual todas as coisas existem e agem.",
+      "works": [
+        "etica-spinoza"
+      ]
+    },
+    {
+      "id": "substancia-spinoza",
+      "term": "Substância (Spinoza)",
+      "greek": "substantia",
+      "translit": "Latim · O que é em si",
+      "tradition": "Spinoza",
+      "category": "Metafísica",
+      "short": "Aquilo que existe em si mesmo e é concebido por si mesmo — causa de si (causa sui).",
+      "definition": "Contra o dualismo de Descartes, Spinoza demonstra que só pode haver uma única substância absolutamente infinita, expressa em infinitos atributos (entre os quais conhecemos Pensamento e Extensão).",
+      "works": [
+        "etica-spinoza"
+      ]
+    },
+    {
+      "id": "afeto-spinoza",
+      "term": "Afeto (Affectus)",
+      "greek": "affectus",
+      "translit": "Latim · Afecção & Potência",
+      "tradition": "Spinoza",
+      "category": "Ética & Psicologia",
+      "short": "As afecções do corpo e suas ideias que aumentam ou diminuem nossa potência de agir.",
+      "definition": "Spinoza classifica três afetos primitivos: Desejo (cupiditas), Alegria (laetitia, passagem a uma perfeição maior) e Tristeza (tristitia, passagem a uma perfeição menor).",
+      "works": [
+        "etica-spinoza"
+      ]
+    },
+    {
+      "id": "natura-naturans",
+      "term": "Natura Naturans",
+      "greek": "Natura naturans",
+      "translit": "Latim · Natureza Naturante",
+      "tradition": "Spinoza",
+      "category": "Metafísica",
+      "short": "Deus considerado como força criadora livre e eterna, distinta dos modos finitos (Natura naturata).",
+      "definition": "O par Natura naturans / Natura naturata permite distinguir a potência produtiva infinita da substância e o conjunto de seus efeitos particulares no mundo.",
+      "works": [
+        "etica-spinoza"
+      ]
+    },
+    {
+      "id": "amor-dei-intellectualis",
+      "term": "Amor Dei Intellectualis",
+      "greek": "Amor Dei intellectualis",
+      "translit": "Latim · Amor Intelectual de Deus",
+      "tradition": "Spinoza",
+      "category": "Ética & Conhecimento",
+      "short": "A alegria suprema que nasce de compreender as coisas singulares sob a perspectiva da eternidade.",
+      "definition": "No cume da Parte V da Ética, a mente atinge o terceiro gênero de conhecimento (intuição racional) e une liberdade, compreensão e beatitude.",
+      "works": [
+        "etica-spinoza"
+      ]
     }
   ]
 }
