@@ -12,6 +12,7 @@ import { getBestWorkProgress } from "./reading-progress.js";
 
 const APP_ROOT = new URL("../", import.meta.url);
 const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
+const SIDEBAR_COLLAPSED_KEY = "klughub-codex-sidebar-collapsed";
 
 const state = {
   catalog: null,
@@ -142,19 +143,81 @@ function setupDialogs() {
   });
 }
 
-function setupMobileDrawer() {
+function setupSidebarToggle() {
   const menuBtn = document.getElementById("menu-btn");
+  const sidebar = document.getElementById("sidebar");
   const backdrop = document.getElementById("sidebar-backdrop");
-  function setOpen(open) {
-    document.body.classList.toggle("sidebar-open", open);
-    menuBtn?.setAttribute("aria-expanded", String(open));
+  const mobileMq = window.matchMedia("(max-width: 900px)");
+
+  function syncSidebarAccessibility() {
+    if (!menuBtn || !sidebar) return;
+    if (mobileMq.matches) {
+      const isOpen = document.body.classList.contains("sidebar-open");
+      sidebar.inert = !isOpen;
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      const label = isOpen ? "Fechar menu lateral" : "Abrir menu lateral";
+      menuBtn.setAttribute("aria-label", label);
+      menuBtn.setAttribute("title", label);
+    } else {
+      const isCollapsed = document.documentElement.classList.contains("sidebar-collapsed");
+      const isOpen = !isCollapsed;
+      sidebar.inert = isCollapsed;
+      menuBtn.setAttribute("aria-expanded", String(isOpen));
+      const label = isOpen ? "Recolher menu lateral (tecla B)" : "Expandir menu lateral (tecla B)";
+      menuBtn.setAttribute("aria-label", isOpen ? "Recolher menu lateral" : "Expandir menu lateral");
+      menuBtn.setAttribute("title", label);
+    }
   }
-  menuBtn?.addEventListener("click", () => setOpen(!document.body.classList.contains("sidebar-open")));
-  backdrop?.addEventListener("click", () => setOpen(false));
-  window.addEventListener("hashchange", () => setOpen(false));
+
+  function closeMobileSidebar() {
+    if (document.body.classList.contains("sidebar-open")) {
+      document.body.classList.remove("sidebar-open");
+      syncSidebarAccessibility();
+      return true;
+    }
+    return false;
+  }
+
+  function toggleSidebar() {
+    if (document.body.classList.contains("focus-mode")) return;
+    if (mobileMq.matches) {
+      const opening = !document.body.classList.contains("sidebar-open");
+      document.body.classList.toggle("sidebar-open", opening);
+      syncSidebarAccessibility();
+    } else {
+      const nextCollapsed = !document.documentElement.classList.contains("sidebar-collapsed");
+      document.documentElement.classList.toggle("sidebar-collapsed", nextCollapsed);
+      try {
+        localStorage.setItem(SIDEBAR_COLLAPSED_KEY, String(nextCollapsed));
+      } catch (_) {}
+      syncSidebarAccessibility();
+    }
+  }
+
+  menuBtn?.addEventListener("click", toggleSidebar);
+  backdrop?.addEventListener("click", closeMobileSidebar);
+  window.addEventListener("hashchange", closeMobileSidebar);
+  if (typeof mobileMq.addEventListener === "function") {
+    mobileMq.addEventListener("change", () => {
+      if (!mobileMq.matches) {
+        document.body.classList.remove("sidebar-open");
+      }
+      syncSidebarAccessibility();
+    });
+  } else if (typeof mobileMq.addListener === "function") {
+    mobileMq.addListener(() => {
+      if (!mobileMq.matches) {
+        document.body.classList.remove("sidebar-open");
+      }
+      syncSidebarAccessibility();
+    });
+  }
+
+  syncSidebarAccessibility();
+  return { toggleSidebar, closeMobileSidebar, syncSidebarAccessibility };
 }
 
-function setupFocusModeAndShortcuts() {
+function setupFocusModeAndShortcuts(sidebarControls) {
   const focusBtn = document.getElementById("focus-mode-btn");
   function setFocus(next) {
     document.body.classList.toggle("focus-mode", next);
@@ -169,9 +232,12 @@ function setupFocusModeAndShortcuts() {
     const anyDialogOpen = Boolean(document.querySelector("dialog[open]"));
     if (anyDialogOpen) return;
 
-    if (e.key === "Escape" && document.body.classList.contains("focus-mode")) {
-      setFocus(false);
-      return;
+    if (e.key === "Escape") {
+      if (sidebarControls?.closeMobileSidebar?.()) return;
+      if (document.body.classList.contains("focus-mode")) {
+        setFocus(false);
+        return;
+      }
     }
     if (isTyping) return;
 
@@ -179,6 +245,9 @@ function setupFocusModeAndShortcuts() {
     if (k === "f") {
       e.preventDefault();
       setFocus(!document.body.classList.contains("focus-mode"));
+    } else if (k === "b") {
+      e.preventDefault();
+      sidebarControls?.toggleSidebar?.();
     } else if (k === "j") {
       state.activeReaderNav?.nextSection?.();
     } else if (k === "k") {
@@ -1100,8 +1169,8 @@ async function boot() {
   restoreFontScale();
   restoreReadingFont();
   setupDialogs();
-  setupMobileDrawer();
-  setupFocusModeAndShortcuts();
+  const sidebarControls = setupSidebarToggle();
+  setupFocusModeAndShortcuts(sidebarControls);
   setupReadingProgress();
 
   window.addEventListener("beforeinstallprompt", (e) => {
