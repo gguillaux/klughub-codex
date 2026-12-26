@@ -726,6 +726,28 @@ def build_ecce_homo() -> dict:
             ],
         },
         {
+            "id": "zaratustra-dioniso",
+            "title": "O Enigma de Zaratustra e o Sim Dionisíaco",
+            "stephanus": "Zaratustra, §6",
+            "summary": "Nietzsche explica como o espírito que mais radicalmente diz Não às velhas tábuas encarna o supremo Sim à existência.",
+            "pairs": [
+                {
+                    "stephanus": "Zaratustra, §6",
+                    "speaker": "Nietzsche",
+                    "original": find_para(slug, "Das psychologische Problem im Typus des Zarathustra"),
+                    "pt": (
+                        "Mas esse é o próprio conceito de Dioniso. Exatamente aí conduz uma outra consideração. "
+                        "O problema psicológico no tipo de Zaratustra é como aquele que, em grau inaudito, diz Não e faz Não a tudo a que até então se dizia Sim pode, apesar disso, ser o oposto de um espírito negador; "
+                        "como o espírito que carrega o mais pesado destino, uma fatalidade de tarefa, pode ainda assim ser o mais leve e o mais do além — Zaratustra é um dançarino —;\n\n"
+                        "como aquele que tem a mais dura, a mais terrível compreensão da realidade, que pensou o “pensamento mais abissal”, não encontra nisso, apesar disso, objeção alguma contra a existência, nem sequer contra o seu eterno retorno — "
+                        "antes, encontra nisso uma razão a mais para ser ele próprio o eterno Sim a todas as coisas, “o descomunal e ilimitado dizer Sim e Amém”… “Em todos os abismos levo ainda meu abençoante dizer Sim”… "
+                        "Mas esse é, mais uma vez, o conceito de Dioniso."
+                    ),
+                    "note": "Aqui Nietzsche ata os fios de toda a sua obra: o [[dionisiaco|dionisíaco]] da juventude, o [[eterno-retorno|eterno retorno]] do Zaratustra e o [[amor-fati|amor fati]] final."
+                }
+            ],
+        },
+        {
             "id": "destino",
             "title": "Por Que Sou Um Destino",
             "stephanus": "Destino, §1",

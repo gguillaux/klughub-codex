@@ -29,14 +29,44 @@
       "id": "objetivacao-da-vida",
       "title": "A Objetivação da Vida e o Espírito Objetivo",
       "stephanus": "Capítulo III, 2.3",
-      "summary": "Como a plenitude da vida humana se expressa em costumes, línguas, sistemas culturais e épocas históricas.",
+      "summary": "Como cada palavra, gesto, obra de arte e instituição torna compreensível o mundo histórico que habitamos.",
       "pairs": [
         {
-          "stephanus": "Capítulo III, 2.3, §2",
+          "stephanus": "Capítulo III, 2.3",
           "speaker": "Dilthey",
-          "original": "Im Verstehen macht sich eine weitere Eigenschaft der Objektivation des Lebens geltend, welche sowohl die Gliederung nach Verwandtschaft als die Richtung der Verallgemeinerung bestimmt. Die Objektivation des Lebens enthält in sich eine Mannigfaltigkeit gegliederter Ordnungen. Von der Unterscheidung der Rassen abwärts bis zur Verschiedenheit der Ausdrucksweisen und Sitten in einem Volksstamm, ja in einer Landstadt, geht eine naturbedingte Gliederung geistiger Unterschiede.\n\nDifferenzierungen anderer Art treten dann in den Kultursystemen hervor, andere sondern die Zeitalter voneinander – kurz: viele Linien, welche Kreise verwandten Lebens unter irgendeinem Gesichtspunkt abgrenzen, durchziehen die Welt des objektiven Geistes und kreuzen sich in ihr. In unzähligen Nuancen äußert sich die Fülle des Lebens und wird durch die Wiederkehr dieser Unterschiede verstanden.",
-          "pt": "No compreender faz-se valer uma outra propriedade da objetivação da vida, que determina tanto a articulação por parentesco quanto a direção da generalização. A objetivação da vida contém em si uma multiplicidade de ordens articuladas. Desde a distinção das raças, descendo até a diversidade dos modos de expressão e dos costumes numa comunidade popular e mesmo numa cidade do interior, percorre uma articulação natural de diferenças espirituais.\n\nDiferenciações de outra espécie surgem depois nos sistemas culturais, outras separam as épocas umas das outras — em suma: muitas linhas, que delimitam círculos de vida aparentada sob algum ponto de vista, atravessam o mundo do espírito objetivo e se cruzam nele. Em inúmeras nuances manifesta-se a plenitude da vida e é compreendida através da recorrência dessas diferenças.",
+          "original": "Erfassen wir die Summe aller Leistungen des Verstehens, so tut sich in ihm gegenüber der Subjektivität des Erlebnisses die Objektivierung des Lebens auf. Neben dem Erlebnis wird die Anschauung von der Objektivität des Lebens, seiner Veräußerlichung in mannigfachen strukturellen Zusammenhängen zur Grundlage der Geisteswissenschaften. Das Individuum, die Gemeinschaften und die Werke, in welche Leben und Geist sich hineinverlegt haben, bilden das äußere Reich des Geistes.\n\nDiese Manifestationen des Lebens, wie sie in der Außenwelt dem Verständnis sich darstellen, sind gleichsam eingebettet in den Zusammenhang der Natur. Immer umgibt uns diese große äußere Wirklichkeit des Geistes. Sie ist eine Realisierung des Geistes in der Sinnenwelt vom flüchtigen Ausdruck bis zur jahrhundertelangen Herrschaft einer Verfassung oder eines Rechtsbuchs.\n\nJede einzelne Lebensäußerung repräsentiert im Reich dieses objektiven Geistes ein Gemeinsames. Jedes Wort, jeder Satz, jede Gebärde oder Höflichkeitsformel, jedes Kunstwerk und jede historische Tat sind nur verständlich, weil eine Gemeinsamkeit den sich in ihnen Äußernden mit dem Verstehenden verbindet; der einzelne erlebt, denkt und handelt stets in einer Sphäre von Gemeinsamkeit, und nur in einer solchen versteht er. Alles Verstandene trägt gleichsam die Marke des Bekanntseins aus solcher Gemeinsamkeit an sich. Wir leben in dieser Atmosphäre, sie umgibt uns beständig. Wir sind eingetaucht in sie. Wir sind in dieser geschichtlichen und verstandenen Welt überall zu Hause, wir verstehen Sinn und Bedeutung von dem allen, wir selbst sind verwebt in diese Gemeinsamkeiten.",
+          "pt": "Se apreendermos a soma de todas as realizações da compreensão, abre-se nela, frente à subjetividade da vivência, a objetivação da vida. Ao lado da vivência, a intuição da objetividade da vida, de sua exteriorização em múltiplas conexões estruturais, torna-se fundamento das ciências do espírito. O indivíduo, as comunidades e as obras nas quais vida e espírito se depositaram formam o reino exterior do espírito.\n\nEssas manifestações da vida, tal como se apresentam à compreensão no mundo exterior, estão como que incrustadas na conexão da natureza. Sempre nos cerca essa grande realidade exterior do espírito. Ela é uma realização do espírito no mundo sensível, desde a expressão fugaz até o domínio secular de uma constituição ou de um código de leis.\n\nCada manifestação singular da vida representa, no reino desse espírito objetivo, algo comum. Cada palavra, cada frase, cada gesto ou fórmula de cortesia, cada obra de arte e cada ato histórico só são compreensíveis porque uma comunidade une quem neles se expressa com quem compreende; o indivíduo vivencia, pensa e age sempre numa esfera de comunidade, e somente nela compreende. Tudo o que é compreendido traz em si como que a marca do conhecido a partir de tal comunidade. Vivemos nessa atmosfera, ela nos envolve constantemente. Estamos mergulhados nela. Estamos em toda parte em casa nesse mundo histórico e compreendido, compreendemos o sentido e o significado de tudo isso, nós mesmos estamos tecidos nessas comunidades.",
           "note": "Eis o ciclo maduro da hermenêutica diltheyana: [[erlebnis|Erlebnis]] → [[ausdruck|Ausdruck]] (objetivação da vida) → [[verstehen|Verstehen]]. Veja o diagrama interativo na aba de estudo!"
+        }
+      ]
+    },
+    {
+      "id": "apreensao-objetiva",
+      "title": "Do Conceito de Volta à Vivência",
+      "stephanus": "Capítulo III, 1",
+      "summary": "Como o pensamento conceitual nas ciências do espírito sempre retorna à plenitude viva da experiência.",
+      "pairs": [
+        {
+          "stephanus": "Capítulo III, 1",
+          "speaker": "Dilthey",
+          "original": "So entsteht zwischen dem Urteil und den bisher dargelegten Formen des gegenständlichen Auffassens ein neues Verhältnis. Dies Verhältnis zeigt zwei Seiten. Die Zweiseitigkeit in ihm ist dadurch bestimmt, daß das Urteil einerseits in dem Gegebenen fundiert ist, anderseits aber das, was in diesem nur implicite, nur als erschließbar enthalten ist, expliziert.\n\nIn der ersteren Beziehung entsteht das Verhältnis der Vertretung. Das Urteil vertritt durch Denkbestandteile, die den Anforderungen des Wissens durch Konstanz, Klarheit, Deutlichkeit und durch feste Verbindung mit Wortzeichen entsprechen, die im Gegebenen enthaltenen Sachverhalte. Von der andern Seite angesehen, realisieren die Urteile die Intention des gegenständlichen Auffassens, von dem Bedingten, Partikularen und Veränderlichen aus sich den Grundverhältnissen der Wirklichkeit zu nähern.",
+          "pt": "A relação de representação estende-se a toda a conexão discursiva do pensamento na apreensão objetiva, pois esta se realiza por meio do juízo. O dado em sua intuitividade concreta e o mundo de representações que o retrata são representados, em toda forma do pensamento discursivo, por um sistema de relações de elementos fixos do pensamento.\n\nE a isso corresponde, em direção inversa, que ao retornar ao objeto este, em toda a plenitude de sua existência intuitiva, confirma e verifica o juízo ou o conceito. Precisamente para as ciências do espírito é de especial importância que todo o frescor e toda a força da vivência retornem então diretamente ou na direção que vai da compreensão para o vivenciar. Na relação de representação está contido que, dentro de certos limites, o dado e o pensado discursivamente são permutáveis.",
+          "note": "O conceito nas humanidades não substitui a [[erlebnis|vivência]]: ele precisa retornar a ela para ser verificado."
+        }
+      ]
+    },
+    {
+      "id": "mundo-espiritual-acao",
+      "title": "O Mundo Histórico como Conexão Efetiva",
+      "stephanus": "Capítulo III, 4",
+      "summary": "A síntese final: é no entrecruzamento entre vivência, objetivação e compreensão que nasce o objeto da história.",
+      "pairs": [
+        {
+          "stephanus": "Capítulo III, 4",
+          "speaker": "Dilthey",
+          "original": "So tut sich uns im Erleben und Verstehen vermittels der Objektivation des Lebens die geistige Welt auf. Und diese Welt des Geistes, die historische wie die gesellschaftliche Welt, ihrem Wesen nach als Objekt der Geisteswissenschaften näher zu bestimmen, muß nun die Aufgabe sein.",
+          "pt": "Assim se nos abre, no vivenciar e no compreender, por meio da objetivação da vida, o mundo espiritual. E determinar mais de perto esse mundo do espírito — tanto o mundo histórico quanto o social — segundo sua essência como objeto das ciências do espírito deve ser agora a tarefa.",
+          "note": "Formulação sintética do projeto diltheyano: a história como **conexão efetiva** (*Wirkungszusammenhang*) viva e interpretável."
         }
       ]
     }

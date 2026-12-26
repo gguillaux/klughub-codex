@@ -107,7 +107,7 @@ def generate_og_image(out_path: Path) -> None:
 
     # Emblema + eyebrow
     draw_codex_mark(draw, 84, 90, 92)
-    draw.text((198, 108), "EDIÇÃO IV  ·  PLATÃO · NIETZSCHE · BERGSON · HERMENÊUTICA", font=f_eyebrow, fill="#deb05e")
+    draw.text((198, 108), "ACERVO FILOSÓFICO  ·  PLATÃO · NIETZSCHE · BERGSON · HERMENÊUTICA", font=f_eyebrow, fill="#deb05e")
     draw.text((198, 140), "Πλάτων · Amor Fati · Durée · Verstehen", font=f_greek, fill="#9cb5d4")
 
     # Título principal
@@ -127,7 +127,7 @@ def generate_og_image(out_path: Path) -> None:
     )
 
     # Faixa inferior de destaques
-    pills = ["19 OBRAS", "5 FILÓSOFOS", "14 DIAGRAMAS", "60 CONCEITOS"]
+    pills = ["19 OBRAS", "5 FILÓSOFOS", "15 DIAGRAMAS", "60 CONCEITOS"]
     px = 84
     py = 492
     for label in pills:

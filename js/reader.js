@@ -265,6 +265,54 @@ export async function renderBilingualReader(container, work, initialSectionId = 
         .map((pair, pi) => {
           const bmId = makeBookmarkId(work.slug, sec.id, pi);
           const saved = isBookmarked(bmId);
+          const ptParas = String(pair.pt || "")
+            .split(/\n{2,}/)
+            .map((chunk) => chunk.trim())
+            .filter(Boolean);
+          const rawOrig = origVariant === "english" && pair.english ? pair.english : pair.original;
+          const origParas = String(rawOrig || "")
+            .split(/\n{2,}/)
+            .map((chunk) => chunk.trim())
+            .filter(Boolean);
+          const origLangAttr = origVariant === "english" ? "en" : origLang;
+          const origLabel =
+            origVariant === "english"
+              ? "Inglês (Referência em Domínio Público · Benjamin Jowett)"
+              : data.originalSourceLabel || `${origLangName} (Original)`;
+          const isAligned = ptParas.length > 0 && ptParas.length === origParas.length;
+
+          const bodyHtml = isAligned
+            ? `
+              <div class="${gridClass} pair-grid-aligned">
+                <div class="pair-head-row">
+                  <div class="pair-head-cell pair-col-pt"><span class="pair-col-label">Português (Tradução por IA · Klughub Codex)</span></div>
+                  <div class="pair-head-cell pair-col-orig"><span class="pair-col-label">${escapeHtml(origLabel)}</span></div>
+                </div>
+                ${ptParas
+                  .map(
+                    (ptChunk, ri) => `
+                      <div class="pair-row">
+                        <div class="pair-cell pair-col-pt" lang="pt-BR"><p>${escapeHtml(ptChunk)}</p></div>
+                        <div class="pair-cell pair-col-orig" lang="${escapeHtml(origLangAttr)}"><p>${escapeHtml(origParas[ri])}</p></div>
+                      </div>
+                    `
+                  )
+                  .join("")}
+              </div>
+            `
+            : `
+              <div class="${gridClass}">
+                <div class="pair-col pair-col-pt" lang="pt-BR">
+                  <span class="pair-col-label">Português (Tradução por IA · Klughub Codex)</span>
+                  <div>${formatParagraphsHtml(pair.pt)}</div>
+                </div>
+                <div class="pair-col pair-col-orig" lang="${escapeHtml(origLangAttr)}">
+                  <span class="pair-col-label">${escapeHtml(origLabel)}</span>
+                  <div>${formatParagraphsHtml(rawOrig)}</div>
+                </div>
+              </div>
+            `;
+
           return `
             <article class="pair-card">
               <div class="pair-head">
@@ -279,20 +327,7 @@ export async function renderBilingualReader(container, work, initialSectionId = 
                   </button>
                 </div>
               </div>
-              <div class="${gridClass}">
-                <div class="pair-col pair-col-pt" lang="pt-BR">
-                  <span class="pair-col-label">Português (Tradução por IA · Klughub Codex)</span>
-                  <div>${formatParagraphsHtml(pair.pt)}</div>
-                </div>
-                <div class="pair-col pair-col-orig" lang="${origVariant === "english" ? "en" : escapeHtml(origLang)}">
-                  <span class="pair-col-label">${
-                    origVariant === "english"
-                      ? "Inglês (Referência em Domínio Público · Benjamin Jowett)"
-                      : escapeHtml(data.originalSourceLabel || `${origLangName} (Original)`)
-                  }</span>
-                  <div>${formatParagraphsHtml(origVariant === "english" && pair.english ? pair.english : pair.original)}</div>
-                </div>
-              </div>
+              ${bodyHtml}
               ${
                 pair.note
                   ? `<details class="pair-note" ${pi === 0 ? "open" : ""}>
@@ -490,12 +525,33 @@ export async function renderFullTextReader(container, work, initialSectionId = n
   const searchId = `source-search-${work.slug}`;
 
   const srcLang = source.language || "en";
+  const isGreekSource = srcLang === "grc";
   const isGermanSource = srcLang === "de";
   const isFrenchSource = srcLang === "fr";
-  const defaultLangLabel = isGermanSource ? "DE (Original)" : isFrenchSource ? "FR (Original)" : "EN (Original)";
-  const origLangLabelFull = isGermanSource ? "Alemão" : isFrenchSource ? "Francês" : "Inglês";
-  const origHintPhrase = isGermanSource ? "em alemão original" : isFrenchSource ? "em francês original" : "em inglês";
-  const defaultSubtitleLang = isGermanSource
+  const defaultLangLabel = isGreekSource
+    ? "GRC (Original)"
+    : isGermanSource
+    ? "DE (Original)"
+    : isFrenchSource
+    ? "FR (Original)"
+    : "EN (Original)";
+  const origLangLabelFull = isGreekSource
+    ? "Grego Antigo"
+    : isGermanSource
+    ? "Alemão"
+    : isFrenchSource
+    ? "Francês"
+    : "Inglês";
+  const origHintPhrase = isGreekSource
+    ? "em grego antigo (Burnet / Perseus)"
+    : isGermanSource
+    ? "em alemão original"
+    : isFrenchSource
+    ? "em francês original"
+    : "em inglês";
+  const defaultSubtitleLang = isGreekSource
+    ? `Original em Grego Antigo (${source.translator || "John Burnet / Perseus"} · ${source.license})`
+    : isGermanSource
     ? `Original em Alemão (${source.license})`
     : isFrenchSource
     ? `Original em Francês (${source.license})`
@@ -670,7 +726,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
         </div>
         <div class="source-subtitle">
           ${escapeHtml(sec.subtitle || "")}
-          ${useBoth ? " · Edição Integral Bilíngue (PT-BR IA + Original)" : usePt ? " · Tradução Integral por IA (PT-BR)" : ` · ${escapeHtml(defaultSubtitleLang)}`}
+          ${useBoth ? " · Texto Integral Bilíngue (PT-BR IA + Original)" : usePt ? " · Tradução Integral por IA (PT-BR)" : ` · ${escapeHtml(defaultSubtitleLang)}`}
         </div>
 
         ${

@@ -142,7 +142,9 @@ def translate_batch(
         return []
 
     lang_label = (
-        "alemão (texto original em domínio público)"
+        "grego antigo politônico (edição crítica de John Burnet / Perseus Digital Library)"
+        if source_lang == "grc"
+        else "alemão (texto original em domínio público)"
         if source_lang == "de"
         else "francês (texto original em domínio público)"
         if source_lang == "fr"
@@ -158,9 +160,9 @@ def translate_batch(
         f'Traduza TODOS os {len(paragraphs)} parágrafos abaixo da obra "{title}" ({section_title}) '
         f"do {lang_label} para o português do Brasil (PT-BR).\n\n"
         f"Regras obrigatórias:\n"
-        f"1. Tradução 100% integral, fiel e poética (NUNCA resuma, omita ou funda parágrafos).\n"
-        f"2. Mantenha o ritmo literário e filosófico de Nietzsche/Platão, removendo apenas marcas tipográficas arcaicas de itálico tipo `_palavra_` (use a palavra normal).\n"
-        f"3. Para marcadores curtos de número de seção como '1.', '2.', '3.', mantenha exatamente '1.', '2.', '3.'.\n"
+        f"1. Tradução 100% integral, fiel e fluida em português claro e elegante (NUNCA resuma, omita ou funda parágrafos).\n"
+        f"2. Preserve o estilo e o rigor filosófico do autor (Platão, Nietzsche, Bergson, Schleiermacher ou Dilthey), removendo apenas marcas tipográficas arcaicas tipo `_palavra_`.\n"
+        f"3. Preserve referências Stephanus como '[17a]', '[210e]' ou numerações curtas de seção como '1.', '2.', '§1' exatamente no início do parágrafo correspondente. Se houver siglas gregas de interlocutor (ex.: ΣΩ., ΦΑΙ., ΚΡ., ΑΛ.), traduza-as por extenso (Sócrates:, Fedro:, Críton:, Alcibíades:).\n"
         f"4. Mantenha consistência com o glossário:\n{glossary_notes}\n"
         f'5. Retorne EXATAMENTE um JSON {{"paragraphs": ["...", ...]}} com exatamente {len(paragraphs)} strings na mesma ordem, sem texto extra.\n\n'
         f"Entrada (JSON):\n{items_json}"

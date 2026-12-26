@@ -39,6 +39,36 @@
           "note": "Compare com a [[erlebnis|Erlebnis]] (vivência) de Dilthey: uma experiência interior singular transforma toda a compreensão de si e do mundo."
         }
       ]
+    },
+    {
+      "id": "juventude-e-liberdade",
+      "title": "V. Juventude e Velhice: O Espírito que Não Envelhece",
+      "stephanus": "V. Jugend und Alter",
+      "summary": "A defesa apaixonada da vitalidade interior contra a resignação do hábito e do conformismo.",
+      "pairs": [
+        {
+          "stephanus": "V. Jugend und Alter, §1",
+          "speaker": "Schleiermacher",
+          "original": "Wie der Uhren Schlag mir die Stunden, der Sonne Lauf mir die Jahre zuzählt: so lebe ich, ich weiss es, immer näher dem Tode entgegen. Aber dem Alter auch? dem schwachen stumpferen Alter auch, worüber Alle so bitter klagen, wenn unvermerkt ihnen verschwunden ist die Lust der frohen Jugend, und der inneren Gesundheit und Fälle übermüthiges Gefühl? Warum lassen sie verschwinden die goldene Zeit, und beugen dem selbstgewählten Joch seufzend den Nacken?\n\nAuch ich glaubte schon einst, dass nicht länger dem Manne geziemten die Rechte der Jugend; leiser und bedächtig wollte ich einhergehen, und durch der Entsagung weisen Entschluss mich bereiten zur trüberen Zeit. Aber es wollten nicht dem Geist die engeren Grenzen genügen, und es gereute mich bald des verkümmerten nüchternen Lebens. Da kehrte auf den ersten Ruf die freundliche Jugend zurück, und hält mich immer seitdem umfasst mit schützenden Armen.\n\nJetzt, wenn ich wüsste, dass sie mir entflöhe, wie die Zeiten entfliehen, ich stürzte mich lieber bald dem Tode freiwillig entgegen, damit nicht die Furcht vor dem sicheren Uebel mir jegliches Gute bitter vergälle, bis ich mir endlich doch durch unfähiges Dasein ein schlechteres Ende verdient.",
+          "pt": "Assim como o badalar dos relógios me conta as horas e o curso do sol me conta os anos, assim vivo eu, bem o sei, sempre mais perto da morte. Mas também da velhice? também da velhice fraca e embotada, sobre a qual todos se queixam tão amargamente quando, sem perceberem, lhes desapareceu o prazer da alegre juventude e o sentimento altivo da saúde e da plenitude interiores? Por que deixam desaparecer o tempo dourado e dobram suspirando a nuca sob o jugo que eles mesmos escolheram?\n\nTambém eu acreditei outrora que já não convinham ao homem maduro os direitos da juventude; quis caminhar mais silencioso e ponderado, e pela sábia decisão da renúncia preparar-me para um tempo mais sombrio. Mas os limites estreitos não quiseram bastar ao espírito, e logo me arrependi da vida atrofiada e sóbria. Então, ao primeiro chamado, regressou a amável juventude, e desde então me mantém sempre abraçado com braços protetores.\n\nAgora, se eu soubesse que ela me fugiria como fogem os tempos, eu antes me lançaria em breve voluntariamente ao encontro da morte, para que o temor do mal inevitável não me amargue todo bem, até que eu finalmente merecesse por uma existência incapaz um fim ainda pior.",
+          "note": "Um hino ético à liberdade interior: a verdadeira juventude não é cronológica, mas a fidelidade criativa do espírito à sua própria vida."
+        }
+      ]
+    },
+    {
+      "id": "acao-e-mundo",
+      "title": "III. Visão de Mundo: Além da Lamentação e da Ilusão",
+      "stephanus": "III. Weltansicht",
+      "summary": "Schleiermacher critica tanto o pessimismo saudosista da velhice quanto o otimismo ingênuo que foge à verdade do mundo.",
+      "pairs": [
+        {
+          "stephanus": "III. Weltansicht, §1",
+          "speaker": "Schleiermacher",
+          "original": "Dem trüben Alter, meinen sie, sei es vergönnt, nur Klagen Raum zu geben über die Welt: verzeihlich sei es, wenn lieber das Auge sich rückwärts wende zur besseren Zeit der vollen Stärke des eignen Lebens. Die fröhliche Jugend müsse froh die Welt anlächeln, müsse nicht achtend des Mangelnden, was da ist Nutzen, und der Hoffnung süssen Täuschungen gern vertrauen. Doch Wahrheit sehe nur der, nur der verstehe die Welt zu richten, welcher zwischen den beiden sich in sicherer Mitte glücklich halte, nicht eitel trauernd noch trüglich hoffend.\n\nDoch solche Ruhe ist nur der thörichte Uebergang von der Hoffnung zur Verachtung; und solcher Weisheit Rede nur der dumpfe Wiederhall der gern zurückgehaltenen Schritte, mit denen sie aus der Jugend ins Alter gleiten; solche Zufriedenheit nur verkehrter Höflichkeit Betrug, der nicht die Welt, die ihn ja bald verlässt, zu schmähen scheinen will, noch weniger auf einmal Unrecht geben sich selbst; solch Lob ist Eitelkeit, die sich schämt ihres Irrthums, Vergessenheit, die nicht mehr weiss, was sie begehrte im vorigen Augenblick, und träger Sinn, dem, wenn es Mühe gelten soll, lieber die Armuth genügt.",
+          "pt": "À sombria velhice, dizem eles, é permitido dar espaço apenas a lamentações sobre o mundo: seria perdoável se o olhar preferisse voltar-se para trás, ao tempo melhor da plena força da própria vida. A alegre juventude deveria sorrir contente para o mundo, aproveitar o que existe sem dar atenção ao que falta e confiar de bom grado nas doces ilusões da esperança. Mas a verdade só veria, só saberia julgar o mundo, aquele que se mantivesse feliz num meio seguro entre os dois, sem lamentar em vão nem esperar enganosamente.\n\nNo entanto, tal tranquilidade é apenas a transição insensata da esperança para o desprezo; e o discurso de tal sabedoria é apenas o eco abafado dos passos contidos de bom grado com que deslizam da juventude para a velhice; tal contentamento é apenas o engano de uma cortesia invertida, que não quer parecer insultar o mundo que logo o abandonará, e muito menos dar de repente razão contra si mesmo; tal elogio é vaidade que se envergonha do seu erro, esquecimento que já não sabe o que desejava no instante anterior, e espírito indolente ao qual, quando é preciso esforço, antes basta a pobreza.",
+          "note": "A franqueza crítica dos *Monólogos*: a autocompreensão exige recusar tanto o cinismo resignado quanto a adulação acomodada do presente."
+        }
+      ]
     }
   ]
 }

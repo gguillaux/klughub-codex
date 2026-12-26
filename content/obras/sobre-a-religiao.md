@@ -9,5 +9,7 @@ Publicado anonimamente em **1799** no coração do romantismo de Berlim, ***Übe
 - **3º e 4º Discursos:** analisam a educação da sensibilidade e a diferença entre comunidade viva e burocracia institucional.
 - **5º Discurso (*Über die Religionen*):** celebra a pluralidade histórica das tradições singulares — uma semente decisiva da futura [[hermeneutica|hermenêutica]] da cultura.
 
+:::diagram intuition-feeling:::
+
 > [!CONCEITO] Ponte com a Hermenêutica
 > Ao recusar uma fórmula única para todas as religiões e valorizar o caráter irrepetível de cada [[ausdruck|expressão]] histórica, *Sobre a Religião* prepara o respeito à individualidade que estrutura tanto a [[interpretacao-psicologica|interpretação psicológica]] quanto as [[geisteswissenschaften|Ciências do Espírito]].

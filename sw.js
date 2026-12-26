@@ -1,6 +1,6 @@
 // Service Worker leve para leitura offline do Klughub Codex (compatível com subpaths do GitHub Pages)
 
-const CACHE_NAME = "klughub-codex-v5";
+const CACHE_NAME = "klughub-codex-v6";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -17,6 +17,7 @@ const CORE_ASSETS = [
   "./js/search.js",
   "./js/bookmarks.js",
   "./js/quiz.js",
+  "./js/visuals/index.js",
   "./data/catalog.json",
   "./data/glossary.json",
   "./data/quizzes.json",

@@ -3,7 +3,7 @@
 Nascido em Röcken (Prússia) em **15 de outubro de 1844** e falecido em Weimar em **25 de agosto de 1900**, **Friedrich Nietzsche** é o pensador que mais radicalmente questionou os alicerces da tradição filosófica, moral e religiosa do Ocidente. Se Platão inaugurou o idealismo das Formas eternas, Nietzsche definiu seu próprio projeto como uma inversão dessa herança — recolocando o corpo, a arte trágica e a afirmação da vida terrena no centro da filosofia.
 
 > [!KLUGHUB] Conexão Direta com o Canal @klughub
-> No canal **[Klughub (@klughub)](https://www.youtube.com/@klughub)** você já encontra análises dedicadas a ***O Nascimento da Tragédia*** (1872) e ***Assim Falou Zaratustra*** (1883–1885). Esta **Edição II** do Codex expande o estudo para **6 obras fundamentais** com originais em alemão, traduções comentadas por IA e diagramas interativos.
+> No canal **[Klughub (@klughub)](https://www.youtube.com/@klughub)** você já encontra análises dedicadas a ***O Nascimento da Tragédia*** (1872) e ***Assim Falou Zaratustra*** (1883–1885). O Codex reúne **6 obras fundamentais** de Nietzsche com originais em alemão, traduções comentadas por IA e diagramas interativos.
 
 ## Biografia e Trajetória Intelectual
 
@@ -13,7 +13,7 @@ Problemas crônicos de saúde (enxaquecas severas, problemas de visão e insôni
 
 ## As Três Fases da Obra de Nietzsche
 
-| Fase | Período | Espírito dominante | Obras desta Edição II |
+| Fase | Período | Espírito dominante | Obras no Codex |
 | --- | --- | --- | --- |
 | **1. Juvenil (Estética)** | 1872–1876 | Filologia trágica, influência de Schopenhauer e Wagner | *O Nascimento da Tragédia* (1872) |
 | **2. Intermediária ([[espirito-livre\|Espírito Livre]])** | 1878–1882 | Ruptura com Wagner, elogio da ciência, crítica histórica | *Humano, Demasiado Humano* (1878) |

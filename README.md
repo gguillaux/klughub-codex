@@ -4,36 +4,36 @@
 
 Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem necessidade de bundler ou etapas complexas de compilação.
 
-## O que esta Edição IV (Platão, Nietzsche, Bergson & Hermenêutica) inclui
+## Acervo do Klughub Codex
 
-- **Edição I — Platão (4 diálogos · Original em Grego Antigo):**
-  - **Apologia de Sócrates** (`17a–42a`, Gutenberg `#1656` + Perseus OCT)
-  - **O Banquete** (`172a–223d`, Gutenberg `#1600` + Perseus OCT)
-  - **Fedro** (`227a–279c`, Gutenberg `#1636` + Perseus OCT)
-  - **A República** (`327a–621d`, Livros I–X, Gutenberg `#1497` + Perseus OCT)
-- **Edição II — Friedrich Nietzsche (6 obras · Original em Alemão):**
+- **Platão (4 diálogos · Original em Grego Antigo — Perseus OCT):**
+  - **Apologia de Sócrates** (`17a–42a` — **Texto Integral Bilíngue GRC + PT-BR**)
+  - **O Banquete** (`172a–223d` — **Texto Integral Bilíngue GRC + PT-BR**)
+  - **Fedro** (`227a–279c` — **Texto Integral Bilíngue GRC + PT-BR**)
+  - **A República** (`327a–621d`, Livros I–X)
+- **Friedrich Nietzsche (6 obras · Original em Alemão):**
   - **O Nascimento da Tragédia** (1872, Gutenberg `#7206`)
   - **Humano, Demasiado Humano** (1878, Gutenberg `#7207`)
   - **Assim Falou Zaratustra** (1883–1885, Gutenberg `#7205` — **81 capítulos integrais bilíngues DE + PT-BR**)
   - **Além do Bem e do Mal** (1886, Gutenberg `#7204`)
   - **Genealogia da Moral** (1887, Nietzsche Source `eKGWB/GM`)
-  - **Ecce Homo** (1888, Gutenberg `#7202`)
-- **Edição III — Henri Bergson (3 obras · Original em Francês):**
+  - **Ecce Homo** (1888, Gutenberg `#7202` — **Texto Integral Bilíngue DE + PT-BR**)
+- **Henri Bergson (3 obras · Original em Francês):**
   - **Matéria e Memória** (1896, Wikisource FR)
-  - **O Riso** (1900, Wikisource FR)
+  - **O Riso** (1900, Wikisource FR — **Texto Integral Bilíngue FR + PT-BR**)
   - **A Evolução Criadora** (1907, Wikisource FR)
-- **Edição IV — Hermenêutica: Schleiermacher & Dilthey (6 obras · Original em Alemão):**
-  - **Schleiermacher:** *Hermenêutica e Métodos de Tradução* (1813/1838), *Sobre a Religião* (1799, Zeno.org), *Monólogos* (1800, Zeno.org)
-  - **Dilthey:** *O Surgimento da Hermenêutica* (1900), *Introdução às Ciências do Espírito* (1883, Zeno.org), *A Construção do Mundo Histórico* (1910, Zeno.org)
+- **Hermenêutica: Schleiermacher & Dilthey (6 obras · Original em Alemão):**
+  - **Schleiermacher:** *Hermenêutica e Métodos de Tradução* (1813/1838, trechos canônicos), *Sobre a Religião* (1799, Zeno.org), *Monólogos* (1800, Zeno.org)
+  - **Dilthey:** *O Surgimento da Hermenêutica* (1900, trechos canônicos), *Introdução às Ciências do Espírito* (1883, Zeno.org), *A Construção do Mundo Histórico* (1910, Zeno.org — **Texto Integral Bilíngue DE + PT-BR**)
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
-  2. **Leitura Bilíngue (IA + Original):** trechos canônicos lado a lado entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
-  3. **Texto Integral (Domínio Público):** obras completas (**~880 mil palavras** somadas) com seletor de seções/livros e busca interna (e modo Lado a Lado automático quando há tradução integral em `data/translations/`).
-- **14 ilustrações / simuladores interativos em JS/SVG**:
+  2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
+  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 7 obras com tradução integral em `data/translations/`).
+- **15 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
   - Nietzsche: Balança Apolíneo × Dionisíaco, As 3 Fases Filosóficas (1872–1888), As Três Metamorfoses do Espírito, Inversão Genealógica dos Valores.
   - Bergson: Cone da Memória (SAB), Mecânico Enxertado sobre o Vivo (*O Riso*), Duração × Relógio & Árvore do *Élan Vital*.
-  - Hermenêutica: Círculo Hermenêutico & Métodos de Tradução (Schleiermacher), *Erklären* × *Verstehen* & Tríade *Erlebnis–Ausdruck–Verstehen* (Dilthey).
+  - Hermenêutica: Círculo Hermenêutico & Métodos de Tradução, Intuição–Sentimento–Individualidade (Schleiermacher), *Erklären* × *Verstehen* & Tríade *Erlebnis–Ausdruck–Verstehen* (Dilthey).
 - **Glossário filosófico interativo** com **60 conceitos** (Grego Antigo, Alemão, Francês e Latim) com busca sem acentos, modais inline e referências clicáveis (`[[termo]]`) dentro dos artigos, das notas bilíngues e dos quizzes.
 - **Instalar o app (PWA):** botão **Instalar o app** no final do menu à esquerda (dispara `beforeinstallprompt` em navegadores compatíveis ou exibe instruções passo a passo para Safari/iOS, Android e Desktop).
 - **Recursos de estudo e leitura**:
@@ -65,17 +65,19 @@ klughub-codex/
 │   ├── bilingual/               # 10 edições bilíngues comentadas (Original + PT-BR IA)
 │   └── sources/                 # 10 textos integrais em domínio público
 └── scripts/
-    ├── fetch_sources.py         # Baixa os 4 diálogos de Platão (Gutenberg EN)
-    ├── fetch_nietzsche.py       # Baixa as 6 obras de Nietzsche (Gutenberg DE + eKGWB/GM)
+    ├── build_plato_greek_sources.py # Reconstrói fontes integrais de Platão em Grego Antigo (Perseus OCT)
+    ├── fetch_sources.py         # Baixa os 4 diálogos de Platão (Gutenberg EN, referência)
+    ├── fetch_nietzsche.py       # Baixa e segmenta por capítulos as 6 obras de Nietzsche (DE)
     ├── build_bilingual.py       # Constrói bilíngues de Platão (Grego Antigo Perseus OCT)
     ├── build_bilingual_nietzsche.py # Constrói bilíngues de Nietzsche (Alemão Original)
     ├── build_articles_bundle.py # Atualiza data/articles.json após editar content/**/*.md
-    └── translate_gemini.py      # Pipeline opcional de tradução integral via Gemini (EN/DE → PT-BR)
+    ├── audit_codex.py           # Auditoria automatizada de integridade, parágrafos 1:1 e zero referências a edições
+    └── translate_gemini.py      # Pipeline de tradução integral via Gemini (GRC/DE/FR/EN → PT-BR)
 ```
 
-## Backlog · Próximas Edições
+## Backlog · Próximos Autores
 
-- **Edição V (Sugestões):** Aristóteles, Descartes, Schopenhauer ou Sexto Empírico.
+- **Em curadoria:** Aristóteles, Descartes, Schopenhauer ou Sexto Empírico.
 
 ## Como rodar localmente
 

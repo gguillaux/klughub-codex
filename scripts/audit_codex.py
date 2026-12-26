@@ -1,0 +1,187 @@
+#!/usr/bin/env python3
+"""Auditoria automatizada do Klughub Codex.
+
+Verifica:
+1. Zero referências residuais a 'Edição I/II/III/IV/V' ou 'site.edition'.
+2. Integridade de todos os caminhos em data/catalog.json.
+3. Cobertura de diagramas em 100% das obras (e ids válidos em js/visuals/index.js).
+4. Paridade 1:1 de parágrafos, zero '\\ufffd' e razão de comprimento saudável em data/bilingual/*.json.
+5. Paridade 1:1 de seções/parágrafos entre data/sources/*.json e data/translations/*.json.
+6. Zero títulos genéricos 'Seção N' e zero '\\ufffd' em data/sources/*.json.
+
+Uso:
+    python3 -B scripts/audit_codex.py
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def non_empty_paras(text: str) -> list[str]:
+    return [p.strip() for p in re.split(r"\n{2,}", text or "") if p.strip()]
+
+
+def main() -> int:
+    errors: list[str] = []
+    warnings: list[str] = []
+
+    # 1. Zero edition branding
+    ed_pat = re.compile(r"Edição [IVX]+|EDIÇÃO [IVX]+|site\.edition")
+    scan_paths: list[Path] = [
+        ROOT / "index.html",
+        ROOT / "data" / "catalog.json",
+        ROOT / "README.md",
+    ]
+    scan_paths.extend((ROOT / "js").rglob("*.js"))
+    scan_paths.extend((ROOT / "content").rglob("*.md"))
+    ed_hits = []
+    for p in scan_paths:
+        if not p.exists():
+            continue
+        txt = p.read_text(encoding="utf-8", errors="replace")
+        for ln, line in enumerate(txt.splitlines(), 1):
+            if ed_pat.search(line):
+                ed_hits.append(f"{p.relative_to(ROOT)}:{ln}: {line.strip()[:100]}")
+    if ed_hits:
+        errors.append(f"Referências residuais a 'Edição I/II/III/IV':\n  " + "\n  ".join(ed_hits))
+    else:
+        print("✓ [1/6] Zero referências a 'Edição I/II/III/IV/site.edition'")
+
+    # Load catalog + registered diagrams
+    cat = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
+    visuals_idx = (ROOT / "js" / "visuals" / "index.js").read_text(encoding="utf-8")
+    diag_ids = set(re.findall(r'id:\s*"([^"]+)"', visuals_idx))
+
+    # 2 & 3. Catalog paths + diagram coverage
+    missing_paths = []
+    missing_diags = []
+    for w in cat["works"]:
+        slug = w["slug"]
+        for key in ("contentPath", "bilingualPath", "sourcePath"):
+            rel = (w.get(key) or "").lstrip("./")
+            if not rel or not (ROOT / rel).exists():
+                missing_paths.append(f"{slug}.{key} -> {rel}")
+        diags = w.get("diagrams") or []
+        if not diags:
+            missing_diags.append(f"{slug}: sem diagrama")
+        for d in diags:
+            if d not in diag_ids:
+                missing_diags.append(f"{slug}: diagrama desconhecido '{d}'")
+        if w.get("hasFullTranslation"):
+            tpath = ROOT / "data" / "translations" / f"{slug}.json"
+            if not tpath.exists():
+                missing_paths.append(f"{slug}: hasFullTranslation=true mas {tpath.name} ausente")
+
+    if missing_paths:
+        errors.append("Caminhos ausentes:\n  " + "\n  ".join(missing_paths))
+    else:
+        print(f"✓ [2/6] Todos os caminhos de {len(cat['works'])} obras existem")
+
+    if missing_diags:
+        errors.append("Problemas de diagramas:\n  " + "\n  ".join(missing_diags))
+    else:
+        print(f"✓ [3/6] 100% das obras possuem diagramas válidos ({len(diag_ids)} registrados)")
+
+    # 4. Bilingual JSON checks
+    b_issues = []
+    total_pairs = 0
+    for w in cat["works"]:
+        slug = w["slug"]
+        b = json.loads((ROOT / "data" / "bilingual" / f"{slug}.json").read_text(encoding="utf-8"))
+        for sec in b.get("sections", []):
+            for i, pair in enumerate(sec.get("pairs", [])):
+                total_pairs += 1
+                orig = pair.get("original", "")
+                pt = pair.get("pt", "")
+                if "\ufffd" in orig or "\ufffd" in pt:
+                    b_issues.append(f"{slug}/{sec['id']}#{i}: contém '\\ufffd'")
+                po = non_empty_paras(orig)
+                pp = non_empty_paras(pt)
+                if len(po) != len(pp):
+                    b_issues.append(f"{slug}/{sec['id']}#{i}: parágrafos orig={len(po)} != pt={len(pp)}")
+                if len(orig) >= 60:
+                    ratio = len(pt) / len(orig)
+                    if not (0.75 <= ratio <= 1.75):
+                        b_issues.append(f"{slug}/{sec['id']}#{i}: ratio={ratio:.2f} fora de [0.75, 1.75]")
+    if b_issues:
+        errors.append("Problemas bilíngues:\n  " + "\n  ".join(b_issues))
+    else:
+        print(f"✓ [4/6] Todos os {total_pairs} pares bilíngues têm parágrafos 1:1, zero \\ufffd e razão saudável")
+
+    # 5. Full translations parity
+    tr_issues = []
+    tr_count = 0
+    for w in cat["works"]:
+        if not w.get("hasFullTranslation"):
+            continue
+        tr_count += 1
+        slug = w["slug"]
+        src = json.loads((ROOT / "data" / "sources" / f"{slug}.json").read_text(encoding="utf-8"))
+        tr = json.loads((ROOT / "data" / "translations" / f"{slug}.json").read_text(encoding="utf-8"))
+        src_secs = {s["id"]: s for s in src["sections"]}
+        tr_secs = {s["id"]: s for s in tr["sections"]}
+        if set(src_secs) != set(tr_secs):
+            tr_issues.append(f"{slug}: seções divergentes src={len(src_secs)} tr={len(tr_secs)}")
+            continue
+        total_orig_chars = 0
+        total_pt_chars = 0
+        for sid, ss in src_secs.items():
+            ts = tr_secs[sid]
+            if len(ss["paragraphs"]) != len(ts["paragraphs"]):
+                tr_issues.append(f"{slug}/{sid}: parágrafos src={len(ss['paragraphs'])} != tr={len(ts['paragraphs'])}")
+                continue
+            for pi, (op, pp) in enumerate(zip(ss["paragraphs"], ts["paragraphs"])):
+                total_orig_chars += len(op)
+                total_pt_chars += len(pp)
+                if "\ufffd" in pp:
+                    tr_issues.append(f"{slug}/{sid}#{pi}: contém '\\ufffd'")
+                if op.strip() and not pp.strip():
+                    tr_issues.append(f"{slug}/{sid}#{pi}: tradução vazia")
+        ratio = total_pt_chars / max(total_orig_chars, 1)
+        if not (0.75 <= ratio <= 1.75):
+            warnings.append(f"{slug}: razão global tradução integral = {ratio:.2f}")
+        print(f"   • {slug:32} | {len(tr_secs):2} seções | ratio={ratio:.2f}")
+
+    if tr_issues:
+        errors.append("Problemas em traduções integrais:\n  " + "\n  ".join(tr_issues))
+    else:
+        print(f"✓ [5/6] Todas as {tr_count} traduções integrais têm paridade 1:1 com data/sources/")
+
+    # 6. Full sources hygiene
+    s_issues = []
+    for w in cat["works"]:
+        slug = w["slug"]
+        src = json.loads((ROOT / "data" / "sources" / f"{slug}.json").read_text(encoding="utf-8"))
+        for sec in src.get("sections", []):
+            if sec.get("title", "").startswith("Seção "):
+                s_issues.append(f"{slug}/{sec['id']}: título genérico '{sec['title']}'")
+            if any("\ufffd" in p for p in sec.get("paragraphs", [])):
+                s_issues.append(f"{slug}/{sec['id']}: contém '\\ufffd'")
+    if s_issues:
+        errors.append("Problemas em data/sources/:\n  " + "\n  ".join(s_issues))
+    else:
+        print(f"✓ [6/6] Todas as {len(cat['works'])} fontes têm títulos reais e zero \\ufffd")
+
+    if warnings:
+        print("\nAvisos:")
+        for warn in warnings:
+            print("  ⚠", warn)
+
+    if errors:
+        print("\nERROS ENCONTRADOS:")
+        for err in errors:
+            print("  ✗", err)
+        return 1
+
+    print("\n🎉 Auditoria Klughub Codex concluída sem erros!")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

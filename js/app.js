@@ -20,6 +20,7 @@ const state = {
   articlesBundlePromise: null,
   tocObserver: null,
   renderSeq: 0,
+  homeFilter: "all",
   expanded: loadTreeState(),
   activeReaderNav: null,
   deferredInstallPrompt: null,
@@ -265,11 +266,15 @@ function renderSidebar(route) {
                     <a href="#/obra/${escapeHtml(w.slug)}" class="nav-sublink${activeTab === "estudo" ? " active" : ""}">Estudo &amp; Análise</a>
                   </li>
                   <li>
-                    <a href="#/obra/${escapeHtml(w.slug)}/leitura" class="nav-sublink${activeTab === "leitura" ? " active" : ""}">Leitura Bilíngue (IA)</a>
+                    <a href="#/obra/${escapeHtml(w.slug)}/leitura" class="nav-sublink${activeTab === "leitura" ? " active" : ""}">Passagens Bilíngues</a>
                   </li>
-                  <li>
-                    <a href="#/obra/${escapeHtml(w.slug)}/integral" class="nav-sublink${activeTab === "integral" ? " active" : ""}">Texto Integral</a>
-                  </li>
+                  ${
+                    w.isExcerptOnly
+                      ? ""
+                      : `<li>
+                          <a href="#/obra/${escapeHtml(w.slug)}/integral" class="nav-sublink${activeTab === "integral" ? " active" : ""}">${w.hasFullTranslation ? "Texto Integral ★" : "Texto Integral"}</a>
+                        </li>`
+                  }
                 </ul>
               </li>
             `;
@@ -488,7 +493,7 @@ function appendFooter(view) {
   footer.className = "site-footer";
   footer.innerHTML = `
     <div>
-      <strong>${escapeHtml(state.catalog.site.name)}</strong> · ${escapeHtml(state.catalog.site.edition)} · Licença MIT
+      <strong>${escapeHtml(state.catalog.site.name)}</strong> · ${escapeHtml(state.catalog.site.collectionLabel || "Acervo Filosófico")} · Licença MIT
     </div>
     <div class="site-footer-links">
       <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer">YouTube @klughub</a>
@@ -520,15 +525,23 @@ function renderWorkCardsGrid(works) {
                 <span class="work-card-steph">${escapeHtml(w.stephanusRange || w.structureLabel || w.date)}</span>
               </div>
               <h3><a href="#/obra/${escapeHtml(w.slug)}">${escapeHtml(w.title)}</a></h3>
-              <div class="work-card-meta">${escapeHtml(w.date)} · ${escapeHtml(w.difficulty)} · ~${w.readTimeMinutes} min</div>
+              <div class="work-card-meta">
+                <span>${escapeHtml(w.date)} · ${escapeHtml(w.difficulty)} · ~${w.readTimeMinutes} min</span>
+                ${w.hasFullTranslation ? `<span class="badge-integral">Integral Bilíngue</span>` : ""}
+                ${w.isExcerptOnly ? `<span class="badge-excerpt">Trechos Canônicos</span>` : ""}
+              </div>
               <p class="work-card-desc">${escapeHtml(w.summary)}</p>
               <div class="tag-row">
                 ${w.themes.slice(0, 4).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("")}
               </div>
               <div class="work-card-actions">
                 <a href="#/obra/${escapeHtml(w.slug)}" class="btn btn-primary btn-sm">Estudar</a>
-                <a href="#/obra/${escapeHtml(w.slug)}/leitura" class="btn btn-secondary btn-sm">Bilíngue (IA)</a>
-                <a href="#/obra/${escapeHtml(w.slug)}/integral" class="btn btn-ghost btn-sm">Integral</a>
+                <a href="#/obra/${escapeHtml(w.slug)}/leitura" class="btn btn-secondary btn-sm">Passagens Bilíngues</a>
+                ${
+                  w.isExcerptOnly
+                    ? ""
+                    : `<a href="#/obra/${escapeHtml(w.slug)}/integral" class="btn btn-ghost btn-sm">${w.hasFullTranslation ? "Integral Bilíngue" : "Integral"}</a>`
+                }
               </div>
             </article>
           `
@@ -538,22 +551,75 @@ function renderWorkCardsGrid(works) {
   `;
 }
 
+function getFilteredWorksForHome(filterKey) {
+  const philMap = new Map(state.catalog.philosophers.map((p) => [p.slug, p]));
+  return state.catalog.works.filter((w) => {
+    if (filterKey === "all") return true;
+    if (filterKey === "full") return Boolean(w.hasFullTranslation);
+    if (filterKey.startsWith("lang:")) {
+      const code = filterKey.slice(5);
+      const phil = philMap.get(w.philosopher);
+      return phil?.languageCode === code;
+    }
+    if (filterKey.startsWith("phil:")) {
+      return w.philosopher === filterKey.slice(5);
+    }
+    return true;
+  });
+}
+
+function buildHomeCatalogHtml(filterKey) {
+  const activePhils = state.catalog.philosophers.filter((p) => p.status === "active");
+  const filteredWorks = getFilteredWorksForHome(filterKey);
+  const sections = activePhils
+    .map((phil) => {
+      const works = filteredWorks.filter((w) => w.philosopher === phil.slug);
+      if (works.length === 0) return "";
+      const langLabel = phil.languageLabel ? ` · ${phil.languageLabel}` : "";
+      const desc = phil.homeSummary || phil.summary || "";
+      return `
+        <section class="home-phil-section">
+          <div class="section-head">
+            <h2><a href="#/filosofo/${escapeHtml(phil.slug)}" style="color:inherit;text-decoration:none;">${escapeHtml(phil.name)}${escapeHtml(langLabel)}</a></h2>
+            <p>${escapeHtml(desc)}</p>
+          </div>
+          ${renderWorkCardsGrid(works)}
+        </section>
+      `;
+    })
+    .filter(Boolean)
+    .join("");
+
+  if (!sections) {
+    return `<div class="state-box">Nenhuma obra encontrada para este filtro.</div>`;
+  }
+  return sections;
+}
+
 function renderHome(view) {
   view.classList.add("wide");
   renderToc([]);
   document.title = "Klughub Codex — Wiki Moderna e Didática de Filosofia";
 
   const totalWords = state.catalog.works.reduce((sum, w) => sum + (w.wordCountEn || 0), 0);
-  const platoWorks = state.catalog.works.filter((w) => w.philosopher === "platao");
-  const nietzscheWorks = state.catalog.works.filter((w) => w.philosopher === "nietzsche");
-  const bergsonWorks = state.catalog.works.filter((w) => w.philosopher === "bergson");
-  const hermeneuticsWorks = state.catalog.works.filter(
-    (w) => w.philosopher === "schleiermacher" || w.philosopher === "dilthey"
-  );
+  const fullTranslatedCount = state.catalog.works.filter((w) => w.hasFullTranslation).length;
+  const activePhils = state.catalog.philosophers.filter((p) => p.status === "active");
+
+  const filterPills = [
+    { key: "all", label: `Todos (${state.catalog.works.length})` },
+    { key: "full", label: `Integral Bilíngue (${fullTranslatedCount})` },
+    { key: "lang:grc", label: "Grego Antigo" },
+    { key: "lang:de", label: "Alemão" },
+    { key: "lang:fr", label: "Francês" },
+    ...activePhils.map((p) => ({
+      key: `phil:${p.slug}`,
+      label: p.name.split(" ").slice(-1)[0],
+    })),
+  ];
 
   view.innerHTML = `
     <section class="hero">
-      <span class="hero-eyebrow">${escapeHtml(state.catalog.site.edition)} · Canal @klughub</span>
+      <span class="hero-eyebrow">Acervo de Filosofia · Canal @klughub</span>
       <h1>Filosofia clássica e moderna, lida na fonte e explicada com clareza.</h1>
       <p class="hero-lead">
         O <strong>Klughub Codex</strong> é uma wiki didática em português para ler clássicos em domínio público no idioma original
@@ -561,57 +627,39 @@ function renderHome(view) {
         e manipular diagramas filosóficos interativos.
       </p>
       <div class="hero-actions">
-        <a href="#/obra/apologia-de-socrates" class="btn btn-primary">Começar por Platão →</a>
+        <a href="#/obra/apologia-de-socrates/integral" class="btn btn-primary">Apologia Integral (GRC + PT) →</a>
         <a href="#/obra/assim-falou-zaratustra/integral" class="btn btn-secondary">Zaratustra Integral</a>
         <a href="#/filosofo/bergson" class="btn btn-ghost">Explorar Bergson</a>
       </div>
       <div class="hero-stats">
         <div class="stat">
           <span class="stat-value">${state.catalog.works.length}</span>
-          <span class="stat-label">Obras (5 filósofos, 3 idiomas)</span>
+          <span class="stat-label">Obras (${activePhils.length} filósofos, 3 idiomas)</span>
         </div>
         <div class="stat">
           <span class="stat-value">${Math.round(totalWords / 1000)} mil</span>
           <span class="stat-label">Palavras em domínio público</span>
         </div>
         <div class="stat">
-          <span class="stat-value">${DIAGRAM_CATALOG.length}</span>
-          <span class="stat-label">Diagramas interativos em JS/SVG</span>
+          <span class="stat-value">${fullTranslatedCount}</span>
+          <span class="stat-label">Livros integrais bilíngues</span>
         </div>
         <div class="stat">
-          <span class="stat-value">${state.glossary.terms.length}</span>
-          <span class="stat-label">Conceitos no glossário</span>
+          <span class="stat-value">${DIAGRAM_CATALOG.length}</span>
+          <span class="stat-label">Diagramas interativos em JS/SVG</span>
         </div>
       </div>
     </section>
 
-    <div class="section-head">
-      <h2>Edição I · Platão (Grego Antigo)</h2>
-      <p>Quatro diálogos fundamentais com original politônico (Burnet/Perseus) e tradução comentada.</p>
+    <div class="home-filters" role="group" aria-label="Filtrar obras por filósofo ou idioma">
+      ${filterPills
+        .map(
+          (fp) => `<button type="button" class="filter-pill" data-home-filter="${escapeHtml(fp.key)}" aria-pressed="${state.homeFilter === fp.key}">${escapeHtml(fp.label)}</button>`
+        )
+        .join("")}
     </div>
 
-    ${renderWorkCardsGrid(platoWorks)}
-
-    <div class="section-head">
-      <h2>Edição II · Friedrich Nietzsche (Alemão)</h2>
-      <p>Seis obras essenciais com original em alemão, tradução comentada e <em>Assim Falou Zaratustra</em> integral bilíngue.</p>
-    </div>
-
-    ${renderWorkCardsGrid(nietzscheWorks)}
-
-    <div class="section-head">
-      <h2>Edição III · Henri Bergson (Francês)</h2>
-      <p>Três obras centrais da filosofia do tempo, da memória e do cômico com originais em francês (Wikisource FR) e simuladores interativos.</p>
-    </div>
-
-    ${renderWorkCardsGrid(bergsonWorks)}
-
-    <div class="section-head">
-      <h2>Edição IV · Hermenêutica — Schleiermacher &amp; Dilthey (Alemão)</h2>
-      <p>A arte de interpretar e traduzir: círculo hermenêutico, métodos de tradução e as Ciências do Espírito (<em>Geisteswissenschaften</em>).</p>
-    </div>
-
-    ${renderWorkCardsGrid(hermeneuticsWorks)}
+    <div id="home-catalog-mount">${buildHomeCatalogHtml(state.homeFilter)}</div>
 
     <div class="feature-split">
       <section class="feature-card klughub">
@@ -642,6 +690,17 @@ function renderHome(view) {
       </section>
     </div>
   `;
+  const catalogMount = view.querySelector("#home-catalog-mount");
+  view.querySelectorAll("[data-home-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      state.homeFilter = btn.dataset.homeFilter;
+      view.querySelectorAll("[data-home-filter]").forEach((b) => {
+        b.setAttribute("aria-pressed", String(b === btn));
+      });
+      if (catalogMount) catalogMount.innerHTML = buildHomeCatalogHtml(state.homeFilter);
+    });
+  });
+
   appendFooter(view);
 }
 
@@ -726,15 +785,20 @@ async function renderWork(view, slug, tab, sectionId, seq) {
     return;
   }
 
+  if (work.isExcerptOnly && tab === "integral") {
+    tab = "leitura";
+  }
+
   view.classList.toggle("wide", tab !== "estudo");
   document.title = `${work.title} — Klughub Codex`;
 
   const phil = state.catalog.philosophers.find((p) => p.slug === work.philosopher);
   const philName = phil ? phil.name : (work.authorName || "Filosofia");
   const refBadge = work.stephanusRange ? `Stephanus ${work.stephanusRange}` : (work.structureLabel || work.date);
-  const sourceBadge = work.sourceBadge || (work.gutenbergId ? `Gutenberg #${work.gutenbergId}` : "Edição Crítica (DE)");
+  const sourceBadge = work.sourceBadge || (work.gutenbergId ? `Gutenberg #${work.gutenbergId}` : "Fonte Crítica (DE)");
   const origUrl = work.originalTextUrl || work.greekRepoUrl;
   const origLabel = work.originalTextLabel || "Texto original";
+  const integralTabLabel = work.hasFullTranslation ? "Texto Integral (Bilíngue)" : "Texto Integral (Original)";
 
   view.innerHTML = `
     <nav class="breadcrumbs" aria-label="Caminho">
@@ -748,6 +812,8 @@ async function renderWork(view, slug, tab, sectionId, seq) {
         <span class="badge-eyebrow" style="color:${escapeHtml(work.accent)}; border-color:${escapeHtml(work.accent)}44;">${escapeHtml(work.period)}</span>
         <span class="work-card-steph">${escapeHtml(refBadge)}</span>
         <span class="work-card-steph">${escapeHtml(sourceBadge)}</span>
+        ${work.hasFullTranslation ? `<span class="badge-integral">Integral Bilíngue</span>` : ""}
+        ${work.isExcerptOnly ? `<span class="badge-excerpt">Trechos Canônicos</span>` : ""}
       </div>
       <h1>${escapeHtml(work.title)}</h1>
       <p class="work-subtitle">${escapeHtml(work.greekTitle)} · ${escapeHtml(work.englishTitle)}</p>
@@ -761,8 +827,12 @@ async function renderWork(view, slug, tab, sectionId, seq) {
 
     <div class="tabs" role="tablist" aria-label="Modos de estudo da obra">
       <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "estudo"}" tabindex="${tab === "estudo" ? "0" : "-1"}" data-tab="estudo">Estudo &amp; Análise</button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "leitura"}" tabindex="${tab === "leitura" ? "0" : "-1"}" data-tab="leitura">Leitura Bilíngue (IA + Original)</button>
-      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "integral"}" tabindex="${tab === "integral" ? "0" : "-1"}" data-tab="integral">Texto Integral (Domínio Público)</button>
+      <button type="button" class="tab-btn" role="tab" aria-selected="${tab === "leitura"}" tabindex="${tab === "leitura" ? "0" : "-1"}" data-tab="leitura">Passagens Bilíngues (IA + Original)</button>
+      ${
+        work.isExcerptOnly
+          ? ""
+          : `<button type="button" class="tab-btn" role="tab" aria-selected="${tab === "integral"}" tabindex="${tab === "integral" ? "0" : "-1"}" data-tab="integral">${escapeHtml(integralTabLabel)}</button>`
+      }
     </div>
 
     <div id="work-tab-panel" role="tabpanel"></div>
@@ -857,7 +927,7 @@ function buildPhilosopherWorksSection(phil) {
   if (Array.isArray(phil.plannedWorks) && phil.plannedWorks.length > 0) {
     return `
       <section class="profile-works-section">
-        <h2>Obras planejadas (${escapeHtml(phil.plannedEdition || "Backlog")})</h2>
+        <h2>Obras planejadas (${escapeHtml(phil.plannedLabel || "Roteiro")})</h2>
         <div class="cards-grid">
           ${phil.plannedWorks
             .map(

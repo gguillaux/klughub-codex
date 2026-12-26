@@ -1,4 +1,4 @@
-// Registro unificado das 14 ilustrações interativas em JavaScript/SVG
+// Registro unificado das 15 ilustrações interativas em JavaScript/SVG
 // (Platão, Nietzsche, Bergson, Schleiermacher & Dilthey)
 
 import { mountTrialDiagram } from "./trial.js";
@@ -14,6 +14,7 @@ import { mountMemoryConeDiagram } from "./memory-cone.js";
 import { mountComicMechanismDiagram } from "./comic-mechanism.js";
 import { mountDureeElanDiagram } from "./duree-elan.js";
 import { mountHermeneuticCircleDiagram } from "./hermeneutic-circle.js";
+import { mountSchleiermacherIntuitionDiagram } from "./schleiermacher-intuition.js";
 import { mountErklarenVerstehenDiagram } from "./erklaren-verstehen.js";
 
 export const DIAGRAM_MOUNTERS = {
@@ -30,6 +31,7 @@ export const DIAGRAM_MOUNTERS = {
   "comic-mechanism": mountComicMechanismDiagram,
   "duree-elan": mountDureeElanDiagram,
   "hermeneutic-circle": mountHermeneuticCircleDiagram,
+  "intuition-feeling": mountSchleiermacherIntuitionDiagram,
   "erklaren-verstehen": mountErklarenVerstehenDiagram,
 };
 
@@ -124,6 +126,13 @@ export const DIAGRAM_CATALOG = [
     workSlug: "hermeneutica-e-traducao",
     workTitle: "Schleiermacher · Hermenêutica",
     description: "Espiral interativa todo–parte (eixos gramatical e psicológico) e espectro entre estrangeirização e domesticação.",
+  },
+  {
+    id: "intuition-feeling",
+    title: "Intuição, Sentimento & Individualidade",
+    workSlug: "sobre-a-religiao",
+    workTitle: "Schleiermacher · Sobre a Religião & Monólogos",
+    description: "Triângulo conceitual interativo ligando Anschauung (intuição do Universo), Gefühl (sentimento) e Eigentümlichkeit (individualidade).",
   },
   {
     id: "erklaren-verstehen",

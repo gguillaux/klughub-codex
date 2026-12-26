@@ -377,6 +377,54 @@ def build_monologos() -> dict:
                 }
             ],
         },
+        {
+            "id": "juventude-e-liberdade",
+            "title": "V. Juventude e Velhice: O Espírito que Não Envelhece",
+            "stephanus": "V. Jugend und Alter",
+            "summary": "A defesa apaixonada da vitalidade interior contra a resignação do hábito e do conformismo.",
+            "pairs": [
+                {
+                    "stephanus": "V. Jugend und Alter, §1",
+                    "speaker": "Schleiermacher",
+                    "original": sec_paras(slug, "jugend-und-alter")[0],
+                    "pt": (
+                        "Assim como o badalar dos relógios me conta as horas e o curso do sol me conta os anos, assim vivo eu, bem o sei, sempre mais perto da morte. "
+                        "Mas também da velhice? também da velhice fraca e embotada, sobre a qual todos se queixam tão amargamente quando, sem perceberem, lhes desapareceu o prazer da alegre juventude "
+                        "e o sentimento altivo da saúde e da plenitude interiores? Por que deixam desaparecer o tempo dourado e dobram suspirando a nuca sob o jugo que eles mesmos escolheram?\n\n"
+                        "Também eu acreditei outrora que já não convinham ao homem maduro os direitos da juventude; quis caminhar mais silencioso e ponderado, e pela sábia decisão da renúncia "
+                        "preparar-me para um tempo mais sombrio. Mas os limites estreitos não quiseram bastar ao espírito, e logo me arrependi da vida atrofiada e sóbria. "
+                        "Então, ao primeiro chamado, regressou a amável juventude, e desde então me mantém sempre abraçado com braços protetores.\n\n"
+                        "Agora, se eu soubesse que ela me fugiria como fogem os tempos, eu antes me lançaria em breve voluntariamente ao encontro da morte, para que o temor do mal inevitável "
+                        "não me amargue todo bem, até que eu finalmente merecesse por uma existência incapaz um fim ainda pior."
+                    ),
+                    "note": "Um hino ético à liberdade interior: a verdadeira juventude não é cronológica, mas a fidelidade criativa do espírito à sua própria vida."
+                }
+            ],
+        },
+        {
+            "id": "acao-e-mundo",
+            "title": "III. Visão de Mundo: Além da Lamentação e da Ilusão",
+            "stephanus": "III. Weltansicht",
+            "summary": "Schleiermacher critica tanto o pessimismo saudosista da velhice quanto o otimismo ingênuo que foge à verdade do mundo.",
+            "pairs": [
+                {
+                    "stephanus": "III. Weltansicht, §1",
+                    "speaker": "Schleiermacher",
+                    "original": sec_paras(slug, "weltansicht")[0],
+                    "pt": (
+                        "À sombria velhice, dizem eles, é permitido dar espaço apenas a lamentações sobre o mundo: seria perdoável se o olhar preferisse voltar-se para trás, "
+                        "ao tempo melhor da plena força da própria vida. A alegre juventude deveria sorrir contente para o mundo, aproveitar o que existe sem dar atenção ao que falta "
+                        "e confiar de bom grado nas doces ilusões da esperança. Mas a verdade só veria, só saberia julgar o mundo, aquele que se mantivesse feliz num meio seguro entre os dois, "
+                        "sem lamentar em vão nem esperar enganosamente.\n\n"
+                        "No entanto, tal tranquilidade é apenas a transição insensata da esperança para o desprezo; e o discurso de tal sabedoria é apenas o eco abafado dos passos "
+                        "contidos de bom grado com que deslizam da juventude para a velhice; tal contentamento é apenas o engano de uma cortesia invertida, que não quer parecer insultar "
+                        "o mundo que logo o abandonará, e muito menos dar de repente razão contra si mesmo; tal elogio é vaidade que se envergonha do seu erro, esquecimento que já não sabe "
+                        "o que desejava no instante anterior, e espírito indolente ao qual, quando é preciso esforço, antes basta a pobreza."
+                    ),
+                    "note": "A franqueza crítica dos *Monólogos*: a autocompreensão exige recusar tanto o cinismo resignado quanto a adulação acomodada do presente."
+                }
+            ],
+        },
     ]
     return d
 
@@ -542,6 +590,53 @@ def build_introducao_ciencias() -> dict:
                 }
             ],
         },
+        {
+            "id": "epistemologia-ciencias-espirito",
+            "title": "A Necessidade de Uma Fundamentação Epistemológica",
+            "stephanus": "Erstes Buch, XIX",
+            "summary": "Dilthey explica por que une teoria do conhecimento e lógica dentro das ciências humanas.",
+            "pairs": [
+                {
+                    "stephanus": "Erstes Buch, XIX, §4",
+                    "speaker": "Dilthey",
+                    "original": sec_paras(slug, "xix-die-notwendigkeit-einer-erkenntnistheoretischen-gr")[3],
+                    "pt": (
+                        "Uma tal fundamentação das ciências do espírito deve, se quiser alcançar seu objetivo, distinguir-se em dois pontos dos trabalhos anteriores de natureza aparentada. "
+                        "Ela vincula entre si teoria do conhecimento e lógica e prepara assim a solução da tarefa que no ensino escolar é designada como enciclopédia e metodologia. "
+                        "Mas, por outro lado, restringe seu problema ao domínio das ciências do espírito."
+                    ),
+                    "note": "Em vez de importar um método único da física, Dilthey busca uma metodologia própria para a história, o direito, a arte e a filosofia."
+                }
+            ],
+        },
+        {
+            "id": "relacao-com-natureza",
+            "title": "A Unidade Psicofísica entre Espírito e Natureza",
+            "stephanus": "Erstes Buch, III",
+            "summary": "Por que as ciências do espírito não ignoram a biologia nem a física: o ser humano age como unidade psicofísica no mundo material.",
+            "pairs": [
+                {
+                    "stephanus": "Erstes Buch, III, §2",
+                    "speaker": "Dilthey",
+                    "original": sec_paras(slug, "iii-das-verhaltnis-dieses-ganzen-zu-dem-der-naturwisse")[2],
+                    "pt": (
+                        "Se se imaginassem seres puramente espirituais num reino de pessoas composto apenas por eles, seu surgimento, sua conservação e seu desenvolvimento, "
+                        "assim como seu desaparecimento (quaisquer que fossem as representações que se formassem do pano de fundo do qual emergiriam e ao qual retornariam), "
+                        "estariam ligados a condições de espécie espiritual; seu bem-estar fundar-se-ia em sua posição diante do mundo espiritual; sua ligação entre si e suas ações mútuas "
+                        "se realizariam por meios puramente espirituais, e os efeitos duradouros de suas ações seriam de espécie puramente espiritual; até mesmo seu recolhimento do reino das pessoas "
+                        "teria sua razão no espiritual. O sistema de tais indivíduos seria conhecido em ciências puras do espírito.\n\n"
+                        "Na realidade, porém, um indivíduo nasce, conserva-se e desenvolve-se com base nas funções do organismo animal e em suas relações com o curso natural circundante; "
+                        "seu sentimento de vida funda-se, ao menos em parte, nessas funções; suas impressões são condicionadas pelos órgãos dos sentidos e pelas afecções que recebem do mundo exterior; "
+                        "a riqueza e a mobilidade de suas representações, bem como a força e a direção de seus atos de vontade, encontramo-las frequentemente dependentes de alterações em seu sistema nervoso. "
+                        "Seu impulso volitivo faz as fibras musculares contraírem-se, e assim uma ação para o exterior está ligada a alterações nas relações de posição das partículas do organismo; "
+                        "êxitos duradouros de suas ações de vontade existem apenas sob a forma de alterações no interior do mundo material.\n\n"
+                        "Assim, a vida espiritual de um ser humano é apenas uma parte separável por abstração da unidade vital psicofísica sob a qual se apresenta uma existência e uma vida humanas. "
+                        "O sistema dessas unidades vitais é a realidade que constitui o objeto das ciências histórico-sociais."
+                    ),
+                    "note": "Dilthey rejeita o dualismo metafísico ingênuo: as [[geisteswissenschaften|Ciências do Espírito]] partem da **unidade vital psicofísica** real do ser humano."
+                }
+            ],
+        },
     ]
     return d
 
@@ -581,21 +676,63 @@ def build_construcao_mundo_historico() -> dict:
             "id": "objetivacao-da-vida",
             "title": "A Objetivação da Vida e o Espírito Objetivo",
             "stephanus": "Capítulo III, 2.3",
-            "summary": "Como a plenitude da vida humana se expressa em costumes, línguas, sistemas culturais e épocas históricas.",
+            "summary": "Como cada palavra, gesto, obra de arte e instituição torna compreensível o mundo histórico que habitamos.",
             "pairs": [
                 {
-                    "stephanus": "Capítulo III, 2.3, §2",
+                    "stephanus": "Capítulo III, 2.3",
                     "speaker": "Dilthey",
-                    "original": sec_paras(slug, "3-die-objektivation-des-lebens")[2],
+                    "original": find_para(slug, "3-die-objektivation-des-lebens", "Erfassen wir die Summe aller Leistungen"),
                     "pt": (
-                        "No compreender faz-se valer uma outra propriedade da objetivação da vida, que determina tanto a articulação por parentesco quanto a direção da generalização. "
-                        "A objetivação da vida contém em si uma multiplicidade de ordens articuladas. Desde a distinção das raças, descendo até a diversidade dos modos de expressão "
-                        "e dos costumes numa comunidade popular e mesmo numa cidade do interior, percorre uma articulação natural de diferenças espirituais.\n\n"
-                        "Diferenciações de outra espécie surgem depois nos sistemas culturais, outras separam as épocas umas das outras — em suma: "
-                        "muitas linhas, que delimitam círculos de vida aparentada sob algum ponto de vista, atravessam o mundo do espírito objetivo e se cruzam nele. "
-                        "Em inúmeras nuances manifesta-se a plenitude da vida e é compreendida através da recorrência dessas diferenças."
+                        "Se apreendermos a soma de todas as realizações da compreensão, abre-se nela, frente à subjetividade da vivência, a objetivação da vida. "
+                        "Ao lado da vivência, a intuição da objetividade da vida, de sua exteriorização em múltiplas conexões estruturais, torna-se fundamento das ciências do espírito. "
+                        "O indivíduo, as comunidades e as obras nas quais vida e espírito se depositaram formam o reino exterior do espírito.\n\n"
+                        "Essas manifestações da vida, tal como se apresentam à compreensão no mundo exterior, estão como que incrustadas na conexão da natureza. "
+                        "Sempre nos cerca essa grande realidade exterior do espírito. Ela é uma realização do espírito no mundo sensível, desde a expressão fugaz até o domínio secular de uma constituição ou de um código de leis.\n\n"
+                        "Cada manifestação singular da vida representa, no reino desse espírito objetivo, algo comum. Cada palavra, cada frase, cada gesto ou fórmula de cortesia, cada obra de arte e cada ato histórico "
+                        "só são compreensíveis porque uma comunidade une quem neles se expressa com quem compreende; o indivíduo vivencia, pensa e age sempre numa esfera de comunidade, e somente nela compreende. "
+                        "Tudo o que é compreendido traz em si como que a marca do conhecido a partir de tal comunidade. Vivemos nessa atmosfera, ela nos envolve constantemente. Estamos mergulhados nela. "
+                        "Estamos em toda parte em casa nesse mundo histórico e compreendido, compreendemos o sentido e o significado de tudo isso, nós mesmos estamos tecidos nessas comunidades."
                     ),
                     "note": "Eis o ciclo maduro da hermenêutica diltheyana: [[erlebnis|Erlebnis]] → [[ausdruck|Ausdruck]] (objetivação da vida) → [[verstehen|Verstehen]]. Veja o diagrama interativo na aba de estudo!"
+                }
+            ],
+        },
+        {
+            "id": "apreensao-objetiva",
+            "title": "Do Conceito de Volta à Vivência",
+            "stephanus": "Capítulo III, 1",
+            "summary": "Como o pensamento conceitual nas ciências do espírito sempre retorna à plenitude viva da experiência.",
+            "pairs": [
+                {
+                    "stephanus": "Capítulo III, 1",
+                    "speaker": "Dilthey",
+                    "original": find_para(slug, "1-das-gegenstandliche-auffassen", "Verhältnis der Vertretung"),
+                    "pt": (
+                        "A relação de representação estende-se a toda a conexão discursiva do pensamento na apreensão objetiva, pois esta se realiza por meio do juízo. "
+                        "O dado em sua intuitividade concreta e o mundo de representações que o retrata são representados, em toda forma do pensamento discursivo, por um sistema de relações de elementos fixos do pensamento.\n\n"
+                        "E a isso corresponde, em direção inversa, que ao retornar ao objeto este, em toda a plenitude de sua existência intuitiva, confirma e verifica o juízo ou o conceito. "
+                        "Precisamente para as ciências do espírito é de especial importância que todo o frescor e toda a força da vivência retornem então diretamente ou na direção que vai da compreensão para o vivenciar. "
+                        "Na relação de representação está contido que, dentro de certos limites, o dado e o pensado discursivamente são permutáveis."
+                    ),
+                    "note": "O conceito nas humanidades não substitui a [[erlebnis|vivência]]: ele precisa retornar a ela para ser verificado."
+                }
+            ],
+        },
+        {
+            "id": "mundo-espiritual-acao",
+            "title": "O Mundo Histórico como Conexão Efetiva",
+            "stephanus": "Capítulo III, 4",
+            "summary": "A síntese final: é no entrecruzamento entre vivência, objetivação e compreensão que nasce o objeto da história.",
+            "pairs": [
+                {
+                    "stephanus": "Capítulo III, 4",
+                    "speaker": "Dilthey",
+                    "original": sec_paras(slug, "4-die-geistige-welt-als-wirkungszusammenhang")[0],
+                    "pt": (
+                        "Assim se nos abre, no vivenciar e no compreender, por meio da objetivação da vida, o mundo espiritual. "
+                        "E determinar mais de perto esse mundo do espírito — tanto o mundo histórico quanto o social — segundo sua essência como objeto das ciências do espírito deve ser agora a tarefa."
+                    ),
+                    "note": "Formulação sintética do projeto diltheyano: a história como **conexão efetiva** (*Wirkungszusammenhang*) viva e interpretável."
                 }
             ],
         },

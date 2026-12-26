@@ -39,6 +39,36 @@
           "note": "Nascimento sistemático da distinção entre [[geisteswissenschaften|Geisteswissenschaften]] ([[verstehen|Verstehen]]) e Naturwissenschaften ([[erklaren|Erklären]])."
         }
       ]
+    },
+    {
+      "id": "epistemologia-ciencias-espirito",
+      "title": "A Necessidade de Uma Fundamentação Epistemológica",
+      "stephanus": "Erstes Buch, XIX",
+      "summary": "Dilthey explica por que une teoria do conhecimento e lógica dentro das ciências humanas.",
+      "pairs": [
+        {
+          "stephanus": "Erstes Buch, XIX, §4",
+          "speaker": "Dilthey",
+          "original": "Eine solche Grundlegung der Geisteswissenschaften muß sich, wenn sie ihr Ziel erreichen will, in zwei Punkten von den bisherigen Arbeiten verwandter Art unterscheiden. Sie verknüpft Erkenntnistheorie und Logik miteinander und bereitet so die Lösung der Aufgabe vor, welche im Schulbetrieb als Enzyklopädie und Methodologie bezeichnet wird. Aber sie schränkt andererseits ihr Problem auf das Gebiet der Geisteswissenschaften ein.",
+          "pt": "Uma tal fundamentação das ciências do espírito deve, se quiser alcançar seu objetivo, distinguir-se em dois pontos dos trabalhos anteriores de natureza aparentada. Ela vincula entre si teoria do conhecimento e lógica e prepara assim a solução da tarefa que no ensino escolar é designada como enciclopédia e metodologia. Mas, por outro lado, restringe seu problema ao domínio das ciências do espírito.",
+          "note": "Em vez de importar um método único da física, Dilthey busca uma metodologia própria para a história, o direito, a arte e a filosofia."
+        }
+      ]
+    },
+    {
+      "id": "relacao-com-natureza",
+      "title": "A Unidade Psicofísica entre Espírito e Natureza",
+      "stephanus": "Erstes Buch, III",
+      "summary": "Por que as ciências do espírito não ignoram a biologia nem a física: o ser humano age como unidade psicofísica no mundo material.",
+      "pairs": [
+        {
+          "stephanus": "Erstes Buch, III, §2",
+          "speaker": "Dilthey",
+          "original": "Dächte man sich rein geistige Wesen in einem aus solchen allein bestehenden Personenreich, so würde ihr Hervortreten, ihre Erhaltung und Entwicklung, wie ihr Verschwinden (welche Vorstellungen man auch von dem Hintergrund sich bilde, aus welchem sie hervorträten und in den sie wieder zurücktreten würden), an Bedingungen geistiger Art gebunden sein; ihr Wohlsein wäre in ihrer Lage zur geistigen Welt gegründet; ihre Verbindung untereinander, ihre Handlungen aufeinander würden sich durch rein geistige Mittel vollziehen und die dauernden Wirkungen ihrer Handlungen würden rein geistiger Art sein; selbst ihr Zurücktreten aus dem Reich der Personen würde in dem Geistigen seinen Grund haben. Das System solcher Individuen würde in reinen Geisteswissenschaften erkannt werden.\n\nIn Wirklichkeit entsteht ein Individuum, wird erhalten und entwickelt sich auf Grund der Funktionen des tierischen Organismus und ihrer Beziehungen zu dem umgebenden Naturlauf; sein Lebensgefühl ist wenigstens teilweise in diesen Funktionen gegründet; seine Eindrücke sind von den Sinnesorganen und ihren Affektionen seitens der Außenwelt bedingt; den Reichtum und die Beweglichkeit seiner Vorstellungen und die Stärke sowie die Richtung seiner Willensakte finden wir vielfach von Veränderungen in seinem Nervensystem abhängig. Sein Willensantrieb bringt Muskelfasern zur Verkürzung, und so ist ein Wirken nach außen an Veränderungen in den Lageverhältnissen der Massenteilchen des Organismus gebunden; dauernde Erfolge seiner Willenshandlungen existieren nur in der Form von Veränderungen innerhalb der materiellen Welt.\n\nSo ist das geistige Leben eines Menschen ein nur durch Abstraktion loslösbarer Teil der psycho-physischen Lebenseinheit, als welche ein Menschendasein und Menschenleben sich darstellt. Das System dieser Lebenseinheiten ist die Wirklichkeit, welche den Gegenstand der geschichtlich-gesellschaftlichen Wissenschaften ausmacht.",
+          "pt": "Se se imaginassem seres puramente espirituais num reino de pessoas composto apenas por eles, seu surgimento, sua conservação e seu desenvolvimento, assim como seu desaparecimento (quaisquer que fossem as representações que se formassem do pano de fundo do qual emergiriam e ao qual retornariam), estariam ligados a condições de espécie espiritual; seu bem-estar fundar-se-ia em sua posição diante do mundo espiritual; sua ligação entre si e suas ações mútuas se realizariam por meios puramente espirituais, e os efeitos duradouros de suas ações seriam de espécie puramente espiritual; até mesmo seu recolhimento do reino das pessoas teria sua razão no espiritual. O sistema de tais indivíduos seria conhecido em ciências puras do espírito.\n\nNa realidade, porém, um indivíduo nasce, conserva-se e desenvolve-se com base nas funções do organismo animal e em suas relações com o curso natural circundante; seu sentimento de vida funda-se, ao menos em parte, nessas funções; suas impressões são condicionadas pelos órgãos dos sentidos e pelas afecções que recebem do mundo exterior; a riqueza e a mobilidade de suas representações, bem como a força e a direção de seus atos de vontade, encontramo-las frequentemente dependentes de alterações em seu sistema nervoso. Seu impulso volitivo faz as fibras musculares contraírem-se, e assim uma ação para o exterior está ligada a alterações nas relações de posição das partículas do organismo; êxitos duradouros de suas ações de vontade existem apenas sob a forma de alterações no interior do mundo material.\n\nAssim, a vida espiritual de um ser humano é apenas uma parte separável por abstração da unidade vital psicofísica sob a qual se apresenta uma existência e uma vida humanas. O sistema dessas unidades vitais é a realidade que constitui o objeto das ciências histórico-sociais.",
+          "note": "Dilthey rejeita o dualismo metafísico ingênuo: as [[geisteswissenschaften|Ciências do Espírito]] partem da **unidade vital psicofísica** real do ser humano."
+        }
+      ]
     }
   ]
 }
