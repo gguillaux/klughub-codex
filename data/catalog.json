@@ -100,6 +100,96 @@
       "languageLabel": "Alemão",
       "languageCode": "de",
       "homeSummary": "As Ciências do Espírito (Geisteswissenschaften), a distinção Erklären × Verstehen e a razão histórica."
+    },
+    {
+      "slug": "montaigne",
+      "name": "Michel de Montaigne",
+      "greekName": "Français · Essais & Que sais-je?",
+      "dates": "1533–1592",
+      "origin": "Périgord / Bordeaux, França",
+      "status": "coming_soon",
+      "era": "Renascimento · Ceticismo Humanista",
+      "languageLabel": "Francês",
+      "languageCode": "fr",
+      "plannedLabel": "Pipeline · Ceticismo & Ensaio (FR)",
+      "summary": "Criador do gênero ensaio e grande voz do ceticismo humanista do Renascimento. No pipeline com os três livros dos Ensaios (Essais) em francês original (Wikisource FR).",
+      "homeSummary": "Ceticismo humanista, autoconhecimento e o gênero ensaio nos três livros dos Essais (em francês original).",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/montaigne.md",
+      "accent": "#8b5a2b",
+      "quote": "Que sais-je? (Que sei eu?)",
+      "quoteSource": "Ensaios, Livro II, cap. XII (1580)",
+      "plannedWorks": [
+        {
+          "title": "Ensaios — Livro I",
+          "originalTitle": "Essais, Livre I",
+          "year": "1580",
+          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
+          "summary": "Inclui capítulos clássicos como Que filosofar é aprender a morrer, Dos canibais, Da amizade e Da educação das crianças.",
+          "onChannel": false
+        },
+        {
+          "title": "Ensaios — Livro II (Apologia de Raymond Sebond)",
+          "originalTitle": "Essais, Livre II",
+          "year": "1580",
+          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
+          "summary": "Manifesto do ceticismo humanista (\"Que sais-je?\"), crítica à presunção da razão e capítulos como Da crueldade e Dos livros.",
+          "onChannel": false
+        },
+        {
+          "title": "Ensaios — Livro III",
+          "originalTitle": "Essais, Livre III",
+          "year": "1588",
+          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
+          "summary": "Maturidade ensaística com Do arrependimento, Da arte de conversar, Dos coches e a célebre síntese Da experiência.",
+          "onChannel": false
+        }
+      ]
+    },
+    {
+      "slug": "descartes",
+      "name": "René Descartes",
+      "greekName": "Français · Cogito & Rationalisme",
+      "dates": "1596–1650",
+      "origin": "La Haye en Touraine / Países Baixos",
+      "status": "coming_soon",
+      "era": "Filosofia Moderna · Racionalismo",
+      "languageLabel": "Francês",
+      "languageCode": "fr",
+      "plannedLabel": "Pipeline · Racionalismo Moderno (FR)",
+      "summary": "Arquiteto do racionalismo moderno, da dúvida metódica e do Cogito. No pipeline com Discurso do Método, Meditações Metafísicas e As Paixões da Alma em francês original (Wikisource FR).",
+      "homeSummary": "Dúvida metódica, Cogito, dualismo mente–corpo e ética das paixões no nascimento da filosofia moderna.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/descartes.md",
+      "accent": "#2c5d63",
+      "quote": "Je pense, donc je suis. (Penso, logo existo.)",
+      "quoteSource": "Discurso do Método, Parte IV (1637)",
+      "plannedWorks": [
+        {
+          "title": "Discurso do Método",
+          "originalTitle": "Discours de la méthode",
+          "year": "1637",
+          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
+          "summary": "As quatro regras do método, a moral provisória e a primeira formulação francesa do \"Je pense, donc je suis\".",
+          "onChannel": false
+        },
+        {
+          "title": "Meditações Metafísicas",
+          "originalTitle": "Méditations métaphysiques",
+          "year": "1641",
+          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
+          "summary": "Dúvida hiperbólica, gênio maligno, certeza do Cogito, provas da existência de Deus e dualismo res cogitans × res extensa.",
+          "onChannel": false
+        },
+        {
+          "title": "As Paixões da Alma",
+          "originalTitle": "Les Passions de l’âme",
+          "year": "1649",
+          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
+          "summary": "Psicologia moral tardia dedicada à princesa Isabel: as seis paixões primitivas e a ética da generosidade.",
+          "onChannel": false
+        }
+      ]
     }
   ],
   "works": [

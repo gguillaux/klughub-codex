@@ -77,7 +77,10 @@ klughub-codex/
 
 ## Backlog · Próximos Autores
 
-- **Em curadoria:** Aristóteles, Descartes, Schopenhauer ou Sexto Empírico.
+- **No pipeline (próxima fase · Francês / Wikisource FR):**
+  - **Michel de Montaigne:** *Ensaios* — Livro I (1580), Livro II / *Apologia de Raymond Sebond* (1580) e Livro III (1588).
+  - **René Descartes:** *Discurso do Método* (1637), *Meditações Metafísicas* (1641) e *As Paixões da Alma* (1649).
+- **Em curadoria:** Aristóteles, Schopenhauer e Sexto Empírico.
 
 ## Como rodar localmente
 
