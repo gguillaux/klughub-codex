@@ -174,17 +174,41 @@ def parse_aristotle_work(
     }
 
 
-class WikisourceHtmlExtractor(HTMLParser):
+class EthicaHtmlExtractor(HTMLParser):
+    """Extrai 100% do texto latino de Spinoza (inclusive cabeçalhos geométricos em
+    <div class="centertext"> e prosa solta em <span>/<i> fora de <p>)."""
+
     SKIP_TAGS = {"script", "style", "table", "sup", "nav"}
-    SKIP_CLASSES = ("mw-editsection", "ws-noexport", "noprint", "toc", "navbox", "header-bar", "footertemplate", "prp-pages-output")
-    BLOCK_TAGS = {"p", "h2", "h3", "h4", "li"}
+    SKIP_CLASSES = (
+        "mw-editsection",
+        "ws-noexport",
+        "noprint",
+        "toc",
+        "navbox",
+        "header-bar",
+        "footertemplate",
+        "printfooter",
+        "pagenum",
+        "catlinks",
+        "references",
+        "mw-references-wrap",
+    )
+    BREAK_TAGS = {"p", "div", "h1", "h2", "h3", "h4", "li", "blockquote", "br", "hr"}
 
     def __init__(self) -> None:
         super().__init__()
         self.blocks: list[str] = []
         self._skip_stack: list[str] = []
-        self._capture_tag: str | None = None
         self._buf: list[str] = []
+        self._in_output = False
+        self._output_depth = 0
+        self._in_centertext = 0
+
+    def _is_skipped_class(self, cls: str) -> bool:
+        if not cls:
+            return False
+        tokens = set(cls.split())
+        return any(sc in tokens for sc in self.SKIP_CLASSES)
 
     def handle_starttag(self, tag: str, attrs) -> None:
         ad = dict(attrs)
@@ -193,14 +217,24 @@ class WikisourceHtmlExtractor(HTMLParser):
             if tag not in ("br", "hr", "img", "meta", "link"):
                 self._skip_stack.append(tag)
             return
-        if tag in self.SKIP_TAGS or any(sc in cls for sc in self.SKIP_CLASSES if sc != "prp-pages-output"):
+        if not self._in_output:
+            if tag == "div" and "mw-parser-output" in cls.split():
+                self._in_output = True
+                self._output_depth = 1
+            return
+        if tag in self.SKIP_TAGS or self._is_skipped_class(cls):
+            self._flush()
             if tag not in ("br", "hr", "img", "meta", "link"):
                 self._skip_stack.append(tag)
             return
-        if tag in self.BLOCK_TAGS:
+        if tag == "div":
+            self._output_depth += 1
+            if "centertext" in cls.split():
+                self._flush()
+                self._in_centertext += 1
+                return
+        if tag in self.BREAK_TAGS:
             self._flush()
-            self._capture_tag = tag
-            self._buf = []
 
     def handle_endtag(self, tag: str) -> None:
         if self._skip_stack:
@@ -210,26 +244,40 @@ class WikisourceHtmlExtractor(HTMLParser):
                 while self._skip_stack and self._skip_stack.pop() != tag:
                     pass
             return
-        if tag == self._capture_tag:
+        if not self._in_output:
+            return
+        if tag in self.BREAK_TAGS:
             self._flush()
+        if tag == "div":
+            if self._in_centertext > 0:
+                self._in_centertext -= 1
+            self._output_depth -= 1
+            if self._output_depth <= 0:
+                self._flush()
+                self._in_output = False
 
     def handle_data(self, data: str) -> None:
-        if self._skip_stack or not self._capture_tag:
+        if self._skip_stack or not self._in_output:
             return
         self._buf.append(data)
 
     def _flush(self) -> None:
-        if not self._capture_tag:
+        if not self._buf:
             return
-        txt = clean_text("".join(self._buf))
-        self._capture_tag = None
+        raw = "".join(self._buf)
         self._buf = []
-        if not txt or len(txt) < 3:
+        txt = clean_text(raw)
+        if not txt or len(txt) < 2:
             return
-        # Remove artefatos comuns de navegação Wikisource
-        if re.match(r"^(Index|Praefatio|Caput\s+[IVXLC]+)\s*$", txt) and len(self.blocks) < 2:
-            return
+        # Normaliza pequenos erros de OCR do Wikisource LA
+        txt = re.sub(r"\bPROPOSITXO\b", "PROPOSITIO", txt)
+        txt = re.sub(r"\bPRÆFATiO\b", "PRÆFATIO", txt)
+        # Remove artefatos comuns de navegação/notas francesas Wikisource
         if "Wikisource" in txt or "CC BY-SA" in txt or "←" in txt or "→" in txt:
+            return
+        if txt.startswith("↑"):
+            return
+        if re.fullmatch(r"(Index|FINIS(\s+[A-ZÆŒ]+)*|Finis\s+(Secundæ|Tertiæ|Quartæ|Quintæ|Primæ)\s+Partis)", txt):
             return
         self.blocks.append(txt)
 
@@ -241,24 +289,71 @@ def wikisource_api(params: dict) -> dict:
     return json.loads(raw.decode("utf-8"))
 
 
+_MAJOR_ETHICA_HEAD = re.compile(
+    r"^(PRÆFATIO|PRAEFATIO|DEFINITIONES|AXIOMATA|AXIOMA|POSTULATA|APPENDIX|"
+    r"AFFECTUUM\s+DEFINITIONES|AFFECTUUM\s+GENERALIS\s+DEFINITIO|"
+    r"PARS\s+(?:PRIMA|SECUNDA|TERTIA|QUARTA|QUINTA)|DE\s+DEO|"
+    r"DE\s+NATURA\s+ET\s+ORIGINE\s+MENTIS|DE\s+ORIGINE\s+ET\s+NATURA\s+AFFECTUUM|"
+    r"DE\s+SERVITUTE\s+HUMANA|SEU\s+DE\s+AFFECTUUM\s+VIRIBUS|"
+    r"DE\s+POTENTIA\s+INTELLECTUS|SEU\s+DE\s+LIBERTATE\s+HUMANA|ETHICES)$",
+    re.I,
+)
+
+_INLINE_ETHICA_HEAD = re.compile(
+    r"^(PROPOSITIO\s+[IVXLC]+|DEMONSTRATIO|ALITER|COROLLARIUM(?:\s+[IVXLC0-9]+)?|"
+    r"SCHOLIUM(?:\s+[IVXLC0-9]+)?|EXPLICATIO|LEMMA(?:\s+[IVXLC0-9]+)?|"
+    r"AXIOMA(?:\s+[IVXLC0-9]+)?|POSTULATUM(?:\s+[IVXLC0-9]+)?|DEFINITIO(?:\s+[IVXLC0-9]+)?)\.?$",
+    re.I,
+)
+
+
 def fetch_wikisource_page_paras(page_title: str) -> list[str]:
     data = wikisource_api({"action": "parse", "page": page_title, "prop": "text"})
     html_str = data["parse"]["text"]["*"]
-    parser = WikisourceHtmlExtractor()
+    parser = EthicaHtmlExtractor()
     parser.feed(html_str)
     parser._flush()
-    # Mescla cabeçalhos curtos tipo "DEFINITIO I." ou "PROPOSITIO VII." com o parágrafo seguinte
+
+    blocks = parser.blocks
     merged: list[str] = []
     i = 0
-    while i < len(parser.blocks):
-        cur = parser.blocks[i]
+    while i < len(blocks):
+        cur = blocks[i]
+        cur_clean = cur.rstrip(".")
         if (
-            i + 1 < len(parser.blocks)
-            and len(cur) < 35
-            and re.match(r"^(DEFINITIO|AXIOMA|PROPOSITIO|DEMONSTRATIO|COROLLARIUM|SCHOLIUM|EXPLICATIO|POSTULATUM|LEMMA|PRAEFATIO|APPENDIX)\b", cur, re.I)
+            i + 1 < len(blocks)
+            and _INLINE_ETHICA_HEAD.fullmatch(cur_clean)
+            and not _MAJOR_ETHICA_HEAD.fullmatch(blocks[i + 1].rstrip("."))
+            and not _INLINE_ETHICA_HEAD.fullmatch(blocks[i + 1].rstrip("."))
         ):
-            merged.append(f"{cur} {parser.blocks[i + 1]}")
+            nxt = blocks[i + 1]
+            # Evita juntar "DEFINITIO I" se for só marcador isolado; une com " — "
+            merged.append(f"{cur_clean} — {nxt}")
             i += 2
+        elif (
+            i + 1 < len(blocks)
+            and _INLINE_ETHICA_HEAD.fullmatch(cur_clean)
+            and _INLINE_ETHICA_HEAD.fullmatch(blocks[i + 1].rstrip("."))
+        ):
+            # Ex: PROPOSITIO I seguido de DEMONSTRATIO (raro) ou mantém separado
+            merged.append(cur_clean)
+            i += 1
+        elif (
+            merged
+            and cur in (",", ";", ".", ":", "?", "!")
+        ):
+            merged[-1] = f"{merged[-1]}{cur}"
+            i += 1
+        elif (
+            merged
+            and re.match(r"^(?:[a-zæœ]|[.,;:!?)\]])", cur)
+            and len(cur) < 120
+            and not _MAJOR_ETHICA_HEAD.fullmatch(merged[-1].rstrip("."))
+        ):
+            # Fragmento solto partido por <span>/<i>/pagenum no HTML (ex: "patet etiam ex Defin. 3")
+            sep = "" if cur[0] in ".,;:!?)]" else " "
+            merged[-1] = f"{merged[-1]}{sep}{cur}"
+            i += 1
         else:
             merged.append(cur)
             i += 1
@@ -306,15 +401,167 @@ def build_spinoza_ethica() -> dict:
     }
 
 
-def wikitext_to_paras(wikitext: str) -> list[str]:
-    """Converte wikitext do Wikisource LA em parágrafos latinos limpos."""
-    txt = wikitext
-    # Remove blocos de comentários, <ref>, <noinclude>, templates de cabeçalho/navegação
+def _strip_wiki_inline(txt: str) -> str:
     txt = re.sub(r"<!--.*?-->", "", txt, flags=re.S)
     txt = re.sub(r"<noinclude>.*?</noinclude>", "", txt, flags=re.S | re.I)
-    txt = re.sub(r"<ref[^>]*>.*?</ref>", "", txt, flags=re.S | re.I)
-    txt = re.sub(r"<ref[^>]*/?>", "", txt, flags=re.I)
-    txt = re.sub(r"</?(?:onlyinclude|includeonly|center|span|div|small|big|font|p|br)[^>]*>", "\n", txt, flags=re.I)
+    txt = re.sub(r"</?(?:onlyinclude|includeonly|center|span|div|small|big|font|p|br|sup|sub|u|i|b)[^>]*>", " ", txt, flags=re.I)
+    for _ in range(6):
+        next_txt = re.sub(r"\{\{[^{}]*\}\}", "", txt)
+        if next_txt == txt:
+            break
+        txt = next_txt
+    txt = re.sub(r"\[\[[^|\]]*\|([^\]]+)\]\]", r"\1", txt)
+    txt = re.sub(r"\[\[([^\]]+)\]\]", r"\1", txt)
+    txt = re.sub(r"'{2,5}", "", txt)
+    txt = re.sub(r"^=+\s*(.*?)\s*=+$", r"\1", txt, flags=re.M)
+    txt = re.sub(r"__[A-Z_]+__", "", txt)
+    return clean_text(txt)
+
+
+def _convert_wikitable_to_text(match: re.Match) -> str:
+    body = match.group(0)
+    lines = []
+    cur_cells: list[str] = []
+    for raw_line in body.splitlines():
+        line = raw_line.strip()
+        if line.startswith("{|") or line.startswith("|}"):
+            if cur_cells:
+                joined = " — ".join(c for c in cur_cells if c)
+                if joined:
+                    lines.append(joined)
+                cur_cells = []
+            continue
+        if line.startswith("|-"):
+            if cur_cells:
+                joined = " — ".join(c for c in cur_cells if c)
+                if joined:
+                    lines.append(joined)
+                cur_cells = []
+            continue
+        if line.startswith(("|", "!")):
+            content = line[1:].strip()
+            for cell in re.split(r"\|\||!!", content):
+                # Descarta atributos de estilo wiki tipo width="90%" |
+                if "|" in cell:
+                    parts = cell.split("|", 1)
+                    if re.search(r"(?:width|align|border|style|colspan|rowspan|valign|class)\s*=", parts[0], re.I):
+                        cell = parts[1]
+                cleaned = _strip_wiki_inline(cell)
+                if cleaned:
+                    cur_cells.append(cleaned)
+    if cur_cells:
+        joined = " — ".join(c for c in cur_cells if c)
+        if joined:
+            lines.append(joined)
+    if not lines:
+        return "\n\n"
+    return "\n\n" + "\n\n".join(lines) + "\n\n"
+
+
+_LATIN_ABBREVS = (
+    "cap", "ex", "gr", "v", "vv", "p", "pp", "reg", "sam", "paral", "deut",
+    "num", "gen", "exod", "lev", "jos", "jud", "c", "lib", "etc", "seq",
+    "sqq", "sc", "vid", "cf", "i.e", "e.g", "adnot", "art", "prop", "def",
+    "defin", "schol", "coroll", "dem", "esa", "jer", "ezech", "dan", "mat",
+    "matt", "joh", "rom", "cor", "gal", "ephes", "phil", "heb", "petr",
+    "jac", "prov", "eccl", "ps", "psalm", "chron", "esdr", "nehem",
+)
+
+
+def _is_latin_abbrev_end(text_before: str) -> bool:
+    m = re.search(r"([A-Za-z]+|\b[IVXLC]{1,4}|[0-9]{1,2})\.$", text_before.strip())
+    if not m:
+        return False
+    tok = m.group(1)
+    if tok.lower() in _LATIN_ABBREVS:
+        return True
+    if len(tok) == 1 and tok.isalpha():
+        return True
+    if re.fullmatch(r"[IVXLC]+", tok):
+        return True
+    return False
+
+
+def split_long_latin_para(para: str, target_words: int = 180, max_words: int = 260) -> list[str]:
+    """Divide parágrafos latinos muito longos (>280w) em finais de frase seguros,
+    preservando 100% das palavras exatamente."""
+    if len(para.split()) <= 280:
+        return [para]
+    # Encontra posições candidatas de fim de frase
+    candidates: list[int] = []
+    for m in re.finditer(r"([.?!])\s+(?=[A-ZÆŒ])", para):
+        before = para[: m.start() + 1]
+        if m.group(1) == "." and _is_latin_abbrev_end(before):
+            continue
+        candidates.append(m.end())
+    if not candidates:
+        return [para]
+
+    sentences: list[str] = []
+    prev = 0
+    for pos in candidates:
+        seg = para[prev:pos].strip()
+        if seg:
+            sentences.append(seg)
+        prev = pos
+    tail = para[prev:].strip()
+    if tail:
+        sentences.append(tail)
+
+    chunks: list[str] = []
+    cur: list[str] = []
+    cur_wc = 0
+    for s in sentences:
+        sw = len(s.split())
+        if cur and cur_wc >= target_words and (cur_wc + sw > target_words + 20 or cur_wc >= max_words - 40):
+            chunks.append(" ".join(cur))
+            cur = [s]
+            cur_wc = sw
+        elif cur and cur_wc + sw > max_words:
+            chunks.append(" ".join(cur))
+            cur = [s]
+            cur_wc = sw
+        else:
+            cur.append(s)
+            cur_wc += sw
+    if cur:
+        chunks.append(" ".join(cur))
+    return chunks
+
+
+def wikitext_to_paras(wikitext: str, chapter_label: str = "", adnotationes_out: list[str] | None = None) -> list[str]:
+    """Converte wikitext do Wikisource LA em parágrafos latinos limpos, preservando
+    wikitables (como cronologias do Caput IX) e coletando <ref> (Adnotationes)."""
+    txt = wikitext
+    txt = re.sub(r"<!--.*?-->", "", txt, flags=re.S)
+    txt = re.sub(r"<noinclude>.*?</noinclude>", "", txt, flags=re.S | re.I)
+
+    # Coleta <ref>...</ref> (Adnotationes autógrafas de Spinoza) antes de limpar
+    def _handle_ref(m: re.Match) -> str:
+        inner = m.group(1)
+        cleaned = _strip_wiki_inline(inner)
+        if not cleaned:
+            return " "
+        adn_m = re.search(r"Adnot(?:atio)?\.?\s*(\d+)", cleaned, re.I)
+        if adnotationes_out is not None:
+            # Remove prefixo duplicado tipo "Cf. Adnot. 1. — " se já vier com "Adnotatio 1"
+            body = re.sub(r"^Cf\.\s*Adnot\.\s*\d+\.?\s*[—–-]?\s*", "", cleaned, flags=re.I).strip()
+            if adn_m and not re.match(r"^Adnotatio\s+\d+", body, re.I):
+                body = f"Adnotatio {adn_m.group(1)} — {body}"
+            elif not adn_m and chapter_label:
+                body = f"[{chapter_label}] {body}"
+            adnotationes_out.append(body)
+        if adn_m:
+            return f" [Adnot. {adn_m.group(1)}]"
+        return " "
+
+    txt = re.sub(r"<ref[^>]*>(.*?)</ref>", _handle_ref, txt, flags=re.S | re.I)
+    txt = re.sub(r"<ref[^>]*/?>", " ", txt, flags=re.I)
+
+    # Converte wikitables em linhas de texto legíveis
+    txt = re.sub(r"\{\|.*?\|\}", _convert_wikitable_to_text, txt, flags=re.S)
+
+    txt = re.sub(r"</?(?:onlyinclude|includeonly|center|span|div|small|big|font|p|br)[^>]*>", "\n\n", txt, flags=re.I)
     # Remove templates {{...}} de forma iterativa (de dentro para fora)
     for _ in range(6):
         next_txt = re.sub(r"\{\{[^{}]*\}\}", "", txt)
@@ -333,11 +580,15 @@ def wikitext_to_paras(wikitext: str) -> list[str]:
     paras: list[str] = []
     for block in re.split(r"\n{2,}", txt):
         cleaned = clean_text(block)
-        if not cleaned or len(cleaned) < 25:
+        if not cleaned or len(cleaned) < 2:
             continue
-        if cleaned.startswith(("__","{|","|}","|","!")):
+        if cleaned.startswith(("__", "{|", "|}", "|", "!")):
             continue
-        paras.append(cleaned)
+        # Ignora linhas curtíssimas isoladas que não sejam títulos ou dados tabulares
+        if len(cleaned) < 12 and " — " not in cleaned and not re.fullmatch(r"(Annos|[0-9]+)", cleaned):
+            continue
+        for chunk in split_long_latin_para(cleaned):
+            paras.append(chunk)
     return paras
 
 
@@ -390,10 +641,11 @@ def build_spinoza_ttp() -> dict:
         "XX": "Liberdade de pensar e expressar na república livre",
     }
 
+    adnotationes: list[str] = []
     sections = []
     pref_wt = by_title.get("Tractatus theologico-politicus/Praefatio", "")
     if pref_wt:
-        pp = wikitext_to_paras(pref_wt)
+        pp = wikitext_to_paras(pref_wt, chapter_label="Praefatio", adnotationes_out=adnotationes)
         if pp:
             sections.append(
                 {
@@ -407,7 +659,7 @@ def build_spinoza_ttp() -> dict:
         wt = by_title.get(f"Tractatus theologico-politicus/Caput {rom}", "")
         if not wt:
             continue
-        paras = wikitext_to_paras(wt)
+        paras = wikitext_to_paras(wt, chapter_label=f"Caput {rom}", adnotationes_out=adnotationes)
         if not paras:
             continue
         sections.append(
@@ -416,6 +668,20 @@ def build_spinoza_ttp() -> dict:
                 "title": f"Caput {rom}",
                 "subtitle": cap_subtitles.get(rom, f"Capítulo {rom}"),
                 "paragraphs": paras,
+            }
+        )
+
+    if adnotationes:
+        adn_paras: list[str] = []
+        for a in adnotationes:
+            for chunk in split_long_latin_para(a):
+                adn_paras.append(chunk)
+        sections.append(
+            {
+                "id": "adnotationes",
+                "title": "Adnotationes",
+                "subtitle": "Anotações autógrafas de Spinoza ao Tratado Teológico-Político",
+                "paragraphs": adn_paras,
             }
         )
 

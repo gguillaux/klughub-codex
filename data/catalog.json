@@ -1715,10 +1715,17 @@
       "hasFullTranslation": false,
       "canonicalHighlights": [
         {
-          "title": "Deus sive Natura",
-          "stephanus": "Parte I, Prop. XV",
+          "title": "As Oito Definições",
+          "stephanus": "Parte I, Def. I–VIII",
           "tab": "leitura",
-          "snippet": "Tudo o que existe está em Deus.",
+          "snippet": "Causa sui, substância, atributo, modo, Deus e eternidade.",
+          "sectionId": "definicoes-parte-1"
+        },
+        {
+          "title": "Deus sive Natura",
+          "stephanus": "Parte I, Prop. XV & Apêndice",
+          "tab": "leitura",
+          "snippet": "Tudo o que existe está em Deus; crítica ao finalismo.",
           "sectionId": "deus-sive-natura"
         },
         {
@@ -1730,14 +1737,14 @@
         },
         {
           "title": "Conatus",
-          "stephanus": "Parte III, Prop. VI",
+          "stephanus": "Parte III, Prop. VI–VII",
           "tab": "leitura",
-          "snippet": "Esforço de perseverar no ser.",
+          "snippet": "Esforço de perseverar no ser e geometria dos afetos.",
           "sectionId": "conatus-e-afetos"
         }
       ],
       "sourceBadge": "Wikisource (LA)",
-      "wordCountEn": 65067,
+      "wordCountEn": 67858,
       "accent": "#2e6b62",
       "authorName": "Baruch Spinoza",
       "originalTextUrl": "https://la.wikisource.org/wiki/Ethica",
@@ -1754,7 +1761,7 @@
       "englishTitle": "Theological-Political Treatise",
       "period": "Filosofia Política & Hermenêutica",
       "date": "1670",
-      "structureLabel": "Prefácio + 20 Capítulos",
+      "structureLabel": "Prefácio + 20 Capítulos + Adnotationes",
       "readTimeMinutes": 100,
       "difficulty": "Intermediário",
       "summary": "Crítica da superstição, método histórico de interpretação bíblica (precursor da hermenêutica moderna), direito natural democrático e defesa da liberdade de pensamento.",
@@ -1781,28 +1788,35 @@
       "canonicalHighlights": [
         {
           "title": "Raiz da Superstição",
-          "stephanus": "Prefácio, §1",
+          "stephanus": "Prefácio",
           "tab": "leitura",
-          "snippet": "Como medo e esperança geram credulidade.",
+          "snippet": "Como medo e esperança alimentam a credulidade e a servidão.",
           "sectionId": "supersticao-e-medo"
         },
         {
           "title": "Interpretação Histórica",
           "stephanus": "Caput VII",
           "tab": "leitura",
-          "snippet": "Ponte com a hermenêutica moderna.",
+          "snippet": "Ponte direta com a hermenêutica moderna.",
           "sectionId": "metodo-interpretacao-escritura"
+        },
+        {
+          "title": "Direito Natural e Democracia",
+          "stephanus": "Caput XVI",
+          "tab": "leitura",
+          "snippet": "A democracia como regime mais natural e igualitário.",
+          "sectionId": "fundamentos-democracia"
         },
         {
           "title": "O Fim do Estado é a Liberdade",
           "stephanus": "Caput XX",
           "tab": "leitura",
-          "snippet": "Ninguém cede o direito de julgar pela razão.",
+          "snippet": "Ninguém cede o direito de raciocinar e julgar.",
           "sectionId": "liberdade-de-filosofar"
         }
       ],
       "sourceBadge": "Wikisource (LA)",
-      "wordCountEn": 76126,
+      "wordCountEn": 80594,
       "accent": "#2c5d63",
       "authorName": "Baruch Spinoza",
       "originalTextUrl": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus",
