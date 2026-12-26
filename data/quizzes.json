@@ -885,6 +885,216 @@
         "correctIndex": 1,
         "explanation": "Quem possui espírito rico encontra companhia fecunda em si mesmo; quem é vazio interiormente foge da solidão por medo do tédio."
       }
+    ],
+    "ensaios-livro-1": [
+      {
+        "question": "Em 'Dos canibais' (Livro I, cap. 31), qual crítica Montaigne faz ao julgamento europeu sobre outros povos?",
+        "options": [
+          "Cada um chama de barbárie aquilo que não pertence ao próprio costume.",
+          "Os europeus deveriam abandonar toda filosofia.",
+          "O costume local é idêntico à lei universal da natureza.",
+          "A diversidade cultural é prova de irracionalidade."
+        ],
+        "correctIndex": 0,
+        "explanation": "Montaigne expõe a força do [[coutume|costume]] para desmontar a arrogância etnocêntrica."
+      },
+      {
+        "question": "O que significa filosofar segundo o famoso título do capítulo 20 do Livro I?",
+        "options": [
+          "Aprender a vencer debates jurídicos.",
+          "Aprender a morrer (perder o medo da finitude).",
+          "Acumular riquezas para a velhice.",
+          "Decorar silogismos escolásticos."
+        ],
+        "correctIndex": 1,
+        "explanation": "No espírito do [[essai|ensaio]], meditar sobre a mortalidade liberta a vida da ansiedade."
+      },
+      {
+        "question": "Como Montaigne explica sua amizade extraordinária com Étienne de La Boétie?",
+        "options": [
+          "Por puro interesse econômico.",
+          "Por uma afinidade irrepetível: 'porque era ele, porque era eu'.",
+          "Por obrigação familiar herdada.",
+          "Porque nunca discordavam sobre política."
+        ],
+        "correctIndex": 1,
+        "explanation": "O ensaio I.28 celebra a amizade verdadeira como fusão livre e rara de duas almas."
+      }
+    ],
+    "ensaios-livro-2": [
+      {
+        "question": "Qual divisa resume a postura cética de Montaigne na 'Apologia de Raymond Sebond'?",
+        "options": [
+          "Cogito, ergo sum.",
+          "Que sais-je? (Que sei eu?)",
+          "Amor fati.",
+          "Deus sive Natura."
+        ],
+        "correctIndex": 1,
+        "explanation": "[[que-sais-je|Que sais-je?]] simboliza a suspensão prudente do juízo ([[epoche|épochè]]) diante do dogmatismo."
+      },
+      {
+        "question": "Qual efeito ético Montaigne busca com o ceticismo humanista?",
+        "options": [
+          "Justificar o fanatismo religioso.",
+          "Promover humildade, tolerância e crítica à crueldade.",
+          "Eliminar toda reflexão sobre a vida.",
+          "Impor um sistema metafísico único."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[ceticismo-humanista|ceticismo humanista]] transforma a dúvida em remédio contra a violência dogmática."
+      },
+      {
+        "question": "No capítulo 'Dos livros' (II.10), qual é a atitude de Montaigne frente à leitura?",
+        "options": [
+          "Decorar citações para exibir erudição.",
+          "Ler por prazer e formação do próprio juízo, como conversa viva.",
+          "Ler apenas tratados de lógica abstrata.",
+          "Rejeitar todos os autores antigos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Montaigne lê para exercitar a lucidez pessoal, não para acumular autoridade livresca."
+      }
+    ],
+    "ensaios-livro-3": [
+      {
+        "question": "Qual célebre metáfora resume a abordagem de Montaigne em 'Do arrependimento' (III.2)?",
+        "options": [
+          "'Não pinto o ser, pinto a passagem.'",
+          "'O mundo é minha representação.'",
+          "'O homem é uma ilha.'",
+          "'A história terminou.'"
+        ],
+        "correctIndex": 0,
+        "explanation": "O eu é mutável e vivo; o [[essai|ensaio]] registra sua travessia concreta."
+      },
+      {
+        "question": "Em 'Da arte de conversar' (III.8), o que Montaigne valoriza mais num debate?",
+        "options": [
+          "Vencer pelo volume da voz.",
+          "Ser corrigido com franqueza e descobrir a verdade juntos.",
+          "Evitar qualquer opinião divergente.",
+          "Falar sempre com retórica obscura."
+        ],
+        "correctIndex": 1,
+        "explanation": "A boa conversa é um choque fértil de ideias que afia o espírito sem orgulho ferido."
+      },
+      {
+        "question": "No capítulo final 'Da experiência' (III.13), qual é a sabedoria derradeira dos Ensaios?",
+        "options": [
+          "Desprezar o corpo para viver apenas em abstrações.",
+          "Acolher a condição humana inteira com moderação e alegria de viver.",
+          "Buscar a imortalidade física a todo custo.",
+          "Recusar qualquer prazer sensível."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[experiencia-montaigne|experiência]] fecha a obra reconciliando espírito, corpo e finitude."
+      }
+    ],
+    "discurso-do-metodo": [
+      {
+        "question": "Por que Descartes publicou o Discurso do Método em francês em vez de latim?",
+        "options": [
+          "Porque não conhecia latim.",
+          "Para alcançar qualquer leitor dotado de razão natural ('bom senso'), fora dos muros acadêmicos.",
+          "Porque o latim era proibido nos Países Baixos.",
+          "Para evitar leitores estrangeiros."
+        ],
+        "correctIndex": 1,
+        "explanation": "Logo na Parte I, Descartes afirma que o bom senso é a coisa mais bem distribuída no mundo."
+      },
+      {
+        "question": "Qual é a primeira das 4 regras do método cartesiano (Parte II)?",
+        "options": [
+          "Aceitar tudo o que os antigos disseram.",
+          "Regra da evidência: não acolher como verdadeiro senão o que se apresenta clara e distintamente.",
+          "Dividir apenas em duas partes.",
+          "Evitar revisões finais."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[duvida-metodica|dúvida metódica]] prepara o terreno para a evidência, análise, síntese e enumeração."
+      },
+      {
+        "question": "O que Descartes formula na Parte IV após duvidar de todas as crenças anteriores?",
+        "options": [
+          "Que nada pode ser conhecido.",
+          "Je pense, donc je suis (Penso, logo existo).",
+          "Que só os sentidos garantem a verdade.",
+          "Que o corpo não tem extensão."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[cogito|Cogito]] torna-se o primeiro princípio inabalável da filosofia moderna."
+      }
+    ],
+    "meditacoes-metafisicas": [
+      {
+        "question": "Qual é a função do experimento mental do 'gênio maligno' na Meditação I?",
+        "options": [
+          "Fundar uma nova religião.",
+          "Levar a dúvida ao extremo máximo para testar se alguma certeza resiste.",
+          "Provar que a matemática é falsa para sempre.",
+          "Justificar a superstição popular."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[genio-maligno|gênio maligno]] radicaliza a dúvida hiperbólica até emergir o [[cogito|Cogito]]."
+      },
+      {
+        "question": "O que o famoso exemplo do pedaço de cera (Meditação II) demonstra?",
+        "options": [
+          "Que conhecemos melhor os corpos pelo olfato do que pela razão.",
+          "Que a essência dos objetos é apreendida pelo intelecto, não apenas pelos sentidos mutáveis.",
+          "Que a matéria não pode mudar de forma.",
+          "Que o fogo cria substâncias novas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Mesmo quando cheiro, cor e forma derretem, o intelecto reconhece a mesma [[res-extensa|res extensa]]."
+      },
+      {
+        "question": "Como Descartes concebe mente e corpo na Meditação VI?",
+        "options": [
+          "Como uma única substância idêntica.",
+          "Como duas substâncias distintas: res cogitans (pensante) e res extensa (material).",
+          "Como duas ilusões dos sonhos.",
+          "Apenas como graus de memória."
+        ],
+        "correctIndex": 1,
+        "explanation": "Esse dualismo entre [[res-cogitans|res cogitans]] e [[res-extensa|res extensa]] foi depois contestado por Spinoza."
+      }
+    ],
+    "as-paixoes-da-alma": [
+      {
+        "question": "Qual é a primeira das seis paixões primitivas identificadas por Descartes?",
+        "options": [
+          "Ódio.",
+          "Admiração (surpresa diante do novo).",
+          "Tristeza.",
+          "Raiva."
+        ],
+        "correctIndex": 1,
+        "explanation": "Na Parte II, as 6 paixões primitivas são admiração, amor, ódio, desejo, alegria e tristeza."
+      },
+      {
+        "question": "Como Descartes define a virtude suprema da 'generosidade' na Parte III?",
+        "options": [
+          "Apenas doar dinheiro aos pobres.",
+          "Reconhecer o próprio livre-arbítrio e resolver firmemente usá-lo bem.",
+          "Reprimir todas as emoções pela força bruta.",
+          "Buscar aprovação pública constante."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[generosidade-descartes|generosidade]] une lucidez moral, respeito aos outros e domínio das paixões."
+      },
+      {
+        "question": "Qual é a visão geral de Descartes sobre as paixões?",
+        "options": [
+          "São todas intrinsecamente más e devem ser destruídas.",
+          "São boas por natureza; o desafio é evitar seu mau uso ou excesso pela razão.",
+          "Não têm nenhuma relação com o corpo.",
+          "Só existem nos filósofos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Em *As Paixões da Alma*, Descartes propõe compreender e educar as paixões — não negá-las."
+      }
     ]
   }
 }

@@ -1,0 +1,58 @@
+{
+  "slug": "ensaios-livro-3",
+  "titlePt": "Ensaios — Livro III",
+  "subtitle": "Edição Bilíngue Comentada (1588)",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Essais/Livre_III",
+  "originalSourceLabel": "Francês (Original · Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "do-arrependimento",
+      "title": "Não Pinto o Ser, Pinto a Passagem",
+      "stephanus": "Livro III, cap. 2",
+      "summary": "A célebre definição da subjetividade em movimento contínuo.",
+      "pairs": [
+        {
+          "stephanus": "III, 2",
+          "speaker": "Montaigne",
+          "original": "Je ne peints pas l’estre. Je peints le passage: non un passage d’aage en autre, ou, comme dict le peuple, de sept en sept ans, mais de jour en jour, de minute en minute. Il faut accommoder mon histoire à l’heure. Je pourray tantost changer, non de fortune seulement, mais aussi d’intention.",
+          "pt": "Não pinto o ser. Pinto a passagem: não uma passagem de uma idade a outra, ou, como diz o povo, de sete em sete anos, mas de dia em dia, de minuto em minuto. É preciso acomodar minha história à hora. Poderei logo mudar, não apenas de fortuna, mas também de intenção.",
+          "note": "Repare no diálogo filosófico com a **[[duree|durée]]** de Henri Bergson: o eu não é uma estátua fixa, mas fluxo temporal."
+        }
+      ]
+    },
+    {
+      "id": "arte-de-conversar",
+      "title": "A Arte de Conversar",
+      "stephanus": "Livro III, cap. 8",
+      "summary": "Por que o diálogo franco é o exercício mais fecundo do espírito humano.",
+      "pairs": [
+        {
+          "stephanus": "III, 8",
+          "speaker": "Montaigne",
+          "original": "Le plus fructueux et naturel exercice de nostre esprit, c’est à mon gré la conference. J’en trouve l’usage plus doux que d’aucune autre action de nostre vie; et c’est la raison pourquoy, si j’estois asture forcé de choisir, je consentirois plustost, ce crois-je, de perdre la veue que l’ouir ou le parler.",
+          "pt": "O exercício mais fecundo e natural de nosso espírito é, a meu ver, a conversação. Acho seu uso mais doce do que o de qualquer outra ação de nossa vida; e é essa a razão pela qual, se agora fosse forçado a escolher, consentiria antes, creio eu, em perder a vista do que o ouvir ou o falar.",
+          "note": "Em plena tradição da [[dialetica|dialética]] socrática, o debate honesto educa o juízo mais que o monólogo solitário."
+        }
+      ]
+    },
+    {
+      "id": "da-experiencia",
+      "title": "Da Experiência: O Desejo de Conhecer",
+      "stephanus": "Livro III, cap. 13",
+      "summary": "A abertura do ensaio derradeiro sobre a razão, a experiência e a verdade.",
+      "pairs": [
+        {
+          "stephanus": "III, 13",
+          "speaker": "Montaigne",
+          "original": "desir plus naturel que le desir de connoissance. Nous essayons tous les moyens qui nous y peuvent mener. Quand la raison nous faut, nous y employons l’experience, Per varios usus artem experientia fecit: Exemplo monstrante viam, qui est un moyen plus foible et moins digne; mais la verité est chose si grande, que nous ne devons desdaigner aucune entremise qui nous y conduise.",
+          "pt": "[Não há] desejo mais natural do que o desejo de conhecimento. Experimentamos todos os meios que nos podem conduzir a ele. Quando a razão nos falta, empregamos a experiência — *por vários usos a experiência fez a arte, mostrando o exemplo o caminho* —, que é um meio mais fraco e menos digno; mas a verdade é coisa tão grande que não devemos desdenhar nenhuma mediação que nos conduza até ela.",
+          "note": "Síntese final da [[experiencia-montaigne|experiência]] nos *Ensaios* — ecoando a famosa frase inicial da *Metafísica* de Aristóteles."
+        }
+      ]
+    }
+  ]
+}

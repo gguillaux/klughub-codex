@@ -1,0 +1,80 @@
+{
+  "slug": "meditacoes-metafisicas",
+  "titlePt": "Meditações Metafísicas",
+  "subtitle": "Edição Bilíngue Comentada (1641/1647)",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques",
+  "originalSourceLabel": "Francês (Original · Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "genio-maligno",
+      "title": "Meditação I: O Gênio Maligno",
+      "stephanus": "Meditação I",
+      "summary": "O auge da dúvida hiperbólica: até o céu, a terra e o próprio corpo podem ser ilusões.",
+      "pairs": [
+        {
+          "stephanus": "Med. I",
+          "speaker": "Descartes",
+          "original": "mauvais génie, non moins rusé et trompeur que puissant, a employé toute son industrie à me tromper; je penserai que le ciel, l’air, la terre, les couleurs, les figures, les sons, et toutes les choses extérieures, ne sont rien que des illusions et rêveries dont il s’est servi pour tendre des piéges à ma crédulité; je me considérerai moi-même comme n’ayant point de mains, point d’yeux, point de chair, point de sang;",
+          "pt": "[...suporei um] gênio maligno, não menos astuto e enganador do que poderoso, que empregou toda a sua indústria em enganar-me; pensarei que o céu, o ar, a terra, as cores, as figuras, os sons e todas as coisas exteriores nada mais são do que ilusões e devaneios dos quais se serviu para armar ciladas à minha credulidade; considerar-me-ei a mim mesmo como não tendo mãos, nem olhos, nem carne, nem sangue;",
+          "note": "O experimento mental do [[genio-maligno|gênio maligno]] empurra a [[duvida-metodica|dúvida metódica]] ao limite extremo."
+        }
+      ]
+    },
+    {
+      "id": "cogito-e-cera",
+      "title": "Meditação II: Eu Sou, Eu Existo & o Pedaço de Cera",
+      "stephanus": "Meditação II",
+      "summary": "A certeza do eu pensante e o papel do intelecto na percepção da matéria.",
+      "pairs": [
+        {
+          "stephanus": "Med. II (Cogito)",
+          "speaker": "Descartes",
+          "original": "Je suis, j’existe, cela est certain; mais combien de temps? autant de temps que je pense; car peut-être même qu’il se pourroit faire, si je cessois totalement de penser, que je cesserois en même temps tout-à-fait d’être. Je n’admets maintenant rien qui ne soit nécessairement vrai: je ne suis donc, précisément parlant, qu’une chose qui pense,",
+          "pt": "Eu sou, eu existo, isto é certo; mas por quanto tempo? Por tanto tempo quanto eu penso; pois talvez mesmo pudesse ocorrer que, se eu cessasse totalmente de pensar, cessasse ao mesmo tempo inteiramente de ser. Não admito agora nada que não seja necessariamente verdadeiro: não sou, portanto, falando precisamente, senão uma coisa que pensa,",
+          "note": "Definição precisa da [[res-cogitans|res cogitans]] (*uma coisa que pensa*) — o núcleo do [[cogito|Cogito]]."
+        },
+        {
+          "stephanus": "Med. II (Cera)",
+          "speaker": "Descartes",
+          "original": "morceau de cire: il vient tout fraîchement d’être tiré de la ruche, il n’a pas encore perdu la douceur du miel qu’il contenoit, il retient encore quelque chose de l’odeur des fleurs dont il a été recueilli; sa couleur, sa figure, sa grandeur, sont apparentes; il est dur, il est froid, il est maniable, et si vous frappez dessus il rendra quelque son.",
+          "pt": "[Tomemos este] pedaço de cera: acaba de ser tirado da colmeia, ainda não perdeu a doçura do mel que continha, ainda retém algo do odor das flores das quais foi recolhido; sua cor, sua figura, sua grandeza são aparentes; ele é duro, é frio, é maleável, e se nele baterdes produzirá algum som.",
+          "note": "Ao aquecer a cera, todas essas qualidades sensíveis mudam — provando que é o intelecto, e não apenas os sentidos, que apreende a [[res-extensa|matéria]]."
+        }
+      ]
+    },
+    {
+      "id": "ideia-infinito",
+      "title": "Meditação III: A Ideia de Uma Substância Infinita",
+      "stephanus": "Meditação III",
+      "summary": "Como Descartes define a ideia de Deus como substância infinita e perfeita.",
+      "pairs": [
+        {
+          "stephanus": "Med. III",
+          "speaker": "Descartes",
+          "original": "Par le nom de Dieu j’entends une substance infinie, éternelle, immuable, indépendante, toute connoissante, toute puissante, et par laquelle moi-même et toutes les autres choses qui sont (s’il est vrai qu’il y en ait qui existent) ont été créées et produites.",
+          "pt": "Pelo nome de Deus entendo uma substância infinita, eterna, imutável, independente, onisciente, onipotente, e pela qual eu mesmo e todas as outras coisas que existem (se é verdade que existam algumas) foram criadas e produzidas.",
+          "note": "Compare diretamente com a Definição VI da *Ética* de **Spinoza**: Spinoza herdará esse vocabulário, mas fundirá Deus e a Natureza ([[deus-sive-natura|Deus sive Natura]])."
+        }
+      ]
+    },
+    {
+      "id": "distincao-mente-corpo",
+      "title": "Meditação VI: A Distinção Real entre Mente e Corpo",
+      "stephanus": "Meditação VI",
+      "summary": "A base clássica do dualismo cartesiano entre substância pensante e extensa.",
+      "pairs": [
+        {
+          "stephanus": "Med. VI",
+          "speaker": "Descartes",
+          "original": "il suffit que je puisse concevoir clairement et distinctement une chose sans une autre, pour être certain que l’une est distincte ou différente de l’autre, parcequ’elles peuvent être mises séparément, au moins par la toute-puissance de Dieu;",
+          "pt": "[...pois todas as coisas que concebo claramente podem ser produzidas por Deus tais como as concebo,] basta que eu possa conceber clara e distintamente uma coisa sem outra para estar certo de que uma é distinta ou diferente da outra, porque elas podem ser postas separadamente, ao menos pela onipotência de Deus;",
+          "note": "Daí nasce o dualismo entre [[res-cogitans|res cogitans]] e [[res-extensa|res extensa]] — um dos problemas centrais da filosofia da mente."
+        }
+      ]
+    }
+  ]
+}

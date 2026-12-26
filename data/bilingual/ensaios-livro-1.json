@@ -1,0 +1,73 @@
+{
+  "slug": "ensaios-livro-1",
+  "titlePt": "Ensaios — Livro I",
+  "subtitle": "Edição Bilíngue Comentada (1580)",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Essais/Livre_I",
+  "originalSourceLabel": "Francês (Original · Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "aprender-a-morrer",
+      "title": "Que Filosofar É Aprender a Morrer",
+      "stephanus": "Livro I, cap. 20",
+      "summary": "Abertura inspirada em Cícero sobre a sabedoria como libertação do medo da morte.",
+      "pairs": [
+        {
+          "stephanus": "I, 20",
+          "speaker": "Montaigne",
+          "original": "CIcero dit que Philosopher ce n’est autre chose que s’aprester à la mort. C’est d’autant que l’estude et la contemplation retirent aucunement nostre ame hors de nous, et l’embesongnent à part du corps, qui est quelque aprentissage et ressemblance de la mort; ou bien, c’est que toute la sagesse et discours du monde se resoult en fin à ce point, de nous apprendre à ne craindre point à mourir.",
+          "pt": "Cícero diz que filosofar não é outra coisa senão preparar-se para a morte. Isso porque o estudo e a contemplação retiram de algum modo nossa alma para fora de nós e a ocupam à parte do corpo, o que é certo aprendizado e semelhança da morte; ou então porque toda a sabedoria e todo discurso do mundo resolvem-se afinal neste ponto: ensinar-nos a não temer morrer.",
+          "note": "No [[essai|ensaio]] I.20, Montaigne retoma a tradição socrática (*Fédon*) e estoica: encarar a finitude com lucidez devolve serenidade ao presente."
+        }
+      ]
+    },
+    {
+      "id": "educacao-criancas",
+      "title": "Cabeça Bem Feita vs. Cabeça Bem Cheia",
+      "stephanus": "Livro I, cap. 26",
+      "summary": "A célebre crítica de Montaigne à memorização mecânica sem juízo crítico.",
+      "pairs": [
+        {
+          "stephanus": "I, 26",
+          "speaker": "Montaigne",
+          "original": "la teste bien faicte que bien pleine, et qu’on y requit tous les deux, mais plus les meurs et l’entendement que la science; et qu’il se conduisist en sa charge d’une nouvelle maniere.",
+          "pt": "[...um preceptor que tivesse] antes a cabeça bem feita do que bem cheia, e que se exigissem ambos, mas mais os costumes e o entendimento do que a erudição; e que se conduzisse em seu cargo de uma maneira nova.",
+          "note": "Uma das mais célebres máximas pedagógicas da história: formar o juízo autônomo vale mais do que entupir a memória."
+        }
+      ]
+    },
+    {
+      "id": "amizade-la-boetie",
+      "title": "Da Amizade (La Boétie)",
+      "stephanus": "Livro I, cap. 28",
+      "summary": "A confissão comovente sobre o vínculo irrepetível entre Montaigne e Étienne de La Boétie.",
+      "pairs": [
+        {
+          "stephanus": "I, 28",
+          "speaker": "Montaigne",
+          "original": "Si on me presse de dire pourquoy je l’aymois, je sens que cela ne se peut exprimer, Il y a, au delà de tout mon discours, et de ce que j’en puis dire particulierement, ne sçay quelle force inexplicable et fatale, mediatrice de cette union.",
+          "pt": "Se me pressionam a dizer por que o amava, sinto que isso não se pode exprimir; há, além de todo o meu discurso e do que posso dizer em particular, não sei que força inexplicável e fatal, mediadora dessa união.",
+          "note": "Compare com a *philía* de **Aristóteles** (*Ética a Nicômaco*, VIII): para Montaigne, a verdadeira amizade dispensa razões utilitárias."
+        }
+      ]
+    },
+    {
+      "id": "dos-canibais",
+      "title": "Dos Canibais: A Relatividade da Barbárie",
+      "stephanus": "Livro I, cap. 31",
+      "summary": "Como o encontro com o Novo Mundo expõe a ilusão de tomar o próprio costume por lei universal.",
+      "pairs": [
+        {
+          "stephanus": "I, 31",
+          "speaker": "Montaigne",
+          "original": "barbarie ce qui n’est pas de son usage; comme de vray il semble que nous n’avons autre mire de la verité et de la raison que l’exemple et idée des opinions et usances du païs où nous sommes. Là est tousjours la parfaicte religion, la parfaicte police, perfect et accomply usage de toutes choses.",
+          "pt": "[...cada qual chama de] barbárie o que não é de seu uso; como na verdade parece que não temos outra medida da verdade e da razão senão o exemplo e a ideia das opiniões e usos do país onde estamos. Lá está sempre a religião perfeita, a polícia perfeita, o uso perfeito e acabado de todas as coisas.",
+          "note": "Crítica fulminante ao [[coutume|costume]] (*coutume*) e ao etnocentrismo — um marco do [[ceticismo-humanista|ceticismo humanista]]."
+        }
+      ]
+    }
+  ]
+}

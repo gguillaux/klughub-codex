@@ -161,44 +161,17 @@
       "greekName": "Français · Essais & Que sais-je?",
       "dates": "1533–1592",
       "origin": "Périgord / Bordeaux, França",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Renascimento · Ceticismo Humanista",
       "languageLabel": "Francês",
       "languageCode": "fr",
-      "plannedLabel": "Pipeline · Ceticismo & Ensaio (FR)",
-      "summary": "Criador do gênero ensaio e grande voz do ceticismo humanista do Renascimento. No pipeline com os três livros dos Ensaios (Essais) em francês original (Wikisource FR).",
+      "summary": "Criador do gênero ensaio e grande voz do ceticismo humanista do Renascimento. Três livros dos Essais em francês original (Wikisource FR), passagens bilíngues, glossário e diagrama interativo.",
       "homeSummary": "Ceticismo humanista, autoconhecimento e o gênero ensaio nos três livros dos Essais (em francês original).",
-      "worksCount": 0,
+      "worksCount": 3,
       "contentPath": "./content/filosofos/montaigne.md",
       "accent": "#8b5a2b",
       "quote": "Que sais-je? (Que sei eu?)",
-      "quoteSource": "Ensaios, Livro II, cap. XII (1580)",
-      "plannedWorks": [
-        {
-          "title": "Ensaios — Livro I",
-          "originalTitle": "Essais, Livre I",
-          "year": "1580",
-          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
-          "summary": "Inclui capítulos clássicos como Que filosofar é aprender a morrer, Dos canibais, Da amizade e Da educação das crianças.",
-          "onChannel": false
-        },
-        {
-          "title": "Ensaios — Livro II (Apologia de Raymond Sebond)",
-          "originalTitle": "Essais, Livre II",
-          "year": "1580",
-          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
-          "summary": "Manifesto do ceticismo humanista (\"Que sais-je?\"), crítica à presunção da razão e capítulos como Da crueldade e Dos livros.",
-          "onChannel": false
-        },
-        {
-          "title": "Ensaios — Livro III",
-          "originalTitle": "Essais, Livre III",
-          "year": "1588",
-          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
-          "summary": "Maturidade ensaística com Do arrependimento, Da arte de conversar, Dos coches e a célebre síntese Da experiência.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "Ensaios, Livro II, cap. XII (1580)"
     },
     {
       "slug": "descartes",
@@ -206,44 +179,17 @@
       "greekName": "Français · Cogito & Rationalisme",
       "dates": "1596–1650",
       "origin": "La Haye en Touraine / Países Baixos",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Filosofia Moderna · Racionalismo",
       "languageLabel": "Francês",
       "languageCode": "fr",
-      "plannedLabel": "Pipeline · Racionalismo Moderno (FR)",
-      "summary": "Arquiteto do racionalismo moderno, da dúvida metódica e do Cogito. No pipeline com Discurso do Método, Meditações Metafísicas e As Paixões da Alma em francês original (Wikisource FR).",
+      "summary": "Arquiteto do racionalismo moderno, da dúvida metódica e do Cogito. Três obras centrais em francês original (Wikisource FR), passagens bilíngues, glossário e diagrama interativo.",
       "homeSummary": "Dúvida metódica, Cogito, dualismo mente–corpo e ética das paixões no nascimento da filosofia moderna.",
-      "worksCount": 0,
+      "worksCount": 3,
       "contentPath": "./content/filosofos/descartes.md",
       "accent": "#2c5d63",
       "quote": "Je pense, donc je suis. (Penso, logo existo.)",
-      "quoteSource": "Discurso do Método, Parte IV (1637)",
-      "plannedWorks": [
-        {
-          "title": "Discurso do Método",
-          "originalTitle": "Discours de la méthode",
-          "year": "1637",
-          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
-          "summary": "As quatro regras do método, a moral provisória e a primeira formulação francesa do \"Je pense, donc je suis\".",
-          "onChannel": false
-        },
-        {
-          "title": "Meditações Metafísicas",
-          "originalTitle": "Méditations métaphysiques",
-          "year": "1641",
-          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
-          "summary": "Dúvida hiperbólica, gênio maligno, certeza do Cogito, provas da existência de Deus e dualismo res cogitans × res extensa.",
-          "onChannel": false
-        },
-        {
-          "title": "As Paixões da Alma",
-          "originalTitle": "Les Passions de l’âme",
-          "year": "1649",
-          "sourceLabel": "Francês (Wikisource FR · Domínio Público)",
-          "summary": "Psicologia moral tardia dedicada à princesa Isabel: as seis paixões primitivas e a ética da generosidade.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "Discurso do Método, Parte IV (1637)"
     }
   ],
   "works": [
@@ -1997,6 +1943,392 @@
       "originalTextLabel": "Original em alemão (Gutenberg)",
       "youtubeVideos": [],
       "channelSearchQuery": "Schopenhauer Aforismos para a Sabedoria de Vida"
+    },
+    {
+      "slug": "ensaios-livro-1",
+      "philosopher": "montaigne",
+      "order": 1,
+      "title": "Ensaios — Livro I",
+      "greekTitle": "Essais, Livre I",
+      "englishTitle": "Essays, Book I",
+      "period": "Renascimento · Ceticismo Humanista",
+      "date": "1580",
+      "structureLabel": "6 Capítulos Canônicos",
+      "readTimeMinutes": 65,
+      "difficulty": "Introdutório",
+      "summary": "O nascimento do gênero ensaio: aprender a morrer, força do costume, educação das crianças, a amizade por La Boétie, Dos canibais e solidão.",
+      "themes": [
+        "Ensaio",
+        "Costume",
+        "Amizade",
+        "Educação",
+        "Morte"
+      ],
+      "keyConcepts": [
+        "essai",
+        "coutume",
+        "ceticismo-humanista"
+      ],
+      "diagrams": [
+        "montaigne-balance"
+      ],
+      "contentPath": "./content/obras/ensaios-livro-1.md",
+      "bilingualPath": "./data/bilingual/ensaios-livro-1.json",
+      "sourcePath": "./data/sources/ensaios-livro-1.json",
+      "translationPath": "./data/translations/ensaios-livro-1.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Aprender a morrer",
+          "stephanus": "I, 20",
+          "tab": "leitura",
+          "snippet": "Filosofar é perder o medo da morte.",
+          "sectionId": "aprender-a-morrer"
+        },
+        {
+          "title": "Cabeça bem feita",
+          "stephanus": "I, 26",
+          "tab": "leitura",
+          "snippet": "Educação do juízo vs. erudição mecânica.",
+          "sectionId": "educacao-criancas"
+        },
+        {
+          "title": "Dos canibais",
+          "stephanus": "I, 31",
+          "tab": "leitura",
+          "snippet": "A relatividade do costume e da barbárie.",
+          "sectionId": "dos-canibais"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 24131,
+      "accent": "#8b5a2b",
+      "authorName": "Michel de Montaigne",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_I",
+      "originalTextLabel": "Original em francês (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Montaigne Ensaios"
+    },
+    {
+      "slug": "ensaios-livro-2",
+      "philosopher": "montaigne",
+      "order": 2,
+      "title": "Ensaios — Livro II",
+      "greekTitle": "Essais, Livre II",
+      "englishTitle": "Essays, Book II",
+      "period": "Renascimento · Ceticismo Humanista",
+      "date": "1580",
+      "structureLabel": "5 Capítulos Canônicos",
+      "readTimeMinutes": 95,
+      "difficulty": "Intermediário",
+      "summary": "O coração filosófico de Montaigne com a monumental Apologia de Raymond Sebond ('Que sais-je?'), Dos livros, Da crueldade e o autorretrato.",
+      "themes": [
+        "Ceticismo",
+        "Tolerância",
+        "Leitura",
+        "Crueldade",
+        "Humildade"
+      ],
+      "keyConcepts": [
+        "que-sais-je",
+        "epoche",
+        "ceticismo-humanista",
+        "essai"
+      ],
+      "diagrams": [
+        "montaigne-balance"
+      ],
+      "contentPath": "./content/obras/ensaios-livro-2.md",
+      "bilingualPath": "./data/bilingual/ensaios-livro-2.json",
+      "sourcePath": "./data/sources/ensaios-livro-2.json",
+      "translationPath": "./data/translations/ensaios-livro-2.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Que sçay-je?",
+          "stephanus": "II, 12",
+          "tab": "leitura",
+          "snippet": "A divisa da balança na Apologia de Sebond.",
+          "sectionId": "que-sais-je"
+        },
+        {
+          "title": "Contra a crueldade",
+          "stephanus": "II, 11",
+          "tab": "leitura",
+          "snippet": "A crueldade como extremo de todos os vícios.",
+          "sectionId": "da-crueldade"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 84684,
+      "accent": "#9c6a3a",
+      "authorName": "Michel de Montaigne",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_II",
+      "originalTextLabel": "Original em francês (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Montaigne Apologia Raymond Sebond"
+    },
+    {
+      "slug": "ensaios-livro-3",
+      "philosopher": "montaigne",
+      "order": 3,
+      "title": "Ensaios — Livro III",
+      "greekTitle": "Essais, Livre III",
+      "englishTitle": "Essays, Book III",
+      "period": "Renascimento · Maturidade",
+      "date": "1588",
+      "structureLabel": "13 Capítulos Completos",
+      "readTimeMinutes": 115,
+      "difficulty": "Intermediário",
+      "summary": "Os 13 capítulos completos da maturidade dos Ensaios: 'não pinto o ser, pinto a passagem', a arte de conversar, Dos coches e Da experiência.",
+      "themes": [
+        "Experiência",
+        "Diálogo",
+        "Subjetividade",
+        "Finitude",
+        "Sabedoria"
+      ],
+      "keyConcepts": [
+        "experiencia-montaigne",
+        "essai",
+        "coutume"
+      ],
+      "diagrams": [
+        "montaigne-balance"
+      ],
+      "contentPath": "./content/obras/ensaios-livro-3.md",
+      "bilingualPath": "./data/bilingual/ensaios-livro-3.json",
+      "sourcePath": "./data/sources/ensaios-livro-3.json",
+      "translationPath": "./data/translations/ensaios-livro-3.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Pinto a passagem",
+          "stephanus": "III, 2",
+          "tab": "leitura",
+          "snippet": "A subjetividade humana em fluxo contínuo.",
+          "sectionId": "do-arrependimento"
+        },
+        {
+          "title": "A arte de conversar",
+          "stephanus": "III, 8",
+          "tab": "leitura",
+          "snippet": "O debate franco como exercício supremo.",
+          "sectionId": "arte-de-conversar"
+        },
+        {
+          "title": "Da experiência",
+          "stephanus": "III, 13",
+          "tab": "leitura",
+          "snippet": "Desejo natural de conhecer e viver.",
+          "sectionId": "da-experiencia"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 125284,
+      "accent": "#764c24",
+      "authorName": "Michel de Montaigne",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_III",
+      "originalTextLabel": "Original em francês (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Montaigne Ensaios Livro III"
+    },
+    {
+      "slug": "discurso-do-metodo",
+      "philosopher": "descartes",
+      "order": 1,
+      "title": "Discurso do Método",
+      "greekTitle": "Discours de la méthode",
+      "englishTitle": "Discourse on the Method",
+      "period": "Racionalismo Moderno",
+      "date": "1637",
+      "structureLabel": "6 Partes",
+      "readTimeMinutes": 55,
+      "difficulty": "Introdutório",
+      "summary": "Manifesto da filosofia moderna em francês: o bom senso, as 4 regras do método, a moral provisória e a primeira formulação do 'Je pense, donc je suis'.",
+      "themes": [
+        "Método",
+        "Razão",
+        "Dúvida",
+        "Cogito",
+        "Ciência"
+      ],
+      "keyConcepts": [
+        "cogito",
+        "duvida-metodica",
+        "res-cogitans"
+      ],
+      "diagrams": [
+        "descartes-cogito"
+      ],
+      "contentPath": "./content/obras/discurso-do-metodo.md",
+      "bilingualPath": "./data/bilingual/discurso-do-metodo.json",
+      "sourcePath": "./data/sources/discurso-do-metodo.json",
+      "translationPath": "./data/translations/discurso-do-metodo.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O bom senso",
+          "stephanus": "Parte I",
+          "tab": "leitura",
+          "snippet": "Abertura igualitária da razão.",
+          "sectionId": "bom-senso"
+        },
+        {
+          "title": "As 4 regras",
+          "stephanus": "Parte II",
+          "tab": "leitura",
+          "snippet": "Evidência, clareza e distinção.",
+          "sectionId": "quatro-regras"
+        },
+        {
+          "title": "Je pense, donc je suis",
+          "stephanus": "Parte IV",
+          "tab": "leitura",
+          "snippet": "O primeiro princípio inabalável.",
+          "sectionId": "cogito-discurso"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 21169,
+      "accent": "#2c5d63",
+      "authorName": "René Descartes",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_(%C3%A9d._Cousin)",
+      "originalTextLabel": "Original em francês (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Descartes Discurso do Método"
+    },
+    {
+      "slug": "meditacoes-metafisicas",
+      "philosopher": "descartes",
+      "order": 2,
+      "title": "Meditações Metafísicas",
+      "greekTitle": "Méditations métaphysiques",
+      "englishTitle": "Meditations on First Philosophy",
+      "period": "Racionalismo Moderno",
+      "date": "1641 / 1647",
+      "structureLabel": "6 Meditações",
+      "readTimeMinutes": 70,
+      "difficulty": "Intermediário",
+      "summary": "A travessia clássica da epistemologia moderna: gênio maligno, dúvida hiperbólica, certeza do Cogito, pedaço de cera, provas de Deus e dualismo mente–corpo.",
+      "themes": [
+        "Epistemologia",
+        "Cogito",
+        "Metafísica",
+        "Dualismo",
+        "Deus"
+      ],
+      "keyConcepts": [
+        "cogito",
+        "duvida-metodica",
+        "genio-maligno",
+        "res-cogitans",
+        "res-extensa"
+      ],
+      "diagrams": [
+        "descartes-cogito"
+      ],
+      "contentPath": "./content/obras/meditacoes-metafisicas.md",
+      "bilingualPath": "./data/bilingual/meditacoes-metafisicas.json",
+      "sourcePath": "./data/sources/meditacoes-metafisicas.json",
+      "translationPath": "./data/translations/meditacoes-metafisicas.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O gênio maligno",
+          "stephanus": "Meditação I",
+          "tab": "leitura",
+          "snippet": "A dúvida hiperbólica em seu auge.",
+          "sectionId": "genio-maligno"
+        },
+        {
+          "title": "Cogito e cera",
+          "stephanus": "Meditação II",
+          "tab": "leitura",
+          "snippet": "A mente conhecida antes da matéria.",
+          "sectionId": "cogito-e-cera"
+        },
+        {
+          "title": "Mente e corpo",
+          "stephanus": "Meditação VI",
+          "tab": "leitura",
+          "snippet": "Dualismo res cogitans × res extensa.",
+          "sectionId": "distincao-mente-corpo"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 26185,
+      "accent": "#264e59",
+      "authorName": "René Descartes",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques",
+      "originalTextLabel": "Original em francês (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Descartes Meditações Metafísicas"
+    },
+    {
+      "slug": "as-paixoes-da-alma",
+      "philosopher": "descartes",
+      "order": 3,
+      "title": "As Paixões da Alma",
+      "greekTitle": "Les Passions de l’âme",
+      "englishTitle": "The Passions of the Soul",
+      "period": "Psicologia Moral Tardia",
+      "date": "1649",
+      "structureLabel": "3 Partes",
+      "readTimeMinutes": 65,
+      "difficulty": "Intermediário",
+      "summary": "A última obra de Descartes: anatomia das 6 paixões primitivas (admiração, amor, ódio, desejo, alegria e tristeza) e a ética da generosidade.",
+      "themes": [
+        "Emoções",
+        "Ética",
+        "Liberdade",
+        "Psicologia",
+        "Generosidade"
+      ],
+      "keyConcepts": [
+        "generosidade-descartes",
+        "res-cogitans",
+        "res-extensa"
+      ],
+      "diagrams": [
+        "descartes-cogito"
+      ],
+      "contentPath": "./content/obras/as-paixoes-da-alma.md",
+      "bilingualPath": "./data/bilingual/as-paixoes-da-alma.json",
+      "sourcePath": "./data/sources/as-paixoes-da-alma.json",
+      "translationPath": "./data/translations/as-paixoes-da-alma.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Abertura sobre as paixões",
+          "stephanus": "I, Art. 1",
+          "tab": "leitura",
+          "snippet": "Uma nova ciência moral dos afetos.",
+          "sectionId": "acao-e-paixao"
+        },
+        {
+          "title": "A admiração",
+          "stephanus": "II, Art. 53",
+          "tab": "leitura",
+          "snippet": "A primeira das 6 paixões primitivas.",
+          "sectionId": "admiracao"
+        },
+        {
+          "title": "A generosidade",
+          "stephanus": "III, Art. 153",
+          "tab": "leitura",
+          "snippet": "Bom uso do livre-arbítrio.",
+          "sectionId": "generosidade"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 35855,
+      "accent": "#3b6e75",
+      "authorName": "René Descartes",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me",
+      "originalTextLabel": "Original em francês (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Descartes As Paixões da Alma"
     }
   ]
 }

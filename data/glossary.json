@@ -1045,6 +1045,169 @@
       "works": [
         "aforismos-para-a-sabedoria-de-vida"
       ]
+    },
+    {
+      "id": "essai",
+      "term": "Essai (Ensaio)",
+      "greek": "essai",
+      "translit": "Francês · Tentativa / Prova",
+      "tradition": "Montaigne",
+      "category": "Método & Literatura",
+      "short": "Gênero literário criado por Montaigne: pôr à prova o próprio juízo através da experiência vivida.",
+      "definition": "Do verbo francês essayer (provar, testar, experimentar), o ensaio recusa a rigidez sistemática para acompanhar o movimento livre do pensamento humano.",
+      "works": [
+        "ensaios-livro-1",
+        "ensaios-livro-2",
+        "ensaios-livro-3"
+      ]
+    },
+    {
+      "id": "que-sais-je",
+      "term": "Que sais-je? (Que sei eu?)",
+      "greek": "Que sais-je?",
+      "translit": "Francês · Divisa Cética",
+      "tradition": "Montaigne",
+      "category": "Epistemologia",
+      "short": "Pergunta-símbolo da humildade intelectual e da suspensão do juízo diante de certezas absolutas.",
+      "definition": "Gravada na medalha de Montaigne junto a uma balança em equilíbrio, resume a atitude cética da Apologia de Raymond Sebond contra a arrogância dogmática.",
+      "works": [
+        "ensaios-livro-2"
+      ]
+    },
+    {
+      "id": "ceticismo-humanista",
+      "term": "Ceticismo Humanista",
+      "greek": "ceticismo",
+      "translit": "Renascimento · Montaigne",
+      "tradition": "Montaigne",
+      "category": "Epistemologia & Ética",
+      "short": "A dúvida como instrumento de tolerância, autoconhecimento e combate ao fanatismo.",
+      "definition": "Retomando Pirro e Sexto Empírico durante as guerras de religião, Montaigne faz da dúvida um convite à moderação, ao diálogo e ao respeito pela pluralidade cultural.",
+      "works": [
+        "ensaios-livro-1",
+        "ensaios-livro-2"
+      ]
+    },
+    {
+      "id": "coutume",
+      "term": "Coutume (Costume)",
+      "greek": "coutume",
+      "translit": "Francês · Hábito Social",
+      "tradition": "Montaigne",
+      "category": "Política & Cultura",
+      "short": "A força invisível da tradição local que frequentemente confundimos com 'lei da natureza'.",
+      "definition": "Nos Ensaios I.23 e I.31 (Dos canibais), Montaigne mostra como cada povo chama de razão ou natureza aquilo a que está simplesmente acostumado.",
+      "works": [
+        "ensaios-livro-1"
+      ]
+    },
+    {
+      "id": "epoche",
+      "term": "Épochè (Suspensão do Juízo)",
+      "greek": "ἐποχή",
+      "translit": "epokhḗ · Suspensão",
+      "tradition": "Montaigne / Ceticismo",
+      "category": "Epistemologia",
+      "short": "Atitude de não assentir nem negar apressadamente quando as razões de ambos os lados se equivalem.",
+      "definition": "Conceito do ceticismo antigo retomado por Montaigne para cultivar serenidade crítica frente a disputas insolúveis.",
+      "works": [
+        "ensaios-livro-2"
+      ]
+    },
+    {
+      "id": "experiencia-montaigne",
+      "term": "Experiência (Montaigne)",
+      "greek": "expérience",
+      "translit": "Francês · Prática Viva",
+      "tradition": "Montaigne",
+      "category": "Ética Prática",
+      "short": "Quando a razão pura falha em esgotar a realidade, recorremos à sabedoria modesta da experiência cotidiana.",
+      "definition": "No último ensaio (III.13, Da experiência), Montaigne ensina a acolher a finitude corporal e a alegria simples da condição humana.",
+      "works": [
+        "ensaios-livro-3"
+      ]
+    },
+    {
+      "id": "cogito",
+      "term": "Cogito (Penso, logo existo)",
+      "greek": "Cogito, ergo sum",
+      "translit": "FR: Je pense, donc je suis",
+      "tradition": "Descartes",
+      "category": "Epistemologia & Metafísica",
+      "short": "A primeira certeza inabalável encontrada ao final da dúvida metódica: o eu pensante existe.",
+      "definition": "Mesmo que um gênio maligno engane o sujeito em tudo, o próprio ato de duvidar prova a existência incontestável de uma coisa que pensa.",
+      "works": [
+        "discurso-do-metodo",
+        "meditacoes-metafisicas"
+      ]
+    },
+    {
+      "id": "duvida-metodica",
+      "term": "Dúvida Metódica",
+      "greek": "doute méthodique",
+      "translit": "Francês · Método Cartesiano",
+      "tradition": "Descartes",
+      "category": "Epistemologia",
+      "short": "Suspensão voluntária e estratégica de toda crença que admita a mínima incerteza para encontrar um fundamento sólido.",
+      "definition": "Diferente da dúvida cética como fim, a dúvida cartesiana é provisória e hiperbólica: serve para testar os sentidos, o sonho e até a matemática.",
+      "works": [
+        "discurso-do-metodo",
+        "meditacoes-metafisicas"
+      ]
+    },
+    {
+      "id": "genio-maligno",
+      "term": "Gênio Maligno",
+      "greek": "malin génie",
+      "translit": "Francês · Experimento Mental",
+      "tradition": "Descartes",
+      "category": "Epistemologia",
+      "short": "Hipótese radical da Meditação I: uma inteligência enganadora capaz de iludir até a razão matemática.",
+      "definition": "Serve para levar a dúvida ao extremo e testar se alguma verdade resiste — momento em que emerge o Cogito.",
+      "works": [
+        "meditacoes-metafisicas"
+      ]
+    },
+    {
+      "id": "res-cogitans",
+      "term": "Res Cogitans",
+      "greek": "res cogitans",
+      "translit": "Latim · Substância Pensante",
+      "tradition": "Descartes",
+      "category": "Metafísica",
+      "short": "A mente/alma como substância imaterial, indivisível e consciente cuja essência é pensar.",
+      "definition": "Uma das duas substâncias criadas do dualismo cartesiano, oposta à res extensa (matéria corporal).",
+      "works": [
+        "meditacoes-metafisicas",
+        "as-paixoes-da-alma"
+      ]
+    },
+    {
+      "id": "res-extensa",
+      "term": "Res Extensa",
+      "greek": "res extensa",
+      "translit": "Latim · Substância Extensa",
+      "tradition": "Descartes",
+      "category": "Metafísica & Física",
+      "short": "O mundo corporal e material definido por extensão espacial, figura e movimento mecânico.",
+      "definition": "Ao matematizar a matéria como extensão geométrica, Descartes abre caminho para a física moderna.",
+      "works": [
+        "meditacoes-metafisicas",
+        "as-paixoes-da-alma"
+      ]
+    },
+    {
+      "id": "generosidade-descartes",
+      "term": "Generosidade (Descartes)",
+      "greek": "générosité",
+      "translit": "Francês · Virtude Suprema",
+      "tradition": "Descartes",
+      "category": "Ética & Psicologia",
+      "short": "A consciência firme do livre-arbítrio aliada à decisão de usá-lo sempre bem.",
+      "definition": "Na Parte III de As Paixões da Alma, a generosidade é a chave de todas as virtudes e o remédio para o orgulho e os excessos emocionais.",
+      "works": [
+        "as-paixoes-da-alma"
+      ]
     }
   ]
 }

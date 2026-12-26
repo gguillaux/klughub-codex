@@ -1,0 +1,73 @@
+{
+  "slug": "discurso-do-metodo",
+  "titlePt": "Discurso do Método",
+  "subtitle": "Edição Bilíngue Comentada (1637)",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_(%C3%A9d._Cousin)",
+  "originalSourceLabel": "Francês (Original · Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "bom-senso",
+      "title": "Parte I: O Bom Senso é a Coisa Mais Bem Distribuída",
+      "stephanus": "Parte I",
+      "summary": "A abertura irônica e igualitária que funda a filosofia moderna em francês.",
+      "pairs": [
+        {
+          "stephanus": "Parte I, §1",
+          "speaker": "Descartes",
+          "original": "Le bon sens est la chose du monde la mieux partagée; car chacun pense en être si bien pourvu, que ceux même qui sont les plus difficiles à contenter en toute autre chose n’ont point coutume d’en désirer plus qu’ils en ont. En quoi il n’est pas vraisemblable que tous se trompent: mais plutôt cela témoigne que la puissance de bien juger et distinguer le vrai d’avec le faux",
+          "pt": "O bom senso é a coisa do mundo mais bem distribuída; pois cada um pensa estar tão bem provido dele que mesmo aqueles que são os mais difíceis de contentar em qualquer outra coisa não costumam desejar mais do que têm. No que não é verossímil que todos se enganem; antes, isso testemunha que a potência de bem julgar e distinguir o verdadeiro do falso",
+          "note": "Ao afirmar a igualdade natural da razão, Descartes convida todo leitor — não só eruditos — ao exercício filosófico."
+        }
+      ]
+    },
+    {
+      "id": "quatro-regras",
+      "title": "Parte II: A Primeira Regra do Método (Evidência)",
+      "stephanus": "Parte II",
+      "summary": "O critério cartesiano da clareza e distinção contra a precipitação.",
+      "pairs": [
+        {
+          "stephanus": "Parte II",
+          "speaker": "Descartes",
+          "original": "Le premier étoit de ne recevoir jamais aucune chose pour vraie que je ne la connusse évidemment être telle; c’est-à-dire, d’éviter soigneusement la précipitation et la prévention, et de ne comprendre rien de plus en mes jugements que ce qui se présenteroit si clairement et si distinctement à mon esprit, que je n’eusse aucune occasion de le mettre en doute.",
+          "pt": "O primeiro [preceito] era não acolher jamais coisa alguma como verdadeira sem que a conhecesse evidentemente como tal; isto é, evitar cuidadosamente a precipitação e a prevenção, e não compreender nada mais em meus juízos senão o que se apresentasse tão clara e distintamente ao meu espírito que eu não tivesse ocasião alguma de pô-lo em dúvida.",
+          "note": "Inaugura a [[duvida-metodica|dúvida metódica]] como disciplina racional rumo às ideias claras e distintas."
+        }
+      ]
+    },
+    {
+      "id": "moral-provisoria",
+      "title": "Parte III: A Primeira Máxima da Moral Provisória",
+      "stephanus": "Parte III",
+      "summary": "Como agir no mundo cotidiano enquanto os fundamentos do saber são examinados.",
+      "pairs": [
+        {
+          "stephanus": "Parte III",
+          "speaker": "Descartes",
+          "original": "La première étoit d’obéir aux lois et aux coutumes de mon pays, retenant constamment la religion en laquelle Dieu m’a fait la grâce d’être instruit dès mon enfance, et me gouvernant en toute autre chose suivant les opinions les plus modérées et les plus éloignées de l’excès qui fussent communément reçues en pratique par les mieux sensés de ceux avec lesquels j’aurois à vivre.",
+          "pt": "A primeira era obedecer às leis e aos costumes de meu país, retendo constantemente a religião na qual Deus me fez a graça de ser instruído desde a infância, e governando-me em toda outra coisa segundo as opiniões mais moderadas e mais afastadas do excesso que fossem comumente recebidas na prática pelos mais sensatos daqueles com quem eu tivesse de viver.",
+          "note": "A cautela prudente de Descartes: na ciência duvida-se de tudo, mas na vida prática exige-se moderação (eco de Montaigne e da [[mesotes|justa medida]])."
+        }
+      ]
+    },
+    {
+      "id": "cogito-discurso",
+      "title": "Parte IV: Je pense, donc je suis",
+      "stephanus": "Parte IV",
+      "summary": "O nascimento da primeira certeza inabalável da filosofia moderna.",
+      "pairs": [
+        {
+          "stephanus": "Parte IV",
+          "speaker": "Descartes",
+          "original": "je pense, donc je suis, étoit si ferme et si assurée, que toutes les plus extravagantes suppositions des sceptiques n’étoient pas capables de l’ébranler, je jugeai que je pouvois la recevoir sans scrupule pour le premier principe de la philosophie que je cherchois.",
+          "pt": "[...esta verdade:] penso, logo existo, era tão firme e tão segura que todas as mais extravagantes suposições dos céticos não eram capazes de abalá-la; julguei que podia acolhê-la sem escrúpulo como o primeiro princípio da filosofia que eu buscava.",
+          "note": "Eis o famoso [[cogito|Cogito]]: enquanto Montaigne repousa na dúvida (*Que sais-je?*), Descartes a atravessa para fundar a certeza do sujeito pensante."
+        }
+      ]
+    }
+  ]
+}

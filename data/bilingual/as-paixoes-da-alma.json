@@ -1,0 +1,58 @@
+{
+  "slug": "as-paixoes-da-alma",
+  "titlePt": "As Paixões da Alma",
+  "subtitle": "Edição Bilíngue Comentada (1649)",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me",
+  "originalSourceLabel": "Francês (Original · Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "acao-e-paixao",
+      "title": "Parte I, Art. 1: Abertura sobre as Paixões",
+      "stephanus": "Parte I, Art. 1",
+      "summary": "Por que Descartes propõe estudar as paixões com rigor novo.",
+      "pairs": [
+        {
+          "stephanus": "I, Art. 1",
+          "speaker": "Descartes",
+          "original": "Il n’y a rien en quoi paraisse mieux combien les sciences que nous avons des anciens sont défectueuses qu’en ce qu’ils ont écrit des passions. Car, bien que ce soit une matière dont la connaissance a toujours été fort recherchée,",
+          "pt": "Não há nada em que apareça melhor o quanto são defeituosas as ciências que recebemos dos antigos do que naquilo que escreveram sobre as paixões. Pois, embora seja uma matéria cujo conhecimento foi sempre muito procurado,",
+          "note": "O ponto de partida de uma nova psicologia moral que influenciou diretamente a teoria dos [[afeto-spinoza|afetos]] em Spinoza."
+        }
+      ]
+    },
+    {
+      "id": "admiracao",
+      "title": "Parte II: A Admiração, Primeira Paixão Primitiva",
+      "stephanus": "Parte II, Art. 53",
+      "summary": "O espanto diante do novo como porta de entrada do conhecimento.",
+      "pairs": [
+        {
+          "stephanus": "II, Art. 53",
+          "speaker": "Descartes",
+          "original": "L’admiration. Lorsque la première rencontre de quelque objet nous surprend, et que nous le jugeons être nouveau, ou fort différent de ce que nous connaissions auparavant ou bien de ce que nous supposions qu’il devait être, cela fait que nous l’admirons et en sommes étonnés.",
+          "pt": "A admiração. Quando o primeiro encontro de algum objeto nos surpreende, e o julgamos ser novo ou muito diferente do que conhecíamos antes — ou bem do que supúnhamos que ele deveria ser —, isso faz com que o admiremos e fiquemos espantados com ele.",
+          "note": "Eco direto do espanto (*thaumázein*) que Platão (*Teeteto*) e Aristóteles (*Metafísica*) já apontavam como origem da filosofia."
+        }
+      ]
+    },
+    {
+      "id": "generosidade",
+      "title": "Parte III: A Verdadeira Generosidade",
+      "stephanus": "Parte III, Art. 153",
+      "summary": "A coroação ética de Descartes: autoestima legítima fundada no bom uso do livre-arbítrio.",
+      "pairs": [
+        {
+          "stephanus": "III, Art. 153",
+          "speaker": "Descartes",
+          "original": "Ainsi je crois que la vraie générosité, qui fait qu’un homme s’estime au plus haut point qu’il se peut (446) légitimement estimer, consiste seulement partie en ce qu’il connaît qu’il n’y a rien qui véritablement lui appartienne que cette libre disposition de ses volontés, ni pourquoi il doive être loué ou blâmé sinon pour ce qu’il en use bien ou mal,",
+          "pt": "Assim creio que a verdadeira generosidade, que faz com que um homem se estime no mais alto ponto em que pode legitimamente estimar-se, consiste apenas, em parte, em que ele conhece que não há nada que verdadeiramente lhe pertença senão esta livre disposição de suas vontades, nem razão alguma pela qual deva ser louvado ou censurado senão porque usa bem ou mal dela,",
+          "note": "A [[generosidade-descartes|generosidade]] é a chave de todas as virtudes em Descartes — unindo lucidez, domínio emocional e respeito pelos outros."
+        }
+      ]
+    }
+  ]
+}

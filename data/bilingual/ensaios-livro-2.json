@@ -1,0 +1,58 @@
+{
+  "slug": "ensaios-livro-2",
+  "titlePt": "Ensaios — Livro II",
+  "subtitle": "Edição Bilíngue Comentada (1580)",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Essais/Livre_II",
+  "originalSourceLabel": "Francês (Original · Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "dos-livros",
+      "title": "Dos Livros: Ler com Alegria",
+      "stephanus": "Livro II, cap. 10",
+      "summary": "A relação viva e livre de Montaigne com sua biblioteca.",
+      "pairs": [
+        {
+          "stephanus": "II, 10",
+          "speaker": "Montaigne",
+          "original": "gayeté: et la continuation et contention trop ferme esblouït mon jugement, l’attriste, et le lasse. Ma veuë s’y confond, et s’y dissipe.",
+          "pt": "[Não faço nada sem] alegria: e a continuação e aplicação excessivamente rígida ofusca meu juízo, o entristece e o cansa. Minha vista aí se confunde e se dissipa.",
+          "note": "Um retrato honesto do leitor moderno: a leitura fecunda pede vivacidade e prazer, nunca servidão pedante."
+        }
+      ]
+    },
+    {
+      "id": "da-crueldade",
+      "title": "Contra a Crueldade",
+      "stephanus": "Livro II, cap. 11",
+      "summary": "Por que Montaigne condena a crueldade como o extremo de todos os vícios.",
+      "pairs": [
+        {
+          "stephanus": "II, 11",
+          "speaker": "Montaigne",
+          "original": "cruauté, et par nature et par jugement, comme l’extreme de tous les vices. Mais c’est jusques à telle mollesse, que je ne voy pas esgorger un poulet sans desplaisir, et ois impatiemment gemir un lievre sous les dents de mes chiens:",
+          "pt": "[Odeio a] crueldade, tanto por natureza quanto por juízo, como o extremo de todos os vícios. Mas é até tal brandura que não vejo degolar um frango sem desprazer, e ouço impacientemente gemer uma lebre sob os dentes de meus cães:",
+          "note": "Eco ético surpreendente da [[compaixao-mitleid|compaixão]] de Schopenhauer séculos antes — estendida até aos animais."
+        }
+      ]
+    },
+    {
+      "id": "que-sais-je",
+      "title": "Apologia de Raymond Sebond: Que sçay-je?",
+      "stephanus": "Livro II, cap. 12",
+      "summary": "A fórmula imortal da dúvida cética gravada na medalha de Montaigne.",
+      "pairs": [
+        {
+          "stephanus": "II, 12",
+          "speaker": "Montaigne",
+          "original": "Que sçay-je? comme je la porte à la devise d’une balance. Voyez comment on se prevault de cette sorte de parler pleine d’irreverence.",
+          "pt": "Que sei eu? — tal como a trago na divisa de uma balança. Vede como se aproveita dessa maneira de falar cheia de irreverência.",
+          "note": "Eis o coração de [[que-sais-je|Que sais-je?]] e da [[epoche|épochè]]: reconhecer os limites do saber humano desarma a arrogância dogmática."
+        }
+      ]
+    }
+  ]
+}

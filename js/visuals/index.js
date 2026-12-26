@@ -1,5 +1,5 @@
-// Registro unificado das 18 ilustrações interativas em JavaScript/SVG
-// (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher & Dilthey)
+// Registro unificado das 20 ilustrações interativas em JavaScript/SVG
+// (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne & Descartes)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -19,6 +19,8 @@ import { mountErklarenVerstehenDiagram } from "./erklaren-verstehen.js";
 import { mountAristotleGoldenMeanDiagram } from "./aristotle-golden-mean.js";
 import { mountSpinozaSubstanceDiagram } from "./spinoza-substance.js";
 import { mountSchopenhauerWillDiagram } from "./schopenhauer-will.js";
+import { mountMontaigneBalanceDiagram } from "./montaigne-balance.js";
+import { mountDescartesCogitoDiagram } from "./descartes-cogito.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -39,6 +41,8 @@ export const DIAGRAM_MOUNTERS = {
   "golden-mean": mountAristotleGoldenMeanDiagram,
   "spinoza-substance": mountSpinozaSubstanceDiagram,
   "schopenhauer-will": mountSchopenhauerWillDiagram,
+  "montaigne-balance": mountMontaigneBalanceDiagram,
+  "descartes-cogito": mountDescartesCogitoDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -167,6 +171,20 @@ export const DIAGRAM_CATALOG = [
     workSlug: "o-mundo-como-vontade-e-representacao",
     workTitle: "Schopenhauer · Vontade & Aforismos",
     description: "Simulador do pêndulo Dor ↔ Tédio (com pausa na contemplação estética) e comparador dos 3 pilares dos Aforismos.",
+  },
+  {
+    id: "montaigne-balance",
+    title: 'A Balança "Que Sais-Je?" & Mapa dos Ensaios',
+    workSlug: "ensaios-livro-2",
+    workTitle: "Montaigne · Ensaios (I–III)",
+    description: "Equilíbrio entre dogmatismo, ceticismo pirrônico e sabedoria do ensaio, mais guia clicável dos grandes capítulos.",
+  },
+  {
+    id: "descartes-cogito",
+    title: "Escada da Dúvida Hiperbólica, Cogito & 6 Paixões",
+    workSlug: "meditacoes-metafisicas",
+    workTitle: "Descartes · Método, Meditações & Paixões",
+    description: "Passo a passo dos sentidos ao Cogito, dualismo res cogitans × res extensa e as 6 paixões primitivas.",
   },
 ];
 
