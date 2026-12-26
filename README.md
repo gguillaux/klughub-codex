@@ -12,14 +12,14 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
   - **Fedro** (`227a–279c` — **Texto Integral Bilíngue GRC + PT-BR**)
   - **A República** (`327a–621d`, Livros I–X)
 - **Friedrich Nietzsche (6 obras · Original em Alemão):**
-  - **O Nascimento da Tragédia** (1872, Gutenberg `#7206`)
+  - **O Nascimento da Tragédia** (1872, Gutenberg `#7206` — **Texto Integral Bilíngue DE + PT-BR**)
   - **Humano, Demasiado Humano** (1878, Gutenberg `#7207`)
   - **Assim Falou Zaratustra** (1883–1885, Gutenberg `#7205` — **81 capítulos integrais bilíngues DE + PT-BR**)
   - **Além do Bem e do Mal** (1886, Gutenberg `#7204`)
-  - **Genealogia da Moral** (1887, Nietzsche Source `eKGWB/GM`)
+  - **Genealogia da Moral** (1887, Nietzsche Source `eKGWB/GM` — **Texto Integral Bilíngue DE + PT-BR**)
   - **Ecce Homo** (1888, Gutenberg `#7202` — **Texto Integral Bilíngue DE + PT-BR**)
 - **Henri Bergson (3 obras · Original em Francês):**
-  - **Matéria e Memória** (1896, Wikisource FR)
+  - **Matéria e Memória** (1896, Wikisource FR — **Texto Integral Bilíngue FR + PT-BR**)
   - **O Riso** (1900, Wikisource FR — **Texto Integral Bilíngue FR + PT-BR**)
   - **A Evolução Criadora** (1907, Wikisource FR)
 - **Hermenêutica: Schleiermacher & Dilthey (6 obras · Original em Alemão):**
@@ -28,7 +28,7 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
-  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 7 obras com tradução integral em `data/translations/`).
+  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 10 obras com tradução integral em `data/translations/`).
 - **15 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
   - Nietzsche: Balança Apolíneo × Dionisíaco, As 3 Fases Filosóficas (1872–1888), As Três Metamorfoses do Espírito, Inversão Genealógica dos Valores.

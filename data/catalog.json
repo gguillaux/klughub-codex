@@ -464,7 +464,7 @@
       "bilingualPath": "./data/bilingual/o-nascimento-da-tragedia.json",
       "sourcePath": "./data/sources/o-nascimento-da-tragedia.json",
       "translationPath": "./data/translations/o-nascimento-da-tragedia.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Apolíneo e Dionisíaco",
@@ -755,7 +755,7 @@
       "bilingualPath": "./data/bilingual/genealogia-da-moral.json",
       "sourcePath": "./data/sources/genealogia-da-moral.json",
       "translationPath": "./data/translations/genealogia-da-moral.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Desconhecemo-nos a nós mesmos",
@@ -897,7 +897,7 @@
       "bilingualPath": "./data/bilingual/materia-e-memoria.json",
       "sourcePath": "./data/sources/materia-e-memoria.json",
       "translationPath": "./data/translations/materia-e-memoria.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Espírito, Matéria e Memória",
