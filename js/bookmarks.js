@@ -1,6 +1,7 @@
 // Caderno de Citações Favoritas (localStorage) + exportação em Markdown
 
 import { escapeHtml } from "./markdown.js";
+import { getAllReadingProgress, clearWorkProgress } from "./reading-progress.js";
 
 const STORAGE_KEY = "klughub-codex-bookmarks";
 
@@ -89,8 +90,51 @@ export function exportBookmarksMarkdown(items = getBookmarks()) {
   return lines.join("\n");
 }
 
-export function renderBookmarksPage(view) {
+export function renderBookmarksPage(view, catalog = null) {
   const items = getBookmarks();
+  const readings = getAllReadingProgress();
+  const workMap = new Map((catalog?.works || []).map((w) => [w.slug, w]));
+
+  const readingsHtml =
+    readings.length > 0
+      ? `<section class="reading-progress-section" aria-label="Minhas Leituras em Andamento">
+          <div class="reading-progress-head">
+            <h2>Minhas Leituras em Andamento</h2>
+            <span class="work-card-steph">${readings.length} ${readings.length === 1 ? "obra" : "obras"}</span>
+          </div>
+          <div class="reading-progress-grid">
+            ${readings
+              .map((r) => {
+                const w = workMap.get(r.slug);
+                const title = w?.title || r.slug;
+                const modeLabel = r.mode === "integral" ? "Texto Integral" : "Passagens Bilíngues";
+                const deepHash = `#/obra/${encodeURIComponent(r.slug)}/${r.mode === "integral" ? "integral" : "leitura"}${r.sectionId ? `/${encodeURIComponent(r.sectionId)}` : ""}`;
+                const posLabel =
+                  r.sectionCount > 0
+                    ? `${r.mode === "integral" ? "Cap." : "Passagem"} ${r.sectionIdx + 1}/${r.sectionCount}${r.sectionTitle ? ` · ${r.sectionTitle}` : ""}`
+                    : r.sectionTitle || "";
+                return `
+                  <article class="reading-progress-card">
+                    <div class="reading-progress-card-top">
+                      <div>
+                        <span class="reading-progress-mode">${escapeHtml(modeLabel)}</span>
+                        <h3><a href="${deepHash}">${escapeHtml(title)}</a></h3>
+                      </div>
+                      <span class="reading-hud-pct${r.percent >= 100 ? " is-done" : ""}">${r.percent >= 100 ? "100% ✓" : `${r.percent}%`}</span>
+                    </div>
+                    ${posLabel ? `<p class="reading-progress-pos">${escapeHtml(posLabel)}</p>` : ""}
+                    <div class="work-card-progress-bar"><span style="width:${r.percent}%"></span></div>
+                    <div class="reading-progress-card-actions">
+                      <a href="${deepHash}" class="btn btn-primary btn-sm">${r.percent >= 100 ? "Rever obra →" : "Continuar →"}</a>
+                      <button type="button" class="btn btn-ghost btn-sm" data-reset-prog="${escapeHtml(r.slug)}">Zerar</button>
+                    </div>
+                  </article>
+                `;
+              })
+              .join("")}
+          </div>
+        </section>`
+      : "";
 
   view.innerHTML = `
     <nav class="breadcrumbs" aria-label="Caminho">
@@ -103,8 +147,10 @@ export function renderBookmarksPage(view) {
         <span class="work-card-steph">${items.length} ${items.length === 1 ? "trecho" : "trechos"}</span>
       </div>
       <h1>Passagens Salvas</h1>
-      <p class="work-subtitle">Reúna seus trechos favoritos de Platão e Nietzsche para estudo, anotações ou roteiros do @klughub.</p>
+      <p class="work-subtitle">Reúna seus trechos favoritos e acompanhe seu progresso de leitura em todas as obras do Codex.</p>
     </header>
+
+    ${readingsHtml}
 
     ${
       items.length > 0
@@ -196,17 +242,27 @@ export function renderBookmarksPage(view) {
     setTimeout(() => URL.revokeObjectURL(url), 1000);
   });
 
+  view.querySelectorAll("[data-reset-prog]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const slug = btn.dataset.resetProg;
+      if (window.confirm("Zerar o progresso de leitura desta obra?")) {
+        clearWorkProgress(slug);
+        renderBookmarksPage(view, catalog);
+      }
+    });
+  });
+
   view.querySelector("#bm-clear-all")?.addEventListener("click", () => {
     if (window.confirm("Deseja remover todas as passagens salvas deste navegador?")) {
       clearBookmarks();
-      renderBookmarksPage(view);
+      renderBookmarksPage(view, catalog);
     }
   });
 
   view.querySelectorAll("[data-bm-remove]").forEach((btn) => {
     btn.addEventListener("click", () => {
       removeBookmark(btn.dataset.bmRemove);
-      renderBookmarksPage(view);
+      renderBookmarksPage(view, catalog);
     });
   });
 

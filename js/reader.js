@@ -2,6 +2,302 @@
 
 import { escapeHtml, formatInline } from "./markdown.js";
 import { makeBookmarkId, isBookmarked, toggleBookmark } from "./bookmarks.js";
+import {
+  computeSectionWeights,
+  computeWeightedPercent,
+  estimateMinutesLeft,
+  getReadingProgress,
+  saveReadingProgress,
+  markSectionCompleted,
+  toggleSectionCompleted,
+} from "./reading-progress.js";
+
+function buildReadingHudHtml(mode, sectionsCount) {
+  const unitLabel = mode === "integral" ? "Cap." : "Passagem";
+  return `
+    <div class="reading-hud" data-role="reading-hud" aria-label="Progresso de leitura">
+      <div class="reading-hud-row">
+        <div class="reading-hud-meta">
+          <span class="reading-hud-badge" data-hud="pos">${unitLabel} 1/${sectionsCount}</span>
+          <span class="reading-hud-title" data-hud="title"></span>
+          <span class="reading-hud-sub" data-hud="item"></span>
+          <span class="reading-hud-sub" data-hud="eta"></span>
+        </div>
+        <div class="reading-hud-actions">
+          <span class="reading-hud-pct" data-hud="pct">0%</span>
+          <button type="button" class="hud-icon-btn" data-hud-nav="prev" title="Anterior">←</button>
+          <button type="button" class="hud-icon-btn" data-hud-nav="next" title="Próximo">→</button>
+          <button type="button" class="hud-map-btn" data-hud-toggle-map aria-expanded="false">Sumário</button>
+        </div>
+      </div>
+      <div class="reading-hud-track" aria-hidden="true">
+        <div class="reading-hud-fill-book" data-hud="bar-book"></div>
+        <div class="reading-hud-fill-chapter" data-hud="bar-chapter"></div>
+      </div>
+      <div class="chapter-map-drawer" data-role="chapter-map" hidden></div>
+    </div>
+  `;
+}
+
+function attachReadingTracker({
+  container,
+  stage,
+  select,
+  work,
+  mode,
+  sections,
+  weights,
+  onJumpSection,
+}) {
+  const hud = container.querySelector('[data-role="reading-hud"]');
+  const mapDrawer = container.querySelector('[data-role="chapter-map"]');
+  const mapBtn = container.querySelector("[data-hud-toggle-map]");
+  let activeObserver = null;
+  let saveTimer = null;
+  let activeIdx = 0;
+  let activeItemIdx = 0;
+  let activeItemCount = 1;
+
+  function disconnect() {
+    if (activeObserver) {
+      activeObserver.disconnect();
+      activeObserver = null;
+    }
+    if (saveTimer) {
+      clearTimeout(saveTimer);
+      saveTimer = null;
+    }
+  }
+
+  function refreshSelectMarks() {
+    if (!select) return;
+    const saved = getReadingProgress(work.slug, mode);
+    const doneSet = new Set(saved?.completedIds || []);
+    [...select.options].forEach((opt) => {
+      const idx = Number(opt.value);
+      const sec = sections[idx];
+      if (!sec) return;
+      const base = opt.dataset.baseLabel || opt.textContent;
+      if (!opt.dataset.baseLabel) opt.dataset.baseLabel = base;
+      opt.textContent = doneSet.has(sec.id) ? `✓ ${base}` : base;
+    });
+  }
+
+  function renderMap() {
+    if (!mapDrawer) return;
+    const saved = getReadingProgress(work.slug, mode);
+    const doneSet = new Set(saved?.completedIds || []);
+    const doneCount = doneSet.size;
+    const unitName = mode === "integral" ? "capítulos lidos" : "passagens lidas";
+    mapDrawer.innerHTML = `
+      <div class="chapter-map-head">
+        <strong>${mode === "integral" ? "Mapa do Livro" : "Mapa das Passagens"}</strong>
+        <span>${doneCount}/${sections.length} ${unitName}</span>
+      </div>
+      <div class="chapter-map-list">
+        ${sections
+          .map((sec, idx) => {
+            const isDone = doneSet.has(sec.id);
+            const isCur = idx === activeIdx;
+            const statusIcon = isDone ? "✓" : isCur ? "●" : "○";
+            const statusCls = isDone ? "is-done" : isCur ? "is-current" : "";
+            const wc = weights.wordCounts[idx] || 0;
+            const countLabel = mode === "integral" ? `${sec.paragraphs.length} § · ${wc.toLocaleString("pt-BR")} pal.` : `${sec.pairs.length} ${sec.pairs.length === 1 ? "trecho" : "trechos"}`;
+            return `
+              <button type="button" class="chapter-map-item ${statusCls}" data-map-idx="${idx}">
+                <span class="chapter-map-icon" aria-hidden="true">${statusIcon}</span>
+                <span class="chapter-map-title">${escapeHtml(sec.title)}</span>
+                <span class="chapter-map-meta">${countLabel}</span>
+              </button>
+            `;
+          })
+          .join("")}
+      </div>
+    `;
+    mapDrawer.querySelectorAll("[data-map-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = Number(btn.dataset.mapIdx);
+        mapDrawer.hidden = true;
+        mapBtn?.setAttribute("aria-expanded", "false");
+        onJumpSection(idx);
+      });
+    });
+  }
+
+  function updateHudVisuals() {
+    if (!hud) return;
+    const sec = sections[activeIdx];
+    const saved = getReadingProgress(work.slug, mode);
+    const doneIds = saved?.completedIds || [];
+    const pct = computeWeightedPercent(weights, activeIdx, activeItemIdx, activeItemCount, doneIds);
+    const etaMin = estimateMinutesLeft(weights.wordCounts[activeIdx] || 0, activeItemIdx, activeItemCount);
+    const unitLabel = mode === "integral" ? "Cap." : "Passagem";
+    const itemWord = mode === "integral" ? `§${activeItemIdx + 1}/${activeItemCount}` : `Trecho ${activeItemIdx + 1}/${activeItemCount}`;
+    const chapterPct = Math.round(((activeItemIdx + 1) / Math.max(activeItemCount, 1)) * 100);
+
+    const posEl = hud.querySelector('[data-hud="pos"]');
+    const titleEl = hud.querySelector('[data-hud="title"]');
+    const itemEl = hud.querySelector('[data-hud="item"]');
+    const etaEl = hud.querySelector('[data-hud="eta"]');
+    const pctEl = hud.querySelector('[data-hud="pct"]');
+    const barBook = hud.querySelector('[data-hud="bar-book"]');
+    const barChap = hud.querySelector('[data-hud="bar-chapter"]');
+    const prevBtn = hud.querySelector('[data-hud-nav="prev"]');
+    const nextBtn = hud.querySelector('[data-hud-nav="next"]');
+
+    if (posEl) posEl.textContent = `${unitLabel} ${activeIdx + 1}/${sections.length}`;
+    if (titleEl) titleEl.textContent = sec?.title || "";
+    if (itemEl) itemEl.textContent = itemWord;
+    if (etaEl) etaEl.textContent = etaMin > 0 ? `~${etaMin} min rest.` : "Fim do cap.";
+    if (pctEl) pctEl.textContent = `${pct}%`;
+    if (barBook) barBook.style.width = `${pct}%`;
+    if (barChap) barChap.style.width = `${chapterPct}%`;
+    if (prevBtn) prevBtn.disabled = activeIdx === 0;
+    if (nextBtn) nextBtn.disabled = activeIdx >= sections.length - 1;
+  }
+
+  function persist(immediate = false) {
+    const sec = sections[activeIdx];
+    if (!sec) return;
+    const run = () => {
+      const prev = getReadingProgress(work.slug, mode);
+      const doneIds = prev?.completedIds || [];
+      const pct = computeWeightedPercent(weights, activeIdx, activeItemIdx, activeItemCount, doneIds);
+      saveReadingProgress({
+        slug: work.slug,
+        mode,
+        sectionIdx: activeIdx,
+        sectionId: sec.id,
+        sectionTitle: sec.title || "",
+        sectionCount: sections.length,
+        itemIdx: activeItemIdx,
+        itemCount: activeItemCount,
+        completedIds: doneIds,
+        percent: pct,
+      });
+    };
+    if (immediate) {
+      if (saveTimer) clearTimeout(saveTimer);
+      run();
+    } else {
+      if (saveTimer) clearTimeout(saveTimer);
+      saveTimer = setTimeout(run, 350);
+    }
+  }
+
+  function updateCompleteBtn() {
+    const btn = stage.querySelector("[data-toggle-complete]");
+    if (!btn) return;
+    const sec = sections[activeIdx];
+    const saved = getReadingProgress(work.slug, mode);
+    const isDone = Boolean(sec && (saved?.completedIds || []).includes(sec.id));
+    btn.setAttribute("aria-pressed", String(isDone));
+    btn.classList.toggle("completed", isDone);
+    btn.textContent = isDone
+      ? mode === "integral" ? "Capítulo lido ✓" : "Passagem lida ✓"
+      : mode === "integral" ? "Marcar como lido" : "Marcar como lida";
+  }
+
+  function bindSection(secIdx, itemCount, itemSelector, initialSavedItemIdx = 0) {
+    disconnect();
+    activeIdx = secIdx;
+    activeItemCount = Math.max(1, itemCount);
+    activeItemIdx = Math.min(Math.max(0, initialSavedItemIdx), activeItemCount - 1);
+
+    refreshSelectMarks();
+    updateHudVisuals();
+    updateCompleteBtn();
+    persist(true);
+
+    if (mapDrawer && !mapDrawer.hidden) renderMap();
+
+    stage.querySelector("[data-toggle-complete]")?.addEventListener("click", () => {
+      const sec = sections[activeIdx];
+      if (!sec) return;
+      toggleSectionCompleted(work.slug, mode, sec, weights, activeIdx, activeItemIdx, activeItemCount);
+      refreshSelectMarks();
+      updateHudVisuals();
+      updateCompleteBtn();
+      if (mapDrawer && !mapDrawer.hidden) renderMap();
+    });
+
+    stage.querySelector("[data-resume-jump]")?.addEventListener("click", (e) => {
+      const targetIdx = Number(e.currentTarget.dataset.resumeJump);
+      const targetEl = stage.querySelector(`${itemSelector}[data-item-idx="${targetIdx}"]`);
+      if (targetEl) {
+        targetEl.scrollIntoView({ behavior: "smooth", block: "center" });
+        targetEl.classList.add("resume-highlight");
+        setTimeout(() => targetEl.classList.remove("resume-highlight"), 2200);
+      }
+      e.currentTarget.closest(".resume-pill-bar")?.remove();
+    });
+
+    stage.querySelector("[data-resume-dismiss]")?.addEventListener("click", (e) => {
+      e.currentTarget.closest(".resume-pill-bar")?.remove();
+    });
+
+    const items = [...stage.querySelectorAll(itemSelector)];
+    if (items.length === 0 || typeof IntersectionObserver === "undefined") return;
+
+    activeObserver = new IntersectionObserver(
+      (entries) => {
+        if (!document.body.contains(stage)) {
+          disconnect();
+          return;
+        }
+        let maxVisible = -1;
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            const idx = Number(entry.target.dataset.itemIdx);
+            if (Number.isInteger(idx) && idx > maxVisible) maxVisible = idx;
+          }
+        }
+        if (maxVisible >= 0 && maxVisible !== activeItemIdx) {
+          activeItemIdx = Math.max(activeItemIdx, maxVisible);
+          updateHudVisuals();
+          if (activeItemIdx >= activeItemCount - 1) {
+            const sec = sections[activeIdx];
+            if (sec) {
+              markSectionCompleted(work.slug, mode, sec, weights, activeIdx, activeItemIdx, activeItemCount);
+              refreshSelectMarks();
+              updateCompleteBtn();
+              if (mapDrawer && !mapDrawer.hidden) renderMap();
+            }
+          } else {
+            persist(false);
+          }
+        }
+      },
+      { rootMargin: "-115px 0px -45% 0px", threshold: 0 }
+    );
+    items.forEach((el) => activeObserver.observe(el));
+  }
+
+  function completeCurrentOnAdvance() {
+    const sec = sections[activeIdx];
+    if (!sec) return;
+    markSectionCompleted(work.slug, mode, sec, weights, activeIdx, activeItemCount - 1, activeItemCount);
+  }
+
+  hud?.querySelector('[data-hud-nav="prev"]')?.addEventListener("click", () => {
+    if (activeIdx > 0) onJumpSection(activeIdx - 1);
+  });
+  hud?.querySelector('[data-hud-nav="next"]')?.addEventListener("click", () => {
+    if (activeIdx < sections.length - 1) {
+      completeCurrentOnAdvance();
+      onJumpSection(activeIdx + 1);
+    }
+  });
+  mapBtn?.addEventListener("click", () => {
+    if (!mapDrawer) return;
+    const willOpen = mapDrawer.hidden;
+    if (willOpen) renderMap();
+    mapDrawer.hidden = !willOpen;
+    mapBtn.setAttribute("aria-expanded", String(willOpen));
+  });
+
+  return { bindSection, completeCurrentOnAdvance, disconnect };
+}
 
 const APP_ROOT = new URL("../", import.meta.url);
 const sourceCache = new Map();
@@ -161,6 +457,8 @@ export async function renderBilingualReader(container, work, initialSectionId = 
   const origLang = data.originalLang || "grc";
   const origLangName = data.originalLangName || "Original";
   const hasEnglishRef = data.sections.some((s) => s.pairs.some((p) => Boolean(p.english)));
+  const weights = computeSectionWeights(data.sections, "bilingual");
+  const initialProg = getReadingProgress(work.slug, "bilingual");
   let viewMode = "both"; // "both" | "pt" | "orig"
   let origVariant = "original"; // "original" (Grego Antigo padrão) | "english" (referência opcional)
   let activeSectionIdx = getSavedSection(progressKey, data.sections.length);
@@ -168,6 +466,11 @@ export async function renderBilingualReader(container, work, initialSectionId = 
     const foundIdx = data.sections.findIndex((s) => s.id === initialSectionId);
     if (foundIdx >= 0) activeSectionIdx = foundIdx;
   }
+  const resumeItemHint =
+    initialProg && !initialProg.isLegacy && initialProg.sectionIdx === activeSectionIdx && initialProg.itemIdx > 0
+      ? { itemIdx: initialProg.itemIdx, pct: initialProg.percent, itemCount: initialProg.itemCount }
+      : null;
+  let resumeShown = false;
   const selectId = `bilingual-sec-${work.slug}`;
 
   const hasStephanus = Boolean(work.stephanusRange);
@@ -192,9 +495,13 @@ export async function renderBilingualReader(container, work, initialSectionId = 
         ${data.originalLicense ? ` · <span style="opacity:0.9;">${escapeHtml(data.originalLicense)}</span>` : ""}
         ${sourceLinksHtml ? `<div style="margin-top:0.3rem; font-size:0.78rem;">${sourceLinksHtml}</div>` : ""}
       </div>
-      <a href="#/obra/${escapeHtml(work.slug)}/integral" class="btn btn-secondary btn-sm">${
-        work.hasFullTranslation ? "Ler livro inteiro bilíngue →" : "Ver texto integral →"
-      }</a>
+      ${
+        work.isExcerptOnly
+          ? ""
+          : `<a href="#/obra/${escapeHtml(work.slug)}/integral" class="btn btn-secondary btn-sm">${
+              work.hasFullTranslation ? "Ler livro inteiro bilíngue →" : "Ver texto integral →"
+            }</a>`
+      }
     </div>
 
     <div class="reader-toolbar">
@@ -235,6 +542,8 @@ export async function renderBilingualReader(container, work, initialSectionId = 
       </div>
     </div>
 
+    ${buildReadingHudHtml("bilingual", data.sections.length)}
+
     <div data-role="bilingual-stage"></div>
   `;
 
@@ -243,13 +552,42 @@ export async function renderBilingualReader(container, work, initialSectionId = 
   const select = container.querySelector(`#${selectId}`);
   const stage = container.querySelector('[data-role="bilingual-stage"]');
 
+  const tracker = attachReadingTracker({
+    container,
+    stage,
+    select,
+    work,
+    mode: "bilingual",
+    sections: data.sections,
+    weights,
+    onJumpSection(idx) {
+      activeSectionIdx = idx;
+      select.value = String(idx);
+      paint();
+      container.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
+  });
+
   function paint() {
     const sec = data.sections[activeSectionIdx];
     saveSection(progressKey, activeSectionIdx);
     syncDeepLink(work.slug, "leitura", sec.id);
     const gridClass = viewMode === "pt" ? "pair-grid mode-pt" : viewMode === "orig" ? "pair-grid mode-orig" : "pair-grid";
+    const showResume = !resumeShown && resumeItemHint && activeSectionIdx === initialProg?.sectionIdx && resumeItemHint.itemIdx < sec.pairs.length;
+    if (showResume) resumeShown = true;
 
     stage.innerHTML = `
+      ${
+        showResume
+          ? `<div class="resume-pill-bar" role="status">
+              <span><strong>Retomar de onde parou:</strong> Trecho ${resumeItemHint.itemIdx + 1} de ${sec.pairs.length} (${resumeItemHint.pct}% lido)</span>
+              <div class="resume-pill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-resume-jump="${resumeItemHint.itemIdx}">Ir para trecho ${resumeItemHint.itemIdx + 1} ↓</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-resume-dismiss>Fechar</button>
+              </div>
+            </div>`
+          : ""
+      }
       <div class="bilingual-section-head">
         <div class="section-head-row">
           <span class="work-card-steph">${escapeHtml(refPrefix + sec.stephanus)}</span>
@@ -314,7 +652,7 @@ export async function renderBilingualReader(container, work, initialSectionId = 
             `;
 
           return `
-            <article class="pair-card">
+            <article class="pair-card" data-item-idx="${pi}">
               <div class="pair-head">
                 <span class="pair-speaker">${escapeHtml(pair.speaker || "Passagem")}</span>
                 <div class="pair-head-right">
@@ -343,6 +681,7 @@ export async function renderBilingualReader(container, work, initialSectionId = 
 
       <div class="source-nav">
         <button type="button" class="btn btn-secondary" data-nav="prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Passagem anterior</button>
+        <button type="button" class="btn btn-ghost btn-complete-toggle" data-toggle-complete aria-pressed="false">Marcar como lida</button>
         <button type="button" class="btn btn-primary" data-nav="next" ${activeSectionIdx >= data.sections.length - 1 ? "disabled" : ""}>Próxima passagem →</button>
       </div>
     `;
@@ -422,12 +761,15 @@ export async function renderBilingualReader(container, work, initialSectionId = 
     });
     stage.querySelector('[data-nav="next"]')?.addEventListener("click", () => {
       if (activeSectionIdx < data.sections.length - 1) {
+        tracker.completeCurrentOnAdvance();
         activeSectionIdx++;
         select.value = String(activeSectionIdx);
         paint();
         container.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     });
+
+    tracker.bindSection(activeSectionIdx, sec.pairs.length, ".pair-card", 0);
   }
 
   select.addEventListener("change", () => {
@@ -513,11 +855,18 @@ export async function renderFullTextReader(container, work, initialSectionId = n
   }
 
   const progressKey = `klughub-codex-progress:${work.slug}:source`;
+  const weights = computeSectionWeights(source.sections, "integral");
+  const initialProg = getReadingProgress(work.slug, "integral");
   let activeSectionIdx = getSavedSection(progressKey, source.sections.length);
   if (initialSectionId) {
     const foundIdx = source.sections.findIndex((s) => s.id === initialSectionId);
     if (foundIdx >= 0) activeSectionIdx = foundIdx;
   }
+  const resumeItemHint =
+    initialProg && !initialProg.isLegacy && initialProg.sectionIdx === activeSectionIdx && initialProg.itemIdx > 0
+      ? { itemIdx: initialProg.itemIdx, pct: initialProg.percent, itemCount: initialProg.itemCount }
+      : null;
+  let resumeShown = false;
   let langMode = fullTranslation ? "both" : "en";
   let searchQuery = "";
   const ptSectionsById = new Map((fullTranslation?.sections || []).map((s) => [s.id, s]));
@@ -631,6 +980,8 @@ export async function renderFullTextReader(container, work, initialSectionId = n
       </div>
     </div>
 
+    ${buildReadingHudHtml("integral", source.sections.length)}
+
     <div data-role="source-stage"></div>
   `;
 
@@ -640,9 +991,28 @@ export async function renderFullTextReader(container, work, initialSectionId = n
   const searchInput = container.querySelector(`#${searchId}`);
   const stage = container.querySelector('[data-role="source-stage"]');
 
+  const tracker = attachReadingTracker({
+    container,
+    stage,
+    select,
+    work,
+    mode: "integral",
+    sections: source.sections,
+    weights,
+    onJumpSection(idx) {
+      activeSectionIdx = idx;
+      select.value = String(idx);
+      searchQuery = "";
+      searchInput.value = "";
+      paint();
+      container.scrollIntoView({ behavior: "smooth", block: "start" });
+    },
+  });
+
   function paint() {
     const q = searchQuery.trim();
     if (q.length >= 2) {
+      tracker.disconnect();
       const qLower = q.toLowerCase();
       const hits = [];
       for (let si = 0; si < source.sections.length; si++) {
@@ -716,7 +1086,21 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     const usePt = langMode === "pt" && hasPt;
     const paragraphs = usePt ? ptSec.paragraphs : sec.paragraphs;
 
+    const showResume = !resumeShown && resumeItemHint && activeSectionIdx === initialProg?.sectionIdx && resumeItemHint.itemIdx < sec.paragraphs.length;
+    if (showResume) resumeShown = true;
+
     stage.innerHTML = `
+      ${
+        showResume
+          ? `<div class="resume-pill-bar" role="status">
+              <span><strong>Retomar de onde parou:</strong> §${resumeItemHint.itemIdx + 1} de ${sec.paragraphs.length} (${resumeItemHint.pct}% do livro)</span>
+              <div class="resume-pill-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-resume-jump="${resumeItemHint.itemIdx}">Ir para §${resumeItemHint.itemIdx + 1} ↓</button>
+                <button type="button" class="btn btn-ghost btn-sm" data-resume-dismiss>Fechar</button>
+              </div>
+            </div>`
+          : ""
+      }
       <article class="source-reader${useBoth ? " source-reader-bilingual" : ""}" lang="${usePt ? "pt-BR" : escapeHtml(srcLang)}">
         <div class="section-head-row" style="margin-bottom:0.35rem;">
           <h2 style="margin:0;">${escapeHtml(sec.title)}</h2>
@@ -738,7 +1122,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
               sec.paragraphs
                 .map(
                   (origP, idx) => `
-                    <div class="source-para-bilingual">
+                    <div class="source-para-bilingual" data-item-idx="${idx}">
                       <div class="source-bilingual-pt" lang="pt-BR">
                         <span class="source-para-num">${idx + 1}</span>
                         <div>${escapeHtml(ptSec.paragraphs[idx] || "")}</div>
@@ -753,7 +1137,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
             : paragraphs
                 .map(
                   (p, idx) => `
-                    <div class="source-para">
+                    <div class="source-para" data-item-idx="${idx}">
                       <span class="source-para-num">${idx + 1}</span>
                       <div>${escapeHtml(p)}</div>
                     </div>
@@ -765,6 +1149,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
 
       <div class="source-nav">
         <button type="button" class="btn btn-secondary" data-nav="prev" ${activeSectionIdx === 0 ? "disabled" : ""}>← Capítulo anterior</button>
+        <button type="button" class="btn btn-ghost btn-complete-toggle" data-toggle-complete aria-pressed="false">Marcar como lido</button>
         <button type="button" class="btn btn-primary" data-nav="next" ${activeSectionIdx >= source.sections.length - 1 ? "disabled" : ""}>Próximo capítulo →</button>
       </div>
     `;
@@ -793,12 +1178,20 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     });
     stage.querySelector('[data-nav="next"]')?.addEventListener("click", () => {
       if (activeSectionIdx < source.sections.length - 1) {
+        tracker.completeCurrentOnAdvance();
         activeSectionIdx++;
         select.value = String(activeSectionIdx);
         paint();
         container.scrollIntoView({ behavior: "smooth", block: "start" });
       }
     });
+
+    tracker.bindSection(
+      activeSectionIdx,
+      useBoth ? sec.paragraphs.length : paragraphs.length,
+      useBoth ? ".source-para-bilingual" : ".source-para",
+      0
+    );
   }
 
   select.addEventListener("change", () => {

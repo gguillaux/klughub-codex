@@ -8,6 +8,7 @@ import { renderBilingualReader, renderFullTextReader, restoreFontScale, restoreR
 import { DIAGRAM_CATALOG, mountAllDiagramSlots, mountDiagram } from "./visuals/index.js";
 import { getBookmarks, renderBookmarksPage } from "./bookmarks.js";
 import { renderWorkQuiz } from "./quiz.js";
+import { getBestWorkProgress } from "./reading-progress.js";
 
 const APP_ROOT = new URL("../", import.meta.url);
 const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
@@ -242,6 +243,11 @@ function renderSidebar(route) {
             const isWorkActive = route.name === "work" && route.slug === w.slug;
             const subId = `nav-sub-${w.slug}`;
             const activeTab = isWorkActive ? route.tab : null;
+            const prog = getBestWorkProgress(w.slug);
+            const progBadge =
+              prog && prog.percent > 0
+                ? `<span class="nav-progress-badge${prog.percent >= 100 ? " done" : ""}" data-nav-prog="${escapeHtml(w.slug)}">${prog.percent >= 100 ? "✓" : `${prog.percent}%`}</span>`
+                : `<span class="nav-progress-badge" data-nav-prog="${escapeHtml(w.slug)}" hidden></span>`;
 
             return `
               <li class="nav-tree-item">
@@ -259,6 +265,7 @@ function renderSidebar(route) {
                       <span class="nav-dot" style="background:${escapeHtml(w.accent)}"></span>
                       <span>${escapeHtml(w.title)}</span>
                     </span>
+                    ${progBadge}
                   </a>
                 </div>
                 <ul class="nav-subchildren" id="${escapeHtml(subId)}"${isWorkOpen ? "" : " hidden"}>
@@ -518,7 +525,22 @@ function renderWorkCardsGrid(works) {
     <div class="cards-grid">
       ${works
         .map(
-          (w) => `
+          (w) => {
+            const prog = getBestWorkProgress(w.slug);
+            const hasProg = Boolean(prog && prog.percent > 0);
+            const resumeHash = hasProg
+              ? `#/obra/${escapeHtml(w.slug)}/${prog.mode === "integral" ? "integral" : "leitura"}${prog.sectionId ? `/${encodeURIComponent(prog.sectionId)}` : ""}`
+              : "";
+            const progHtml = hasProg
+              ? `<div class="work-card-progress${prog.percent >= 100 ? " is-done" : ""}">
+                  <div class="work-card-progress-row">
+                    <span>${prog.percent >= 100 ? "Concluído ✓" : `Em leitura · ${prog.percent}%`}</span>
+                    ${prog.sectionTitle && prog.percent < 100 ? `<span class="work-card-progress-chap">${escapeHtml(prog.sectionTitle)}</span>` : ""}
+                  </div>
+                  <div class="work-card-progress-bar"><span style="width:${prog.percent}%"></span></div>
+                </div>`
+              : "";
+            return `
             <article class="work-card">
               <div class="work-card-top">
                 <span class="work-card-greek">${escapeHtml(w.greekTitle)}</span>
@@ -534,8 +556,13 @@ function renderWorkCardsGrid(works) {
               <div class="tag-row">
                 ${w.themes.slice(0, 4).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("")}
               </div>
+              ${progHtml}
               <div class="work-card-actions">
-                <a href="#/obra/${escapeHtml(w.slug)}" class="btn btn-primary btn-sm">Estudar</a>
+                ${
+                  hasProg && prog.percent < 100
+                    ? `<a href="${resumeHash}" class="btn btn-primary btn-sm">Continuar (${prog.percent}%)</a>`
+                    : `<a href="#/obra/${escapeHtml(w.slug)}" class="btn btn-primary btn-sm">Estudar</a>`
+                }
                 <a href="#/obra/${escapeHtml(w.slug)}/leitura" class="btn btn-secondary btn-sm">Passagens Bilíngues</a>
                 ${
                   w.isExcerptOnly
@@ -544,7 +571,8 @@ function renderWorkCardsGrid(works) {
                 }
               </div>
             </article>
-          `
+          `;
+          }
         )
         .join("")}
     </div>
@@ -1013,7 +1041,7 @@ async function renderCurrentRoute() {
     view.classList.remove("wide");
     renderToc([]);
     document.title = "Passagens Salvas — Klughub Codex";
-    renderBookmarksPage(view);
+    renderBookmarksPage(view, state.catalog);
     appendFooter(view);
   } else if (route.name === "philosopher") {
     const phil = state.catalog.philosophers.find((p) => p.slug === route.slug);
@@ -1090,6 +1118,23 @@ async function boot() {
   window.addEventListener("codex:bookmarks-changed", (e) => {
     const badge = document.getElementById("bookmarks-nav-badge");
     if (badge) badge.textContent = String(e.detail?.count ?? getBookmarks().length);
+  });
+
+  window.addEventListener("codex:progress-changed", (e) => {
+    const slug = e.detail?.slug;
+    if (!slug) return;
+    const badge = document.querySelector(`[data-nav-prog="${CSS.escape(slug)}"]`);
+    if (!badge) return;
+    const prog = getBestWorkProgress(slug);
+    if (prog && prog.percent > 0) {
+      badge.hidden = false;
+      badge.textContent = prog.percent >= 100 ? "✓" : `${prog.percent}%`;
+      badge.classList.toggle("done", prog.percent >= 100);
+    } else {
+      badge.hidden = true;
+      badge.textContent = "";
+      badge.classList.remove("done");
+    }
   });
 
   if (
