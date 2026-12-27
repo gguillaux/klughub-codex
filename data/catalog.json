@@ -273,9 +273,20 @@
       "era": "Revolução Científica · Filosofia Natural",
       "languageLabel": "Italiano / Latim",
       "languageCode": "it",
-      "summary": "Pioneiro do método científico experimental e da matematização da natureza. No pipeline com O Mensageiro das Estrelas, O Ensaiador, Diálogo sobre os Dois Máximos Sistemas do Mundo e Duas Novas Ciências.",
+      "summary": "Pioneiro do método científico experimental e da matematização da natureza. No acervo com O Mensageiro das Estrelas e Diálogo sobre os Dois Máximos Sistemas do Mundo, com O Ensaiador (Il Saggiatore) no pipeline.",
       "homeSummary": "Observação telescópica, método experimental e o livro da natureza escrito em linguagem matemática.",
       "worksCount": 2,
+      "plannedLabel": "No pipeline",
+      "plannedWorks": [
+        {
+          "title": "O Ensaiador",
+          "originalTitle": "Il Saggiatore",
+          "year": "1623",
+          "sourceLabel": "Wikisource IT · Domínio Público",
+          "sourceUrl": "https://it.wikisource.org/wiki/Il_Saggiatore",
+          "summary": "Manifesto epistemológico sobre o «livro da natureza escrito em linguagem matemática», a distinção entre propriedades geométricas objetivas e sensações subjetivas, e o rigor experimental contra o argumento de autoridade."
+        }
+      ],
       "contentPath": "./content/filosofos/galileu.md",
       "accent": "#2a5c8a",
       "quote": "O livro da natureza está escrito em linguagem matemática.",

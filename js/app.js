@@ -307,6 +307,25 @@ function renderSidebar(route) {
           ? `<span class="nav-badge soon">Em breve</span>`
           : `<span class="nav-badge">${philWorks.length} obras</span>`;
 
+      const plannedItems =
+        Array.isArray(p.plannedWorks) && p.plannedWorks.length > 0
+          ? p.plannedWorks
+              .map(
+                (pw) => `
+                  <li>
+                    <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link planned" title="No pipeline — ver no perfil de ${escapeHtml(p.name)}">
+                      <span class="nav-link-inner">
+                        <span class="nav-dot"></span>
+                        <span>${escapeHtml(pw.title)}</span>
+                      </span>
+                      <span class="nav-badge soon">Em breve</span>
+                    </a>
+                  </li>
+                `
+              )
+              .join("")
+          : "";
+
       let childrenHtml = "";
       if (philWorks.length > 0) {
         const worksItems = philWorks
@@ -329,7 +348,7 @@ function renderSidebar(route) {
                     class="nav-chevron-btn"
                     data-toggle-work="${escapeHtml(w.slug)}"
                     aria-expanded="${isWorkOpen}"
-                    aria-controls="${escapeHtml(subId)}"
+                    aria-controls="${subId}"
                     aria-label="Expandir seções de ${escapeHtml(w.title)}"
                   >${CHEVRON_SVG}</button>
                   <a href="#/obra/${escapeHtml(w.slug)}" class="nav-link${isWorkActive ? " active" : ""}">
@@ -368,24 +387,10 @@ function renderSidebar(route) {
               </a>
             </li>
             ${worksItems}
+            ${plannedItems}
           </ul>
         `;
-      } else if (Array.isArray(p.plannedWorks) && p.plannedWorks.length > 0) {
-        const plannedItems = p.plannedWorks
-          .map(
-            (pw) => `
-              <li>
-                <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link planned">
-                  <span class="nav-link-inner">
-                    <span class="nav-dot"></span>
-                    <span>${escapeHtml(pw.title)}</span>
-                  </span>
-                </a>
-              </li>
-            `
-          )
-          .join("");
-
+      } else if (plannedItems) {
         childrenHtml = `
           <ul class="nav-children" id="${escapeHtml(childrenId)}"${isPhilOpen ? "" : " hidden"}>
             <li>
@@ -1028,50 +1033,53 @@ async function renderMarkdownPage(view, { breadcrumb, path, titleSuffix, afterHt
 }
 
 function buildPhilosopherWorksSection(phil) {
+  const sections = [];
   const activeWorks = state.catalog.works.filter((w) => w.philosopher === phil.slug);
   if (activeWorks.length > 0) {
-    return `
+    sections.push(`
       <section class="profile-works-section">
         <h2>Obras de ${escapeHtml(phil.name)} no Codex</h2>
         ${renderWorkCardsGrid(activeWorks)}
       </section>
-    `;
+    `);
   }
   if (Array.isArray(phil.plannedWorks) && phil.plannedWorks.length > 0) {
-    return `
+    sections.push(`
       <section class="profile-works-section">
-        <h2>Obras planejadas (${escapeHtml(phil.plannedLabel || "Roteiro")})</h2>
+        <h2>Obras no pipeline (${escapeHtml(phil.plannedLabel || "Roteiro")})</h2>
         <div class="cards-grid">
           ${phil.plannedWorks
-            .map(
-              (pw) => {
-                const badgeText = pw.sourceLabel || (pw.gutenbergId ? `Gutenberg #${pw.gutenbergId}` : "Backlog");
-                const descText =
-                  pw.summary ||
-                  (pw.onChannel
-                    ? "Já possui análise publicada no canal @klughub no YouTube."
-                    : "Prevista para a próxima etapa de curadoria e tradução por IA.");
-                return `
-                  <article class="work-card planned-card">
-                    <div class="work-card-top">
-                      <span class="work-card-greek">${escapeHtml(pw.originalTitle ? `${pw.originalTitle} · ${pw.year}` : pw.year)}</span>
-                      <span class="work-card-steph">${escapeHtml(badgeText)}</span>
-                    </div>
-                    <h3>${escapeHtml(pw.title)}</h3>
-                    <p class="work-card-desc">${escapeHtml(descText)}</p>
-                    <div class="work-card-actions">
-                      <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Acompanhar no @klughub ↗</a>
-                    </div>
-                  </article>
-                `;
-              }
-            )
+            .map((pw) => {
+              const badgeText = pw.sourceLabel || (pw.gutenbergId ? `Gutenberg #${pw.gutenbergId}` : "Backlog");
+              const descText =
+                pw.summary ||
+                (pw.onChannel
+                  ? "Já possui análise publicada no canal @klughub no YouTube."
+                  : "Prevista para a próxima etapa de curadoria e tradução por IA.");
+              const sourceBtn = pw.sourceUrl
+                ? `<a href="${escapeHtml(pw.sourceUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Fonte original ↗</a>`
+                : "";
+              return `
+                <article class="work-card planned-card">
+                  <div class="work-card-top">
+                    <span class="work-card-greek">${escapeHtml(pw.originalTitle ? `${pw.originalTitle} · ${pw.year}` : pw.year)}</span>
+                    <span class="work-card-steph">${escapeHtml(badgeText)}</span>
+                  </div>
+                  <h3>${escapeHtml(pw.title)}</h3>
+                  <p class="work-card-desc">${escapeHtml(descText)}</p>
+                  <div class="work-card-actions">
+                    ${sourceBtn}
+                    <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Acompanhar no @klughub ↗</a>
+                  </div>
+                </article>
+              `;
+            })
             .join("")}
         </div>
       </section>
-    `;
+    `);
   }
-  return "";
+  return sections.join("\n");
 }
 
 function renderDiagramsLab(view) {

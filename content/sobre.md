@@ -48,7 +48,7 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 | John Locke | *Segundo Tratado sobre o Governo Civil* (1689), *Ensaio acerca do Entendimento Humano* (1689), *Carta acerca da Tolerância* (1689) | Inglês | Publicada |
 | David Hume | *Investigação sobre o Entendimento Humano* (1748), *Tratado da Natureza Humana* (1739–1740), *Diálogos sobre a Religião Natural* (1779) | Inglês | Publicada |
 | Nicolau Maquiavel | *O Príncipe* (1513/1532), *A Arte da Guerra* (1521) | Italiano | Publicada |
-| Galileu Galilei | *O Mensageiro das Estrelas* (1610), *Diálogo sobre os Dois Máximos Sistemas do Mundo* (1632) | Latim / Italiano | Publicada |
+| Galileu Galilei | *O Mensageiro das Estrelas* (1610), *Diálogo sobre os Dois Máximos Sistemas do Mundo* (1632) · *No pipeline:* *O Ensaiador* (*Il Saggiatore*, 1623) | Latim / Italiano | Publicada |
 | Sexto Empírico | Hipotiposes Pirrônicas | Grego Antigo | Em curadoria |
 
 *(Obras marcadas com ★ possuem o livro inteiro traduzido lado a lado em PT-BR + idioma original.)*
