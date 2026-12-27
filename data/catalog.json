@@ -758,7 +758,7 @@
       "contentPath": "./content/obras/protagoras.md",
       "bilingualPath": "./data/bilingual/protagoras.json",
       "sourcePath": "./data/sources/protagoras.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "A alma e o sofista",
@@ -824,7 +824,7 @@
       "contentPath": "./content/obras/cratilo.md",
       "bilingualPath": "./data/bilingual/cratilo.json",
       "sourcePath": "./data/sources/cratilo.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Phýsis × Nómos",
@@ -890,7 +890,7 @@
       "contentPath": "./content/obras/parmenides.md",
       "bilingualPath": "./data/bilingual/parmenides.json",
       "sourcePath": "./data/sources/parmenides.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Dilema da vela",
@@ -956,7 +956,7 @@
       "contentPath": "./content/obras/teeteto.md",
       "bilingualPath": "./data/bilingual/teeteto.json",
       "sourcePath": "./data/sources/teeteto.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "A Maiêutica",
@@ -1022,7 +1022,7 @@
       "contentPath": "./content/obras/timeu.md",
       "bilingualPath": "./data/bilingual/timeu.json",
       "sourcePath": "./data/sources/timeu.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Tempo e eternidade",
@@ -1087,7 +1087,7 @@
       "contentPath": "./content/obras/critias.md",
       "bilingualPath": "./data/bilingual/critias.json",
       "sourcePath": "./data/sources/critias.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Atenas primordial",
@@ -2477,7 +2477,7 @@
       "bilingualPath": "./data/bilingual/o-mundo-como-vontade-e-representacao.json",
       "sourcePath": "./data/sources/o-mundo-como-vontade-e-representacao.json",
       "translationPath": "./data/translations/o-mundo-como-vontade-e-representacao.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Descartes, Berkeley e a Representação",
@@ -3237,7 +3237,7 @@
       "bilingualPath": "./data/bilingual/carta-acerca-da-tolerancia.json",
       "sourcePath": "./data/sources/carta-acerca-da-tolerancia.json",
       "translationPath": "./data/translations/carta-acerca-da-tolerancia.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O Fim Civil da República",
@@ -3423,7 +3423,7 @@
       "bilingualPath": "./data/bilingual/dialogos-religiao-natural.json",
       "sourcePath": "./data/sources/dialogos-religiao-natural.json",
       "translationPath": "./data/translations/dialogos-religiao-natural.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Perguntas de Epicuro",
@@ -3478,7 +3478,7 @@
       "bilingualPath": "./data/bilingual/o-principe.json",
       "sourcePath": "./data/sources/o-principe.json",
       "translationPath": "./data/translations/o-principe.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Verità Effettuale",
@@ -3594,7 +3594,7 @@
       "bilingualPath": "./data/bilingual/o-mensageiro-das-estrelas.json",
       "sourcePath": "./data/sources/o-mensageiro-das-estrelas.json",
       "translationPath": "./data/translations/o-mensageiro-das-estrelas.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Relevo da Lua",

@@ -34,21 +34,21 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 
 | Filósofo | Obras | Idioma Original | Status |
 | --- | --- | --- | --- |
-| Platão | *Apologia* ★, *O Banquete* ★, *Fedro* ★, *A República* ★, *Protágoras*, *Crátilo*, *Parmênides*, *Teeteto*, *Timeu*, *Crítias* | Grego Antigo | Publicada |
+| Platão | *Apologia* ★, *O Banquete* ★, *Fedro* ★, *A República* ★, *Protágoras* ★, *Crátilo* ★, *Parmênides* ★, *Teeteto* ★, *Timeu* ★, *Crítias* ★ | Grego Antigo | Publicada |
 | Friedrich Nietzsche | *O Nascimento da Tragédia* ★, *Humano, Demasiado Humano* ★, *Assim Falou Zaratustra* ★, *Além do Bem e do Mal* ★, *Genealogia da Moral* ★, *Ecce Homo* ★ | Alemão | Publicada |
 | Henri Bergson | *Matéria e Memória* (1896) ★, *O Riso* (1900) ★, *A Evolução Criadora* (1907) ★ | Francês | Publicada |
 | Friedrich Schleiermacher | *Hermenêutica e Métodos de Tradução* (1813/1838, trechos), *Sobre a Religião* (1799) ★, *Monólogos* (1800) ★ | Alemão | Publicada |
 | Wilhelm Dilthey | *O Surgimento da Hermenêutica* (1900, trechos), *Introdução às Ciências do Espírito* (1883) ★, *A Construção do Mundo Histórico* (1910) ★ | Alemão | Publicada |
 | Aristóteles | *Ética a Nicômaco* (10 livros) ★, *Política* (8 livros) ★ | Grego Antigo | Publicada |
 | Baruch Spinoza | *Ética* (5 partes) ★, *Tratado Teológico-Político* (Prefácio + 20 cap. + *Adnotationes*) ★ | Latim | Publicada |
-| Arthur Schopenhauer | *O Mundo como Vontade e Representação* (Vol. I · 4/6 em cache), *Aforismos para a Sabedoria de Vida* ★ | Alemão | Publicada |
+| Arthur Schopenhauer | *O Mundo como Vontade e Representação* (Vol. I) ★, *Aforismos para a Sabedoria de Vida* ★ | Alemão | Publicada |
 | Michel de Montaigne | *Ensaios* — Livros I ★, II (*Apologia de Raymond Sebond*) ★ e III ★ (1580–1588) | Francês | Publicada |
 | René Descartes | *Discurso do Método* (1637) ★, *Meditações Metafísicas* (1641) ★, *As Paixões da Alma* (1649) ★ | Francês | Publicada |
 | Thomas Hobbes | *Leviatã* (1651), *Do Cidadão* (1642/1651) | Inglês | Publicada |
-| John Locke | *Segundo Tratado sobre o Governo Civil* (1689), *Ensaio acerca do Entendimento Humano* (1689), *Carta acerca da Tolerância* (1689) | Inglês | Publicada |
-| David Hume | *Investigação sobre o Entendimento Humano* (1748), *Tratado da Natureza Humana* (1739–1740), *Diálogos sobre a Religião Natural* (1779) | Inglês | Publicada |
-| Nicolau Maquiavel | *O Príncipe* (1513/1532), *A Arte da Guerra* (1521) | Italiano | Publicada |
-| Galileu Galilei | *O Mensageiro das Estrelas* (1610), *Diálogo sobre os Dois Máximos Sistemas do Mundo* (1632) · *No pipeline:* *O Ensaiador* (*Il Saggiatore*, 1623) | Latim / Italiano | Publicada |
+| John Locke | *Segundo Tratado sobre o Governo Civil* (1689), *Ensaio acerca do Entendimento Humano* (1689), *Carta acerca da Tolerância* (1689) ★ | Inglês | Publicada |
+| David Hume | *Investigação sobre o Entendimento Humano* (1748), *Tratado da Natureza Humana* (1739–1740), *Diálogos sobre a Religião Natural* (1779) ★ | Inglês | Publicada |
+| Nicolau Maquiavel | *O Príncipe* (1513/1532) ★, *A Arte da Guerra* (1521) | Italiano | Publicada |
+| Galileu Galilei | *O Mensageiro das Estrelas* (1610) ★, *Diálogo sobre os Dois Máximos Sistemas do Mundo* (1632) · *No pipeline:* *O Ensaiador* (*Il Saggiatore*, 1623) | Latim / Italiano | Publicada |
 | Sexto Empírico | Hipotiposes Pirrônicas | Grego Antigo | Em curadoria |
 
 *(Obras marcadas com ★ possuem o livro inteiro traduzido lado a lado em PT-BR + idioma original.)*

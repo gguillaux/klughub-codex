@@ -53,7 +53,7 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
-  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 28 obras com tradução integral em `data/translations/`).
+  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 39 obras com tradução integral em `data/translations/`).
 - **28 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
   - Aristóteles: Balança da Justa Medida (*Mesótes*) & Matriz dos 6 Regimes Políticos.
