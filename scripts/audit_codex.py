@@ -51,7 +51,7 @@ def main() -> int:
     if ed_hits:
         errors.append(f"Referências residuais a 'Edição I/II/III/IV':\n  " + "\n  ".join(ed_hits))
     else:
-        print("✓ [1/6] Zero referências a 'Edição I/II/III/IV/site.edition'")
+        print("✓ [1/7] Zero referências a 'Edição I/II/III/IV/site.edition'")
 
     # Load catalog + registered diagrams
     cat = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
@@ -81,12 +81,12 @@ def main() -> int:
     if missing_paths:
         errors.append("Caminhos ausentes:\n  " + "\n  ".join(missing_paths))
     else:
-        print(f"✓ [2/6] Todos os caminhos de {len(cat['works'])} obras existem")
+        print(f"✓ [2/7] Todos os caminhos de {len(cat['works'])} obras existem")
 
     if missing_diags:
         errors.append("Problemas de diagramas:\n  " + "\n  ".join(missing_diags))
     else:
-        print(f"✓ [3/6] 100% das obras possuem diagramas válidos ({len(diag_ids)} registrados)")
+        print(f"✓ [3/7] 100% das obras possuem diagramas válidos ({len(diag_ids)} registrados)")
 
     # 4. Bilingual JSON checks
     b_issues = []
@@ -112,7 +112,7 @@ def main() -> int:
     if b_issues:
         errors.append("Problemas bilíngues:\n  " + "\n  ".join(b_issues))
     else:
-        print(f"✓ [4/6] Todos os {total_pairs} pares bilíngues têm parágrafos 1:1, zero \\ufffd e razão saudável")
+        print(f"✓ [4/7] Todos os {total_pairs} pares bilíngues têm parágrafos 1:1, zero \\ufffd e razão saudável")
 
     # 5. Full translations parity
     tr_issues = []
@@ -151,7 +151,7 @@ def main() -> int:
     if tr_issues:
         errors.append("Problemas em traduções integrais:\n  " + "\n  ".join(tr_issues))
     else:
-        print(f"✓ [5/6] Todas as {tr_count} traduções integrais têm paridade 1:1 com data/sources/")
+        print(f"✓ [5/7] Todas as {tr_count} traduções integrais têm paridade 1:1 com data/sources/")
 
     # 6. Full sources hygiene
     s_issues = []
@@ -171,7 +171,34 @@ def main() -> int:
     if s_issues:
         errors.append("Problemas em data/sources/:\n  " + "\n  ".join(s_issues))
     else:
-        print(f"✓ [6/6] Todas as {len(cat['works'])} fontes têm títulos reais, sem subtítulos duplicados e zero \\ufffd")
+        print(f"✓ [6/7] Todas as {len(cat['works'])} fontes têm títulos reais, sem subtítulos duplicados e zero \\ufffd")
+
+    # 7. Metadata & index.html count consistency
+    m_issues = []
+    glos = json.loads((ROOT / "data" / "glossary.json").read_text(encoding="utf-8"))
+    for p in cat["philosophers"]:
+        actual_wc = sum(1 for w in cat["works"] if w["philosopher"] == p["slug"])
+        if p.get("worksCount") != actual_wc:
+            m_issues.append(f"{p['slug']}.worksCount={p.get('worksCount')} != {actual_wc}")
+    for w in cat["works"]:
+        src = json.loads((ROOT / "data" / "sources" / f"{w['slug']}.json").read_text(encoding="utf-8"))
+        if w.get("sourceLanguage") != src.get("language"):
+            m_issues.append(f"{w['slug']}.sourceLanguage={w.get('sourceLanguage')} != {src.get('language')}")
+    index_html = (ROOT / "index.html").read_text(encoding="utf-8")
+    active_phils = sum(1 for p in cat["philosophers"] if p.get("status") == "active")
+    expected_tokens = [
+        f"{active_phils} filósofos",
+        f"{len(cat['works'])} obras",
+        f"{len(glos['terms'])} conceitos",
+        f"{len(diag_ids)} diagramas",
+    ]
+    for tok in expected_tokens:
+        if tok not in index_html:
+            m_issues.append(f"index.html meta desatualizada: '{tok}' não encontrado")
+    if m_issues:
+        errors.append("Inconsistências de metadados:\n  " + "\n  ".join(m_issues))
+    else:
+        print(f"✓ [7/7] Metadados sincronizados ({active_phils} filósofos, {len(cat['works'])} obras, {len(glos['terms'])} conceitos, {len(diag_ids)} diagramas)")
 
     if warnings:
         print("\nAvisos:")

@@ -12,9 +12,9 @@ O **Klughub Codex** é uma wiki moderna, gratuita e didática de filosofia em l�
 Cada obra do Codex combina **quatro camadas complementares** para tornar o estudo dos clássicos rigoroso e acessível:
 
 1. **Estudo & Análise (Wiki):** artigos em Markdown com contexto histórico, arquitetura argumentativa, tabelas comparativas e links para o glossário conceitual.
-2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **idioma original** (**Grego Antigo** para Platão; **Alemão** para Nietzsche, Schleiermacher e Dilthey; **Francês** para Bergson) e uma **tradução didática por IA em português do Brasil**, com notas analíticas e referências precisas.
+2. **Leitura Bilíngue Comentada:** trechos canônicos alinhados parágrafo por parágrafo entre o **idioma original** (**Grego Antigo**, **Latim**, **Alemão**, **Francês**, **Inglês** e **Italiano**) e uma **tradução didática por IA em português do Brasil**, com notas analíticas e referências precisas.
 3. **Texto Integral / Fontes Originais (Domínio Público):** obras completas e trechos canônicos carregados localmente a partir de acervos abertos, prontos para busca instantânea e leitura por seções/livros.
-4. **Ilustrações Interativas:** **20 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada, Balança *Que sais-je?*, *Cogito*, Justa Medida e Substância Única ao Cone da Memória e ao Círculo Hermenêutico) em modelos exploráveis.
+4. **Ilustrações Interativas:** **28 diagramas e simuladores** em JavaScript/SVG que transformam conceitos abstratos (da Biga Alada, Balança *Que sais-je?*, *Cogito*, Justa Medida e Substância Única aos Sólidos Platônicos, Terceiro Homem e Círculo Hermenêutico) em modelos exploráveis.
 
 > [!NOTA] Transparência sobre fontes e traduções
 > A filosofia exige rigor com as fontes:
@@ -28,7 +28,7 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 >   - *Sobre a Religião* (1799), *Monólogos* (1800), *Introdução às Ciências do Espírito* (1883) e *A Construção do Mundo Histórico* (1910) via **[Zeno.org](http://www.zeno.org/Philosophie)** (domínio público).
 >   - *Hermenêutica e Métodos de Tradução* (1813/1838) e *O Surgimento da Hermenêutica* (1900): trechos canônicos verificados com links para os fac-símiles históricos no Internet Archive e MDZ.
 >
-> As traduções para o português apresentadas no Codex são produzidas com auxílio de **IA Generativa**, sempre com foco didático e sinalização explícita de seu método. O repositório também inclui `scripts/translate_gemini.py` (com suporte a fontes em grego antigo, alemão, francês e inglês) para gerar traduções integrais locais via Google Gemini.
+> As traduções para o português apresentadas no Codex são produzidas com auxílio de **IA Generativa**, sempre com foco didático e sinalização explícita de seu método. O repositório também inclui `scripts/translate_gemini.py` (com suporte a fontes em grego antigo, latim, alemão, francês, inglês e italiano) para gerar traduções integrais locais via Google Gemini.
 
 ## Acervo Publicado & Roteiro
 

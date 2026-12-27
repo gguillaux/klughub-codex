@@ -13,6 +13,30 @@ import {
   toggleSectionCompleted,
 } from "./reading-progress.js";
 
+const ISSUES_BASE_URL = "https://github.com/gguillaux/klughub-codex/issues/new";
+
+function buildTranslationIssueUrl({ work, modeLabel, sectionTitle, sectionId, refLabel = "", excerpt = "" }) {
+  const title = `[Tradução] ${work.title} — ${sectionTitle}${refLabel ? ` (${refLabel})` : ""}`;
+  const modeSlug = modeLabel === "Texto Integral Bilíngue" ? "integral" : "leitura";
+  const directLink = `${window.location.origin}${window.location.pathname}#/obra/${work.slug}/${modeSlug}/${encodeURIComponent(sectionId)}`;
+  const cleanExcerpt = String(excerpt || "").replace(/\s+/g, " ").trim().slice(0, 280);
+  const bodyLines = [
+    `**Obra:** ${work.title} (\`${work.slug}\`)`,
+    `**Modo:** ${modeLabel}`,
+    `**Seção / Capítulo:** ${sectionTitle} (\`${sectionId}\`)`,
+    refLabel ? `**Referência:** ${refLabel}` : null,
+    `**Link direto:** ${directLink}`,
+    cleanExcerpt ? `\n**Trecho atual:**\n> ${cleanExcerpt}${cleanExcerpt.length >= 280 ? "…" : ""}` : null,
+    "\n**Sugestão de melhoria:**\n",
+  ].filter(Boolean);
+  const params = new URLSearchParams({
+    labels: "traducao",
+    title,
+    body: bodyLines.join("\n"),
+  });
+  return `${ISSUES_BASE_URL}?${params.toString()}`;
+}
+
 function truncateAtWord(str, maxLen = 52) {
   const s = (str || "").trim();
   if (s.length <= maxLen) return s;
@@ -698,6 +722,9 @@ export async function renderBilingualReader(container, work, initialSectionId = 
                   <button type="button" class="share-inline-btn" data-share-idx="${pi}" title="Compartilhar este trecho">
                     Compartilhar
                   </button>
+                  <a href="${escapeHtml(buildTranslationIssueUrl({ work, modeLabel: "Passagens Bilíngues", sectionTitle: sec.title, sectionId: sec.id, refLabel: pair.stephanus ? `Trecho ${pi + 1} · ${pair.stephanus}` : `Trecho ${pi + 1}`, excerpt: pair.pt }))}" target="_blank" rel="noopener noreferrer" class="suggest-fix-btn" title="Sugerir melhoria nesta tradução via GitHub Issue">
+                    Corrigir ↗
+                  </a>
                 </div>
               </div>
               ${bodyHtml}
@@ -1202,6 +1229,13 @@ export async function renderFullTextReader(container, work, initialSectionId = n
             <button type="button" class="share-inline-btn" data-share-integral-chapter title="Compartilhar este capítulo">
               Compartilhar
             </button>
+            ${
+              hasPt
+                ? `<a href="${escapeHtml(buildTranslationIssueUrl({ work, modeLabel: "Texto Integral Bilíngue", sectionTitle: sec.title, sectionId: sec.id, refLabel: sec.subtitle || "", excerpt: ptSec.paragraphs[0] || "" }))}" target="_blank" rel="noopener noreferrer" class="suggest-fix-btn" title="Sugerir melhoria na tradução deste capítulo via GitHub Issue">
+                    Corrigir tradução ↗
+                  </a>`
+                : ""
+            }
           </div>
         </div>
         <div class="source-subtitle">

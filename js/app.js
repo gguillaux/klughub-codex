@@ -818,8 +818,8 @@ function getFilteredWorksForHome(filterKey) {
     if (filterKey === "full") return Boolean(w.hasFullTranslation);
     if (filterKey.startsWith("lang:")) {
       const code = filterKey.slice(5);
-      const phil = philMap.get(w.philosopher);
-      return phil?.languageCode === code;
+      const lang = w.sourceLanguage || philMap.get(w.philosopher)?.languageCode;
+      return lang === code;
     }
     if (filterKey.startsWith("phil:")) {
       return w.philosopher === filterKey.slice(5);
@@ -874,7 +874,12 @@ function renderHome(view) {
   const totalWords = state.catalog.works.reduce((sum, w) => sum + (w.wordCountEn || 0), 0);
   const fullTranslatedCount = state.catalog.works.filter((w) => w.hasFullTranslation).length;
   const activePhils = state.catalog.philosophers.filter((p) => p.status === "active");
-  const langCount = new Set(activePhils.map((p) => p.languageCode).filter(Boolean)).size;
+  const philMap = new Map(state.catalog.philosophers.map((p) => [p.slug, p]));
+  const langCount = new Set(
+    state.catalog.works
+      .map((w) => w.sourceLanguage || philMap.get(w.philosopher)?.languageCode)
+      .filter(Boolean)
+  ).size;
 
   const filterPills = [
     { key: "all", label: `Todos (${state.catalog.works.length})` },

@@ -9,7 +9,39 @@ const NAMESPACE = "gguillaux-github-io-klughub-codex";
 const LOCAL_STATS_KEY = "klughub-codex-stats-local-v1";
 const SESSION_SEEN_KEY = "klughub-codex-stats-session-v1";
 const SNAPSHOT_CACHE_KEY = "klughub-codex-stats-snapshot-v2";
+const PERSISTED_SNAPSHOT_KEY = "klughub-codex-stats-persisted-v2";
 const SNAPSHOT_TTL_MS = 60_000;
+
+function getPersistedSnapshot() {
+  const saved = readJsonStorage(localStorage, PERSISTED_SNAPSHOT_KEY, null);
+  if (!saved || !saved.updatedAt || !saved.works || !saved.philosophers || !saved.diagrams) {
+    return null;
+  }
+  const local = getLocalStats();
+  const philosophers = { ...saved.philosophers };
+  for (const [slug, val] of Object.entries(local.philosophers)) {
+    philosophers[slug] = Math.max(Number(philosophers[slug]) || 0, Number(val) || 0);
+  }
+  const works = { ...saved.works };
+  for (const [slug, val] of Object.entries(local.works)) {
+    works[slug] = Math.max(Number(works[slug]) || 0, Number(val) || 0);
+  }
+  const diagrams = { ...saved.diagrams };
+  for (const [id, val] of Object.entries(local.diagrams)) {
+    diagrams[id] = Math.max(Number(diagrams[id]) || 0, Number(val) || 0);
+  }
+  return {
+    ...saved,
+    online: true,
+    partial: false,
+    stale: true,
+    uniqueVisitors: Math.max(Number(saved.uniqueVisitors) || 0, local.uniqueCounted ? 1 : 0),
+    totalSessions: Math.max(Number(saved.totalSessions) || 0, local.sessions || 0),
+    philosophers,
+    works,
+    diagrams,
+  };
+}
 
 function readJsonStorage(storage, key, fallback) {
   try {
@@ -419,6 +451,7 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
     updatedAt: Date.now(),
   });
   writeJsonStorage(sessionStorage, SNAPSHOT_CACHE_KEY, finalSnap);
+  writeJsonStorage(localStorage, PERSISTED_SNAPSHOT_KEY, finalSnap);
   return finalSnap;
 }
 
@@ -431,7 +464,11 @@ function formatRelativeTime(ts) {
   if (diffSec < 10) return "agora mesmo";
   if (diffSec < 60) return `há ${diffSec}s`;
   const min = Math.round(diffSec / 60);
-  return `há ${min} min`;
+  if (min < 60) return `há ${min} min`;
+  const hours = Math.round(min / 60);
+  if (hours < 24) return `há ${hours} h`;
+  const days = Math.round(hours / 24);
+  return `há ${days} d`;
 }
 
 function renderRankListHtml(items, emptyMessage, labelFn) {
@@ -579,7 +616,9 @@ export async function renderStatsPage(view, catalog) {
           <span class="stats-status-dot"></span>
           ${
             snap.online
-              ? snap.partial
+              ? snap.stale
+                ? `Último snapshot (${formatRelativeTime(snap.updatedAt)}) · sincronizando dados globais…`
+                : snap.partial
                 ? "Sincronizando ranking de obras e diagramas…"
                 : `Contagem global ativa · atualizado ${formatRelativeTime(snap.updatedAt)}`
               : "Modo local (offline) — exibindo apenas dados deste navegador"
@@ -683,6 +722,17 @@ export async function renderStatsPage(view, catalog) {
       });
       paint(refreshed, false);
     });
+  }
+
+  const sessionCached = readJsonStorage(sessionStorage, SNAPSHOT_CACHE_KEY, null);
+  if (sessionCached && sessionCached.updatedAt && Date.now() - sessionCached.updatedAt < SNAPSHOT_TTL_MS && sessionCached.diagrams) {
+    paint(sessionCached, false);
+    return;
+  }
+
+  const persisted = getPersistedSnapshot();
+  if (persisted) {
+    paint(persisted, true);
   }
 
   const snap = await fetchGlobalStats(catalog, {

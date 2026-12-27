@@ -467,7 +467,8 @@
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg002.perseus-grc2.html",
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Platão Apologia de Sócrates"
+      "channelSearchQuery": "Platão Apologia de Sócrates",
+      "sourceLanguage": "grc"
     },
     {
       "slug": "o-banquete",
@@ -542,7 +543,8 @@
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg011.perseus-grc2.html",
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Platão O Banquete"
+      "channelSearchQuery": "Platão O Banquete",
+      "sourceLanguage": "grc"
     },
     {
       "slug": "fedro",
@@ -618,7 +620,8 @@
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg012.perseus-grc2.html",
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Platão Fedro"
+      "channelSearchQuery": "Platão Fedro",
+      "sourceLanguage": "grc"
     },
     {
       "slug": "a-republica",
@@ -719,7 +722,8 @@
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg030.perseus-grc2.html",
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Platão A República"
+      "channelSearchQuery": "Platão A República",
+      "sourceLanguage": "grc"
     },
     {
       "slug": "protagoras",
@@ -785,7 +789,8 @@
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Protágoras",
-      "wordCountEn": 17741
+      "wordCountEn": 17741,
+      "sourceLanguage": "grc"
     },
     {
       "slug": "cratilo",
@@ -850,7 +855,8 @@
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Crátilo",
-      "wordCountEn": 19286
+      "wordCountEn": 19286,
+      "sourceLanguage": "grc"
     },
     {
       "slug": "parmenides",
@@ -915,7 +921,8 @@
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Parmênides",
-      "wordCountEn": 15450
+      "wordCountEn": 15450,
+      "sourceLanguage": "grc"
     },
     {
       "slug": "teeteto",
@@ -980,7 +987,8 @@
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Teeteto",
-      "wordCountEn": 23870
+      "wordCountEn": 23870,
+      "sourceLanguage": "grc"
     },
     {
       "slug": "timeu",
@@ -1045,7 +1053,8 @@
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Timeu",
-      "wordCountEn": 24121
+      "wordCountEn": 24121,
+      "sourceLanguage": "grc"
     },
     {
       "slug": "critias",
@@ -1109,7 +1118,8 @@
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Crítias Atlântida",
-      "wordCountEn": 5039
+      "wordCountEn": 5039,
+      "sourceLanguage": "grc"
     },
     {
       "slug": "o-nascimento-da-tragedia",
@@ -1175,7 +1185,8 @@
       "wordCountEn": 41998,
       "accent": "#9e3b2e",
       "youtubeVideos": [],
-      "channelSearchQuery": "Nietzsche O Nascimento da Tragédia"
+      "channelSearchQuery": "Nietzsche O Nascimento da Tragédia",
+      "sourceLanguage": "de"
     },
     {
       "slug": "humano-demasiado-humano",
@@ -1241,7 +1252,8 @@
       "wordCountEn": 86398,
       "accent": "#6b5a34",
       "youtubeVideos": [],
-      "channelSearchQuery": "Nietzsche Humano, Demasiado Humano"
+      "channelSearchQuery": "Nietzsche Humano, Demasiado Humano",
+      "sourceLanguage": "de"
     },
     {
       "slug": "assim-falou-zaratustra",
@@ -1330,7 +1342,8 @@
       "wordCountEn": 82231,
       "accent": "#b55228",
       "youtubeVideos": [],
-      "channelSearchQuery": "Nietzsche Assim Falou Zaratustra"
+      "channelSearchQuery": "Nietzsche Assim Falou Zaratustra",
+      "sourceLanguage": "de"
     },
     {
       "slug": "alem-do-bem-e-do-mal",
@@ -1397,7 +1410,8 @@
       "wordCountEn": 59048,
       "accent": "#4d4c7d",
       "youtubeVideos": [],
-      "channelSearchQuery": "Nietzsche Além do Bem e do Mal"
+      "channelSearchQuery": "Nietzsche Além do Bem e do Mal",
+      "sourceLanguage": "de"
     },
     {
       "slug": "genealogia-da-moral",
@@ -1473,7 +1487,8 @@
       "wordCountEn": 45948,
       "accent": "#7c2d3a",
       "youtubeVideos": [],
-      "channelSearchQuery": "Nietzsche Genealogia da Moral"
+      "channelSearchQuery": "Nietzsche Genealogia da Moral",
+      "sourceLanguage": "de"
     },
     {
       "slug": "ecce-homo",
@@ -1540,7 +1555,8 @@
       "wordCountEn": 30106,
       "accent": "#9c6615",
       "youtubeVideos": [],
-      "channelSearchQuery": "Nietzsche Ecce Homo"
+      "channelSearchQuery": "Nietzsche Ecce Homo",
+      "sourceLanguage": "de"
     },
     {
       "slug": "materia-e-memoria",
@@ -1609,7 +1625,8 @@
       "wordCountEn": 76365,
       "accent": "#3d6b59",
       "youtubeVideos": [],
-      "channelSearchQuery": "Bergson Matéria e Memória"
+      "channelSearchQuery": "Bergson Matéria e Memória",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "o-riso",
@@ -1674,7 +1691,8 @@
       "wordCountEn": 37873,
       "accent": "#2d6a62",
       "youtubeVideos": [],
-      "channelSearchQuery": "Bergson O Riso"
+      "channelSearchQuery": "Bergson O Riso",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "a-evolucao-criadora",
@@ -1750,7 +1768,8 @@
       "wordCountEn": 115903,
       "accent": "#467563",
       "youtubeVideos": [],
-      "channelSearchQuery": "Bergson A Evolução Criadora"
+      "channelSearchQuery": "Bergson A Evolução Criadora",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "hermeneutica-e-traducao",
@@ -1819,7 +1838,8 @@
       "accent": "#6c4f7d",
       "youtubeVideos": [],
       "channelSearchQuery": "Schleiermacher Hermenêutica",
-      "isExcerptOnly": true
+      "isExcerptOnly": true,
+      "sourceLanguage": "de"
     },
     {
       "slug": "sobre-a-religiao",
@@ -1884,7 +1904,8 @@
       "wordCountEn": 58347,
       "accent": "#7b588e",
       "youtubeVideos": [],
-      "channelSearchQuery": "Schleiermacher Sobre a Religião"
+      "channelSearchQuery": "Schleiermacher Sobre a Religião",
+      "sourceLanguage": "de"
     },
     {
       "slug": "monologos",
@@ -1942,7 +1963,8 @@
       "wordCountEn": 23230,
       "accent": "#5f436e",
       "youtubeVideos": [],
-      "channelSearchQuery": "Schleiermacher Monólogos"
+      "channelSearchQuery": "Schleiermacher Monólogos",
+      "sourceLanguage": "de"
     },
     {
       "slug": "surgimento-da-hermeneutica",
@@ -2010,7 +2032,8 @@
       "accent": "#5b6642",
       "youtubeVideos": [],
       "channelSearchQuery": "Dilthey Hermenêutica",
-      "isExcerptOnly": true
+      "isExcerptOnly": true,
+      "sourceLanguage": "de"
     },
     {
       "slug": "introducao-as-ciencias-do-espirito",
@@ -2070,7 +2093,8 @@
       "wordCountEn": 30427,
       "accent": "#4c5936",
       "youtubeVideos": [],
-      "channelSearchQuery": "Dilthey Ciências do Espírito"
+      "channelSearchQuery": "Dilthey Ciências do Espírito",
+      "sourceLanguage": "de"
     },
     {
       "slug": "construcao-do-mundo-historico",
@@ -2131,7 +2155,8 @@
       "wordCountEn": 20630,
       "accent": "#667048",
       "youtubeVideos": [],
-      "channelSearchQuery": "Dilthey Mundo Histórico"
+      "channelSearchQuery": "Dilthey Mundo Histórico",
+      "sourceLanguage": "de"
     },
     {
       "slug": "etica-a-nicomaco",
@@ -2198,7 +2223,8 @@
       "originalTextUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg010/tlg0086.tlg010.perseus-grc2.xml",
       "originalTextLabel": "Texto grego (Perseus)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Aristóteles Ética a Nicômaco"
+      "channelSearchQuery": "Aristóteles Ética a Nicômaco",
+      "sourceLanguage": "grc"
     },
     {
       "slug": "politica-aristoteles",
@@ -2265,7 +2291,8 @@
       "originalTextUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0086/tlg035/tlg0086.tlg035.perseus-grc2.xml",
       "originalTextLabel": "Texto grego (Perseus)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Aristóteles Política"
+      "channelSearchQuery": "Aristóteles Política",
+      "sourceLanguage": "grc"
     },
     {
       "slug": "etica-spinoza",
@@ -2340,7 +2367,8 @@
       "originalTextUrl": "https://la.wikisource.org/wiki/Ethica",
       "originalTextLabel": "Original em latim (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Spinoza Ética"
+      "channelSearchQuery": "Spinoza Ética",
+      "sourceLanguage": "la"
     },
     {
       "slug": "tratado-teologico-politico",
@@ -2412,7 +2440,8 @@
       "originalTextUrl": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus",
       "originalTextLabel": "Original em latim (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Spinoza Tratado Teológico-Político"
+      "channelSearchQuery": "Spinoza Tratado Teológico-Político",
+      "sourceLanguage": "la"
     },
     {
       "slug": "o-mundo-como-vontade-e-representacao",
@@ -2479,7 +2508,8 @@
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Schopenhauer,+Arthur/Die+Welt+als+Wille+und+Vorstellung/Erster+Band",
       "originalTextLabel": "Original em alemão (Zeno.org)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Schopenhauer O Mundo como Vontade e Representação"
+      "channelSearchQuery": "Schopenhauer O Mundo como Vontade e Representação",
+      "sourceLanguage": "de"
     },
     {
       "slug": "aforismos-para-a-sabedoria-de-vida",
@@ -2546,7 +2576,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/47406",
       "originalTextLabel": "Original em alemão (Gutenberg)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Schopenhauer Aforismos para a Sabedoria de Vida"
+      "channelSearchQuery": "Schopenhauer Aforismos para a Sabedoria de Vida",
+      "sourceLanguage": "de"
     },
     {
       "slug": "ensaios-livro-1",
@@ -2611,7 +2642,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_I",
       "originalTextLabel": "Original em francês (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Montaigne Ensaios"
+      "channelSearchQuery": "Montaigne Ensaios",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "ensaios-livro-2",
@@ -2670,7 +2702,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_II",
       "originalTextLabel": "Original em francês (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Montaigne Apologia Raymond Sebond"
+      "channelSearchQuery": "Montaigne Apologia Raymond Sebond",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "ensaios-livro-3",
@@ -2735,7 +2768,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_III",
       "originalTextLabel": "Original em francês (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Montaigne Ensaios Livro III"
+      "channelSearchQuery": "Montaigne Ensaios Livro III",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "discurso-do-metodo",
@@ -2800,7 +2834,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_(%C3%A9d._Cousin)",
       "originalTextLabel": "Original em francês (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Descartes Discurso do Método"
+      "channelSearchQuery": "Descartes Discurso do Método",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "meditacoes-metafisicas",
@@ -2867,7 +2902,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques",
       "originalTextLabel": "Original em francês (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Descartes Meditações Metafísicas"
+      "channelSearchQuery": "Descartes Meditações Metafísicas",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "as-paixoes-da-alma",
@@ -2932,7 +2968,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me",
       "originalTextLabel": "Original em francês (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Descartes As Paixões da Alma"
+      "channelSearchQuery": "Descartes As Paixões da Alma",
+      "sourceLanguage": "fr"
     },
     {
       "slug": "leviata",
@@ -2993,7 +3030,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/3207",
       "originalTextLabel": "Original em inglês (Gutenberg)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Thomas Hobbes Leviatã"
+      "channelSearchQuery": "Thomas Hobbes Leviatã",
+      "sourceLanguage": "en"
     },
     {
       "slug": "do-cidadao",
@@ -3051,7 +3089,8 @@
       "originalTextUrl": "https://en.wikisource.org/wiki/Philosophicall_Rudiments_Concerning_Government_and_Society",
       "originalTextLabel": "Original em inglês (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Thomas Hobbes Do Cidadão De Cive"
+      "channelSearchQuery": "Thomas Hobbes Do Cidadão De Cive",
+      "sourceLanguage": "en"
     },
     {
       "slug": "segundo-tratado-sobre-o-governo",
@@ -3111,7 +3150,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/7370",
       "originalTextLabel": "Original em inglês (Gutenberg)",
       "youtubeVideos": [],
-      "channelSearchQuery": "John Locke Segundo Tratado Governo"
+      "channelSearchQuery": "John Locke Segundo Tratado Governo",
+      "sourceLanguage": "en"
     },
     {
       "slug": "ensaio-entendimento-humano",
@@ -3163,7 +3203,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/10615",
       "originalTextLabel": "Original em inglês (Gutenberg)",
       "youtubeVideos": [],
-      "channelSearchQuery": "John Locke Ensaio Entendimento Humano"
+      "channelSearchQuery": "John Locke Ensaio Entendimento Humano",
+      "sourceLanguage": "en"
     },
     {
       "slug": "carta-acerca-da-tolerancia",
@@ -3213,7 +3254,8 @@
       "originalTextUrl": "https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration",
       "originalTextLabel": "Original em inglês (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "John Locke Carta Tolerância"
+      "channelSearchQuery": "John Locke Carta Tolerância",
+      "sourceLanguage": "en"
     },
     {
       "slug": "investigacao-entendimento-humano",
@@ -3281,7 +3323,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/9662",
       "originalTextLabel": "Original em inglês (Gutenberg)",
       "youtubeVideos": [],
-      "channelSearchQuery": "David Hume Investigação Entendimento Humano"
+      "channelSearchQuery": "David Hume Investigação Entendimento Humano",
+      "sourceLanguage": "en"
     },
     {
       "slug": "tratado-natureza-humana",
@@ -3347,7 +3390,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/4705",
       "originalTextLabel": "Original em inglês (Gutenberg)",
       "youtubeVideos": [],
-      "channelSearchQuery": "David Hume Tratado Natureza Humana"
+      "channelSearchQuery": "David Hume Tratado Natureza Humana",
+      "sourceLanguage": "en"
     },
     {
       "slug": "dialogos-religiao-natural",
@@ -3398,7 +3442,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/4583",
       "originalTextLabel": "Original em inglês (Gutenberg)",
       "youtubeVideos": [],
-      "channelSearchQuery": "David Hume Diálogos Religião Natural"
+      "channelSearchQuery": "David Hume Diálogos Religião Natural",
+      "sourceLanguage": "en"
     },
     {
       "slug": "o-principe",
@@ -3464,7 +3509,8 @@
       "originalTextUrl": "https://it.wikisource.org/wiki/Il_Principe",
       "originalTextLabel": "Original em italiano (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Maquiavel O Príncipe"
+      "channelSearchQuery": "Maquiavel O Príncipe",
+      "sourceLanguage": "it"
     },
     {
       "slug": "a-arte-da-guerra",
@@ -3513,7 +3559,8 @@
       "originalTextUrl": "https://it.wikisource.org/wiki/Dell%27arte_della_guerra",
       "originalTextLabel": "Original em italiano (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Maquiavel Arte da Guerra"
+      "channelSearchQuery": "Maquiavel Arte da Guerra",
+      "sourceLanguage": "it"
     },
     {
       "slug": "o-mensageiro-das-estrelas",
@@ -3571,7 +3618,8 @@
       "originalTextUrl": "https://la.wikisource.org/wiki/Sidereus_Nuncius",
       "originalTextLabel": "Original em latim (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Galileu Sidereus Nuncius Mensageiro Estrelas"
+      "channelSearchQuery": "Galileu Sidereus Nuncius Mensageiro Estrelas",
+      "sourceLanguage": "la"
     },
     {
       "slug": "dialogo-dois-sistemas",
@@ -3623,7 +3671,8 @@
       "originalTextUrl": "https://it.wikisource.org/wiki/Dialogo_sopra_i_due_massimi_sistemi_del_mondo_tolemaico_e_copernicano",
       "originalTextLabel": "Original em italiano (Wikisource)",
       "youtubeVideos": [],
-      "channelSearchQuery": "Galileu Diálogo Dois Máximos Sistemas"
+      "channelSearchQuery": "Galileu Diálogo Dois Máximos Sistemas",
+      "sourceLanguage": "it"
     }
   ]
 }

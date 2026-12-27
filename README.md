@@ -53,8 +53,8 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
-  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 10 obras com tradução integral em `data/translations/`).
-- **20 ilustrações / simuladores interativos em JS/SVG**:
+  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 28 obras com tradução integral em `data/translations/`).
+- **28 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
   - Aristóteles: Balança da Justa Medida (*Mesótes*) & Matriz dos 6 Regimes Políticos.
   - Spinoza: *Deus sive Natura*, *Conatus* & Liberdade de Filosofar (*TTP*).
@@ -64,7 +64,7 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
   - Nietzsche: Balança Apolíneo × Dionisíaco, As 3 Fases Filosóficas (1872–1888), As Três Metamorfoses do Espírito, Inversão Genealógica dos Valores.
   - Bergson: Cone da Memória (SAB), Mecânico Enxertado sobre o Vivo (*O Riso*), Duração × Relógio & Árvore do *Élan Vital*.
   - Hermenêutica: Círculo Hermenêutico & Métodos de Tradução, Intuição–Sentimento–Individualidade (Schleiermacher), *Erklären* × *Verstehen* & Tríade *Erlebnis–Ausdruck–Verstehen* (Dilthey).
-- **Glossário filosófico interativo** com **90 conceitos** (Grego Antigo, Latim, Alemão e Francês) com busca sem acentos, modais inline e referências clicáveis (`[[termo]]`) dentro dos artigos, das notas bilíngues e dos quizzes.
+- **Glossário filosófico interativo** com **132 conceitos** (Grego Antigo, Latim, Alemão, Francês, Inglês e Italiano) com busca sem acentos, modais inline e referências clicáveis (`[[termo]]`) dentro dos artigos, das notas bilíngues e dos quizzes.
 - **Instalar o app (PWA):** botão **Instalar o app** no final do menu à esquerda (dispara `beforeinstallprompt` em navegadores compatíveis ou exibe instruções passo a passo para Safari/iOS, Android e Desktop).
 - **Recursos de estudo e leitura**:
   - **100% integral na Leitura Bilíngue:** todas as 77 passagens bilíngues de Platão e Nietzsche possuem tradução integral sem cortes e quebras de parágrafo espelhadas entre original e PT-BR.
@@ -87,11 +87,11 @@ klughub-codex/
 ├── styles/                      # Design system (tokens, base, layout, components)
 ├── js/                          # Engine ES Modules (router, markdown, reader, search, glossary)
 │   └── visuals/                 # 9 ilustrações/simuladores interativos em SVG/JS
-├── content/                     # 13 artigos editoriais em Markdown (sobre, 2 filósofos, 10 obras)
+├── content/                     # 65 artigos editoriais em Markdown (sobre, filósofos e obras)
 ├── data/
-│   ├── catalog.json             # Metadados do site, filósofos, 10 obras e passagens canônicas
-│   ├── glossary.json            # 40 termos em Grego Antigo, Alemão e Latim
-│   ├── articles.json            # Bundle de fallback dos 13 artigos Markdown
+│   ├── catalog.json             # Metadados do site, 15 filósofos, 49 obras e passagens canônicas
+│   ├── glossary.json            # 132 termos filosóficos em 6 tradições linguísticas
+│   ├── articles.json            # Bundle de fallback dos 65 artigos Markdown
 │   ├── bilingual/               # 10 edições bilíngues comentadas (Original + PT-BR IA)
 │   └── sources/                 # 10 textos integrais em domínio público
 └── scripts/
