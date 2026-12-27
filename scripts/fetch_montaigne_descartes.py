@@ -10,6 +10,7 @@ Uso:
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import html as html_mod
 import json
@@ -34,44 +35,149 @@ def clean_text(text: str) -> str:
     return s
 
 
+def split_long_paragraph(text: str, max_words: int = 220, threshold_words: int = 260) -> list[str]:
+    if len(text.split()) <= threshold_words:
+        return [text]
+    sentences = re.split(r"(?<=[.!?])\s+(?=[A-ZÀÂÄÆÇÉÈÊËÎÏÔŒÙÛÜ«“\"‘(])", text)
+    if len(sentences) <= 1:
+        return [text]
+    chunks: list[str] = []
+    cur: list[str] = []
+    cur_words = 0
+    for sent in sentences:
+        sw = len(sent.split())
+        if cur and cur_words + sw > max_words:
+            chunks.append(" ".join(cur))
+            cur = [sent]
+            cur_words = sw
+        else:
+            cur.append(sent)
+            cur_words += sw
+    if cur:
+        chunks.append(" ".join(cur))
+    return chunks
+
+
+def strip_leading_chapter_header(blocks: list[str]) -> list[str]:
+    """Remove o cabeçalho corrido repetido no topo de alguns capítulos do Wikisource FR."""
+    out = list(blocks)
+    while out:
+        head = out[0].strip()
+        if re.search(r"\bChap\.\s*[IVXLC\d]+\.?\s*$", head, re.I) and len(head) <= 160:
+            out.pop(0)
+            continue
+        if re.match(r"^\d{1,2}\s+[A-ZÀ-Ü]", head) and len(head) <= 120:
+            out.pop(0)
+            continue
+        if re.match(r"^Chapitre\s+\d+\s*[:.]", head, re.I) and len(head) <= 120:
+            out.pop(0)
+            continue
+        if re.match(r"^AU\s+LECTEUR\.?$", head, re.I):
+            out.pop(0)
+            continue
+        break
+    return out
+
+
 class ParsoidHtmlExtractor(HTMLParser):
     SKIP_TAGS = {"script", "style", "table", "sup", "nav", "header", "footer"}
-    SKIP_CLASSES = ("mw-editsection", "ws-noexport", "noprint", "toc", "navbox", "headertemplate", "footertemplate", "reference", "mw-empty-elt", "bandeau-niveau-information", "numerotation")
+    SKIP_IDS = {"ws-data", "headertemplate", "footertemplate"}
+    SKIP_CLASSES = (
+        "mw-editsection",
+        "noprint",
+        "toc",
+        "navbox",
+        "headertemplate",
+        "footertemplate",
+        "reference",
+        "mw-empty-elt",
+        "bandeau-niveau-information",
+        "numerotation",
+        "pagenum",
+    )
     BLOCK_TAGS = {"p", "h2", "h3", "h4"}
+    VOID_TAGS = {"br", "hr", "img", "meta", "link", "input"}
 
     def __init__(self) -> None:
         super().__init__()
         self.blocks: list[str] = []
-        self._skip_depth = 0
         self._skip_stack: list[str] = []
-        self._capture: str | None = None
-        self._buf: list[str] = []
+        # Each entry: [is_block, tag, buf_or_None]
+        self._open_stack: list[list] = []
+
+    def _current_buf(self) -> list[str] | None:
+        for entry in reversed(self._open_stack):
+            if entry[0]:
+                return entry[2]
+        return None
+
+    def _emit_text(self, raw: str) -> None:
+        txt = clean_text(raw)
+        if not txt or len(txt) < 15:
+            return
+        if any(bad in txt for bad in ("Wikisource", "CC BY-SA", "←", "→", "Exporté de Wikisource")):
+            return
+        if re.match(r"^(Table des matières|Index|Livre\s+[IVX]+|Tome\s+[IVX]+)\s*$", txt, re.I):
+            return
+        if txt.startswith('",{"template":'):
+            return
+        self.blocks.append(txt)
+
+    def _flush_top_block_in_place(self) -> None:
+        for entry in reversed(self._open_stack):
+            if entry[0]:
+                if entry[2]:
+                    self._emit_text("".join(entry[2]))
+                    entry[2] = []
+                break
 
     def handle_starttag(self, tag: str, attrs) -> None:
         ad = dict(attrs)
         cls = ad.get("class", "")
+        style = ad.get("style", "").lower()
         typeof = ad.get("typeof", "")
-        is_void = tag in ("br", "hr", "img", "meta", "link", "input")
+        data_mw = ad.get("data-mw", "")
+        elem_id = ad.get("id", "")
+        is_void = tag in self.VOID_TAGS
 
         if self._skip_stack:
             if not is_void:
                 self._skip_stack.append(tag)
             return
 
+        # Não ignorar <span class="ws-noexport"> que envolve as camadas B/C (OptionText) de Montaigne!
+        is_noexport_ui = ("ws-noexport" in cls) and (
+            tag != "span" or "Modèle:Option" in data_mw or "pagenum" in cls
+        )
         if (
             tag in self.SKIP_TAGS
+            or elem_id in self.SKIP_IDS
+            or is_noexport_ui
             or "mw:Extension/ref" in typeof
             or any(sc in cls for sc in self.SKIP_CLASSES)
-            or ad.get("style", "").lower().find("display:none") >= 0
+            or "display:none" in style
         ):
             if not is_void:
                 self._skip_stack.append(tag)
             return
 
-        if tag in self.BLOCK_TAGS:
-            self._flush()
-            self._capture = tag
-            self._buf = []
+        is_verse_div = tag == "div" and (
+            "poem" in cls or re.search(r"text-align\s*:\s*center", style) is not None
+        )
+        if tag in self.BLOCK_TAGS or is_verse_div:
+            self._flush_top_block_in_place()
+            if not is_void:
+                self._open_stack.append([True, tag, []])
+            return
+
+        if is_void and tag == "br":
+            buf = self._current_buf()
+            if buf is not None:
+                buf.append(" ")
+            return
+
+        if not is_void and self._current_buf() is not None:
+            self._open_stack.append([False, tag, None])
 
     def handle_endtag(self, tag: str) -> None:
         if self._skip_stack:
@@ -81,30 +187,35 @@ class ParsoidHtmlExtractor(HTMLParser):
                 while self._skip_stack and self._skip_stack.pop() != tag:
                     pass
             return
-        if tag == self._capture:
-            self._flush()
+
+        # Encontra a tag correspondente mais recente na pilha
+        match_idx = -1
+        for i in range(len(self._open_stack) - 1, -1, -1):
+            if self._open_stack[i][1] == tag:
+                match_idx = i
+                break
+        if match_idx < 0:
+            return
+        while len(self._open_stack) > match_idx:
+            is_block, _t, buf = self._open_stack.pop()
+            if is_block and buf:
+                self._emit_text("".join(buf))
 
     def handle_data(self, data: str) -> None:
-        if self._skip_stack or not self._capture:
+        if self._skip_stack:
             return
-        self._buf.append(data)
+        buf = self._current_buf()
+        if buf is not None:
+            buf.append(data)
 
-    def _flush(self) -> None:
-        if not self._capture:
-            return
-        txt = clean_text("".join(self._buf))
-        self._capture = None
-        self._buf = []
-        if not txt or len(txt) < 15:
-            return
-        if any(bad in txt for bad in ("Wikisource", "CC BY-SA", "←", "→", "Exporté de Wikisource")):
-            return
-        if re.match(r"^(Table des matières|Index|Livre\s+[IVX]+|Tome\s+[IVX]+)\s*$", txt, re.I):
-            return
-        self.blocks.append(txt)
+    def finalize(self) -> None:
+        while self._open_stack:
+            is_block, _t, buf = self._open_stack.pop()
+            if is_block and buf:
+                self._emit_text("".join(buf))
 
 
-def fetch_rest_html_paras(page_title: str) -> list[str]:
+def fetch_rest_html_paras(page_title: str, *, split_long: bool = False, strip_header: bool = False) -> list[str]:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     digest = hashlib.sha1(page_title.encode("utf-8")).hexdigest()[:16]
     cpath = CACHE_DIR / f"rest_{digest}.html"
@@ -131,8 +242,16 @@ def fetch_rest_html_paras(page_title: str) -> list[str]:
 
     parser = ParsoidHtmlExtractor()
     parser.feed(html_str)
-    parser._flush()
-    return parser.blocks
+    parser.finalize()
+    blocks = parser.blocks
+    if strip_header:
+        blocks = strip_leading_chapter_header(blocks)
+    if split_long:
+        out: list[str] = []
+        for b in blocks:
+            out.extend(split_long_paragraph(b, max_words=220, threshold_words=260))
+        blocks = out
+    return blocks
 
 
 def save(doc: dict) -> None:
@@ -144,10 +263,20 @@ def save(doc: dict) -> None:
     print(f"✓ {out.name:34} | {len(doc['sections']):2} seções | {total_p:4}p | {doc['wordCount']:6}w | bad={has_bad}")
 
 
-def build_from_parts(slug: str, title_pt: str, title_orig: str, translator: str, source_url: str, parts: list[tuple[str, str, str, str]]) -> dict:
+def build_from_parts(
+    slug: str,
+    title_pt: str,
+    title_orig: str,
+    translator: str,
+    source_url: str,
+    parts: list[tuple[str, str, str, str]],
+    *,
+    split_long: bool = False,
+    strip_header: bool = False,
+) -> dict:
     sections = []
     for sid, title, sub, ws_t in parts:
-        paras = fetch_rest_html_paras(ws_t)
+        paras = fetch_rest_html_paras(ws_t, split_long=split_long, strip_header=strip_header)
         if not paras:
             print(f"  ⚠ Vazio: {ws_t}")
             continue
@@ -167,112 +296,180 @@ def build_from_parts(slug: str, title_pt: str, title_orig: str, translator: str,
     }
 
 
+LIVRE_I_PARTS: list[tuple[str, str, str, str]] = [
+    ("au-lecteur", "Ao Leitor (Prefácio)", "Au lecteur", "Essais/Au lecteur"),
+    ("cap-1", "Capítulo 1 — Por Diversos Meios Chega-se ao Mesmo Fim", "Par divers moyens l’on arrive à pareille fin", "Essais/Livre I/Chapitre 1"),
+    ("cap-2", "Capítulo 2 — Da Tristeza", "De la tristesse", "Essais/Livre I/Chapitre 2"),
+    ("cap-3", "Capítulo 3 — Nossos Afetos Vão Além de Nós", "Nos affections s’emportent au delà de nous", "Essais/Livre I/Chapitre 3"),
+    ("cap-4", "Capítulo 4 — Como a Alma Descarrega Suas Paixões sobre Objetos Falsos", "Comme l’âme descharge ses passions sur des objects faux", "Essais/Livre I/Chapitre 4"),
+    ("cap-5", "Capítulo 5 — Se o Chefe de uma Praça Sitiada Deve Sair para Parlamentar", "Si le chef d’une place assiegée doit sortir pour parlementer", "Essais/Livre I/Chapitre 5"),
+    ("cap-6", "Capítulo 6 — A Hora das Negociações É Perigosa", "L’heure des parlemens dangereuse", "Essais/Livre I/Chapitre 6"),
+    ("cap-7", "Capítulo 7 — Que a Intenção Julga Nossas Ações", "Que l’intention juge nos actions", "Essais/Livre I/Chapitre 7"),
+    ("cap-8", "Capítulo 8 — Da Ociosidade", "De l’oisiveté", "Essais/Livre I/Chapitre 8"),
+    ("cap-9", "Capítulo 9 — Dos Mentirosos", "Des menteurs", "Essais/Livre I/Chapitre 9"),
+    ("cap-10", "Capítulo 10 — Do Falar Rápido ou Tardio", "Du parler prompt ou tardif", "Essais/Livre I/Chapitre 10"),
+    ("cap-11", "Capítulo 11 — Dos Prognósticos", "Des prognostications", "Essais/Livre I/Chapitre 11"),
+    ("cap-12", "Capítulo 12 — Da Constância", "De la constance", "Essais/Livre I/Chapitre 12"),
+    ("cap-13", "Capítulo 13 — Cerimonial do Encontro dos Reis", "Cerimonie de l’entreveue des Roys", "Essais/Livre I/Chapitre 13"),
+    ("cap-14", "Capítulo 14 — Que o Gosto dos Bens e dos Males Depende da Opinião", "Que le goust des biens et des maux depend de l’opinion", "Essais/Livre I/Chapitre 14"),
+    ("cap-15", "Capítulo 15 — É-se Punido por Obstinar-se numa Praça Sem Razão", "On est puny pour s’opiniastrer à une place sans raison", "Essais/Livre I/Chapitre 15"),
+    ("cap-16", "Capítulo 16 — Da Punição da Covardia", "De la punition de la couardise", "Essais/Livre I/Chapitre 16"),
+    ("cap-17", "Capítulo 17 — Um Traço de Alguns Embaixadores", "Un traict de quelques Ambassadeurs", "Essais/Livre I/Chapitre 17"),
+    ("cap-18", "Capítulo 18 — Do Medo", "De la peur", "Essais/Livre I/Chapitre 18"),
+    ("cap-19", "Capítulo 19 — Não Se Deve Julgar Nossa Felicidade Senão Após a Morte", "Qu’il ne faut juger de nostre heur qu’apres la mort", "Essais/Livre I/Chapitre 19"),
+    ("cap-20", "Capítulo 20 — Que Filosofar É Aprender a Morrer", "Que philosopher c’est apprendre à mourir", "Essais/Livre I/Chapitre 20"),
+    ("cap-21", "Capítulo 21 — Da Força da Imaginação", "De la force de l’imagination", "Essais/Livre I/Chapitre 21"),
+    ("cap-22", "Capítulo 22 — O Lucro de Um É o Prejuízo de Outro", "Le profit de l’un est dommage de l’autre", "Essais/Livre I/Chapitre 22"),
+    ("cap-23", "Capítulo 23 — Da Força do Costume", "De la coustume et de ne changer aisément une loy receue", "Essais/Livre I/Chapitre 23"),
+    ("cap-24", "Capítulo 24 — Diversos Desfechos do Mesmo Conselho", "Divers evenemens de mesme conseil", "Essais/Livre I/Chapitre 24"),
+    ("cap-25", "Capítulo 25 — Do Pedantismo", "Du pedantisme", "Essais/Livre I/Chapitre 25"),
+    ("cap-26", "Capítulo 26 — Da Educação das Crianças", "De l’institution des enfans", "Essais/Livre I/Chapitre 26"),
+    ("cap-27", "Capítulo 27 — É Loucura Medir o Verdadeiro e o Falso por Nossa Capacidade", "C’est folie de rapporter le vray et le faux à nostre suffisance", "Essais/Livre I/Chapitre 27"),
+    ("cap-28", "Capítulo 28 — Da Amizade", "De l’amitié", "Essais/Livre I/Chapitre 28"),
+    ("cap-29", "Capítulo 29 — Vinte e Nove Sonetos de Étienne de La Boétie", "Vingt et neuf sonnets d’Estienne de La Boetie", "Essais/Livre I/Chapitre 29"),
+    ("cap-30", "Capítulo 30 — Da Moderação", "De la moderation", "Essais/Livre I/Chapitre 30"),
+    ("cap-31", "Capítulo 31 — Dos Canibais", "Des cannibales", "Essais/Livre I/Chapitre 31"),
+    ("cap-32", "Capítulo 32 — Deve-se Julgar com Sobriedade as Ordenanças Divinas", "Qu’il faut sobrement se mesler de juger des ordonnances divines", "Essais/Livre I/Chapitre 32"),
+    ("cap-33", "Capítulo 33 — Fugir das Volúpias ao Preço da Vida", "De fuir les voluptez au pris de la vie", "Essais/Livre I/Chapitre 33"),
+    ("cap-34", "Capítulo 34 — A Fortuna Encontra-se Frequentemente no Caminho da Razão", "La fortune se rencontre souvent au train de la raison", "Essais/Livre I/Chapitre 34"),
+    ("cap-35", "Capítulo 35 — De um Defeito de Nossas Administrações", "D’un defaut de nos polices", "Essais/Livre I/Chapitre 35"),
+    ("cap-36", "Capítulo 36 — Do Costume de Vestir-se", "De l’usage de se vestir", "Essais/Livre I/Chapitre 36"),
+    ("cap-37", "Capítulo 37 — Do Jovem Catão", "Du jeune Caton", "Essais/Livre I/Chapitre 37"),
+    ("cap-38", "Capítulo 38 — Como Choramos e Rimos da Mesma Coisa", "Comme nous pleurons et rions d’une mesme chose", "Essais/Livre I/Chapitre 38"),
+    ("cap-39", "Capítulo 39 — Da Solidão", "De la solitude", "Essais/Livre I/Chapitre 39"),
+    ("cap-40", "Capítulo 40 — Consideração sobre Cícero", "Consideration sur Cicéron", "Essais/Livre I/Chapitre 40"),
+    ("cap-41", "Capítulo 41 — De Não Comunicar Sua Glória", "De ne communiquer sa gloire", "Essais/Livre I/Chapitre 41"),
+    ("cap-42", "Capítulo 42 — Da Desigualdade Que Há Entre Nós", "De l’inegalité qui est entre nous", "Essais/Livre I/Chapitre 42"),
+    ("cap-43", "Capítulo 43 — Das Leis Suntuárias", "Des loix somptuaires", "Essais/Livre I/Chapitre 43"),
+    ("cap-44", "Capítulo 44 — Do Dormir", "Du dormir", "Essais/Livre I/Chapitre 44"),
+    ("cap-45", "Capítulo 45 — Da Batalha de Dreux", "De la bataille de Dreux", "Essais/Livre I/Chapitre 45"),
+    ("cap-46", "Capítulo 46 — Dos Nomes", "Des noms", "Essais/Livre I/Chapitre 46"),
+    ("cap-47", "Capítulo 47 — Da Incerteza de Nosso Julgamento", "De l’incertitude de nostre jugement", "Essais/Livre I/Chapitre 47"),
+    ("cap-48", "Capítulo 48 — Dos Corcéis", "Des destriers", "Essais/Livre I/Chapitre 48"),
+    ("cap-49", "Capítulo 49 — Dos Costumes Antigos", "Des coustumes anciennes", "Essais/Livre I/Chapitre 49"),
+    ("cap-50", "Capítulo 50 — De Demócrito e Heráclito", "De Democritus et Heraclitus", "Essais/Livre I/Chapitre 50"),
+    ("cap-51", "Capítulo 51 — Da Vaidade das Palavras", "De la vanité des parolles", "Essais/Livre I/Chapitre 51"),
+    ("cap-52", "Capítulo 52 — Da Parcimônia dos Antigos", "De la parsimonie des anciens", "Essais/Livre I/Chapitre 52"),
+    ("cap-53", "Capítulo 53 — De uma Palavra de César", "D’un mot de Cæsar", "Essais/Livre I/Chapitre 53"),
+    ("cap-54", "Capítulo 54 — Das Vãs Sutilezas", "Des vaines subtilitez", "Essais/Livre I/Chapitre 54"),
+    ("cap-55", "Capítulo 55 — Dos Odores", "Des senteurs", "Essais/Livre I/Chapitre 55"),
+    ("cap-56", "Capítulo 56 — Das Preces", "Des prieres", "Essais/Livre I/Chapitre 56"),
+    ("cap-57", "Capítulo 57 — Da Idade", "De l’aage", "Essais/Livre I/Chapitre 57"),
+]
+
+
 def main() -> None:
-    print("→ Descartes · Discurso do Método (Wikisource FR REST)...")
-    save(build_from_parts(
-        "discurso-do-metodo",
-        "Discurso do Método",
-        "Discours de la méthode (1637)",
-        "René Descartes (original em francês · éd. Cousin)",
-        "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_(%C3%A9d._Cousin)",
-        [
-            ("parte-1", "Première partie", "O bom senso e o itinerário intelectual de Descartes", "Discours de la méthode (éd. Cousin)/Première partie"),
-            ("parte-2", "Deuxième partie", "As quatro regras do método", "Discours de la méthode (éd. Cousin)/Deuxième partie"),
-            ("parte-3", "Troisième partie", "A moral provisória", "Discours de la méthode (éd. Cousin)/Troisième partie"),
-            ("parte-4", "Quatrième partie", "Dúvida, Cogito e existência de Deus", "Discours de la méthode (éd. Cousin)/Quatrième partie"),
-            ("parte-5", "Cinquième partie", "Física e o corpo como máquina", "Discours de la méthode (éd. Cousin)/Cinquième partie"),
-            ("parte-6", "Sixième partie", "Condições para o progresso da ciência", "Discours de la méthode (éd. Cousin)/Sixième partie"),
-        ],
-    ))
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", help="Reconstrói apenas um slug específico (ex.: ensaios-livro-1)")
+    args = ap.parse_args()
+    only = args.only
 
-    print("→ Descartes · Meditações Metafísicas (Wikisource FR REST)...")
-    save(build_from_parts(
-        "meditacoes-metafisicas",
-        "Meditações Metafísicas",
-        "Méditations métaphysiques (1641)",
-        "René Descartes (trad. francesa autorizada · Duc de Luynes)",
-        "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques",
-        [
-            ("meditacao-1", "Méditation première", "Das coisas que se podem pôr em dúvida (gênio maligno)", "Méditations métaphysiques/Méditation première"),
-            ("meditacao-2", "Méditation seconde", "Do espírito humano (Cogito e o pedaço de cera)", "Méditations métaphysiques/Méditation seconde"),
-            ("meditacao-3", "Méditation troisième", "Da existência de Deus", "Méditations métaphysiques/Méditation troisième"),
-            ("meditacao-4", "Méditation quatrième", "Do verdadeiro e do falso", "Méditations métaphysiques/Méditation quatrième"),
-            ("meditacao-5", "Méditation cinquième", "Da essência das coisas materiais", "Méditations métaphysiques/Méditation cinquième"),
-            ("meditacao-6", "Méditation sixième", "Da distinção real entre mente e corpo", "Méditations métaphysiques/Méditation sixième"),
-        ],
-    ))
+    if not only or only == "discurso-do-metodo":
+        print("→ Descartes · Discurso do Método (Wikisource FR REST)...")
+        save(build_from_parts(
+            "discurso-do-metodo",
+            "Discurso do Método",
+            "Discours de la méthode (1637)",
+            "René Descartes (original em francês · éd. Cousin)",
+            "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_(%C3%A9d._Cousin)",
+            [
+                ("parte-1", "Primeira Parte", "O bom senso e o itinerário intelectual de Descartes", "Discours de la méthode (éd. Cousin)/Première partie"),
+                ("parte-2", "Segunda Parte", "As quatro regras do método", "Discours de la méthode (éd. Cousin)/Deuxième partie"),
+                ("parte-3", "Terceira Parte", "A moral provisória", "Discours de la méthode (éd. Cousin)/Troisième partie"),
+                ("parte-4", "Quarta Parte", "Dúvida, Cogito e existência de Deus", "Discours de la méthode (éd. Cousin)/Quatrième partie"),
+                ("parte-5", "Quinta Parte", "Física e o corpo como máquina", "Discours de la méthode (éd. Cousin)/Cinquième partie"),
+                ("parte-6", "Sexta Parte", "Condições para o progresso da ciência", "Discours de la méthode (éd. Cousin)/Sixième partie"),
+            ],
+        ))
 
-    print("→ Descartes · As Paixões da Alma (Wikisource FR REST)...")
-    save(build_from_parts(
-        "as-paixoes-da-alma",
-        "As Paixões da Alma",
-        "Les Passions de l’âme (1649)",
-        "René Descartes (original em francês)",
-        "https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me",
-        [
-            ("parte-1", "Première partie", "Das paixões em geral e da natureza humana", "Les Passions de l’âme/Première partie"),
-            ("parte-2", "Seconde partie", "As seis paixões primitivas", "Les Passions de l’âme/Seconde partie"),
-            ("parte-3", "Troisième partie", "As paixões particulares e a generosidade", "Les Passions de l’âme/Troisième partie"),
-        ],
-    ))
+    if not only or only == "meditacoes-metafisicas":
+        print("→ Descartes · Meditações Metafísicas (Wikisource FR REST)...")
+        save(build_from_parts(
+            "meditacoes-metafisicas",
+            "Meditações Metafísicas",
+            "Méditations métaphysiques (1641)",
+            "René Descartes (trad. francesa autorizada · Duc de Luynes)",
+            "https://fr.wikisource.org/wiki/M%C3%A9ditations_m%C3%A9taphysiques",
+            [
+                ("meditacao-1", "Primeira Meditação", "Das coisas que se podem pôr em dúvida (gênio maligno)", "Méditations métaphysiques/Méditation première"),
+                ("meditacao-2", "Segunda Meditação", "Do espírito humano (Cogito e o pedaço de cera)", "Méditations métaphysiques/Méditation seconde"),
+                ("meditacao-3", "Terceira Meditação", "Da existência de Deus", "Méditations métaphysiques/Méditation troisième"),
+                ("meditacao-4", "Quarta Meditação", "Do verdadeiro e do falso", "Méditations métaphysiques/Méditation quatrième"),
+                ("meditacao-5", "Quinta Meditação", "Da essência das coisas materiais", "Méditations métaphysiques/Méditation cinquième"),
+                ("meditacao-6", "Sexta Meditação", "Da distinção real entre mente e corpo", "Méditations métaphysiques/Méditation sixième"),
+            ],
+        ))
 
-    print("→ Montaigne · Ensaios Livro I (capítulos canônicos)...")
-    save(build_from_parts(
-        "ensaios-livro-1",
-        "Ensaios — Livro I",
-        "Essais, Livre I (1580)",
-        "Michel de Montaigne (original em francês)",
-        "https://fr.wikisource.org/wiki/Essais/Livre_I",
-        [
-            ("cap-20", "Chapitre 20 · Que philosopher c’est apprendre à mourir", "Que filosofar é aprender a morrer", "Essais/Livre I/Chapitre 20"),
-            ("cap-23", "Chapitre 23 · De la coutume", "Da força do costume", "Essais/Livre I/Chapitre 23"),
-            ("cap-26", "Chapitre 26 · De l’institution des enfants", "Da educação das crianças", "Essais/Livre I/Chapitre 26"),
-            ("cap-28", "Chapitre 28 · De l’amitié", "Da amizade (La Boétie)", "Essais/Livre I/Chapitre 28"),
-            ("cap-31", "Chapitre 31 · Des cannibales", "Dos canibais e do Novo Mundo", "Essais/Livre I/Chapitre 31"),
-            ("cap-39", "Chapitre 39 · De la solitude", "Da solidão", "Essais/Livre I/Chapitre 39"),
-        ],
-    ))
+    if not only or only == "as-paixoes-da-alma":
+        print("→ Descartes · As Paixões da Alma (Wikisource FR REST)...")
+        save(build_from_parts(
+            "as-paixoes-da-alma",
+            "As Paixões da Alma",
+            "Les Passions de l’âme (1649)",
+            "René Descartes (original em francês)",
+            "https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me",
+            [
+                ("parte-1", "Primeira Parte", "Das paixões em geral e da natureza humana", "Les Passions de l’âme/Première partie"),
+                ("parte-2", "Segunda Parte", "As seis paixões primitivas", "Les Passions de l’âme/Seconde partie"),
+                ("parte-3", "Terceira Parte", "As paixões particulares e a generosidade", "Les Passions de l’âme/Troisième partie"),
+            ],
+        ))
 
-    print("→ Montaigne · Ensaios Livro II (capítulos canônicos)...")
-    save(build_from_parts(
-        "ensaios-livro-2",
-        "Ensaios — Livro II",
-        "Essais, Livre II (1580)",
-        "Michel de Montaigne (original em francês)",
-        "https://fr.wikisource.org/wiki/Essais/Livre_II",
-        [
-            ("cap-10", "Chapitre 10 · Des livres", "Dos livros e da leitura", "Essais/Livre II/Chapitre 10"),
-            ("cap-11", "Chapitre 11 · De la cruauté", "Da crueldade e da compaixão", "Essais/Livre II/Chapitre 11"),
-            ("cap-12", "Chapitre 12 · Apologie de Raimond Sebond", "O manifesto cético ('Que sais-je?')", "Essais/Livre II/Chapitre 12"),
-            ("cap-17", "Chapitre 17 · De la présomption", "Da presunção e do autorretrato", "Essais/Livre II/Chapitre 17"),
-            ("cap-18", "Chapitre 18 · Du démentir", "Do desmentir e da verdade no ensaio", "Essais/Livre II/Chapitre 18"),
-        ],
-    ))
+    if not only or only == "ensaios-livro-1":
+        print("→ Montaigne · Ensaios Livro I (Ao Leitor + 57 capítulos completos)...")
+        save(build_from_parts(
+            "ensaios-livro-1",
+            "Ensaios — Livro I",
+            "Essais, Livre I (1580–1595 · Exemplaire de Bordeaux)",
+            "Michel de Montaigne (original em francês · camadas A/B/C)",
+            "https://fr.wikisource.org/wiki/Essais/Livre_I",
+            LIVRE_I_PARTS,
+            split_long=True,
+            strip_header=True,
+        ))
 
-    print("→ Montaigne · Ensaios Livro III (13 capítulos completos)...")
-    l3_titles = {
-        1: "De l’utile et de l’honnête",
-        2: "Du repentir",
-        3: "De trois commerces",
-        4: "De la diversion",
-        5: "Sur des vers de Virgile",
-        6: "Des coches",
-        7: "De l’incommodité de la grandeur",
-        8: "De l’art de conférer",
-        9: "De la vanité",
-        10: "De ménager sa volonté",
-        11: "Des boiteux",
-        12: "De la physionomie",
-        13: "De l’expérience",
-    }
-    save(build_from_parts(
-        "ensaios-livro-3",
-        "Ensaios — Livro III",
-        "Essais, Livre III (1588)",
-        "Michel de Montaigne (original em francês)",
-        "https://fr.wikisource.org/wiki/Essais/Livre_III",
-        [(f"cap-{n}", f"Chapitre {n} · {t}", t, f"Essais/Livre III/Chapitre {n}") for n, t in l3_titles.items()],
-    ))
+    if not only or only == "ensaios-livro-2":
+        print("→ Montaigne · Ensaios Livro II (capítulos canônicos)...")
+        save(build_from_parts(
+            "ensaios-livro-2",
+            "Ensaios — Livro II",
+            "Essais, Livre II (1580)",
+            "Michel de Montaigne (original em francês)",
+            "https://fr.wikisource.org/wiki/Essais/Livre_II",
+            [
+                ("cap-10", "Capítulo 10 — Dos Livros", "Des livres", "Essais/Livre II/Chapitre 10"),
+                ("cap-11", "Capítulo 11 — Da Crueldade", "De la cruauté", "Essais/Livre II/Chapitre 11"),
+                ("cap-12", "Capítulo 12 — Apologia de Raymond Sebond", "Apologie de Raimond Sebond ('Que sais-je?')", "Essais/Livre II/Chapitre 12"),
+                ("cap-17", "Capítulo 17 — Da Presunção", "De la présomption", "Essais/Livre II/Chapitre 17"),
+                ("cap-18", "Capítulo 18 — Do Desmentir", "Du démentir", "Essais/Livre II/Chapitre 18"),
+            ],
+        ))
+
+    if not only or only == "ensaios-livro-3":
+        print("→ Montaigne · Ensaios Livro III (13 capítulos completos)...")
+        l3_parts = [
+            ("cap-1", "Capítulo 1 — Do Útil e do Honesto", "De l’utile et de l’honnête", "Essais/Livre III/Chapitre 1"),
+            ("cap-2", "Capítulo 2 — Do Arrependimento", "Du repentir", "Essais/Livre III/Chapitre 2"),
+            ("cap-3", "Capítulo 3 — De Três Comércios", "De trois commerces", "Essais/Livre III/Chapitre 3"),
+            ("cap-4", "Capítulo 4 — Da Diversão", "De la diversion", "Essais/Livre III/Chapitre 4"),
+            ("cap-5", "Capítulo 5 — Sobre Versos de Virgílio", "Sur des vers de Virgile", "Essais/Livre III/Chapitre 5"),
+            ("cap-6", "Capítulo 6 — Dos Coches", "Des coches", "Essais/Livre III/Chapitre 6"),
+            ("cap-7", "Capítulo 7 — Da Incomodidade da Grandeza", "De l’incommodité de la grandeur", "Essais/Livre III/Chapitre 7"),
+            ("cap-8", "Capítulo 8 — Da Arte de Conversar", "De l’art de conférer", "Essais/Livre III/Chapitre 8"),
+            ("cap-9", "Capítulo 9 — Da Vaidade", "De la vanité", "Essais/Livre III/Chapitre 9"),
+            ("cap-10", "Capítulo 10 — De Poupar a Própria Vontade", "De ménager sa volonté", "Essais/Livre III/Chapitre 10"),
+            ("cap-11", "Capítulo 11 — Dos Coxos", "Des boiteux", "Essais/Livre III/Chapitre 11"),
+            ("cap-12", "Capítulo 12 — Da Fisionomia", "De la physionomie", "Essais/Livre III/Chapitre 12"),
+            ("cap-13", "Capítulo 13 — Da Experiência", "De l’expérience", "Essais/Livre III/Chapitre 13"),
+        ]
+        save(build_from_parts(
+            "ensaios-livro-3",
+            "Ensaios — Livro III",
+            "Essais, Livre III (1588)",
+            "Michel de Montaigne (original em francês)",
+            "https://fr.wikisource.org/wiki/Essais/Livre_III",
+            l3_parts,
+        ))
 
 
 if __name__ == "__main__":

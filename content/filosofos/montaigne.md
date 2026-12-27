@@ -15,6 +15,6 @@ Ler **Montaigne** antes de **Descartes** revela uma das maiores viradas da hist�
 
 ## Obras publicadas no Codex
 
-1. **Ensaios — Livro I** (*Essais, Livre I*, 1580) — *Que filosofar é aprender a morrer*, *Da força do costume*, *Da educação das crianças*, *Da amizade*, *Dos canibais* e *Da solidão*.
+1. **Ensaios — Livro I** (*Essais, Livre I*, 1580–1595) — **completo (*Au lecteur* + 57 capítulos)**, com camadas A/B/C do *Exemplaire de Bordeaux* e citações em verso (*Que filosofar é aprender a morrer*, *Da força do costume*, *Da educação das crianças*, *Da amizade*, *Dos canibais*, *Da solidão* e mais).
 2. **Ensaios — Livro II** (*Essais, Livre II*, 1580) — *Dos livros*, *Da crueldade*, a monumental *Apologia de Raymond Sebond* (*"Que sais-je?"*), *Da presunção* e *Do desmentir*.
 3. **Ensaios — Livro III** (*Essais, Livre III*, 1588) — os **13 capítulos completos**, com destaque para *Do arrependimento*, *Dos coches*, *Da arte de conversar* e *Da experiência*.

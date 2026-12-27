@@ -2167,10 +2167,10 @@
       "englishTitle": "Essays, Book I",
       "period": "Renascimento · Ceticismo Humanista",
       "date": "1580",
-      "structureLabel": "6 Capítulos Canônicos",
-      "readTimeMinutes": 65,
+      "structureLabel": "Ao Leitor + 57 Capítulos",
+      "readTimeMinutes": 240,
       "difficulty": "Introdutório",
-      "summary": "O nascimento do gênero ensaio: aprender a morrer, força do costume, educação das crianças, a amizade por La Boétie, Dos canibais e solidão.",
+      "summary": "Livro I integral (Ao Leitor + 57 capítulos): o nascimento do gênero ensaio — aprender a morrer, força do costume, educação das crianças, a amizade por La Boétie, Dos canibais, solidão e mais.",
       "themes": [
         "Ensaio",
         "Costume",
@@ -2215,7 +2215,7 @@
         }
       ],
       "sourceBadge": "Wikisource (FR)",
-      "wordCountEn": 24131,
+      "wordCountEn": 114133,
       "accent": "#8b5a2b",
       "authorName": "Michel de Montaigne",
       "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_I",

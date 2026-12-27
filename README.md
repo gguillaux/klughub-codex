@@ -35,7 +35,7 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
   - **O Mundo como Vontade e Representação — Vol. I** (1819, Zeno.org)
   - **Aforismos para a Sabedoria de Vida** (1851, Project Gutenberg `#47406`)
 - **Michel de Montaigne (3 obras · Original em Francês — Wikisource FR):**
-  - **Ensaios — Livro I** (1580), **Livro II** (*Apologia de Raymond Sebond*, 1580) e **Livro III** (1588, 13 capítulos completos)
+  - **Ensaios — Livro I** (1580–1595, *Au lecteur* + 57 capítulos completos), **Livro II** (*Apologia de Raymond Sebond*, 1580) e **Livro III** (1588, 13 capítulos completos)
 - **René Descartes (3 obras · Original em Francês — Wikisource FR):**
   - **Discurso do Método** (1637), **Meditações Metafísicas** (1641/1647) e **As Paixões da Alma** (1649)
 - **Thomas Hobbes (2 obras · Original em Inglês):**
