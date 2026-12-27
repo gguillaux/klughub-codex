@@ -458,7 +458,7 @@
       "bilingualPath": "./data/bilingual/a-republica.json",
       "sourcePath": "./data/sources/a-republica.json",
       "translationPath": "./data/translations/a-republica.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Trasímaco e a Justiça do Mais Forte",
@@ -776,7 +776,7 @@
       "bilingualPath": "./data/bilingual/alem-do-bem-e-do-mal.json",
       "sourcePath": "./data/sources/alem-do-bem-e-do-mal.json",
       "translationPath": "./data/translations/alem-do-bem-e-do-mal.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "A Vontade de Verdade",
@@ -1262,7 +1262,7 @@
       "bilingualPath": "./data/bilingual/sobre-a-religiao.json",
       "sourcePath": "./data/sources/sobre-a-religiao.json",
       "translationPath": "./data/translations/sobre-a-religiao.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Apologia aos Cultos",
@@ -1327,7 +1327,7 @@
       "bilingualPath": "./data/bilingual/monologos.json",
       "sourcePath": "./data/sources/monologos.json",
       "translationPath": "./data/translations/monologos.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Reflexão: O Espelho do Espírito",
@@ -1455,7 +1455,7 @@
       "bilingualPath": "./data/bilingual/introducao-as-ciencias-do-espirito.json",
       "sourcePath": "./data/sources/introducao-as-ciencias-do-espirito.json",
       "translationPath": "./data/translations/introducao-as-ciencias-do-espirito.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O Sangue Real do Sujeito",
@@ -1577,7 +1577,7 @@
       "bilingualPath": "./data/bilingual/etica-a-nicomaco.json",
       "sourcePath": "./data/sources/etica-a-nicomaco.json",
       "translationPath": "./data/translations/etica-a-nicomaco.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Todo agir tende a um bem",
@@ -1644,7 +1644,7 @@
       "bilingualPath": "./data/bilingual/politica-aristoteles.json",
       "sourcePath": "./data/sources/politica-aristoteles.json",
       "translationPath": "./data/translations/politica-aristoteles.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Zoon Politikon",
@@ -1712,7 +1712,7 @@
       "bilingualPath": "./data/bilingual/etica-spinoza.json",
       "sourcePath": "./data/sources/etica-spinoza.json",
       "translationPath": "./data/translations/etica-spinoza.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "As Oito Definições",
@@ -1923,7 +1923,7 @@
       "bilingualPath": "./data/bilingual/aforismos-para-a-sabedoria-de-vida.json",
       "sourcePath": "./data/sources/aforismos-para-a-sabedoria-de-vida.json",
       "translationPath": "./data/translations/aforismos-para-a-sabedoria-de-vida.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Os 3 Pilares",
@@ -1990,7 +1990,7 @@
       "bilingualPath": "./data/bilingual/ensaios-livro-1.json",
       "sourcePath": "./data/sources/ensaios-livro-1.json",
       "translationPath": "./data/translations/ensaios-livro-1.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Aprender a morrer",
@@ -2179,7 +2179,7 @@
       "bilingualPath": "./data/bilingual/discurso-do-metodo.json",
       "sourcePath": "./data/sources/discurso-do-metodo.json",
       "translationPath": "./data/translations/discurso-do-metodo.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O bom senso",
@@ -2246,7 +2246,7 @@
       "bilingualPath": "./data/bilingual/meditacoes-metafisicas.json",
       "sourcePath": "./data/sources/meditacoes-metafisicas.json",
       "translationPath": "./data/translations/meditacoes-metafisicas.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O gênio maligno",
@@ -2311,7 +2311,7 @@
       "bilingualPath": "./data/bilingual/as-paixoes-da-alma.json",
       "sourcePath": "./data/sources/as-paixoes-da-alma.json",
       "translationPath": "./data/translations/as-paixoes-da-alma.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Abertura sobre as paixões",

@@ -2,15 +2,18 @@
 """Traduz textos integrais de data/sources/<slug>.json para PT-BR usando a API REST do Gemini
 (sem exigir dependências externas além da biblioteca padrão do Python).
 
+Recursos:
+- Batching inteligente por quantidade de parágrafos e palavras (--batch-size / --max-batch-words).
+- Checkpoint incremental seguro em .cache/<slug>-partial.json (retomável sem poluir data/translations/).
+- Promoção atômica para data/translations/<slug>.json + hasFullTranslation=true somente após 100% concluído e auditado.
+- Detecção de cota diária (exit code 42) vs. limite transitório por minuto (backoff suave).
+
 Requer:
     export GEMINI_API_KEY="sua-chave"
 
 Uso:
-    python3 -B scripts/translate_gemini.py assim-falou-zaratustra
-    python3 -B scripts/translate_gemini.py assim-falou-zaratustra --model gemini-2.5-flash --batch-size 25 --workers 6
-
-Saída:
-    data/translations/<slug>.json  (detectado automaticamente pelo leitor do Klughub Codex)
+    python3 -B scripts/translate_gemini.py a-republica
+    python3 -B scripts/translate_gemini.py etica-spinoza --model gemini-3.1-flash-lite-preview --batch-size 35 --max-batch-words 2200 --workers 3 --delay 1.2
 """
 
 from __future__ import annotations
@@ -30,10 +33,55 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SOURCES_DIR = ROOT / "data" / "sources"
 TRANSLATIONS_DIR = ROOT / "data" / "translations"
+CACHE_DIR = ROOT / ".cache"
 GLOSSARY_PATH = ROOT / "data" / "glossary.json"
 CATALOG_PATH = ROOT / "data" / "catalog.json"
 
+DAILY_QUOTA_EXIT_CODE = 42
 _SAVE_LOCK = threading.Lock()
+_RATE_LOCK = threading.Lock()
+_LAST_CALL_TS = 0.0
+_DAILY_ABORT = threading.Event()
+
+
+class DailyQuotaExceeded(RuntimeError):
+    """Lançada quando a cota diária da API Gemini se esgota."""
+
+
+class RecitationFiltered(RuntimeError):
+    """Lançada quando o filtro RECITATION do Gemini bloqueia uma resposta."""
+
+
+def _is_daily_quota_error(raw_err: str) -> bool:
+    low = raw_err.lower()
+    if any(
+        needle in low
+        for needle in (
+            "per day limit exceeded",
+            "requests per day",
+            "perday",
+            "free_tier_requests",
+            "quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests",
+            "check your plan and billing details",
+        )
+    ):
+        # Ignora se for apenas limite por minuto claramente indicado
+        if "perminute" in low or "per minute" in low:
+            return False
+        return True
+    return False
+
+
+def _throttle(delay_sec: float) -> None:
+    global _LAST_CALL_TS
+    if delay_sec <= 0:
+        return
+    with _RATE_LOCK:
+        now = time.monotonic()
+        wait = delay_sec - (now - _LAST_CALL_TS)
+        if wait > 0:
+            time.sleep(wait)
+        _LAST_CALL_TS = time.monotonic()
 
 
 def mark_catalog_translated(slug: str) -> None:
@@ -47,7 +95,7 @@ def mark_catalog_translated(slug: str) -> None:
             changed = True
     if changed:
         CATALOG_PATH.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-        print(f"  ✓ Atualizado hasFullTranslation=true para {slug} em data/catalog.json")
+        print(f"  ✓ Atualizado hasFullTranslation=true para {slug} em data/catalog.json", flush=True)
 
 
 def load_glossary_prompt() -> str:
@@ -61,13 +109,40 @@ def load_glossary_prompt() -> str:
     return "\n".join(lines)
 
 
+def chunk_paragraphs(
+    paragraphs: list[str],
+    max_paras: int = 35,
+    max_words: int = 2200,
+) -> list[list[str]]:
+    """Agrupa parágrafos em lotes respeitando limites de quantidade e palavras."""
+    chunks: list[list[str]] = []
+    cur: list[str] = []
+    cur_words = 0
+    for p in paragraphs:
+        pw = len(p.split())
+        if cur and (len(cur) >= max_paras or (cur_words + pw > max_words)):
+            chunks.append(cur)
+            cur = [p]
+            cur_words = pw
+        else:
+            cur.append(p)
+            cur_words += pw
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
 def call_gemini_rest(
     api_key: str,
     model: str,
     prompt: str,
     temperature: float = 0.2,
     json_mode: bool = True,
+    delay_sec: float = 1.0,
 ) -> str:
+    if _DAILY_ABORT.is_set():
+        raise DailyQuotaExceeded("Cota diária já atingida nesta execução.")
+
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
     gen_cfg: dict = {"temperature": temperature}
     if json_mode:
@@ -87,31 +162,50 @@ def call_gemini_rest(
         method="POST",
     )
 
+    backoff_seq = [5.0, 12.0, 25.0, 45.0]
     last_err: Exception | None = None
-    for attempt in range(1, 6):
+    for attempt in range(1, len(backoff_seq) + 2):
+        if _DAILY_ABORT.is_set():
+            raise DailyQuotaExceeded("Cota diária já atingida nesta execução.")
+        _throttle(delay_sec)
         try:
-            with urllib.request.urlopen(req, timeout=120) as resp:
+            with urllib.request.urlopen(req, timeout=150) as resp:
                 body = json.loads(resp.read().decode("utf-8"))
             candidates = body.get("candidates") or []
             if not candidates:
-                raise RuntimeError(f"Resposta sem candidates: {body}")
+                raise RuntimeError(f"Resposta sem candidates: {str(body)[:300]}")
+            finish_reason = candidates[0].get("finishReason", "")
+            if finish_reason == "RECITATION":
+                raise RecitationFiltered(f"Filtro RECITATION ({model}) acionado.")
             parts = candidates[0].get("content", {}).get("parts") or []
             text = "".join(p.get("text", "") for p in parts).strip()
             if not text:
-                raise RuntimeError(f"Resposta vazia: {body}")
+                raise RuntimeError(f"Resposta vazia (finishReason={finish_reason}): {str(body)[:300]}")
             return text
         except urllib.error.HTTPError as e:
             raw_err = e.read().decode("utf-8", errors="replace")
-            last_err = RuntimeError(f"HTTP {e.code}: {raw_err[:300]}")
-            if e.code in (429, 500, 502, 503, 504):
-                wait = min(30.0, 1.5 * (2 ** (attempt - 1)))
+            last_err = RuntimeError(f"HTTP {e.code}: {raw_err[:350]}")
+            if e.code == 429 and _is_daily_quota_error(raw_err):
+                _DAILY_ABORT.set()
+                raise DailyQuotaExceeded(f"Cota diária excedida ({model}): {raw_err[:300]}") from e
+            if e.code in (429, 500, 502, 503, 504) and attempt <= len(backoff_seq):
+                wait = backoff_seq[attempt - 1]
+                print(f"    ⏳ {model} HTTP {e.code}, aguardando {wait:.0f}s (tentativa {attempt})…", flush=True)
                 time.sleep(wait)
                 continue
+            if e.code == 429:
+                _DAILY_ABORT.set()
+                raise DailyQuotaExceeded(f"HTTP 429 persistente ({model}): {raw_err[:300]}") from e
             raise last_err
+        except (DailyQuotaExceeded, RecitationFiltered):
+            raise
         except Exception as e:
             last_err = e
-            wait = min(20.0, 1.2 * (2 ** (attempt - 1)))
-            time.sleep(wait)
+            if attempt <= len(backoff_seq):
+                wait = min(30.0, backoff_seq[attempt - 1])
+                print(f"    ⏳ Erro transitório ({type(e).__name__}), aguardando {wait:.0f}s…", flush=True)
+                time.sleep(wait)
+                continue
 
     raise RuntimeError(f"Falha após tentativas repetidas no Gemini: {last_err}")
 
@@ -137,12 +231,15 @@ def translate_batch(
     paragraphs: list[str],
     glossary_notes: str,
     source_lang: str = "de",
+    delay_sec: float = 1.0,
 ) -> list[str]:
     if not paragraphs:
         return []
+    if _DAILY_ABORT.is_set():
+        raise DailyQuotaExceeded("Cota diária já atingida nesta execução.")
 
     lang_label = (
-        "grego antigo politônico (edição crítica de John Burnet / Perseus Digital Library)"
+        "grego antigo politônico (edição crítica / Perseus Digital Library)"
         if source_lang == "grc"
         else "latim clássico/moderno (texto original em domínio público)"
         if source_lang == "la"
@@ -152,6 +249,33 @@ def translate_batch(
         if source_lang == "fr"
         else "inglês (tradução clássica de Benjamin Jowett)"
     )
+
+    if len(paragraphs) == 1:
+        single_prompt = (
+            f'Traduza fiel e integralmente o parágrafo abaixo da obra "{title}" ({section_title}) '
+            f"do {lang_label} para o português do Brasil (PT-BR). "
+            f"Preserve marcadores estruturais iniciais como '[17a]', '[1094a]', 'PROPOSITIO XV —', "
+            f"'DEMONSTRATIO —', 'SCHOLIUM —', '[Adnot. 1]' exatamente no início. "
+            f"Retorne APENAS a tradução em texto simples, sem aspas extras nem comentários.\n\n"
+            f"{paragraphs[0]}"
+        )
+        try:
+            translated_one = call_gemini_rest(
+                api_key, model, single_prompt, temperature=0.2, json_mode=False, delay_sec=delay_sec
+            ).strip()
+            return [translated_one]
+        except RecitationFiltered:
+            rephrase_prompt = (
+                f'Faça uma tradução nova, original e em português brasileiro contemporâneo (com redação própria e fiel ao sentido, '
+                f'evitando reproduzir literalmente traduções antigas já publicadas) deste trecho em domínio público '
+                f'da obra "{title}" ({section_title}), escrito em {lang_label}. '
+                f"Retorne APENAS a tradução em texto simples, sem comentários.\n\n"
+                f"{paragraphs[0]}"
+            )
+            translated_one = call_gemini_rest(
+                api_key, model, rephrase_prompt, temperature=0.65, json_mode=False, delay_sec=delay_sec
+            ).strip()
+            return [translated_one]
 
     items_json = json.dumps(
         [{"i": i + 1, "text": p} for i, p in enumerate(paragraphs)],
@@ -163,26 +287,23 @@ def translate_batch(
         f"do {lang_label} para o português do Brasil (PT-BR).\n\n"
         f"Regras obrigatórias:\n"
         f"1. Tradução 100% integral, fiel e fluida em português claro e elegante (NUNCA resuma, omita ou funda parágrafos).\n"
-        f"2. Preserve o estilo e o rigor filosófico do autor (Platão, Nietzsche, Bergson, Schleiermacher ou Dilthey), removendo apenas marcas tipográficas arcaicas tipo `_palavra_`.\n"
-        f"3. Preserve referências Stephanus como '[17a]', '[210e]' ou numerações curtas de seção como '1.', '2.', '§1' exatamente no início do parágrafo correspondente. Se houver siglas gregas de interlocutor (ex.: ΣΩ., ΦΑΙ., ΚΡ., ΑΛ.), traduza-as por extenso (Sócrates:, Fedro:, Críton:, Alcibíades:).\n"
+        f"2. Preserve o estilo e o rigor filosófico do autor (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne ou Descartes), removendo apenas marcas tipográficas arcaicas tipo `_palavra_`.\n"
+        f"3. Preserve referências e marcadores estruturais como '[17a]', '[210e]', '[1094a]', '[Adnot. 1]', 'PROPOSITIO XV —', 'DEMONSTRATIO —', 'SCHOLIUM —', 'COROLLARIUM —', 'EXPLICATIO —' ou numerações curtas de seção ('1.', '2.', '§1') exatamente no início do parágrafo correspondente. Se houver siglas gregas de interlocutor (ex.: ΣΩ., ΦΑΙ., ΚΡ., ΑΛ., ΓΛ.), traduza-as por extenso (Sócrates:, Fedro:, Críton:, Alcibíades:, Gláucon:).\n"
         f"4. Mantenha consistência com o glossário:\n{glossary_notes}\n"
         f'5. Retorne EXATAMENTE um JSON {{"paragraphs": ["...", ...]}} com exatamente {len(paragraphs)} strings na mesma ordem, sem texto extra.\n\n'
         f"Entrada (JSON):\n{items_json}"
     )
 
-    if len(paragraphs) == 1:
-        single_prompt = (
-            f'Traduza fiel e integralmente o parágrafo abaixo da obra "{title}" ({section_title}) '
-            f"do {lang_label} para o português do Brasil (PT-BR). "
-            f"Retorne APENAS a tradução em texto simples, sem aspas extras, sem comentários.\n\n"
-            f"{paragraphs[0]}"
-        )
-        translated_one = call_gemini_rest(api_key, model, single_prompt, temperature=0.2, json_mode=False).strip()
-        return [translated_one]
-
     for attempt in range(1, 3):
         try:
-            raw = call_gemini_rest(api_key, model, prompt, temperature=0.15 if attempt == 2 else 0.2)
+            raw = call_gemini_rest(
+                api_key,
+                model,
+                prompt,
+                temperature=0.15 if attempt == 2 else 0.2,
+                json_mode=True,
+                delay_sec=delay_sec,
+            )
             translated = parse_json_paragraphs(raw)
             if len(translated) == len(paragraphs) and all(
                 (t != "" or s.strip() == "") for t, s in zip(translated, paragraphs)
@@ -192,16 +313,28 @@ def translate_batch(
                 raise ValueError(
                     f"Contagem divergente: recebido {len(translated)}, esperado {len(paragraphs)}."
                 )
+        except DailyQuotaExceeded:
+            raise
+        except RecitationFiltered:
+            print(f"    ↪ RECITATION em lote de {len(paragraphs)}p ({section_title}), dividindo…", flush=True)
+            mid = len(paragraphs) // 2
+            left = translate_batch(
+                api_key, model, title, section_title, paragraphs[:mid], glossary_notes, source_lang, delay_sec
+            )
+            right = translate_batch(
+                api_key, model, title, section_title, paragraphs[mid:], glossary_notes, source_lang, delay_sec
+            )
+            return left + right
         except Exception as exc:
             if attempt == 2:
-                if len(paragraphs) == 1:
+                if len(paragraphs) <= 1:
                     raise RuntimeError(f"Falha em parágrafo único ({section_title}): {exc}") from exc
                 mid = len(paragraphs) // 2
                 left = translate_batch(
-                    api_key, model, title, section_title, paragraphs[:mid], glossary_notes, source_lang
+                    api_key, model, title, section_title, paragraphs[:mid], glossary_notes, source_lang, delay_sec
                 )
                 right = translate_batch(
-                    api_key, model, title, section_title, paragraphs[mid:], glossary_notes, source_lang
+                    api_key, model, title, section_title, paragraphs[mid:], glossary_notes, source_lang, delay_sec
                 )
                 return left + right
     return []
@@ -215,11 +348,12 @@ def translate_section(
     glossary_notes: str,
     source_lang: str,
     batch_size: int,
+    max_batch_words: int,
+    delay_sec: float,
 ) -> tuple[str, list[str]]:
     paras = sec["paragraphs"]
     out: list[str] = []
-    for i in range(0, len(paras), batch_size):
-        batch = paras[i : i + batch_size]
+    for batch in chunk_paragraphs(paras, max_paras=batch_size, max_words=max_batch_words):
         translated = translate_batch(
             api_key=api_key,
             model=model,
@@ -228,12 +362,13 @@ def translate_section(
             paragraphs=batch,
             glossary_notes=glossary_notes,
             source_lang=source_lang,
+            delay_sec=delay_sec,
         )
         out.extend(translated)
     return sec["id"], out
 
 
-def save_progress(out_path: Path, source: dict, model: str, translated_map: dict[str, list[str]]) -> None:
+def build_result_doc(source: dict, model: str, translated_map: dict[str, list[str]]) -> dict:
     ordered_sections = []
     for sec in source["sections"]:
         sid = sec["id"]
@@ -246,33 +381,56 @@ def save_progress(out_path: Path, source: dict, model: str, translated_map: dict
                     "paragraphs": translated_map[sid],
                 }
             )
-    result = {
+    return {
         "slug": source["slug"],
         "titlePt": source["titlePt"],
         "language": "pt-BR",
         "method": "IA Generativa (Google Gemini)",
         "model": model,
         "sourceTranslator": source["translator"],
-        "sourceUrl": source.get("sourceUrl") or source["gutenbergUrl"],
+        "sourceUrl": source.get("sourceUrl") or source.get("gutenbergUrl", ""),
         "updatedAt": time.strftime("%Y-%m-%d"),
         "sectionCount": len(ordered_sections),
         "paragraphCount": sum(len(s["paragraphs"]) for s in ordered_sections),
         "sections": ordered_sections,
     }
-    tmp = out_path.with_suffix(".json.tmp")
-    tmp.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    tmp.replace(out_path)
+
+
+def save_json_atomic(path: Path, data: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(path)
+
+
+def load_existing_sections(path: Path, valid_lens: dict[str, int]) -> dict[str, list[str]]:
+    found: dict[str, list[str]] = {}
+    if not path.exists():
+        return found
+    try:
+        prev = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return found
+    for sec in prev.get("sections", []):
+        sid = sec.get("id")
+        paras = sec.get("paragraphs")
+        if sid in valid_lens and isinstance(paras, list) and len(paras) == valid_lens[sid]:
+            if all(isinstance(p, str) for p in paras):
+                found[sid] = paras
+    return found
 
 
 def main() -> None:
     parser = argparse.ArgumentParser(
         description="Traduz uma obra integral de data/sources/ para PT-BR com Gemini."
     )
-    parser.add_argument("slug", help="Ex.: assim-falou-zaratustra, genealogia-da-moral")
-    parser.add_argument("--model", default="gemini-2.5-flash", help="Modelo Gemini.")
+    parser.add_argument("slug", help="Ex.: a-republica, etica-spinoza")
+    parser.add_argument("--model", default="gemini-3.1-flash-lite-preview", help="Modelo Gemini.")
     parser.add_argument("--max-sections", type=int, default=0, help="Limite opcional (0 = todas).")
-    parser.add_argument("--batch-size", type=int, default=25, help="Parágrafos por requisição.")
-    parser.add_argument("--workers", type=int, default=6, help="Seções em paralelo.")
+    parser.add_argument("--batch-size", type=int, default=35, help="Máximo de parágrafos por requisição.")
+    parser.add_argument("--max-batch-words", type=int, default=2200, help="Máximo de palavras por requisição.")
+    parser.add_argument("--workers", type=int, default=3, help="Seções em paralelo.")
+    parser.add_argument("--delay", type=float, default=1.0, help="Intervalo mínimo (s) entre requisições.")
     args = parser.parse_args()
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -288,31 +446,36 @@ def main() -> None:
     source = json.loads(source_path.read_text(encoding="utf-8"))
     glossary_notes = load_glossary_prompt()
     TRANSLATIONS_DIR.mkdir(parents=True, exist_ok=True)
-    out_path = TRANSLATIONS_DIR / f"{args.slug}.json"
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
-    translated_map: dict[str, list[str]] = {}
-    if out_path.exists():
-        prev = json.loads(out_path.read_text(encoding="utf-8"))
-        valid_lens = {s["id"]: len(s["paragraphs"]) for s in source["sections"]}
-        for sec in prev.get("sections", []):
-            sid = sec["id"]
-            if sid in valid_lens and len(sec["paragraphs"]) == valid_lens[sid]:
-                translated_map[sid] = sec["paragraphs"]
+    out_path = TRANSLATIONS_DIR / f"{args.slug}.json"
+    partial_path = CACHE_DIR / f"{args.slug}-partial.json"
+
+    valid_lens = {s["id"]: len(s["paragraphs"]) for s in source["sections"]}
+    translated_map = load_existing_sections(out_path, valid_lens)
+    for sid, paras in load_existing_sections(partial_path, valid_lens).items():
+        if sid not in translated_map:
+            translated_map[sid] = paras
 
     targets = source["sections"]
     if args.max_sections > 0:
         targets = targets[: args.max_sections]
 
     pending = [s for s in targets if s["id"] not in translated_map]
+    est_reqs = sum(
+        len(chunk_paragraphs(s["paragraphs"], max_paras=args.batch_size, max_words=args.max_batch_words))
+        for s in pending
+    )
     print(
         f"→ {args.slug}: {len(targets)} seções alvo | "
-        f"{len(translated_map)} já prontas | {len(pending)} pendentes "
-        f"(model={args.model}, batch={args.batch_size}, workers={args.workers})",
+        f"{len(translated_map)} já prontas | {len(pending)} pendentes (~{est_reqs} reqs) "
+        f"(model={args.model}, batch={args.batch_size}/{args.max_batch_words}w, workers={args.workers}, delay={args.delay}s)",
         flush=True,
     )
 
+    daily_hit: DailyQuotaExceeded | None = None
     if pending:
-        done_count = len(targets) - len(pending)
+        done_count = len([s for s in targets if s["id"] in translated_map])
         t0 = time.time()
         with concurrent.futures.ThreadPoolExecutor(max_workers=max(1, args.workers)) as pool:
             futs = {
@@ -325,16 +488,22 @@ def main() -> None:
                     glossary_notes,
                     source.get("language", "de"),
                     args.batch_size,
+                    args.max_batch_words,
+                    args.delay,
                 ): sec
                 for sec in pending
             }
             for fut in concurrent.futures.as_completed(futs):
                 sec = futs[fut]
-                sid, pt_paras = fut.result()
+                try:
+                    sid, pt_paras = fut.result()
+                except DailyQuotaExceeded as exc:
+                    daily_hit = exc
+                    continue
                 with _SAVE_LOCK:
                     translated_map[sid] = pt_paras
                     done_count += 1
-                    save_progress(out_path, source, args.model, translated_map)
+                    save_json_atomic(partial_path, build_result_doc(source, args.model, translated_map))
                     elapsed = time.time() - t0
                     print(
                         f"  [{done_count:3d}/{len(targets)}] ✓ {sec['title']} "
@@ -342,7 +511,16 @@ def main() -> None:
                         flush=True,
                     )
 
-    # Auditoria final de integridade
+    if daily_hit is not None:
+        done_now = len([s for s in source["sections"] if s["id"] in translated_map])
+        print(
+            f"⏸ Cota diária atingida em {args.slug}: {done_now}/{len(source['sections'])} seções "
+            f"salvas com segurança em {partial_path.relative_to(ROOT)}.\n  Detalhe: {daily_hit}",
+            flush=True,
+        )
+        sys.exit(DAILY_QUOTA_EXIT_CODE)
+
+    # Auditoria final de integridade antes de promover para data/translations/
     total_src_chars = 0
     total_pt_chars = 0
     for sec in targets:
@@ -357,15 +535,20 @@ def main() -> None:
             total_pt_chars += len(p)
 
     ratio = total_pt_chars / max(total_src_chars, 1)
+    if len(targets) == len(source["sections"]):
+        save_json_atomic(out_path, build_result_doc(source, args.model, translated_map))
+        if partial_path.exists():
+            partial_path.unlink()
+        mark_catalog_translated(args.slug)
+    else:
+        save_json_atomic(partial_path, build_result_doc(source, args.model, translated_map))
+
     print(
         f"✓ Auditoria OK: {len(targets)}/{len(targets)} seções, "
         f"{sum(len(translated_map[s['id']]) for s in targets)} parágrafos, "
         f"proporção PT/Orig = {ratio:.2f}",
         flush=True,
     )
-
-    if len(targets) == len(source["sections"]):
-        mark_catalog_translated(args.slug)
 
 
 if __name__ == "__main__":
