@@ -10,6 +10,7 @@ import { getBookmarks, renderBookmarksPage } from "./bookmarks.js";
 import { renderWorkQuiz } from "./quiz.js";
 import { getBestWorkProgress } from "./reading-progress.js";
 import { initSelectionShare, applySharedQuoteHighlight } from "./share.js";
+import { trackSiteVisit, trackWorkView, trackPhilosopherView, renderStatsPage } from "./stats.js";
 
 const APP_ROOT = new URL("../", import.meta.url);
 const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
@@ -443,6 +444,7 @@ function renderSidebar(route) {
         <li><a href="#/diagramas" class="nav-link${route.name === "diagrams" ? " active" : ""}"><span class="nav-link-inner">Laboratório de Diagramas</span><span class="nav-badge">${DIAGRAM_CATALOG.length}</span></a></li>
         <li><a href="#/glossario" class="nav-link${route.name === "glossary" ? " active" : ""}"><span class="nav-link-inner">Glossário Filosófico</span><span class="nav-badge">${state.glossary.terms.length}</span></a></li>
         <li><a href="#/salvos" class="nav-link${route.name === "bookmarks" ? " active" : ""}"><span class="nav-link-inner">Passagens Salvas</span><span class="nav-badge" id="bookmarks-nav-badge">${getBookmarks().length}</span></a></li>
+        <li><a href="#/estatisticas" class="nav-link${route.name === "stats" ? " active" : ""}"><span class="nav-link-inner">Estatísticas</span></a></li>
         <li><a href="#/sobre" class="nav-link${route.name === "about" ? " active" : ""}"><span class="nav-link-inner">Sobre o Klughub Codex</span></a></li>
       </ul>
     </div>
@@ -577,6 +579,7 @@ function appendFooter(view) {
       <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer">YouTube @klughub</a>
       <a href="${escapeHtml(state.catalog.site.repoUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="#/sobre">Fontes &amp; IA</a>
+      <a href="#/estatisticas">Estatísticas</a>
       <a href="#/glossario">Glossário</a>
     </div>
   `;
@@ -891,6 +894,7 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
 
   view.classList.toggle("wide", tab !== "estudo");
   document.title = `${work.title} — Klughub Codex`;
+  trackWorkView(work);
 
   const phil = state.catalog.philosophers.find((p) => p.slug === work.philosopher);
   const philName = phil ? phil.name : (work.authorName || "Filosofia");
@@ -1129,12 +1133,19 @@ async function renderCurrentRoute() {
     document.title = "Passagens Salvas — Klughub Codex";
     renderBookmarksPage(view, state.catalog);
     appendFooter(view);
+  } else if (route.name === "stats") {
+    view.classList.add("wide");
+    renderToc([]);
+    document.title = "Estatísticas — Klughub Codex";
+    await renderStatsPage(view, state.catalog);
+    appendFooter(view);
   } else if (route.name === "philosopher") {
     const phil = state.catalog.philosophers.find((p) => p.slug === route.slug);
     if (!phil) {
       renderHome(view);
       return;
     }
+    trackPhilosopherView(phil.slug);
     state.activeShareContext = {
       author: phil.name,
       workTitle: phil.name,
@@ -1259,6 +1270,7 @@ async function boot() {
     state.quizzes = quizzes;
 
     initSearch({ catalog, glossary });
+    trackSiteVisit();
     initSelectionShare(() => {
       const base = state.activeShareContext || {};
       const readerCtx = state.activeReaderNav?.getShareContext?.();
