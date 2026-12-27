@@ -855,6 +855,16 @@ function buildHomeCatalogHtml(filterKey) {
   return sections;
 }
 
+function formatCompactWords(totalWords) {
+  if (totalWords >= 1_000_000) {
+    return `${(totalWords / 1_000_000).toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} mi`;
+  }
+  if (totalWords >= 1_000) {
+    return `${Math.round(totalWords / 1000).toLocaleString("pt-BR")} mil`;
+  }
+  return totalWords.toLocaleString("pt-BR");
+}
+
 function renderHome(view) {
   view.classList.add("wide");
   renderToc([]);
@@ -863,6 +873,7 @@ function renderHome(view) {
   const totalWords = state.catalog.works.reduce((sum, w) => sum + (w.wordCountEn || 0), 0);
   const fullTranslatedCount = state.catalog.works.filter((w) => w.hasFullTranslation).length;
   const activePhils = state.catalog.philosophers.filter((p) => p.status === "active");
+  const langCount = new Set(activePhils.map((p) => p.languageCode).filter(Boolean)).size;
 
   const filterPills = [
     { key: "all", label: `Todos (${state.catalog.works.length})` },
@@ -871,9 +882,11 @@ function renderHome(view) {
     { key: "lang:la", label: "Latim" },
     { key: "lang:de", label: "Alemão" },
     { key: "lang:fr", label: "Francês" },
-    ...activePhils.map((p) => ({
+    { key: "lang:en", label: "Inglês" },
+    { key: "lang:it", label: "Italiano" },
+    ...sortPhilosophersBySurname(activePhils).map((p) => ({
       key: `phil:${p.slug}`,
-      label: p.name.split(" ").slice(-1)[0],
+      label: getPhilosopherSortKey(p),
     })),
   ];
 
@@ -883,7 +896,7 @@ function renderHome(view) {
       <h1>Filosofia clássica e moderna, lida na fonte e explicada com clareza.</h1>
       <p class="hero-lead">
         O <strong>Klughub Codex</strong> é uma wiki didática em português para ler clássicos em domínio público no idioma original
-        (<strong>Grego Antigo</strong>, <strong>Latim</strong>, <strong>Alemão</strong> e <strong>Francês</strong>), comparar com traduções geradas por IA, explorar notas analíticas
+        (<strong>Grego Antigo</strong>, <strong>Latim</strong>, <strong>Alemão</strong>, <strong>Francês</strong>, <strong>Inglês</strong> e <strong>Italiano</strong>), comparar com traduções geradas por IA, explorar notas analíticas
         e manipular diagramas filosóficos interativos.
       </p>
       <div class="hero-actions">
@@ -894,10 +907,10 @@ function renderHome(view) {
       <div class="hero-stats">
         <div class="stat">
           <span class="stat-value">${state.catalog.works.length}</span>
-          <span class="stat-label">Obras (${activePhils.length} filósofos, 4 idiomas)</span>
+          <span class="stat-label">Obras (${activePhils.length} filósofos, ${langCount} idiomas)</span>
         </div>
         <div class="stat">
-          <span class="stat-value">${Math.round(totalWords / 1000)} mil</span>
+          <span class="stat-value" title="${totalWords.toLocaleString("pt-BR")} palavras">${formatCompactWords(totalWords)}</span>
           <span class="stat-label">Palavras em domínio público</span>
         </div>
         <div class="stat">
