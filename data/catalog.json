@@ -190,6 +190,155 @@
       "accent": "#2c5d63",
       "quote": "Je pense, donc je suis. (Penso, logo existo.)",
       "quoteSource": "Discurso do Método, Parte IV (1637)"
+    },
+    {
+      "slug": "hobbes",
+      "name": "Thomas Hobbes",
+      "greekName": "English · Leviathan & Contract",
+      "dates": "1588–1679",
+      "origin": "Malmesbury / Londres, Inglaterra",
+      "status": "coming_soon",
+      "era": "Filosofia Moderna · Contratualismo",
+      "languageLabel": "Inglês",
+      "languageCode": "en",
+      "plannedLabel": "Pipeline · Contratualismo Moderno (EN)",
+      "summary": "Fundador do contratualismo moderno e da ciência política secular. No pipeline com Leviatã, Do Cidadão e Os Elementos da Lei Natural e Política em domínio público.",
+      "homeSummary": "Estado de natureza, contrato social e soberania no nascimento da filosofia política moderna.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/hobbes.md",
+      "accent": "#5c4742",
+      "quote": "O homem é o lobo do homem.",
+      "quoteSource": "De Cive, Epístola Dedicatória (1642)",
+      "plannedWorks": [
+        {
+          "title": "Leviatã",
+          "originalTitle": "Leviathan",
+          "year": "1651",
+          "gutenbergId": 3207,
+          "sourceLabel": "Inglês (Project Gutenberg #3207 · Domínio Público)",
+          "summary": "A obra-prima sobre estado de natureza, leis naturais, contrato social e soberania indivisível.",
+          "onChannel": false
+        },
+        {
+          "title": "Do Cidadão",
+          "originalTitle": "De Cive",
+          "year": "1642",
+          "sourceLabel": "Latim / Inglês (Domínio Público · Wikisource)",
+          "summary": "Exposição sistemática e concisa da liberdade, do poder soberano e da relação entre política e religião.",
+          "onChannel": false
+        },
+        {
+          "title": "Os Elementos da Lei Natural e Política",
+          "originalTitle": "The Elements of Law, Natural and Politic",
+          "year": "1640",
+          "sourceLabel": "Inglês (Domínio Público · Wikisource EN)",
+          "summary": "Primeira formulação da psicologia mecanicista e do argumento contratualista hobbesiano.",
+          "onChannel": false
+        }
+      ]
+    },
+    {
+      "slug": "locke",
+      "name": "John Locke",
+      "greekName": "English · Tabula Rasa & Liberty",
+      "dates": "1632–1704",
+      "origin": "Wrington / Londres, Inglaterra",
+      "status": "coming_soon",
+      "era": "Filosofia Moderna · Empirismo & Liberalismo",
+      "languageLabel": "Inglês",
+      "languageCode": "en",
+      "plannedLabel": "Pipeline · Empirismo & Liberalismo (EN)",
+      "summary": "Pilar do empirismo britânico e do liberalismo constitucional. No pipeline com Segundo Tratado sobre o Governo Civil, Ensaio acerca do Entendimento Humano e Carta acerca da Tolerância.",
+      "homeSummary": "Tábula rasa, direitos naturais, separação de poderes e tolerância civil em domínio público.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/locke.md",
+      "accent": "#2e6b8a",
+      "quote": "Onde não há lei, não há liberdade.",
+      "quoteSource": "Segundo Tratado sobre o Governo Civil, §57 (1689)",
+      "plannedWorks": [
+        {
+          "title": "Segundo Tratado sobre o Governo Civil",
+          "originalTitle": "Two Treatises of Government",
+          "year": "1689",
+          "gutenbergId": 7370,
+          "sourceLabel": "Inglês (Project Gutenberg #7370 · Domínio Público)",
+          "summary": "Direitos naturais à vida, liberdade e propriedade, consentimento político e direito de resistência.",
+          "onChannel": false
+        },
+        {
+          "title": "Ensaio acerca do Entendimento Humano",
+          "originalTitle": "An Essay Concerning Human Understanding",
+          "year": "1689",
+          "sourceLabel": "Inglês (Project Gutenberg #10615 / #10616 · Domínio Público)",
+          "summary": "Crítica às ideias inatas, mente como tábula rasa, qualidades primárias/secundárias e identidade pessoal.",
+          "onChannel": false
+        },
+        {
+          "title": "Carta acerca da Tolerância",
+          "originalTitle": "A Letter Concerning Toleration",
+          "year": "1689",
+          "sourceLabel": "Inglês (Domínio Público · Wikisource EN)",
+          "summary": "Defesa clássica da separação entre Igreja e Estado e da liberdade religiosa civil.",
+          "onChannel": false
+        }
+      ]
+    },
+    {
+      "slug": "hume",
+      "name": "David Hume",
+      "greekName": "English · Custom & Skepticism",
+      "dates": "1711–1776",
+      "origin": "Edimburgo, Escócia",
+      "status": "coming_soon",
+      "era": "Iluminismo Escocês · Empirismo Cético",
+      "languageLabel": "Inglês",
+      "languageCode": "en",
+      "plannedLabel": "Pipeline · Empirismo Cético (EN)",
+      "summary": "Ápice do empirismo britânico e do Iluminismo escocês. No pipeline com as duas Investigações, o Tratado da Natureza Humana e os Diálogos sobre a Religião Natural.",
+      "homeSummary": "Causalidade, problema da indução, Forquilha de Hume, ceticismo mitigado e ética dos sentimentos.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/hume.md",
+      "accent": "#7d4e57",
+      "quote": "A razão é, e só deve ser, escrava das paixões.",
+      "quoteSource": "Tratado da Natureza Humana, Livro II, III, 3 (1739)",
+      "plannedWorks": [
+        {
+          "title": "Investigação sobre o Entendimento Humano",
+          "originalTitle": "An Enquiry Concerning Human Understanding",
+          "year": "1748",
+          "gutenbergId": 9662,
+          "sourceLabel": "Inglês (Project Gutenberg #9662 · Domínio Público)",
+          "summary": "Impressões e ideias, Forquilha de Hume, problema da indução, hábito e crítica aos milagres.",
+          "onChannel": false
+        },
+        {
+          "title": "Tratado da Natureza Humana",
+          "originalTitle": "A Treatise of Human Nature",
+          "year": "1739–1740",
+          "gutenbergId": 4705,
+          "sourceLabel": "Inglês (Project Gutenberg #4705 · Domínio Público)",
+          "summary": "Obra monumental sobre entendimento, identidade pessoal (bundle theory), paixões e moral.",
+          "onChannel": false
+        },
+        {
+          "title": "Investigação sobre os Princípios da Moral",
+          "originalTitle": "An Enquiry Concerning the Principles of Morals",
+          "year": "1751",
+          "gutenbergId": 4320,
+          "sourceLabel": "Inglês (Project Gutenberg #4320 · Domínio Público)",
+          "summary": "A fundamentação da ética na simpatia, na benevolência e na utilidade social.",
+          "onChannel": false
+        },
+        {
+          "title": "Diálogos sobre a Religião Natural",
+          "originalTitle": "Dialogues Concerning Natural Religion",
+          "year": "1779",
+          "gutenbergId": 4583,
+          "sourceLabel": "Inglês (Project Gutenberg #4583 · Domínio Público)",
+          "summary": "Crítica incisiva ao argumento do desígnio e discussão clássica sobre o problema do mal.",
+          "onChannel": false
+        }
+      ]
     }
   ],
   "works": [

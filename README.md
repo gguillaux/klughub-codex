@@ -38,6 +38,10 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
   - **Ensaios — Livro I** (1580), **Livro II** (*Apologia de Raymond Sebond*, 1580) e **Livro III** (1588, 13 capítulos completos)
 - **René Descartes (3 obras · Original em Francês — Wikisource FR):**
   - **Discurso do Método** (1637), **Meditações Metafísicas** (1641/1647) e **As Paixões da Alma** (1649)
+- **Pipeline de autores (Contratualismo & Empirismo Britânico · Inglês):**
+  - **Thomas Hobbes:** *Leviatã* (1651), *Do Cidadão* (1642) e *Os Elementos da Lei Natural e Política* (1640)
+  - **John Locke:** *Segundo Tratado sobre o Governo Civil* (1689), *Ensaio acerca do Entendimento Humano* (1689) e *Carta acerca da Tolerância* (1689)
+  - **David Hume:** *Investigação sobre o Entendimento Humano* (1748), *Tratado da Natureza Humana* (1739–1740), *Investigação sobre os Princípios da Moral* (1751) e *Diálogos sobre a Religião Natural* (1779)
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
