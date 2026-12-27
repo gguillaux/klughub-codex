@@ -2,12 +2,13 @@
 
 import { escapeHtml } from "./markdown.js";
 import { getAllReadingProgress } from "./reading-progress.js";
+import { DIAGRAM_CATALOG } from "./visuals/index.js";
 
 const ABACUS_BASE = "https://abacus.jasoncameron.dev";
 const NAMESPACE = "gguillaux-github-io-klughub-codex";
 const LOCAL_STATS_KEY = "klughub-codex-stats-local-v1";
 const SESSION_SEEN_KEY = "klughub-codex-stats-session-v1";
-const SNAPSHOT_CACHE_KEY = "klughub-codex-stats-snapshot-v1";
+const SNAPSHOT_CACHE_KEY = "klughub-codex-stats-snapshot-v2";
 const SNAPSHOT_TTL_MS = 60_000;
 
 function readJsonStorage(storage, key, fallback) {
@@ -32,6 +33,7 @@ function getLocalStats() {
     sessions: Number(data?.sessions) || 0,
     works: data?.works && typeof data.works === "object" ? data.works : {},
     philosophers: data?.philosophers && typeof data.philosophers === "object" ? data.philosophers : {},
+    diagrams: data?.diagrams && typeof data.diagrams === "object" ? data.diagrams : {},
   };
 }
 
@@ -45,6 +47,7 @@ function getSessionSeen() {
     sessionCounted: Boolean(data?.sessionCounted),
     works: Array.isArray(data?.works) ? data.works : [],
     philosophers: Array.isArray(data?.philosophers) ? data.philosophers : [],
+    diagrams: Array.isArray(data?.diagrams) ? data.diagrams : [],
   };
 }
 
@@ -145,8 +148,82 @@ export function trackWorkView(work) {
   }
 }
 
-function buildSnapshot({ online, partial, uniqueVisitors, totalSessions, philosophers, works, updatedAt }) {
-  return { online, partial, uniqueVisitors, totalSessions, philosophers, works, updatedAt };
+export function trackDiagramView(diagramId) {
+  if (!diagramId || typeof diagramId !== "string") return;
+  const session = getSessionSeen();
+  if (session.diagrams.includes(diagramId)) return;
+  session.diagrams.push(diagramId);
+  saveSessionSeen(session);
+
+  const local = getLocalStats();
+  local.diagrams[diagramId] = (Number(local.diagrams[diagramId]) || 0) + 1;
+  saveLocalStats(local);
+  hitRemote(`d-${diagramId}`);
+}
+
+export function observeDiagramAccess(diagramId, el, { dwellMs = 800, threshold = 0.35 } = {}) {
+  if (!diagramId || !el) return;
+  let done = false;
+  let dwellTimer = null;
+  let observer = null;
+
+  const events = ["pointerdown", "keydown", "change", "input"];
+
+  function cleanup() {
+    if (dwellTimer) {
+      clearTimeout(dwellTimer);
+      dwellTimer = null;
+    }
+    if (observer) {
+      observer.disconnect();
+      observer = null;
+    }
+    for (const evt of events) {
+      el.removeEventListener(evt, onInteract, { capture: true });
+    }
+  }
+
+  function trigger() {
+    if (done) return;
+    done = true;
+    cleanup();
+    trackDiagramView(diagramId);
+  }
+
+  function onInteract() {
+    trigger();
+  }
+
+  for (const evt of events) {
+    el.addEventListener(evt, onInteract, { capture: true, passive: true });
+  }
+
+  if (typeof IntersectionObserver === "function") {
+    observer = new IntersectionObserver(
+      (entries) => {
+        if (done) return;
+        for (const entry of entries) {
+          if (entry.isIntersecting && el.isConnected) {
+            if (!dwellTimer) {
+              dwellTimer = setTimeout(() => {
+                if (el.isConnected) trigger();
+                else cleanup();
+              }, dwellMs);
+            }
+          } else if (dwellTimer) {
+            clearTimeout(dwellTimer);
+            dwellTimer = null;
+          }
+        }
+      },
+      { threshold }
+    );
+    observer.observe(el);
+  }
+}
+
+function buildSnapshot({ online, partial, uniqueVisitors, totalSessions, philosophers, works, diagrams, updatedAt }) {
+  return { online, partial, uniqueVisitors, totalSessions, philosophers, works, diagrams, updatedAt };
 }
 
 function getLocalFallbackSnapshot(catalog) {
@@ -159,6 +236,10 @@ function getLocalFallbackSnapshot(catalog) {
   for (const w of catalog.works || []) {
     works[w.slug] = Number(local.works[w.slug]) || 0;
   }
+  const diagrams = {};
+  for (const d of DIAGRAM_CATALOG) {
+    diagrams[d.id] = Number(local.diagrams[d.id]) || 0;
+  }
   return buildSnapshot({
     online: false,
     partial: false,
@@ -166,6 +247,7 @@ function getLocalFallbackSnapshot(catalog) {
     totalSessions: local.sessions || 0,
     philosophers,
     works,
+    diagrams,
     updatedAt: Date.now(),
   });
 }
@@ -174,10 +256,36 @@ function sleep(ms) {
   return new Promise((r) => setTimeout(r, ms));
 }
 
+async function fetchBatchWithRetry(items, keyFn, onValue, { delayOnRetryMs = 4000 } = {}) {
+  const results = await Promise.all(items.map((item) => getRemoteCount(keyFn(item))));
+  const retryItems = [];
+  items.forEach((item, idx) => {
+    const val = results[idx];
+    if (val === "rate_limited") {
+      retryItems.push(item);
+    } else if (typeof val === "number") {
+      onValue(item, val);
+    }
+  });
+  if (!retryItems.length) return true;
+  await sleep(delayOnRetryMs);
+  const retryResults = await Promise.all(retryItems.map((item) => getRemoteCount(keyFn(item))));
+  let stillLimited = false;
+  retryItems.forEach((item, idx) => {
+    const val = retryResults[idx];
+    if (val === "rate_limited") {
+      stillLimited = true;
+    } else if (typeof val === "number") {
+      onValue(item, val);
+    }
+  });
+  return !stillLimited;
+}
+
 export async function fetchGlobalStats(catalog, { force = false, onPartial = null } = {}) {
   if (!force) {
     const cached = readJsonStorage(sessionStorage, SNAPSHOT_CACHE_KEY, null);
-    if (cached && cached.updatedAt && Date.now() - cached.updatedAt < SNAPSHOT_TTL_MS) {
+    if (cached && cached.updatedAt && Date.now() - cached.updatedAt < SNAPSHOT_TTL_MS && cached.diagrams) {
       return cached;
     }
   }
@@ -185,8 +293,9 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
   const local = getLocalStats();
   const philList = catalog.philosophers || [];
   const workList = catalog.works || [];
+  const worksBySlug = new Map(workList.map((w) => [w.slug, w]));
 
-  // Fase 1 (~15 reqs, bem abaixo do limite 30/10s do Abacus)
+  // Fase 1 (~17 reqs, abaixo do limite 30/10s do Abacus)
   const [uniqueRes, sessionsRes, ...philRes] = await Promise.all([
     getRemoteCount("site-unique-visitors"),
     getRemoteCount("site-total-views"),
@@ -214,6 +323,11 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
     works[w.slug] = Number(local.works[w.slug]) || 0;
   }
 
+  const diagrams = {};
+  for (const d of DIAGRAM_CATALOG) {
+    diagrams[d.id] = Number(local.diagrams[d.id]) || 0;
+  }
+
   const uniqueVisitors = Math.max(
     typeof uniqueRes === "number" ? uniqueRes : 0,
     local.uniqueCounted ? 1 : 0
@@ -223,42 +337,74 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
     local.sessions || 0
   );
 
-  if (typeof onPartial === "function") {
-    onPartial(
-      buildSnapshot({
-        online: true,
-        partial: true,
-        uniqueVisitors,
-        totalSessions,
-        philosophers,
-        works,
-        updatedAt: Date.now(),
-      })
-    );
-  }
+  const emitPartial = () => {
+    if (typeof onPartial === "function") {
+      onPartial(
+        buildSnapshot({
+          online: true,
+          partial: true,
+          uniqueVisitors,
+          totalSessions,
+          philosophers,
+          works,
+          diagrams,
+          updatedAt: Date.now(),
+        })
+      );
+    }
+  };
 
-  // Fase 2: busca apenas obras de autores com >0 acessos (ou já vistas localmente), respeitando o limite 30 req/10s
+  emitPartial();
+
+  // Fase 2: busca apenas obras de autores com >0 acessos (ou já vistas localmente)
   const candidateWorks = workList
     .filter((w) => (philosophers[w.philosopher] || 0) > 0 || (local.works[w.slug] || 0) > 0)
     .sort((a, b) => (philosophers[b.philosopher] || 0) - (philosophers[a.philosopher] || 0));
 
-  const BATCH_SIZE = 10;
-  for (let i = 0; i < candidateWorks.length; i += BATCH_SIZE) {
-    if (i > 0) await sleep(1200);
-    const batch = candidateWorks.slice(i, i + BATCH_SIZE);
-    const results = await Promise.all(batch.map((w) => getRemoteCount(`w-${w.slug}`)));
-    let rateLimited = false;
-    batch.forEach((w, bi) => {
-      const val = results[bi];
-      if (val === "rate_limited") {
-        rateLimited = true;
-      } else if (typeof val === "number") {
+  let keepFetching = true;
+  const WORK_BATCH = 8;
+  for (let i = 0; i < candidateWorks.length; i += WORK_BATCH) {
+    if (i > 0) await sleep(1500);
+    const batch = candidateWorks.slice(i, i + WORK_BATCH);
+    keepFetching = await fetchBatchWithRetry(
+      batch,
+      (w) => `w-${w.slug}`,
+      (w, val) => {
         works[w.slug] = Math.max(val, Number(local.works[w.slug]) || 0);
       }
+    );
+    emitPartial();
+    if (!keepFetching) break;
+  }
+
+  // Fase 3: busca contadores dos diagramas (prioriza os já acessados localmente ou de autores/obras ativos)
+  if (keepFetching) {
+    await sleep(candidateWorks.length > 0 ? 1800 : 1200);
+    const sortedDiagrams = [...DIAGRAM_CATALOG].sort((a, b) => {
+      const aScore =
+        ((local.diagrams[a.id] || 0) > 0 ? 4 : 0) +
+        ((works[a.workSlug] || 0) > 0 ? 2 : 0) +
+        ((philosophers[worksBySlug.get(a.workSlug)?.philosopher] || 0) > 0 ? 1 : 0);
+      const bScore =
+        ((local.diagrams[b.id] || 0) > 0 ? 4 : 0) +
+        ((works[b.workSlug] || 0) > 0 ? 2 : 0) +
+        ((philosophers[worksBySlug.get(b.workSlug)?.philosopher] || 0) > 0 ? 1 : 0);
+      return bScore - aScore;
     });
-    if (rateLimited) {
-      // Se atingir throttle, mantém os dados já obtidos e encerra gentilmente
-      break;
+
+    const DIAG_BATCH = 6;
+    for (let i = 0; i < sortedDiagrams.length; i += DIAG_BATCH) {
+      if (i > 0) await sleep(2200);
+      const batch = sortedDiagrams.slice(i, i + DIAG_BATCH);
+      keepFetching = await fetchBatchWithRetry(
+        batch,
+        (d) => `d-${d.id}`,
+        (d, val) => {
+          diagrams[d.id] = Math.max(val, Number(local.diagrams[d.id]) || 0);
+        }
+      );
+      emitPartial();
+      if (!keepFetching) break;
     }
   }
 
@@ -269,6 +415,7 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
     totalSessions,
     philosophers,
     works,
+    diagrams,
     updatedAt: Date.now(),
   });
   writeJsonStorage(sessionStorage, SNAPSHOT_CACHE_KEY, finalSnap);
@@ -321,11 +468,10 @@ function renderRankListHtml(items, emptyMessage, labelFn) {
 }
 
 export async function renderStatsPage(view, catalog) {
-  const activePhils = (catalog.philosophers || []).filter((p) => p.status !== "coming_soon").length;
-  const fullTranslated = (catalog.works || []).filter((w) => w.hasFullTranslation).length;
   const localProgress = getAllReadingProgress();
   const localStats = getLocalStats();
   const localWorksCount = Math.max(Object.keys(localStats.works).length, localProgress.length);
+  const localDiagramsCount = Object.values(localStats.diagrams).filter((n) => Number(n) > 0).length;
   const completedCount = localProgress.filter((p) => p.percent >= 100).length;
 
   view.innerHTML = `
@@ -338,7 +484,7 @@ export async function renderStatsPage(view, catalog) {
         <span class="work-card-steph">Sem cookies · Dados anônimos</span>
       </div>
       <h1>Estatísticas do Klughub Codex</h1>
-      <p class="work-subtitle">Acompanhe os acessos únicos ao site, as obras mais lidas e os filósofos mais explorados pela comunidade.</p>
+      <p class="work-subtitle">Acompanhe os acessos únicos ao site, as obras mais lidas, os filósofos mais explorados e os diagramas interativos mais acessados pela comunidade.</p>
     </header>
     <div id="stats-dynamic-mount">
       <div class="state-box">Carregando estatísticas globais…</div>
@@ -387,7 +533,45 @@ export async function renderStatsPage(view, catalog) {
       .sort((a, b) => b.count - a.count)
       .slice(0, 10);
 
+    const diagramRanking = DIAGRAM_CATALOG.map((item) => {
+      const count = Number(snap.diagrams?.[item.id]) || 0;
+      if (count <= 0) return null;
+      return {
+        id: item.id,
+        name: item.title,
+        meta: item.workTitle,
+        description: item.description,
+        accent: worksBySlug.get(item.workSlug)?.accent || "var(--accent)",
+        href: `#/diagramas/${encodeURIComponent(item.id)}`,
+        workHref: `#/obra/${item.workSlug}`,
+        count,
+      };
+    })
+      .filter(Boolean)
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 10);
+
     const totalWorkHits = Object.values(snap.works || {}).reduce((acc, n) => acc + (Number(n) || 0), 0);
+    const totalDiagramHits = Object.values(snap.diagrams || {}).reduce((acc, n) => acc + (Number(n) || 0), 0);
+    const topDiagram = diagramRanking[0] || null;
+
+    const topDiagramHtml = topDiagram
+      ? `
+        <div class="stats-top-diagram">
+          <div class="stats-top-diagram-head">
+            <span class="stats-top-diagram-badge">★ Diagrama mais acessado</span>
+            <span class="stats-rank-count">${formatNum(topDiagram.count)} ${topDiagram.count === 1 ? "acesso" : "acessos"}</span>
+          </div>
+          <a href="${escapeHtml(topDiagram.href)}" class="stats-top-diagram-title">${escapeHtml(topDiagram.name)}</a>
+          <span class="stats-rank-meta">${escapeHtml(topDiagram.meta)}</span>
+          <p class="stats-top-diagram-desc">${escapeHtml(topDiagram.description)}</p>
+          <div class="stats-top-diagram-actions">
+            <a href="${escapeHtml(topDiagram.href)}" class="btn btn-primary btn-sm">Abrir no Laboratório →</a>
+            <a href="${escapeHtml(topDiagram.workHref)}" class="btn btn-secondary btn-sm">Ver obra</a>
+          </div>
+        </div>
+      `
+      : "";
 
     mount.innerHTML = `
       <div class="stats-status-bar">
@@ -396,7 +580,7 @@ export async function renderStatsPage(view, catalog) {
           ${
             snap.online
               ? snap.partial
-                ? "Sincronizando ranking de obras…"
+                ? "Sincronizando ranking de obras e diagramas…"
                 : `Contagem global ativa · atualizado ${formatRelativeTime(snap.updatedAt)}`
               : "Modo local (offline) — exibindo apenas dados deste navegador"
           }
@@ -423,9 +607,9 @@ export async function renderStatsPage(view, catalog) {
           <span class="stats-kpi-sub">${workRanking.length} ${workRanking.length === 1 ? "obra acessada" : "obras acessadas"}</span>
         </article>
         <article class="stats-kpi-card">
-          <span class="stats-kpi-label">Acervo Publicado</span>
-          <strong class="stats-kpi-value">${(catalog.works || []).length}</strong>
-          <span class="stats-kpi-sub">${activePhils} filósofos ativos · ${fullTranslated} integrais bilíngues</span>
+          <span class="stats-kpi-label">Acessos a Diagramas</span>
+          <strong class="stats-kpi-value">${formatNum(totalDiagramHits)}</strong>
+          <span class="stats-kpi-sub">${diagramRanking.length} de ${DIAGRAM_CATALOG.length} modelos explorados</span>
         </article>
       </section>
 
@@ -455,6 +639,21 @@ export async function renderStatsPage(view, catalog) {
             (c) => (c === 1 ? "acesso" : "acessos")
           )}
         </article>
+
+        <article class="stats-panel stats-panel-wide">
+          <div class="stats-panel-head">
+            <h2>Diagramas mais acessados</h2>
+            <span class="nav-badge">Top ${Math.max(diagramRanking.length, 0)}</span>
+          </div>
+          ${topDiagramHtml}
+          ${renderRankListHtml(
+            diagramRanking,
+            snap.partial
+              ? "Sincronizando acessos dos diagramas…"
+              : "Ainda não há acessos registrados para diagramas. Explore o Laboratório de Diagramas ou os artigos analíticos para estrear o ranking!",
+            (c) => (c === 1 ? "acesso" : "acessos")
+          )}
+        </article>
       </section>
 
       <article class="stats-privacy-card">
@@ -462,7 +661,8 @@ export async function renderStatsPage(view, catalog) {
           <h3>Sua leitura neste navegador</h3>
           <p>
             Você já explorou <strong>${formatNum(localWorksCount)} ${localWorksCount === 1 ? "obra" : "obras"}</strong>
-            ${completedCount > 0 ? ` e concluiu <strong>${formatNum(completedCount)}</strong>` : ""}
+            e <strong>${formatNum(localDiagramsCount)} ${localDiagramsCount === 1 ? "diagrama" : "diagramas"}</strong>
+            ${completedCount > 0 ? `, concluiu <strong>${formatNum(completedCount)}</strong>` : ""}
             em <strong>${formatNum(localStats.sessions)} ${localStats.sessions === 1 ? "sessão" : "sessões"}</strong> neste dispositivo.
             <a href="#/salvos">Ver progresso e passagens salvas →</a>
           </p>
@@ -470,7 +670,7 @@ export async function renderStatsPage(view, catalog) {
         <div class="stats-privacy-note">
           <strong>Privacidade &amp; transparência:</strong> as estatísticas globais usam contadores anônimos via
           <em>Abacus</em> (sem cookies, sem fingerprinting e sem dados pessoais). Um acesso único é contado uma vez por navegador;
-          leituras de obras e autores são deduplicadas por sessão.
+          leituras de obras, autores e diagramas são deduplicadas por sessão.
         </div>
       </article>
     `;

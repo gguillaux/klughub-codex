@@ -10,7 +10,14 @@ import { getBookmarks, renderBookmarksPage } from "./bookmarks.js";
 import { renderWorkQuiz } from "./quiz.js";
 import { getBestWorkProgress } from "./reading-progress.js";
 import { initSelectionShare, applySharedQuoteHighlight } from "./share.js";
-import { trackSiteVisit, trackWorkView, trackPhilosopherView, renderStatsPage } from "./stats.js";
+import { trackSiteVisit, trackWorkView, trackPhilosopherView, trackDiagramView, observeDiagramAccess, renderStatsPage } from "./stats.js";
+
+function attachDiagramTracking(rootEl, opts) {
+  if (!rootEl) return;
+  rootEl.querySelectorAll(".diagram-slot[data-diagram]").forEach((slot) => {
+    observeDiagramAccess(slot.dataset.diagram, slot, opts);
+  });
+}
 
 const APP_ROOT = new URL("../", import.meta.url);
 const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
@@ -984,6 +991,7 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
       const cleanHtml = parsed.html.replace(/^\s*<h1[^>]*>.*?<\/h1>\s*/i, "");
       panel.innerHTML = `<article class="prose">${cleanHtml}</article><div id="work-quiz-mount"></div>${buildKlughubVideosHtml(work)}${buildSeqNavHtml(work)}`;
       mountAllDiagramSlots(panel);
+      attachDiagramTracking(panel, { dwellMs: 800, threshold: 0.35 });
       renderWorkQuiz(panel.querySelector("#work-quiz-mount"), work.slug, state.quizzes);
       renderToc(parsed.toc);
       if (shareTarget && (shareTarget.quote || shareTarget.paraIdx !== null)) {
@@ -1023,6 +1031,7 @@ async function renderMarkdownPage(view, { breadcrumb, path, titleSuffix, afterHt
       ${afterHtml}
     `;
     mountAllDiagramSlots(view);
+    attachDiagramTracking(view, { dwellMs: 800, threshold: 0.35 });
     renderToc(parsed.toc);
   } catch (err) {
     if (seq !== state.renderSeq) return;
@@ -1082,7 +1091,7 @@ function buildPhilosopherWorksSection(phil) {
   return sections.join("\n");
 }
 
-function renderDiagramsLab(view) {
+function renderDiagramsLab(view, focusDiagramId = null) {
   view.classList.add("wide");
   renderToc([]);
   document.title = "Laboratório de Diagramas — Klughub Codex";
@@ -1103,8 +1112,11 @@ function renderDiagramsLab(view) {
   `;
 
   const mount = view.querySelector("#diagrams-lab-mount");
+  let focusedEl = null;
   for (const item of DIAGRAM_CATALOG) {
     const wrap = document.createElement("section");
+    wrap.className = "lab-diagram-section";
+    wrap.dataset.diagramSection = item.id;
     wrap.style.marginBottom = "2rem";
     wrap.innerHTML = `
       <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:-0.75rem;">
@@ -1114,9 +1126,23 @@ function renderDiagramsLab(view) {
       <div class="lab-slot"></div>
     `;
     mount.appendChild(wrap);
-    mountDiagram(item.id, wrap.querySelector(".lab-slot"));
+    const slotEl = wrap.querySelector(".lab-slot");
+    mountDiagram(item.id, slotEl);
+    observeDiagramAccess(item.id, slotEl, { dwellMs: 1500, threshold: 0.45 });
+    if (focusDiagramId && item.id === focusDiagramId) {
+      focusedEl = wrap;
+    }
   }
   appendFooter(view);
+
+  if (focusedEl) {
+    trackDiagramView(focusDiagramId);
+    focusedEl.classList.add("is-focused");
+    requestAnimationFrame(() => {
+      focusedEl.scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+  }
+  return Boolean(focusedEl);
 }
 
 async function renderCurrentRoute() {
@@ -1131,6 +1157,7 @@ async function renderCurrentRoute() {
       ? { paraIdx: route.paraIdx, quote: route.quote }
       : null;
 
+  let didFocusDiagram = false;
   if (route.name === "home") {
     renderHome(view);
   } else if (route.name === "work") {
@@ -1180,7 +1207,7 @@ async function renderCurrentRoute() {
     renderGlossaryPage(view, state.glossary, state.catalog);
     appendFooter(view);
   } else if (route.name === "diagrams") {
-    renderDiagramsLab(view);
+    didFocusDiagram = renderDiagramsLab(view, route.diagramId);
   } else if (route.name === "about") {
     state.activeShareContext = {
       author: "Klughub Codex",
@@ -1199,7 +1226,7 @@ async function renderCurrentRoute() {
     );
   }
 
-  if (seq === state.renderSeq && !shareTarget) {
+  if (seq === state.renderSeq && !shareTarget && !didFocusDiagram) {
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 }

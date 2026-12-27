@@ -46,7 +46,12 @@ export function parseRoute(hash = window.location.hash) {
     return { name: "glossary", raw: "#/glossario" };
   }
   if (parts[0] === "diagramas") {
-    return { name: "diagrams", raw: "#/diagramas" };
+    const diagramId = parts[1] ? decodeURIComponent(parts[1]) : null;
+    return {
+      name: "diagrams",
+      diagramId,
+      raw: diagramId ? `#/diagramas/${encodeURIComponent(diagramId)}` : "#/diagramas",
+    };
   }
   if (parts[0] === "sobre") {
     return { name: "about", raw: "#/sobre" };
