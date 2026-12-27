@@ -1,0 +1,84 @@
+{
+  "slug": "teeteto",
+  "title": "Teeteto",
+  "subtitle": "Edição Bilíngue Comentada — Trechos Canônicos",
+  "translationMethod": "Tradução didática por IA (PT-BR) acompanhada do texto original em Grego Antigo (edição crítica de John Burnet / Perseus)",
+  "sourceRef": "Perseus Digital Library (OCT · Burnet) — TLG0059.TLG006",
+  "sections": [
+    {
+      "id": "maieutica",
+      "title": "A Arte da Maiêutica",
+      "stephanus": "150b–150c",
+      "summary": "Sócrates apresenta a célebre analogia entre o ofício de sua mãe Fenarete (parteira) e o exame filosófico das almas.",
+      "pairs": [
+        {
+          "stephanus": "150b–150c",
+          "speaker": "Sócrates & Teeteto",
+          "original": "εἴδωλα τίκτειν, ἔστι δʼ ὅτε ἀληθινά, τοῦτο δὲ μὴ ῥᾴδιον εἶναι διαγνῶναι. εἰ γὰρ προσῆν, μέγιστόν τε καὶ κάλλιστον ἔργον ἦν ἂν ταῖς μαίαις τὸ κρίνειν τὸ ἀληθές τε καὶ μή· ἢ οὐκ οἴει; ΘΕΑΙ. ἔγωγε. ΣΩ. τῇ δέ γʼ ἐμῇ τέχνῃ τῆς μαιεύσεως τὰ μὲν ἄλλα ὑπάρχει ὅσα ἐκείναις, διαφέρει δὲ τῷ τε ἄνδρας ἀλλὰ μὴ γυναῖκας μαιεύεσθαι καὶ τῷ τὰς ψυχὰς αὐτῶν τικτούσας ἐπισκοπεῖν ἀλλὰ μὴ τὰ σώματα. μέγιστον δὲ τοῦτʼ ἔνι τῇ ἡμετέρᾳ τέχνῃ, βασανίζειν δυνατὸν εἶναι παντὶ τρόπῳ πότερον εἴδωλον καὶ ψεῦδος ἀποτίκτει τοῦ νέου ἡ διάνοια ἢ γόνιμόν τε καὶ ἀληθές. ἐπεὶ τόδε γε καὶ ἐμοὶ ὑπάρχει ὅπερ ταῖς μαίαις· ἄγονός εἰμι σοφίας, καὶ ὅπερ ἤδη πολλοί μοι ὠνείδισαν, ὡς τοὺς μὲν ἄλλους ἐρωτῶ, αὐτὸς δὲ οὐδὲν ἀποφαίνομαι περὶ οὐδενὸς διὰ τὸ μηδὲν ἔχειν σοφόν, ἀληθὲς ὀνειδίζουσιν. τὸ δὲ αἴτιον τούτου τόδε· μαιεύεσθαί με ὁ θεὸς ἀναγκάζει, γεννᾶν δὲ ἀπεκώλυσεν. εἰμὶ δὴ οὖν αὐτὸς",
+          "pt": "'...darem à luz ora fantasmas ora filhos verdadeiros, mas que isso não é fácil de distinguir. Pois, se fosse o caso, a maior e mais bela tarefa das parteiras seria julgar o verdadeiro e o falso — não achas?' TEETETO: 'Acho sim.' SÓCRATES: 'À minha arte da maiêutica pertencem todas as outras atribuições que têm as parteiras, mas ela difere por assistir a homens e não a mulheres, e por examinar as almas que dão à luz, e não os corpos. E o mais importante em nossa arte é ser capaz de testar por todos os modos se o pensamento do jovem gera um fantasma e mentira ou algo fecundo e verdadeiro. Pois também isto tenho em comum com as parteiras: sou estéril de sabedoria; e aquilo que muitos já me censuraram — que interrogo os outros, mas nada declaro por mim mesmo sobre coisa alguma por não possuir nada de sábio —, censuram-me com razão. A causa disso é esta: o deus me obriga a exercer a maiêutica, mas impediu-me de gerar.'",
+          "note": "A [[maieutica|maiêutica]] é a formulação mais madura do método socrático: o filósofo não despeja doutrinas na cabeça do aluno, mas ajuda a alma a parir — e a testar com rigor — os próprios pensamentos."
+        }
+      ]
+    },
+    {
+      "id": "percepcao-protagoras",
+      "title": "Conhecimento É Percepção (Protágoras)",
+      "stephanus": "151e–152a",
+      "summary": "A primeira definição proposta por Teeteto leva diretamente à célebre fórmula relativista de Protágoras.",
+      "pairs": [
+        {
+          "stephanus": "151e–152a",
+          "speaker": "Teeteto & Sócrates",
+          "original": "τις ἔχει λέγειν. δοκεῖ οὖν μοι ὁ ἐπιστάμενός τι αἰσθάνεσθαι τοῦτο ὃ ἐπίσταται, καὶ ὥς γε νυνὶ φαίνεται, οὐκ ἄλλο τί ἐστιν ἐπιστήμη ἢ αἴσθησις. ΣΩ. εὖ γε καὶ γενναίως, ὦ παῖ· χρὴ γὰρ οὕτως ἀποφαινόμενον λέγειν. ἀλλὰ φέρε δὴ αὐτὸ κοινῇ σκεψώμεθα, γόνιμον ἢ ἀνεμιαῖον τυγχάνει ὄν. αἴσθησις, φῄς, ἐπιστήμη; ΘΕΑΙ. ναί. ΣΩ. κινδυνεύεις μέντοι λόγον οὐ φαῦλον εἰρηκέναι περὶ ἐπιστήμης, ἀλλʼ ὃν ἔλεγε καὶ Πρωταγόρας. τρόπον δέ τινα ἄλλον εἴρηκε τὰ αὐτὰ ταῦτα. φησὶ γάρ που πάντων χρημάτων μέτρον ἄνθρωπον εἶναι, τῶν μὲν ὄντων ὡς ἔστι, τῶν δὲ μὴ ὄντων ὡς οὐκ ἔστιν. ἀνέγνωκας γάρ που; ΘΕΑΙ. ἀνέγνωκα καὶ πολλάκις. ΣΩ. οὐκοῦν οὕτω πως λέγει, ὡς οἷα μὲν ἕκαστα ἐμοὶ φαίνεται τοιαῦτα μὲν ἔστιν ἐμοί, οἷα δὲ σοί, τοιαῦτα δὲ αὖ σοί· ἄνθρωπος δὲ σύ τε κἀγώ; ΘΕΑΙ. λέγει γὰρ οὖν οὕτω.",
+          "pt": "'...alguém possa dizer. Parece-me pois que quem sabe algo percebe aquilo que sabe e, ao menos como agora me parece, nada mais é o conhecimento (epistéme) do que percepção (aísthesis).' SÓCRATES: 'Muito bem e com nobreza, rapaz! É assim que se deve falar quando se afirma algo. Mas vamos examiná-lo em conjunto, para ver se é fecundo ou vazio como o vento. Dizes que percepção é conhecimento?' TEETETO: 'Sim.' SÓCRATES: 'Não enunciaste, contudo, uma doutrina banal sobre o conhecimento, mas aquela mesma que também sustentava Protágoras; só que ele disse a mesma coisa de um modo algo diferente. Pois afirma em algum lugar que o ser humano é a medida de todas as coisas: das que são, enquanto são, e das que não são, enquanto não são. Já o leste, decerto?' TEETETO: 'Li, e muitas vezes.' SÓCRATES: 'Não diz ele então, mais ou menos, que tais como cada coisa me parece, tais ela é para mim, e tais como te parece, tais é para ti — sendo humanos tanto tu quanto eu?' TEETETO: 'É exatamente isso que ele diz.'",
+          "note": "A junção entre [[aisthesis|aísthesis]] (percepção sensível) e a tese [[homo-mensura|homo mensura]] de Protágoras inaugura o exame clássico do relativismo epistemológico."
+        }
+      ]
+    },
+    {
+      "id": "digressao-tales",
+      "title": "Tales de Mileto e o Riso da Trácia",
+      "stephanus": "174a–174b",
+      "summary": "Na célebre digressão sobre a liberdade do filósofo, Sócrates narra a anedota de Tales caindo no poço ao observar os astros.",
+      "pairs": [
+        {
+          "stephanus": "174a–174b",
+          "speaker": "Sócrates & Teodoro",
+          "original": "καὶ πᾶσαν πάντῃ φύσιν ἐρευνωμένη τῶν ὄντων ἑκάστου ὅλου, εἰς τῶν ἐγγὺς οὐδὲν αὑτὴν συγκαθιεῖσα. ΘΕΟ. πῶς τοῦτο λέγεις, ὦ Σώκρατες; ΣΩ. ὥσπερ καὶ Θαλῆν ἀστρονομοῦντα, ὦ Θεόδωρε, καὶ ἄνω βλέποντα, πεσόντα εἰς φρέαρ, Θρᾷττά τις ἐμμελὴς καὶ χαρίεσσα θεραπαινὶς ἀποσκῶψαι λέγεται ὡς τὰ μὲν ἐν οὐρανῷ προθυμοῖτο εἰδέναι, τὰ δʼ ἔμπροσθεν αὐτοῦ καὶ παρὰ πόδας λανθάνοι αὐτόν. ταὐτὸν δὲ ἀρκεῖ σκῶμμα ἐπὶ πάντας ὅσοι ἐν φιλοσοφίᾳ διάγουσι. τῷ γὰρ ὄντι τὸν τοιοῦτον ὁ μὲν πλησίον καὶ ὁ γείτων λέληθεν, οὐ μόνον ὅτι πράττει, ἀλλʼ ὀλίγου καὶ εἰ ἄνθρωπός ἐστιν ἤ τι ἄλλο θρέμμα· τί δέ ποτʼ ἐστὶν ἄνθρωπος καὶ τί τῇ τοιαύτῃ φύσει προσήκει διάφορον τῶν ἄλλων ποιεῖν ἢ πάσχειν, ζητεῖ τε καὶ πράγματʼ ἔχει διερευνώμενος. μανθάνεις γάρ που, ὦ Θεόδωρε· ἢ οὔ; ΘΕΟ. ἔγωγε· καὶ ἀληθῆ λέγεις. ΣΩ. τοιγάρτοι, ὦ φίλε, ἰδίᾳ τε συγγιγνόμενος ὁ τοιοῦτος",
+          "pt": "'...e investigando em toda parte a natureza inteira de cada um dos seres, sem rebaixar-se a nada do que está perto.' TEODORO: 'Como dizes isso, Sócrates?' SÓCRATES: 'Assim como contam de Tales, Teodoro: enquanto fazia astronomia e olhava para cima, caiu num poço; e diz-se que uma serva trácia, espirituosa e graciosa, zombou dele dizendo que se afanava por conhecer as coisas do céu, mas lhe escapava o que estava diante de si e junto aos seus pés. A mesma zombaria basta para todos os que passam a vida na filosofia. Pois, na verdade, ao tal homem escapam o vizinho e o próximo — não só o que ele faz, mas quase se é um ser humano ou algum outro animal. No entanto, que coisa é o ser humano e o que convém a tal natureza fazer ou sofrer de diferente dos demais seres, isso ele busca e se esforça por investigar. Compreendes, Teodoro, não é?' TEODORO: 'Compreendo, e dizes a verdade.'",
+          "note": "Esta digressão (172c–177c) cria o contraste emblemático entre o filósofo — cidadão do universal — e o orador forense, preso à pressa da clepsidra (o relógio de água dos tribunais)."
+        }
+      ]
+    },
+    {
+      "id": "bloco-cera",
+      "title": "O Bloco de Cera da Memória",
+      "stephanus": "191c–191d",
+      "summary": "Para explicar como o erro é possível sem negar o saber, Sócrates imagina a memória como uma tábua de cera.",
+      "pairs": [
+        {
+          "stephanus": "191c–191d",
+          "speaker": "Sócrates & Teeteto",
+          "original": "συγχωρήσεται, ἴσως δὲ ἀντιτενεῖ. ἀλλὰ γὰρ ἐν τοιούτῳ ἐχόμεθα, ἐν ᾧ ἀνάγκη πάντα μεταστρέφοντα λόγον βασανίζειν. σκόπει οὖν εἰ τὶ λέγω. ἆρα ἔστιν μὴ εἰδότα τι πρότερον ὕστερον μαθεῖν; ΘΕΑΙ. ἔστι μέντοι. ΣΩ. οὐκοῦν καὶ αὖθις ἕτερον καὶ ἕτερον; ΘΕΑΙ. τί δʼ οὔ; ΣΩ. θὲς δή μοι λόγου ἕνεκα ἐν ταῖς ψυχαῖς ἡμῶν ἐνὸν κήρινον ἐκμαγεῖον, τῷ μὲν μεῖζον, τῷ δʼ ἔλαττον, καὶ τῷ μὲν καθαρωτέρου κηροῦ, τῷ δὲ κοπρωδεστέρου, καὶ σκληροτέρου, ἐνίοις δὲ ὑγροτέρου, ἔστι δʼ οἷς μετρίως ἔχοντος. ΘΕΑΙ. τίθημι. ΣΩ. δῶρον τοίνυν αὐτὸ φῶμεν εἶναι τῆς τῶν Μουσῶν μητρὸς Μνημοσύνης, καὶ εἰς τοῦτο ὅτι ἂν βουληθῶμεν μνημονεῦσαι ὧν ἂν ἴδωμεν ἢ ἀκούσωμεν ἢ αὐτοὶ ἐννοήσωμεν, ὑπέχοντας αὐτὸ ταῖς αἰσθήσεσι καὶ ἐννοίαις, ἀποτυποῦσθαι, ὥσπερ δακτυλίων σημεῖα ἐνσημαινομένους· καὶ ὃ μὲν ἂν ἐκμαγῇ, μνημονεύειν τε καὶ ἐπίστασθαι ἕως ἂν ἐνῇ τὸ εἴδωλον αὐτοῦ· ὃ δʼ ἂν ἐξαλειφθῇ ἢ μὴ οἷόν τε γένηται",
+          "pt": "'...talvez concorde, talvez resista. Pois estamos numa situação em que é preciso virar e examinar todo argumento. Vê então se digo algo pertinente: é possível alguém que antes não sabia algo vir a aprendê-lo depois?' TEETETO: 'É possível, sim.' SÓCRATES: 'E depois outra coisa, e ainda outra?' TEETETO: 'Como não?' SÓCRATES: 'Supõe então em nosso argumento que há em nossas almas um bloco moldável de cera — em uns maior, em outros menor; em uns de cera mais pura, em outros mais impura; em uns mais dura, em outros mais úmida, e em alguns na medida justa.' TEETETO: 'Suponho.' SÓCRATES: 'Digamos pois que é uma dádiva de Mnemósine, mãe das Musas, e que nele imprimimos tudo o que desejamos recordar dentre o que vemos, ouvimos ou concebemos por nós mesmos, submetendo-o às percepções e aos pensamentos como quem marca sinais com sinetes de anel; e aquilo que nele fica gravado recordamos e sabemos enquanto a imagem ali permanecer; mas o que se apagar ou não puder...'",
+          "note": "O bloco de cera inaugura uma das metáforas mais duradouras da filosofia da mente — retomada por Aristóteles, pelos estoicos e por John Locke na *tábula rasa*."
+        }
+      ]
+    },
+    {
+      "id": "opiniao-logos",
+      "title": "Opinião Verdadeira com Lógos",
+      "stephanus": "201c–201d",
+      "summary": "Após mostrar que juízes podem acertar apenas por persuasão, Teeteto lembra a definição clássica: dóxa verdadeira + lógos.",
+      "pairs": [
+        {
+          "stephanus": "201c–201d",
+          "speaker": "Sócrates & Teeteto",
+          "original": "ἀκοῆς κρίνοντες, ἀληθῆ δόξαν λαβόντες, ἄνευ ἐπιστήμης ἔκριναν, ὀρθὰ πεισθέντες, εἴπερ εὖ ἐδίκασαν; ΘΕΑΙ. παντάπασι μὲν οὖν. ΣΩ. οὐκ ἄν, ὦ φίλε, εἴ γε ταὐτὸν ἦν δόξα τε ἀληθὴς καὶ δικαστήρια καὶ ἐπιστήμη, ὀρθά ποτʼ ἂν δικαστὴς ἄκρος ἐδόξαζεν ἄνευ ἐπιστήμης· νῦν δὲ ἔοικεν ἄλλο τι ἑκάτερον εἶναι. ΘΕΑΙ. ὅ γε ἐγώ, ὦ Σώκρατες, εἰπόντος του ἀκούσας ἐπελελήσμην, νῦν δʼ ἐννοῶ· ἔφη δὲ τὴν μὲν μετὰ λόγου ἀληθῆ δόξαν ἐπιστήμην εἶναι, τὴν δὲ ἄλογον ἐκτὸς ἐπιστήμης· καὶ ὧν μὲν μή ἐστι λόγος, οὐκ ἐπιστητὰ εἶναι, οὑτωσὶ καὶ ὀνομάζων, ἃ δʼ ἔχει, ἐπιστητά. ΣΩ. ἦ καλῶς λέγεις. τὰ δὲ δὴ ἐπιστητὰ ταῦτα καὶ μὴ πῇ διῄρει, λέγε, εἰ ἄρα κατὰ ταὐτὰ σύ τε κἀγὼ ἀκηκόαμεν. ΘΕΑΙ. ἀλλʼ οὐκ οἶδα εἰ ἐξευρήσω· λέγοντος μεντἂν ἑτέρου, ὡς ἐγᾦμαι, ἀκολουθήσαιμʼ ἄν. ΣΩ. ἄκουε δὴ ὄναρ ἀντὶ ὀνείρατος. ἐγὼ γὰρ αὖ ἐδόκουν",
+          "pt": "'...julgando por ouvir dizer, tendo recebido uma opinião verdadeira, julgaram sem conhecimento, persuadidos corretamente, se é que bem julgaram?' TEETETO: 'Inteiramente.' SÓCRATES: 'Ora, amigo, se fossem a mesma coisa a opinião verdadeira, os veredictos dos tribunais e o conhecimento, jamais um juiz excelente formaria opinião reta sem conhecimento; agora, porém, parece que cada um é algo distinto.' TEETETO: 'O que eu ouvira alguém dizer, Sócrates, eu tinha esquecido, mas agora me lembro! Dizia ele que a opinião verdadeira acompanhada de lógos (razão/explicação) é conhecimento, enquanto a desprovida de lógos está fora do conhecimento; e que as coisas das quais não há lógos não são cognoscíveis — assim mesmo nomeando-as —, enquanto as que o possuem são cognoscíveis.' SÓCRATES: 'Como falas bem! Diz-me pois como ele distinguia as coisas cognoscíveis das que não o são, para ver se ouvimos do mesmo modo.' TEETETO: 'Não sei se saberei encontrá-lo; mas se outro o disser, creio que acompanharei.' SÓCRATES: 'Ouve então um sonho em troca de um sonho!'",
+          "note": "A fórmula *alethès dóxa metà lógou* ('opinião verdadeira com lógos') prefigura a definição tradicional de conhecimento como **crença verdadeira justificada** — e mesmo assim o diálogo fecha em [[aporia|aporia]], provando que a filosofia permanece investigação viva."
+        }
+      ]
+    }
+  ]
+}

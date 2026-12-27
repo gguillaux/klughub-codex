@@ -6,11 +6,12 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 
 ## Acervo do Klughub Codex
 
-- **Platão (4 diálogos · Original em Grego Antigo — Perseus OCT):**
+- **Platão (10 diálogos · Original em Grego Antigo — Perseus OCT):**
   - **Apologia de Sócrates** (`17a–42a` — **Texto Integral Bilíngue GRC + PT-BR**)
   - **O Banquete** (`172a–223d` — **Texto Integral Bilíngue GRC + PT-BR**)
   - **Fedro** (`227a–279c` — **Texto Integral Bilíngue GRC + PT-BR**)
-  - **A República** (`327a–621d`, Livros I–X)
+  - **A República** (`327a–621d`, Livros I–X — **Texto Integral Bilíngue GRC + PT-BR**)
+  - **Protágoras** (`309a–362a`), **Crátilo** (`383a–440e`), **Parmênides** (`126a–166c`), **Teeteto** (`142a–210d`), **Timeu** (`17a–92c`) e **Crítias** (`106a–121c`)
 - **Friedrich Nietzsche (6 obras · Original em Alemão):**
   - **O Nascimento da Tragédia** (1872, Gutenberg `#7206` — **Texto Integral Bilíngue DE + PT-BR**)
   - **Humano, Demasiado Humano** (1878, Gutenberg `#7207`)

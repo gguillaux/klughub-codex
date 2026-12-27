@@ -1515,6 +1515,216 @@
         "correctIndex": 1,
         "explanation": "Para Galileu, a autoridade de um texto antigo nunca supera a evidência empírica e a matemática."
       }
+    ],
+    "protagoras": [
+      {
+        "question": "No mito narrado por Protágoras (322c–d), que dons Zeus ordena a Hermes distribuir a TODOS os cidadãos para que existam cidades?",
+        "options": [
+          "Retórica e astronomia.",
+          "Aidós (pudor moral) e Díke (justiça).",
+          "Medicina e carpintaria.",
+          "Riqueza e coragem militar."
+        ],
+        "answer": 1,
+        "explanation": "Diferente das artes técnicas especializadas, [[aidos-dike|aidós e díke]] precisam pertencer a todos os cidadãos para que a pólis seja viável."
+      },
+      {
+        "question": "Por que Sócrates alerta Hipócrates antes que este procure Protágoras?",
+        "options": [
+          "Porque o sofista cobra barato demais.",
+          "Porque ensinamentos entram diretamente na alma e transformam quem os acolhe.",
+          "Porque Sócrates quer ensinar o jovem gratuitamente.",
+          "Porque Hipócrates não sabia ler grego."
+        ],
+        "answer": 1,
+        "explanation": "Ao contrário da comida do corpo, os ensinamentos da [[sofistica|sofística]] não podem ser examinados fora da alma antes de serem absorvidos."
+      },
+      {
+        "question": "Qual é a função da 'ciência da medição' (téchne metretiké) proposta ao final do Protágoras?",
+        "options": [
+          "Aumentar o prestígio nos tribunais.",
+          "Superar a ilusão de perspectiva entre prazeres imediatos e bens futuros.",
+          "Ensinar a arte da guerra.",
+          "Decorar poemas de Simônides."
+        ],
+        "answer": 1,
+        "explanation": "A ciência da medição dissolve a aparência enganosa e conduz à serenidade da alma."
+      }
+    ],
+    "cratilo": [
+      {
+        "question": "Qual é a oposição central entre Hermógenes e Crátilo no início do diálogo?",
+        "options": [
+          "Democracia vs. oligarquia.",
+          "Convenção (nómos) vs. natureza (phýsis) na correção dos nomes.",
+          "Corpo vs. alma.",
+          "Poesia épica vs. tragédia."
+        ],
+        "answer": 1,
+        "explanation": "O debate [[physis-nomos|phýsis × nómos]] opõe o convencionalismo radical de Hermógenes ao naturalismo mimético de Crátilo."
+      },
+      {
+        "question": "Que lição Sócrates extrai da parábola dos 'dois Crátilos' (432b–d)?",
+        "options": [
+          "A linguagem precisa ser idêntica à coisa em todos os detalhes.",
+          "Se uma imagem reproduzisse tudo exatamente, deixaria de ser imagem e viraria um duplo.",
+          "Todos os nomes vêm do egípcio.",
+          "Não existe diferença entre nome e objeto."
+        ],
+        "answer": 1,
+        "explanation": "Toda representação ([[mimesis|mímesis]]) requer alguma distância ou convenção em relação ao referente."
+      },
+      {
+        "question": "Por que o fluxo heraclítico radical impede o conhecimento segundo o desfecho do Crátilo (439c–440e)?",
+        "options": [
+          "Porque os rios sempre secam no verão.",
+          "Porque se o Belo e o Bom em si mudassem sem cessar, nada poderia ser designado nem conhecido.",
+          "Porque Homero proibiu falar do devir.",
+          "Porque as letras gregas não representam sons líquidos."
+        ],
+        "answer": 1,
+        "explanation": "A estabilidade das [[eidos|Formas]] é condição para que haja ciência verdadeira e linguagem com sentido."
+      }
+    ],
+    "parmenides": [
+      {
+        "question": "O que o Argumento do Terceiro Homem (132a–b) mostra como problema?",
+        "options": [
+          "Que só existem três espécies de alma.",
+          "Que aplicar a Forma a si mesma junto com os sensíveis gera uma regressão infinita de Formas.",
+          "Que Zenão não sabia matemática.",
+          "Que o espaço é feito de triângulos."
+        ],
+        "answer": 1,
+        "explanation": "O [[terceiro-homem|Terceiro Homem]] expõe o risco de auto-predicação e exige repensar o modo de existência das Formas."
+      },
+      {
+        "question": "Por que Parmênides compara a participação (méthexis) a uma vela estendida sobre muitos homens?",
+        "options": [
+          "Para elogiar a marinha ateniense.",
+          "Para mostrar que, pensada de modo físico, a Forma inteira se dividiria e deixaria de ser una.",
+          "Para provar que o céu é finito.",
+          "Para explicar o eclipse solar."
+        ],
+        "answer": 1,
+        "explanation": "A metáfora da vela expõe os paradoxos de conceber a [[methexis|participação]] como presença espacial."
+      },
+      {
+        "question": "O que é 'tò exaíphnes' (o Instante) na transição entre repouso e movimento (156d–e)?",
+        "options": [
+          "A soma dos dias do ano.",
+          "Uma natureza paradoxal fora do tempo na qual ocorre a mudança súbita.",
+          "O primeiro dia da criação cósmica.",
+          "Um sinônimo de doxa."
+        ],
+        "answer": 1,
+        "explanation": "O instante situa-se entre estados opostos sem pertencer a nenhum intervalo temporal."
+      }
+    ],
+    "teeteto": [
+      {
+        "question": "Qual das três definições de conhecimento (epistéme) é examinada e finalmente aprovada sem aporia no Teeteto?",
+        "options": [
+          "Conhecimento é percepção.",
+          "Conhecimento é opinião verdadeira.",
+          "Conhecimento é opinião verdadeira com lógos.",
+          "Nenhuma: todas são refutadas e o diálogo fecha em aporia."
+        ],
+        "answer": 3,
+        "explanation": "O *Teeteto* encerra em [[aporia|aporia]] fecunda, deixando o problema aberto para investigações posteriores."
+      },
+      {
+        "question": "Como Sócrates refuta a tese homo mensura de Protágoras (170a–171c)?",
+        "options": [
+          "Mostrando que ela se autorrefuta se aceitar como verdadeira a opinião dos que a negam.",
+          "Negando que os olhos enxerguem cores.",
+          "Recorrendo à autoridade dos poetas.",
+          "Defendendo que todos pensam igual."
+        ],
+        "answer": 0,
+        "explanation": "A refutação da tese [[homo-mensura|homo mensura]] é um clássico argumento de autorrefutação pragmática."
+      },
+      {
+        "question": "Na metáfora do bloco de cera (191c–d), o que representa a impressão dos sinetes de anel?",
+        "options": [
+          "As leis gravadas em pedra.",
+          "Os traços das percepções e pensamentos guardados na memória.",
+          "A alma imortal das estrelas.",
+          "A moeda ateniense."
+        ],
+        "answer": 1,
+        "explanation": "O bloco de cera de Mnemósine inaugura a analogia clássica da memória humana como superfície impressa."
+      }
+    ],
+    "timeu": [
+      {
+        "question": "Como o Timeu define o tempo (37d)?",
+        "options": [
+          "Uma ilusão dos sentidos humanos.",
+          "Uma imagem móvel da eternidade, avançando segundo o número.",
+          "O movimento aleatório da matéria sem causa.",
+          "O intervalo entre dois relâmpagos."
+        ],
+        "answer": 1,
+        "explanation": "O [[demiurgo|Demiurgo]] cria o tempo junto com o céu como imagem numérica da eternidade indivisível."
+      },
+      {
+        "question": "Qual é o papel da Chóra (48e–52c) na cosmologia do Timeu?",
+        "options": [
+          "Punir as almas injustas.",
+          "Servir como terceiro gênero e receptáculo espacial onde nascem as cópias sensíveis.",
+          "Definir o nome verdadeiro dos deuses.",
+          "Medir os ciclos eleitorais de Atenas."
+        ],
+        "answer": 1,
+        "explanation": "A [[chora|Chóra]] media a passagem do modelo inteligível à manifestação física."
+      },
+      {
+        "question": "Quais elementos correspondem ao tetraedro e ao cubo entre os Sólidos Platônicos?",
+        "options": [
+          "Água e Ar.",
+          "Fogo e Terra.",
+          "Terra e Ar.",
+          "Ar e Cosmos."
+        ],
+        "answer": 1,
+        "explanation": "Entre os [[solidos-platonicos|Sólidos Platônicos]], o tetraedro é o fogo (agudo e móvel) e o cubo é a terra (mais estável)."
+      }
+    ],
+    "critias": [
+      {
+        "question": "Qual é a função filosófica da Atlântida no Crítias?",
+        "options": [
+          "Ser apenas um relato turístico.",
+          "Servir de contraste moral e político à Atenas primordial, encarnação da cidade justa.",
+          "Provar que a Terra é plana.",
+          "Descrever a vida após a morte."
+        ],
+        "answer": 1,
+        "explanation": "A oposição entre Atenas (moderação e justiça) e Atlântida (riqueza e hýbris) dramatiza os temas de *A República*."
+      },
+      {
+        "question": "Quem modelou os três anéis de mar e dois de terra em torno da colina de Clito?",
+        "options": [
+          "Zeus.",
+          "Atena e Hefesto.",
+          "Posídon.",
+          "Prometeu."
+        ],
+        "answer": 2,
+        "explanation": "Posídon esculpiu a cidadela concêntrica da Atlântida para proteger Clito (113d–e)."
+      },
+      {
+        "question": "Como termina o texto preservado do Crítias (121c)?",
+        "options": [
+          "Com a destruição completa de Atenas.",
+          "Com o casamento dos guardiões.",
+          "De forma interrompida, no exato instante em que Zeus reúne os deuses e começa a falar.",
+          "Com uma oração a Pã."
+        ],
+        "answer": 2,
+        "explanation": "O diálogo para subitamente em 'e, tendo-os reunido, falou—', tornando-se um dos cortes mais célebres da Antiguidade."
+      }
     ]
   }
 }

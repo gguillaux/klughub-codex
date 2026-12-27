@@ -15,9 +15,9 @@ Esse trauma marcou toda a sua obra: como uma cidade democrática pôde condenar 
 
 | Fase | Período aproximado | Características principais | Obras em destaque no Codex |
 | --- | --- | --- | --- |
-| **Inicial (Socrática)** | 399–387 a.C. | Foco ético, uso intenso do [[elenchus\|elenchus]], finais frequentemente em [[aporia\|aporia]]. | *Apologia de Sócrates* |
-| **Intermediária (Maturidade)** | 387–367 a.C. | Teoria das Formas ([[eidos\|eidos]]), imortalidade da alma, grandes mitos e filosofia política. | *O Banquete*, *Fedro*, *A República* |
-| **Tardia (Revisão)** | 367–347 a.C. | Autocrítica lógica, cosmologia, física e legislação prática (ex.: *Parmênides*, *Sofista*, *Timeu*, *Leis*). | *Planejadas para futuras expansões* |
+| **Inicial (Socrática)** | 399–387 a.C. | Foco ético, uso intenso do [[elenchus\|elenchus]], finais frequentemente em [[aporia\|aporia]]. | *Apologia de Sócrates*, *Protágoras* |
+| **Intermediária (Maturidade)** | 387–367 a.C. | Teoria das Formas ([[eidos\|eidos]]), imortalidade da alma, grandes mitos e filosofia da linguagem. | *O Banquete*, *Fedro*, *A República*, *Crátilo* |
+| **Tardia (Revisão & Cosmos)** | 367–347 a.C. | Autocrítica lógica, epistemologia, cosmologia e mito político. | *Parmênides*, *Teeteto*, *Timeu*, *Crítias* |
 
 ## Núcleo da Filosofia Platônica
 
@@ -41,7 +41,8 @@ Aprender não é apenas acumular dados externos (crítica presente no mito do [[
 
 ## Ordem de Leitura Sugerida no Codex
 
-1. **Comece por** *Apologia de Sócrates* — curta, vibrante e humana; apresenta a personalidade e o método socrático.
-2. **Avance para** *O Banquete* — drama literário extraordinário sobre o desejo e a beleza.
-3. **Explore** *Fedro* — retórica, psicologia da alma e a crítica atemporal à tecnologia da escrita.
-4. **Encare** *A República* — a síntese arquitetônica de toda a filosofia política, moral e metafísica de Platão.
+1. **Comece por** *Apologia de Sócrates* e *Protágoras* — o rosto humano de Sócrates, o método do exame e o duelo com a [[sofistica|sofística]].
+2. **Avance para** *O Banquete* e *Fedro* — desejo, beleza, retórica e a crítica atemporal à tecnologia da escrita.
+3. **Encare** *A República* — a síntese arquitetônica de toda a filosofia política, moral e metafísica de Platão.
+4. **Aprofunde linguagem e conhecimento** em *Crátilo* ([[physis-nomos|phýsis × nómos]]) e *Teeteto* ([[episteme|epistéme]] e [[maieutica|maiêutica]]).
+5. **Explore dialética e cosmologia** em *Parmênides* (o [[terceiro-homem|Terceiro Homem]] e o [[uno-parmenides|Uno]]), *Timeu* (o [[demiurgo|Demiurgo]], a [[chora|Chóra]] e os [[solidos-platonicos|sólidos platônicos]]) e *Crítias* (Atenas primordial e Atlântida).

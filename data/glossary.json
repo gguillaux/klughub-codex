@@ -1613,6 +1613,162 @@
       "works": [
         "o-mensageiro-das-estrelas"
       ]
+    },
+    {
+      "id": "sofistica",
+      "term": "Sofística",
+      "greek": "σοφιστική",
+      "translit": "sophistiké",
+      "tradition": "Platão",
+      "category": "Ética & Política",
+      "short": "Movimento de mestres itinerantes que ensinavam retórica e virtude cívica por remuneração.",
+      "definition": "No Protágoras, Sócrates compara o sofista a um comerciante de ensinamentos que nutrem a alma, alertando contra o risco de aceitar discursos persuasivos sem exame crítico.",
+      "works": [
+        "protagoras"
+      ]
+    },
+    {
+      "id": "aidos-dike",
+      "term": "Aidós & Díke (Pudor e Justiça)",
+      "greek": "αἰδώς καὶ δίκη",
+      "translit": "aidós kaì díke",
+      "tradition": "Platão",
+      "category": "Ética & Política",
+      "short": "Pudor moral e sentido de justiça distribuídos igualmente a todos os cidadãos no mito de Protágoras.",
+      "definition": "Para salvar a espécie humana da autodestruição, Zeus ordena a Hermes repartir aidós e díke a todos — fundamento mítico-filosófico da participação democrática na pólis.",
+      "works": [
+        "protagoras"
+      ]
+    },
+    {
+      "id": "physis-nomos",
+      "term": "Phýsis × Nómos",
+      "greek": "φύσις / νόμος",
+      "translit": "phýsis / nómos",
+      "tradition": "Platão",
+      "category": "Linguagem",
+      "short": "Oposição clássica entre o que é por natureza (phýsis) e o que é por convenção humana (nómos).",
+      "definition": "No Crátilo, estrutura o debate sobre a origem dos nomes: Crátilo defende que a correção da linguagem é natural, enquanto Hermógenes a atribui exclusivamente ao acordo social.",
+      "works": [
+        "cratilo"
+      ]
+    },
+    {
+      "id": "ortotes-onomaton",
+      "term": "Correção dos Nomes",
+      "greek": "ὀρθότης ὀνομάτων",
+      "translit": "orthótes onomáton",
+      "tradition": "Platão",
+      "category": "Linguagem",
+      "short": "A adequação de um nome para ensinar e distinguir a essência da coisa nomeada.",
+      "definition": "No Crátilo (388b–c), Sócrates define o nome como um instrumento dialético (órganon) cuja exatidão não se resume à cópia perfeita nem ao puro arbítrio convencional.",
+      "works": [
+        "cratilo"
+      ]
+    },
+    {
+      "id": "terceiro-homem",
+      "term": "Argumento do Terceiro Homem",
+      "greek": "τρίτος ἄνθρωπος",
+      "translit": "trítos ánthropos",
+      "tradition": "Platão",
+      "category": "Metafísica",
+      "short": "Objeção de regresso infinito contra a teoria das Formas formulada no Parmênides (132a–b).",
+      "definition": "Se coisas grandes participam da Grandeza e a própria Grandeza também é grande, seria preciso postular uma segunda Grandeza acima de ambas — e assim infinitamente.",
+      "works": [
+        "parmenides"
+      ]
+    },
+    {
+      "id": "methexis",
+      "term": "Méthexis (Participação)",
+      "greek": "μέθεξις",
+      "translit": "méthexis",
+      "tradition": "Platão",
+      "category": "Metafísica",
+      "short": "Relação ontológica pela qual as coisas sensíveis compartilham de uma Forma inteligível.",
+      "definition": "Examinada criticamente na primeira parte do Parmênides (130e–131e) através do dilema da vela: uma Forma participa inteira ou parcialmente nos múltiplos?",
+      "works": [
+        "parmenides"
+      ]
+    },
+    {
+      "id": "uno-parmenides",
+      "term": "O Uno (Tò Hén)",
+      "greek": "τὸ ἕν",
+      "translit": "tò hén",
+      "tradition": "Platão",
+      "category": "Metafísica",
+      "short": "Objeto central das oito hipóteses dialéticas da segunda parte do Parmênides (137c–166c).",
+      "definition": "A tensão entre o Uno absoluto (incognoscível e sem partes) e o Uno participante do Ser (origem da multiplicidade) fundou séculos de metafísica neoplatônica e teologia negativa.",
+      "works": [
+        "parmenides"
+      ]
+    },
+    {
+      "id": "aisthesis",
+      "term": "Aísthesis (Percepção Sensível)",
+      "greek": "αἴσθησις",
+      "translit": "aísthesis",
+      "tradition": "Platão",
+      "category": "Epistemologia",
+      "short": "A apreensão imediata pelos sentidos, primeira candidata a definir epistéme no Teeteto.",
+      "definition": "Embora indispensável à vida prática, Sócrates demonstra que a percepção sensível não pode ser idêntica ao conhecimento verdadeiro porque não alcança por si o ser nem a verdade.",
+      "works": [
+        "teeteto"
+      ]
+    },
+    {
+      "id": "homo-mensura",
+      "term": "Homo Mensura (Homem-Medida)",
+      "greek": "πάντων χρημάτων μέτρον ἄνθρωπος",
+      "translit": "pánton chremáton métron ánthropos",
+      "tradition": "Platão",
+      "category": "Epistemologia",
+      "short": "Tese de Protágoras: o ser humano é a medida de todas as coisas.",
+      "definition": "Discutida no Teeteto (152a–171c), sustenta que as coisas são para cada pessoa tal como lhe aparecem; Sócrates a refuta mostrando que ela se contradiz ao aceitar a verdade dos que a negam.",
+      "works": [
+        "teeteto"
+      ]
+    },
+    {
+      "id": "demiurgo",
+      "term": "Demiurgo",
+      "greek": "δημιουργός",
+      "translit": "demiourgós",
+      "tradition": "Platão",
+      "category": "Cosmologia",
+      "short": "O artesão divino bom e inteligente que ordena o cosmos segundo o modelo eterno das Formas.",
+      "definition": "No Timeu (28a–30b), não cria a matéria do nada, mas confere ordem, proporção matemática e alma racional ao universo visível para torná-lo o mais belo possível.",
+      "works": [
+        "timeu"
+      ]
+    },
+    {
+      "id": "chora",
+      "term": "Chóra (Receptáculo)",
+      "greek": "χώρα",
+      "translit": "chóra",
+      "tradition": "Platão",
+      "category": "Cosmologia",
+      "short": "O 'terceiro gênero' do Timeu: espaço plástico e ama do devir onde as cópias sensíveis nascem.",
+      "definition": "Apreendida por um 'raciocínio bastardo' (52b), a chóra não é Forma eterna nem corpo sensível, mas o meio que acolhe e permite a manifestação das formas geométricas.",
+      "works": [
+        "timeu"
+      ]
+    },
+    {
+      "id": "solidos-platonicos",
+      "term": "Sólidos Platônicos",
+      "greek": "πέντε σχήματα",
+      "translit": "pénte schémata",
+      "tradition": "Platão",
+      "category": "Cosmologia",
+      "short": "Os cinco poliedros regulares associados aos quatro elementos e à esfera do cosmos no Timeu.",
+      "definition": "Tetraedro (fogo), cubo (terra), octaedro (ar), icosaedro (água) e dodecaedro (cosmos inteiro) — um marco fundador da matematização da natureza.",
+      "works": [
+        "timeu"
+      ]
     }
   ]
 }

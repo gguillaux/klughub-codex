@@ -20,14 +20,14 @@
       "status": "active",
       "era": "Filosofia Clássica",
       "summary": "Discípulo de Sócrates, fundador da Academia e arquiteto do idealismo ocidental. Seus diálogos unem dramaturgia, lógica, ética, política e teoria do conhecimento.",
-      "worksCount": 4,
+      "worksCount": 10,
       "contentPath": "./content/filosofos/platao.md",
       "accent": "#2f5f98",
       "quote": "A medida de um homem é o que ele faz com o poder.",
       "quoteSource": "A República (síntese didática)",
       "languageLabel": "Grego Antigo",
       "languageCode": "grc",
-      "homeSummary": "Quatro diálogos fundamentais com original politônico (Burnet / Perseus) e tradução comentada em PT-BR.",
+      "homeSummary": "Dez diálogos fundamentais com original politônico (Burnet / Perseus) e tradução comentada em PT-BR.",
       "sortName": "Platão",
       "nationality": "Grega",
       "themes": [
@@ -720,6 +720,396 @@
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão A República"
+    },
+    {
+      "slug": "protagoras",
+      "philosopher": "platao",
+      "order": 5,
+      "title": "Protágoras",
+      "greekTitle": "Πρωταγόρας",
+      "englishTitle": "Protagoras",
+      "period": "Diálogos Iniciais / Transição",
+      "date": "c. 388 a.C.",
+      "stephanusRange": "309a–362a",
+      "structureLabel": "5 Seções · Stephanus 309a–362a",
+      "readTimeMinutes": 55,
+      "difficulty": "Introdutório",
+      "summary": "O grande duelo entre Sócrates e o sofista Protágoras: o mito de Prometeu, aidós e díke na democracia, a unidade das virtudes e a ciência da medição.",
+      "themes": [
+        "Ética",
+        "Sofística",
+        "Educação",
+        "Política",
+        "Virtude"
+      ],
+      "keyConcepts": [
+        "sofistica",
+        "aidos-dike",
+        "arete",
+        "episteme"
+      ],
+      "diagrams": [
+        "plato-epistemology"
+      ],
+      "contentPath": "./content/obras/protagoras.md",
+      "bilingualPath": "./data/bilingual/protagoras.json",
+      "sourcePath": "./data/sources/protagoras.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A alma e o sofista",
+          "stephanus": "313a–c",
+          "tab": "leitura",
+          "snippet": "O perigo de comprar ensinamentos sem exame.",
+          "sectionId": "alma-sofista"
+        },
+        {
+          "title": "Aidós e Díke",
+          "stephanus": "322c–d",
+          "tab": "leitura",
+          "snippet": "A base mítica da cidadania democrática.",
+          "sectionId": "aidos-dike"
+        },
+        {
+          "title": "Ciência da medição",
+          "stephanus": "356d–e",
+          "tab": "leitura",
+          "snippet": "Superar a ilusão do prazer imediato.",
+          "sectionId": "ciencia-medicao"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "accent": "#2f5f98",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg022.perseus-grc2.html",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão Protágoras",
+      "wordCountEn": 17741
+    },
+    {
+      "slug": "cratilo",
+      "philosopher": "platao",
+      "order": 6,
+      "title": "Crátilo",
+      "greekTitle": "Κρατύλος",
+      "englishTitle": "Cratylus",
+      "period": "Diálogos Intermediários (Maturidade)",
+      "date": "c. 385 a.C.",
+      "stephanusRange": "383a–440e",
+      "structureLabel": "5 Seções · Stephanus 383a–440e",
+      "readTimeMinutes": 60,
+      "difficulty": "Intermediário",
+      "summary": "Primeiro grande tratado de filosofia da linguagem: natureza (phýsis) vs. convenção (nómos) dos nomes, etimologias, fluxo de Heráclito e estabilidade das Formas.",
+      "themes": [
+        "Linguagem",
+        "Epistemologia",
+        "Metafísica",
+        "Dialética"
+      ],
+      "keyConcepts": [
+        "physis-nomos",
+        "ortotes-onomaton",
+        "eidos",
+        "mimesis"
+      ],
+      "diagrams": [
+        "plato-epistemology"
+      ],
+      "contentPath": "./content/obras/cratilo.md",
+      "bilingualPath": "./data/bilingual/cratilo.json",
+      "sourcePath": "./data/sources/cratilo.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Phýsis × Nómos",
+          "stephanus": "383a–b",
+          "tab": "leitura",
+          "snippet": "Os nomes nascem da natureza ou do acordo?",
+          "sectionId": "physis-nomos"
+        },
+        {
+          "title": "Dois Crátilos",
+          "stephanus": "432b–d",
+          "tab": "leitura",
+          "snippet": "Por que um signo não pode ser cópia idêntica.",
+          "sectionId": "limite-mimese"
+        },
+        {
+          "title": "Formas estáveis",
+          "stephanus": "439c–e",
+          "tab": "leitura",
+          "snippet": "Contra o turbilhão do fluxo absoluto.",
+          "sectionId": "formas-estaveis"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "accent": "#2f5f98",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg005.perseus-grc2.html",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão Crátilo",
+      "wordCountEn": 19286
+    },
+    {
+      "slug": "parmenides",
+      "philosopher": "platao",
+      "order": 7,
+      "title": "Parmênides",
+      "greekTitle": "Παρμενίδης",
+      "englishTitle": "Parmenides",
+      "period": "Diálogos Tardios (Revisão)",
+      "date": "c. 369 a.C.",
+      "stephanusRange": "126a–166c",
+      "structureLabel": "5 Seções · Stephanus 126a–166c",
+      "readTimeMinutes": 65,
+      "difficulty": "Avançado",
+      "summary": "Autocrítica magistral da teoria das Formas: o dilema da participação, o Argumento do Terceiro Homem, o Instante (exaíphnes) e as oito hipóteses sobre o Uno.",
+      "themes": [
+        "Metafísica",
+        "Dialética",
+        "Lógica",
+        "Tempo"
+      ],
+      "keyConcepts": [
+        "terceiro-homem",
+        "methexis",
+        "uno-parmenides",
+        "eidos"
+      ],
+      "diagrams": [
+        "plato-parmenides"
+      ],
+      "contentPath": "./content/obras/parmenides.md",
+      "bilingualPath": "./data/bilingual/parmenides.json",
+      "sourcePath": "./data/sources/parmenides.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Dilema da vela",
+          "stephanus": "131b–c",
+          "tab": "leitura",
+          "snippet": "A Forma está inteira ou em parte nos múltiplos?",
+          "sectionId": "dilema-participacao"
+        },
+        {
+          "title": "Terceiro Homem",
+          "stephanus": "132a–b",
+          "tab": "leitura",
+          "snippet": "A regressão infinita da auto-predicação.",
+          "sectionId": "terceiro-homem"
+        },
+        {
+          "title": "O Instante",
+          "stephanus": "156d–e",
+          "tab": "leitura",
+          "snippet": "A mudança súbita fora do tempo.",
+          "sectionId": "instante-exaiphnes"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "accent": "#2f5f98",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg009.perseus-grc2.html",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão Parmênides",
+      "wordCountEn": 15450
+    },
+    {
+      "slug": "teeteto",
+      "philosopher": "platao",
+      "order": 8,
+      "title": "Teeteto",
+      "greekTitle": "Θεαίτητος",
+      "englishTitle": "Theaetetus",
+      "period": "Diálogos Tardios (Revisão)",
+      "date": "c. 369 a.C.",
+      "stephanusRange": "142a–210d",
+      "structureLabel": "5 Seções · Stephanus 142a–210d",
+      "readTimeMinutes": 70,
+      "difficulty": "Avançado",
+      "summary": "A investigação fundadora sobre o que é conhecimento (epistéme): maiêutica socrática, crítica a Protágoras, o bloco de cera e opinião verdadeira com lógos.",
+      "themes": [
+        "Epistemologia",
+        "Conhecimento",
+        "Relativismo",
+        "Maiêutica"
+      ],
+      "keyConcepts": [
+        "maieutica",
+        "aisthesis",
+        "homo-mensura",
+        "episteme"
+      ],
+      "diagrams": [
+        "plato-epistemology"
+      ],
+      "contentPath": "./content/obras/teeteto.md",
+      "bilingualPath": "./data/bilingual/teeteto.json",
+      "sourcePath": "./data/sources/teeteto.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A Maiêutica",
+          "stephanus": "150b–c",
+          "tab": "leitura",
+          "snippet": "O parto e o exame crítico das ideias.",
+          "sectionId": "maieutica"
+        },
+        {
+          "title": "Tales no poço",
+          "stephanus": "174a–b",
+          "tab": "leitura",
+          "snippet": "O riso da serva trácia e a liberdade filosófica.",
+          "sectionId": "digressao-tales"
+        },
+        {
+          "title": "Dóxa com lógos",
+          "stephanus": "201c–d",
+          "tab": "leitura",
+          "snippet": "Crença verdadeira justificada e aporia final.",
+          "sectionId": "opiniao-logos"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "accent": "#2f5f98",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg006.perseus-grc2.html",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão Teeteto",
+      "wordCountEn": 23870
+    },
+    {
+      "slug": "timeu",
+      "philosopher": "platao",
+      "order": 9,
+      "title": "Timeu",
+      "greekTitle": "Τίμαιος",
+      "englishTitle": "Timaeus",
+      "period": "Diálogos Tardios (Cosmologia)",
+      "date": "c. 360 a.C.",
+      "stephanusRange": "17a–92c",
+      "structureLabel": "5 Seções · Stephanus 17a–92c",
+      "readTimeMinutes": 75,
+      "difficulty": "Avançado",
+      "summary": "A grande cosmologia platônica: o Demiurgo, o tempo como imagem móvel da eternidade, a Chóra (receptáculo espacial) e os cinco sólidos geométricos.",
+      "themes": [
+        "Cosmologia",
+        "Geometria",
+        "Tempo",
+        "Metafísica"
+      ],
+      "keyConcepts": [
+        "demiurgo",
+        "chora",
+        "solidos-platonicos",
+        "eidos"
+      ],
+      "diagrams": [
+        "plato-cosmos"
+      ],
+      "contentPath": "./content/obras/timeu.md",
+      "bilingualPath": "./data/bilingual/timeu.json",
+      "sourcePath": "./data/sources/timeu.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Tempo e eternidade",
+          "stephanus": "37d–e",
+          "tab": "leitura",
+          "snippet": "O tempo como imagem móvel da eternidade.",
+          "sectionId": "tempo-eternidade"
+        },
+        {
+          "title": "A Chóra",
+          "stephanus": "48e–49a",
+          "tab": "leitura",
+          "snippet": "O receptáculo de todo o devir sensível.",
+          "sectionId": "chora-receptaculo"
+        },
+        {
+          "title": "Sólidos Platônicos",
+          "stephanus": "53c–e",
+          "tab": "leitura",
+          "snippet": "Triângulos elementares dos quatro corpos.",
+          "sectionId": "solidos-platonicos"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "accent": "#2f5f98",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg031.perseus-grc2.html",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão Timeu",
+      "wordCountEn": 24121
+    },
+    {
+      "slug": "critias",
+      "philosopher": "platao",
+      "order": 10,
+      "title": "Crítias",
+      "greekTitle": "Κριτίας",
+      "englishTitle": "Critias",
+      "period": "Diálogos Tardios (Cosmologia)",
+      "date": "c. 360 a.C.",
+      "stephanusRange": "106a–121c",
+      "structureLabel": "4 Seções · Stephanus 106a–121c",
+      "readTimeMinutes": 30,
+      "difficulty": "Intermediário",
+      "summary": "Continuação do Timeu e fonte original do mito da Atlântida: o contraste entre a Atenas primordial virtuosa e o império marítimo corrompido pela hýbris.",
+      "themes": [
+        "Política",
+        "Mito",
+        "História",
+        "Ética"
+      ],
+      "keyConcepts": [
+        "polis",
+        "dikaiosyne",
+        "arete"
+      ],
+      "diagrams": [
+        "plato-cosmos"
+      ],
+      "contentPath": "./content/obras/critias.md",
+      "bilingualPath": "./data/bilingual/critias.json",
+      "sourcePath": "./data/sources/critias.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Atenas primordial",
+          "stephanus": "110c–d",
+          "tab": "leitura",
+          "snippet": "A cidade justa encarnada na Ática arcaica.",
+          "sectionId": "atenas-primordial"
+        },
+        {
+          "title": "Anéis da Atlântida",
+          "stephanus": "113d–e",
+          "tab": "leitura",
+          "snippet": "Os círculos de terra e mar de Posídon.",
+          "sectionId": "atlantida-aneis"
+        },
+        {
+          "title": "A queda por hýbris",
+          "stephanus": "121a–c",
+          "tab": "leitura",
+          "snippet": "O conselho de Zeus e o corte final do texto.",
+          "sectionId": "hybris-zeus"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "accent": "#2f5f98",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg032.perseus-grc2.html",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Platão Crítias Atlântida",
+      "wordCountEn": 5039
     },
     {
       "slug": "o-nascimento-da-tragedia",

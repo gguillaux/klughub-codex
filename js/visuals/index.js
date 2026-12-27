@@ -1,4 +1,4 @@
-// Registro unificado das 25 ilustrações interativas em JavaScript/SVG
+// Registro unificado das 28 ilustrações interativas em JavaScript/SVG
 // (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel & Galileu)
 
 import { mountTrialDiagram } from "./trial.js";
@@ -26,6 +26,9 @@ import { mountLockeEmpiricismDiagram } from "./locke-empiricism.js";
 import { mountHumeForkDiagram } from "./hume-fork.js";
 import { mountMachiavelliVirtuDiagram } from "./machiavelli-virtu.js";
 import { mountGalileoMethodDiagram } from "./galileo-method.js";
+import { mountPlatoEpistemologyDiagram } from "./plato-epistemology.js";
+import { mountPlatoParmenidesDiagram } from "./plato-parmenides.js";
+import { mountPlatoCosmosDiagram } from "./plato-cosmos.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -53,6 +56,9 @@ export const DIAGRAM_MOUNTERS = {
   "hume-fork": mountHumeForkDiagram,
   "machiavelli-virtu": mountMachiavelliVirtuDiagram,
   "galileo-method": mountGalileoMethodDiagram,
+  "plato-epistemology": mountPlatoEpistemologyDiagram,
+  "plato-parmenides": mountPlatoParmenidesDiagram,
+  "plato-cosmos": mountPlatoCosmosDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -230,6 +236,27 @@ export const DIAGRAM_CATALOG = [
     workSlug: "dialogo-dois-sistemas",
     workTitle: "Galileu · Sidereus Nuncius & Diálogo",
     description: "Comparador interativo entre Copérnico, Ptolomeu e o ciclo do método experimental galileano.",
+  },
+  {
+    id: "plato-epistemology",
+    title: "Phýsis × Nómos, 3 Definições de Epistéme & Medição",
+    workSlug: "teeteto",
+    workTitle: "Platão · Protágoras, Crátilo & Teeteto",
+    description: "Abas interativas sobre linguagem (Crátilo), as três definições de conhecimento (Teeteto) e a ciência da medição (Protágoras).",
+  },
+  {
+    id: "plato-parmenides",
+    title: "O Terceiro Homem & as 8 Hipóteses do Uno",
+    workSlug: "parmenides",
+    workTitle: "Platão · Parmênides",
+    description: "Simulador do regresso infinito na crítica às Formas e matriz clicável das oito hipóteses dialéticas sobre o Uno.",
+  },
+  {
+    id: "plato-cosmos",
+    title: "Os 5 Sólidos Platônicos, Chóra & Atlântida",
+    workSlug: "timeu",
+    workTitle: "Platão · Timeu & Crítias",
+    description: "Geometria dos quatro elementos e do cosmos no Timeu, além dos anéis concêntricos da Atlântida comparados à Atenas primordial.",
   },
 ];
 

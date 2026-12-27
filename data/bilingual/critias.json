@@ -1,0 +1,69 @@
+{
+  "slug": "critias",
+  "title": "Crítias",
+  "subtitle": "Edição Bilíngue Comentada — Trechos Canônicos",
+  "translationMethod": "Tradução didática por IA (PT-BR) acompanhada do texto original em Grego Antigo (edição crítica de John Burnet / Perseus)",
+  "sourceRef": "Perseus Digital Library (OCT · Burnet) — TLG0059.TLG032",
+  "sections": [
+    {
+      "id": "partilha-deuses",
+      "title": "A Partilha da Terra entre os Deuses",
+      "stephanus": "109b–109c",
+      "summary": "Os deuses dividem a Terra não por disputa, mas por justiça — e Atena e Hefesto recebem a Ática.",
+      "pairs": [
+        {
+          "stephanus": "109b–109c",
+          "speaker": "Crítias",
+          "original": "θεοὶ γὰρ ἅπασαν γῆν ποτε κατὰ τοὺς τόπους διελάγχανον— οὐ κατʼ ἔριν· οὐ γὰρ ἂν ὀρθὸν ἔχοι λόγον θεοὺς ἀγνοεῖν τὰ πρέποντα ἑκάστοις αὑτῶν, οὐδʼ αὖ γιγνώσκοντας τὸ μᾶλλον ἄλλοις προσῆκον τοῦτο ἑτέρους αὑτοῖς διʼ ἐρίδων ἐπιχειρεῖν κτᾶσθαι—δίκης δὴ κλήροις τὸ φίλον λαγχάνοντες κατῴκιζον τὰς χώρας, καὶ κατοικίσαντες, οἷον νομῆς ποίμνια, κτήματα καὶ θρέμματα ἑαυτῶν ἡμᾶς ἔτρεφον, πλὴν οὐ σώμασι σώματα βιαζόμενοι, καθάπερ ποιμένες κτήνη πληγῇ νέμοντες, ἀλλʼ ᾗ μάλιστα εὔστροφον ζῷον, ἐκ πρύμνης ἀπευθύνοντες, οἷον οἴακι πειθοῖ ψυχῆς ἐφαπτόμενοι κατὰ τὴν αὐτῶν διάνοιαν, οὕτως ἄγοντες τὸ θνητὸν πᾶν ἐκυβέρνων. ἄλλοι μὲν οὖν κατʼ ἄλλους τόπους κληρουχήσαντες θεῶν ἐκεῖνα ἐκόσμουν, Ἥφαιστος δὲ κοινὴν καὶ Ἀθηνᾶ φύσιν ἔχοντες, ἅμα μὲν ἀδελφὴν ἐκ ταὐτοῦ πατρός, ἅμα δὲ φιλοσοφίᾳ φιλοτεχνίᾳ τε ἐπὶ τὰ αὐτὰ ἐλθόντες, οὕτω μίαν ἄμφω λῆξιν τήνδε τὴν χώραν εἰλήχατον ὡς οἰκείαν καὶ πρόσφορον ἀρετῇ",
+          "pt": "'Outrora os deuses repartiram por sorteio toda a Terra conforme as regiões — não por contenda, pois não seria razoável que deuses ignorassem o que convém a cada um deles, nem que, sabendo o que cabe melhor a outros, tentassem apropriar-se disso por disputas. Recebendo por sortes da justiça o que lhes era caro, povoaram as regiões e, após povoá-las, alimentavam-nos como pastores aos rebanhos, como suas posses e crias — exceto que não forçavam corpos com corpos como pastores tangem o gado a golpes, mas, governando o vivente mais fácil de dirigir desde a popa, tocavam a alma com persuasão, como com um leme, segundo seu próprio pensamento, e assim guiavam todo o gênero mortal. Outros deuses, pois, sorteando outras regiões, ordenavam-nas; mas Hefesto e Atena, tendo natureza comum — tanto por serem irmãos do mesmo pai quanto por tenderem aos mesmos fins pelo amor à sabedoria e à arte —, receberam ambos em partilha esta mesma terra como própria e propícia à virtude...'",
+          "note": "A metáfora náutica do governo pela persuasão (*peithó*) — oposta à força bruta — espelha a cidade justa de *A República* e estabelece o contraste moral com a Atlântida."
+        }
+      ]
+    },
+    {
+      "id": "atenas-primordial",
+      "title": "A Atenas Primordial e Seus Guardiões",
+      "stephanus": "110c–110d",
+      "summary": "Crítias projeta no passado mítico de Atenas as instituições comunais dos guardiões de A República.",
+      "pairs": [
+        {
+          "stephanus": "110c–110d",
+          "speaker": "Crítias",
+          "original": "ὅσα σύννομα ζῷα θήλεα καὶ ὅσα ἄρρενα, τὴν προσήκουσαν ἀρετὴν ἑκάστῳ γένει πᾶν κοινῇ δυνατὸν ἐπιτηδεύειν πέφυκεν. ὤικει δὲ δὴ τότʼ ἐν τῇδε τῇ χώρᾳ τὰ μὲν ἄλλα ἔθνη τῶν πολιτῶν περὶ τὰς δημιουργίας ὄντα καὶ τὴν ἐκ τῆς γῆς τροφήν, τὸ δὲ μάχιμον ὑπʼ ἀνδρῶν θείων κατʼ ἀρχὰς ἀφορισθὲν ᾤκει χωρίς, πάντα εἰς τροφὴν καὶ παίδευσιν τὰ προσήκοντα ἔχον, ἴδιον μὲν αὐτῶν οὐδεὶς οὐδὲν κεκτημένος, ἅπαντα δὲ πάντων κοινὰ νομίζοντες αὑτῶν, πέρα δὲ ἱκανῆς τροφῆς οὐδὲν ἀξιοῦντες παρὰ τῶν ἄλλων δέχεσθαι πολιτῶν, καὶ πάντα δὴ τὰ χθὲς λεχθέντα ἐπιτηδεύματα ἐπιτηδεύοντες, ὅσα περὶ τῶν ὑποτεθέντων ἐρρήθη φυλάκων. καὶ δὴ καὶ τὸ περὶ τῆς χώρας ἡμῶν πιθανὸν καὶ ἀληθὲς ἐλέγετο, πρῶτον μὲν τοὺς ὅρους αὐτὴν ἐν τῷ τότʼ ἔχειν ἀφωρισμένους πρὸς τὸν Ἰσθμὸν καὶ τὸ κατὰ τὴν ἄλλην ἤπειρον μέχρι τοῦ",
+          "pt": "'...quanto aos animais gregários, fêmeas e machos, toda espécie tem por natureza a capacidade de praticar em comum a virtude que lhe é própria. Habitavam então nesta região os demais grupos de cidadãos dedicados aos ofícios e ao cultivo do alimento da terra; mas a classe guerreira, separada desde o princípio por homens divinos, morava à parte, dispondo de tudo o que convinha ao sustento e à educação, sem que nenhum deles possuísse nada em particular, considerando tudo comum a todos, e não aceitando receber dos demais cidadãos nada além do alimento suficiente — praticando tudo aquilo que ontem se expôs sobre os guardiões propostos em hipótese. E também era plausível e verdadeiro o que se dizia acerca de nossa terra: primeiro, que naquele tempo suas fronteiras se estendiam até o Istmo e pelo resto do continente até...'",
+          "note": "A Atenas arcaica funciona como encarnação histórica do modelo político da *República*: sobriedade, ausência de propriedade privada entre os guardiões e harmonia com o território."
+        }
+      ]
+    },
+    {
+      "id": "atlantida-aneis",
+      "title": "A Ilha da Atlântida e os Anéis de Posídon",
+      "stephanus": "113d–113e",
+      "summary": "A origem mítica da cidadela atlante: Posídon molda anéis alternados de terra e mar para proteger Clito.",
+      "pairs": [
+        {
+          "stephanus": "113d–113e",
+          "speaker": "Crítias",
+          "original": "γῆς ἀνδρῶν γεγονότων Εὐήνωρ μὲν ὄνομα, γυναικὶ δὲ συνοικῶν Λευκίππῃ· Κλειτὼ δὲ μονογενῆ θυγατέρα ἐγεννησάσθην. ἤδη δʼ εἰς ἀνδρὸς ὥραν ἡκούσης τῆς κόρης ἥ τε μήτηρ τελευτᾷ καὶ ὁ πατήρ, αὐτῆς δὲ εἰς ἐπιθυμίαν Ποσειδῶν ἐλθὼν συμμείγνυται, καὶ τὸν γήλοφον, ἐν ᾧ κατῴκιστο, ποιῶν εὐερκῆ περιρρήγνυσιν κύκλῳ, θαλάττης γῆς τε ἐναλλὰξ ἐλάττους μείζους τε περὶ ἀλλήλους ποιῶν τροχούς, δύο μὲν γῆς, θαλάττης δὲ τρεῖς οἷον τορνεύων ἐκ μέσης τῆς νήσου, πάντῃ ἴσον ἀφεστῶτας, ὥστε ἄβατον ἀνθρώποις εἶναι· πλοῖα γὰρ καὶ τὸ πλεῖν οὔπω τότε ἦν. αὐτὸς δὲ τήν τε ἐν μέσῳ νῆσον οἷα δὴ θεὸς εὐμαρῶς διεκόσμησεν, ὕδατα μὲν διττὰ ὑπὸ γῆς ἄνω πηγαῖα κομίσας, τὸ μὲν θερμόν, ψυχρὸν δὲ ἐκ κρήνης ἀπορρέον ἕτερον, τροφὴν δὲ παντοίαν καὶ ἱκανὴν ἐκ τῆς γῆς ἀναδιδούς. ΚΡΙ. παίδων δὲ ἀρρένων πέντε γενέσεις διδύμους γεννησάμενος ἐθρέψατο, καὶ τὴν νῆσον τὴν Ἀτλαντίδα πᾶσαν δέκα μέρη κατανείμας τῶν μὲν πρεσβυτάτων τῷ προτέρῳ",
+          "pt": "'...dentre os homens nascidos da terra, vivia um de nome Evenor, casado com Leucipa; geraram uma única filha, Clito. Quando a jovem já chegara à idade de casar, morreram-lhe a mãe e o pai; Posídon então, tomado de desejo por ela, uniu-se a ela e, querendo tornar bem fortificada a colina onde ela habitava, rompeu-a em círculo à volta, modelando anéis alternados de mar e terra, menores e maiores uns em torno dos outros — dois de terra e três de mar —, como que torneados desde o centro da ilha e sempre equidistantes, de modo a torná-la inacessível aos humanos, pois naquele tempo ainda não havia navios nem navegação. E ele mesmo, como deus, adornou com facilidade a ilha central, fazendo brotar do subsolo duas fontes de água, uma quente e outra fria escorrendo de uma nascente, e fazendo nascer da terra alimento variado e abundante. CRÍTIAS: Gerou cinco pares de filhos gêmeos, criou-os e, dividindo toda a ilha da Atlântida em dez partes, deu ao mais velho do primeiro par...'",
+          "note": "A engenharia geométrica dos anéis concêntricos de Posídon — fonte literária de toda a tradição ocidental sobre a Atlântida — destaca o caráter monumental e artificial do poder atlante."
+        }
+      ]
+    },
+    {
+      "id": "hybris-zeus",
+      "title": "A Queda por Hýbris e o Conselho de Zeus",
+      "stephanus": "121a–121c",
+      "summary": "Enquanto o elemento divino prevaleceu, os atlantes desprezavam a luxúria; quando a ambição venceu, Zeus convocou os deuses.",
+      "pairs": [
+        {
+          "stephanus": "121a–121c",
+          "speaker": "Crítias",
+          "original": "τὰ παρόντα καὶ ῥᾳδίως ἔφερον οἷον ἄχθος τὸν τοῦ χρυσοῦ τε καὶ τῶν ἄλλων κτημάτων ὄγκον, ἀλλʼ οὐ μεθύοντες ὑπὸ τρυφῆς διὰ πλοῦτον ἀκράτορες αὑτῶν ὄντες ἐσφάλλοντο, νήφοντες δὲ ὀξὺ καθεώρων ὅτι καὶ ταῦτα πάντα ἐκ φιλίας τῆς κοινῆς μετʼ ἀρετῆς αὐξάνεται, τῇ δὲ τούτων σπουδῇ καὶ τιμῇ φθίνει ταῦτά τε αὐτὰ κἀκείνη συναπόλλυται τούτοις. ἐκ δὴ λογισμοῦ τε τοιούτου καὶ φύσεως θείας παραμενούσης πάντʼ αὐτοῖς ηὐξήθη ἃ πρὶν διήλθομεν. ἐπεὶ δʼ ἡ τοῦ θεοῦ μὲν μοῖρα ἐξίτηλος ἐγίγνετο ἐν αὐτοῖς πολλῷ τῷ θνητῷ καὶ πολλάκις ἀνακεραννυμένη, τὸ δὲ ἀνθρώπινον ἦθος ἐπεκράτει, τότε ἤδη τὰ παρόντα φέρειν ἀδυνατοῦντες ἠσχημόνουν, καὶ τῷ δυναμένῳ μὲν ὁρᾶν αἰσχροὶ κατεφαίνοντο, τὰ κάλλιστα ἀπὸ τῶν τιμιωτάτων ἀπολλύντες, τοῖς δὲ ἀδυνατοῦσιν ἀληθινὸν πρὸς εὐδαιμονίαν βίον ὁρᾶν τότε δὴ μάλιστα πάγκαλοι μακάριοί τε ἐδοξάζοντο εἶναι, πλεονεξίας ἀδίκου καὶ δυνάμεως ἐμπιμπλάμενοι. θεὸς δὲ ὁ θεῶν Ζεὺς ἐν νόμοις βασιλεύων, ἅτε δυνάμενος καθορᾶν τὰ τοιαῦτα, ἐννοήσας γένος ἐπιεικὲς ἀθλίως διατιθέμενον, δίκην αὐτοῖς ἐπιθεῖναι βουληθείς, ἵνα γένοιντο ἐμμελέστεροι σωφρονισθέντες, συνήγειρεν θεοὺς πάντας εἰς τὴν τιμιωτάτην αὐτῶν οἴκησιν, ἣ δὴ κατὰ μέσον παντὸς τοῦ κόσμου βεβηκυῖα καθορᾷ πάντα ὅσα γενέσεως μετείληφεν, καὶ συναγείρας εἶπεν—",
+          "pt": "'...suportavam com facilidade a massa de ouro e de outras posses como se fosse um peso; e, não embriagados pelo luxo nem perdendo o autodomínio por causa da riqueza, não tropeçavam, mas sóbrios percebiam com agudeza que até todas essas coisas crescem a partir da amizade comum acompanhada de virtude, enquanto pelo zelo e honra excessivos dedicados às riquezas elas próprias definham e a virtude perece junto com elas. Por força desse discernimento e da permanência da natureza divina, cresceram entre eles todos os bens que antes descrevemos. Quando, porém, a porção divina neles se foi extinguindo, mesclada repetidas vezes a muito elemento mortal, e o caráter humano prevaleceu, já incapazes de suportar a prosperidade presente, tornaram-se desmesurados: aos olhos de quem sabia ver, pareciam vergonhosos por perderem os bens mais belos dentre os mais valiosos; mas aos incapazes de discernir a vida verdadeira para a felicidade, justamente então pareciam sumamente belos e venturosos, inchados de ganância injusta e poder. Então Zeus, deus dos deuses, que reina segundo as leis e é capaz de contemplar tais coisas, vendo uma estirpe outrora nobre em estado miserável e querendo impor-lhes um castigo para que, disciplinados, se tornassem mais harmoniosos, reuniu todos os deuses em sua morada mais venerável — situada no centro de todo o universo e de onde se observa tudo quanto participa do devir — e, tendo-os reunido, falou—'",
+          "note": "O *Crítias* termina exatamente nesse travessão célebre (*'e, tendo-os reunido, falou—'*). Como advertência ética e política, o texto mostra que a queda de um império começa por dentro, quando a ganância (*pleonexía*) sufoca a virtude."
+        }
+      ]
+    }
+  ]
+}

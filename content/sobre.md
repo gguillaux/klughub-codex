@@ -34,7 +34,7 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 
 | Filósofo | Obras | Idioma Original | Status |
 | --- | --- | --- | --- |
-| Platão | *Apologia* ★, *O Banquete* ★, *Fedro* ★, *A República* ★ | Grego Antigo | Publicada |
+| Platão | *Apologia* ★, *O Banquete* ★, *Fedro* ★, *A República* ★, *Protágoras*, *Crátilo*, *Parmênides*, *Teeteto*, *Timeu*, *Crítias* | Grego Antigo | Publicada |
 | Friedrich Nietzsche | *O Nascimento da Tragédia* ★, *Humano, Demasiado Humano* ★, *Assim Falou Zaratustra* ★, *Além do Bem e do Mal* ★, *Genealogia da Moral* ★, *Ecce Homo* ★ | Alemão | Publicada |
 | Henri Bergson | *Matéria e Memória* (1896) ★, *O Riso* (1900) ★, *A Evolução Criadora* (1907) ★ | Francês | Publicada |
 | Friedrich Schleiermacher | *Hermenêutica e Métodos de Tradução* (1813/1838, trechos), *Sobre a Religião* (1799) ★, *Monólogos* (1800) ★ | Alemão | Publicada |
