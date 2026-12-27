@@ -620,7 +620,7 @@
       "bilingualPath": "./data/bilingual/humano-demasiado-humano.json",
       "sourcePath": "./data/sources/humano-demasiado-humano.json",
       "translationPath": "./data/translations/humano-demasiado-humano.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Química dos Conceitos e Sentimentos",
@@ -1121,7 +1121,7 @@
       "bilingualPath": "./data/bilingual/a-evolucao-criadora.json",
       "sourcePath": "./data/sources/a-evolucao-criadora.json",
       "translationPath": "./data/translations/a-evolucao-criadora.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Existir é Mudar e Criar a Si Mesmo",
@@ -1784,7 +1784,7 @@
       "bilingualPath": "./data/bilingual/tratado-teologico-politico.json",
       "sourcePath": "./data/sources/tratado-teologico-politico.json",
       "translationPath": "./data/translations/tratado-teologico-politico.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Raiz da Superstição",
@@ -2056,7 +2056,7 @@
       "bilingualPath": "./data/bilingual/ensaios-livro-2.json",
       "sourcePath": "./data/sources/ensaios-livro-2.json",
       "translationPath": "./data/translations/ensaios-livro-2.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Que sçay-je?",
@@ -2114,7 +2114,7 @@
       "bilingualPath": "./data/bilingual/ensaios-livro-3.json",
       "sourcePath": "./data/sources/ensaios-livro-3.json",
       "translationPath": "./data/translations/ensaios-livro-3.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Pinto a passagem",
