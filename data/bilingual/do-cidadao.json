@@ -1,0 +1,43 @@
+{
+  "slug": "do-cidadao",
+  "titlePt": "Do Cidadão",
+  "subtitle": "Edição Bilíngue Comentada — Inglês (Domínio Público) + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://en.wikisource.org/wiki/Philosophicall_Rudiments_Concerning_Government_and_Society",
+  "originalSourceLabel": "Inglês (Wikisource EN · 1642/1651)",
+  "originalLicense": "Domínio Público · Wikisource EN",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "prefacio-de-cive",
+      "title": "Prefácio: O Propósito da Ciência Civil",
+      "stephanus": "Author's Preface",
+      "summary": "Os três planos de dever: como seres humanos, súditos e cristãos.",
+      "pairs": [
+        {
+          "stephanus": "Prefácio",
+          "speaker": "Hobbes",
+          "original": "Reader, I promise thee here such things, which ordinarily promised, doe seeme to challenge the greatest attention, and I lay them here before thine eyes, whether thou regard the dignity or profit of the matter treated of, or the right method of handling it, or the honest motive, and good advice to undertake it, or lastly the moderation of the Authour.",
+          "pt": "Leitor, prometo-te aqui coisas que, habitualmente prometidas, parecem reclamar a máxima atenção; e coloco-as diante de teus olhos, quer consideres a dignidade ou a utilidade do assunto tratado, quer o método reto de abordá-lo, quer o motivo honesto e o bom conselho ao empreendê-lo, quer, por fim, a moderação do autor.",
+          "note": "Versão inglesa histórica de *De Cive*, obra inaugural do [[contrato-social|contratualismo moderno]]."
+        }
+      ]
+    },
+    {
+      "id": "guerra-de-todos",
+      "title": "Guerra de Todos contra Todos",
+      "stephanus": "Chapter I, §12",
+      "summary": "A definição precisa de guerra e paz fora da sociedade civil.",
+      "pairs": [
+        {
+          "stephanus": "Cap. I, §12",
+          "speaker": "Hobbes",
+          "original": "a meer War, and that not simply, but a War of all men, against all men; for what is WAR, but that same time in which the will of contesting by force, is fully declar'd either by Words, or Deeds? The time remaining, is termed PEACE.",
+          "pt": "uma mera guerra — e não simplesmente isso, mas uma guerra de todos os homens contra todos os homens; pois o que é a GUERRA senão aquele tempo em que a vontade de disputar pela força está plenamente declarada, seja por palavras, seja por atos? O tempo restante chama-se PAZ.",
+          "note": "A definição hobbesiana de [[bellum-omnium|guerra]]: não é só o combate ativo, mas a disposição declarada ao confronto na ausência de lei comum."
+        }
+      ]
+    }
+  ]
+}

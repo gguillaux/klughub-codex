@@ -1,0 +1,58 @@
+{
+  "slug": "investigacao-entendimento-humano",
+  "titlePt": "Investigação sobre o Entendimento Humano",
+  "subtitle": "Edição Bilíngue Comentada — Inglês (Domínio Público) + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/9662",
+  "originalSourceLabel": "Inglês (Project Gutenberg #9662 · 1748)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "impressoes-e-ideias",
+      "title": "Impressões e Ideias",
+      "stephanus": "Section II, §12",
+      "summary": "A distinção entre percepções vívidas e suas cópias mentais.",
+      "pairs": [
+        {
+          "stephanus": "Seção II, §12",
+          "speaker": "Hume",
+          "original": "Here therefore we may divide all the perceptions of the mind into two classes or species, which are distinguished by their different degrees of force and vivacity. The less forcible and lively are commonly denominated _Thoughts_ or _Ideas_.",
+          "pt": "Aqui, portanto, podemos dividir todas as percepções da mente em duas classes ou espécies, que se distinguem por seus diferentes graus de força e vivacidade. As menos fortes e vivas são comumente denominadas Pensamentos ou Ideias.",
+          "note": "Ponto de partida da teoria empirista das [[impressoes-e-ideias|impressões e ideias]]."
+        }
+      ]
+    },
+    {
+      "id": "forquilha-de-hume",
+      "title": "A Forquilha de Hume",
+      "stephanus": "Section IV, Parte I",
+      "summary": "Relações de Ideias vs. Questões de Fato.",
+      "pairs": [
+        {
+          "stephanus": "Seção IV, Parte I",
+          "speaker": "Hume",
+          "original": "All the objects of human reason or enquiry may naturally be divided into two kinds, to wit, _Relations of Ideas_, and _Matters of Fact_. Of the first kind are the sciences of Geometry, Algebra, and Arithmetic;",
+          "pt": "Todos os objetos da razão ou investigação humana podem ser naturalmente divididos em duas espécies, a saber: Relações de Ideias e Questões de Fato. Da primeira espécie são as ciências da Geometria, da Álgebra e da Aritmética;",
+          "note": "A célebre [[forquilha-de-hume|Forquilha de Hume]] separa lógica/matemática de conhecimento empírico."
+        }
+      ]
+    },
+    {
+      "id": "habito-guia-da-vida",
+      "title": "O Hábito como Grande Guia da Vida",
+      "stephanus": "Section V, Parte I",
+      "summary": "Por que esperamos que o futuro se assemelhe ao passado.",
+      "pairs": [
+        {
+          "stephanus": "Seção V, Parte I",
+          "speaker": "Hume",
+          "original": "Custom, then, is the great guide of human life. It is that principle alone which renders our experience useful to us, and makes us expect, for the future, a similar train of events with those which have appeared in the past.",
+          "pt": "O costume, portanto, é o grande guia da vida humana. É esse princípio sozinho que torna a nossa experiência útil para nós e nos faz esperar, para o futuro, uma série de eventos semelhante àqueles que apareceram no passado.",
+          "note": "A solução psicológica de Hume para o [[problema-da-inducao|problema da indução]]: o [[habito-hume|hábito]]."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "slug": "carta-acerca-da-tolerancia",
+  "titlePt": "Carta acerca da Tolerância",
+  "subtitle": "Edição Bilíngue Comentada — Inglês (Domínio Público) + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration",
+  "originalSourceLabel": "Inglês (Wikisource EN · 1689)",
+  "originalLicense": "Domínio Público · Wikisource EN",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "separacao-igreja-estado",
+      "title": "O Fim Civil da República",
+      "stephanus": "Parte I",
+      "summary": "A fronteira precisa entre os bens civis e a consciência religiosa.",
+      "pairs": [
+        {
+          "stephanus": "Parte I",
+          "speaker": "Locke",
+          "original": "The commonwealth seems to me to be a society of men constituted only for the procuring, preserving, and advancing their own civil interests.\n\nCivil interests I call life, liberty, health, and indolency of body; and the possession of outward things, such as money, lands, houses, furniture, and the like.",
+          "pt": "A república parece-me ser uma sociedade de homens constituída unicamente para procurar, preservar e promover seus próprios interesses civis.\n\nPor interesses civis designo a vida, a liberdade, a saúde e a ausência de dor corporal; e a posse de coisas externas, como dinheiro, terras, casas, mobiliário e semelhantes.",
+          "note": "Base da [[tolerancia-civil|tolerância civil]] moderna — em sintonia direta com o *TTP* de Spinoza."
+        }
+      ]
+    }
+  ]
+}

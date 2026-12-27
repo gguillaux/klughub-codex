@@ -197,45 +197,17 @@
       "greekName": "English · Leviathan & Contract",
       "dates": "1588–1679",
       "origin": "Malmesbury / Londres, Inglaterra",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Filosofia Moderna · Contratualismo",
       "languageLabel": "Inglês",
       "languageCode": "en",
-      "plannedLabel": "Pipeline · Contratualismo Moderno (EN)",
       "summary": "Fundador do contratualismo moderno e da ciência política secular. No pipeline com Leviatã, Do Cidadão e Os Elementos da Lei Natural e Política em domínio público.",
       "homeSummary": "Estado de natureza, contrato social e soberania no nascimento da filosofia política moderna.",
-      "worksCount": 0,
+      "worksCount": 2,
       "contentPath": "./content/filosofos/hobbes.md",
       "accent": "#5c4742",
       "quote": "O homem é o lobo do homem.",
-      "quoteSource": "De Cive, Epístola Dedicatória (1642)",
-      "plannedWorks": [
-        {
-          "title": "Leviatã",
-          "originalTitle": "Leviathan",
-          "year": "1651",
-          "gutenbergId": 3207,
-          "sourceLabel": "Inglês (Project Gutenberg #3207 · Domínio Público)",
-          "summary": "A obra-prima sobre estado de natureza, leis naturais, contrato social e soberania indivisível.",
-          "onChannel": false
-        },
-        {
-          "title": "Do Cidadão",
-          "originalTitle": "De Cive",
-          "year": "1642",
-          "sourceLabel": "Latim / Inglês (Domínio Público · Wikisource)",
-          "summary": "Exposição sistemática e concisa da liberdade, do poder soberano e da relação entre política e religião.",
-          "onChannel": false
-        },
-        {
-          "title": "Os Elementos da Lei Natural e Política",
-          "originalTitle": "The Elements of Law, Natural and Politic",
-          "year": "1640",
-          "sourceLabel": "Inglês (Domínio Público · Wikisource EN)",
-          "summary": "Primeira formulação da psicologia mecanicista e do argumento contratualista hobbesiano.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "De Cive, Epístola Dedicatória (1642)"
     },
     {
       "slug": "locke",
@@ -243,45 +215,17 @@
       "greekName": "English · Tabula Rasa & Liberty",
       "dates": "1632–1704",
       "origin": "Wrington / Londres, Inglaterra",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Filosofia Moderna · Empirismo & Liberalismo",
       "languageLabel": "Inglês",
       "languageCode": "en",
-      "plannedLabel": "Pipeline · Empirismo & Liberalismo (EN)",
       "summary": "Pilar do empirismo britânico e do liberalismo constitucional. No pipeline com Segundo Tratado sobre o Governo Civil, Ensaio acerca do Entendimento Humano e Carta acerca da Tolerância.",
       "homeSummary": "Tábula rasa, direitos naturais, separação de poderes e tolerância civil em domínio público.",
-      "worksCount": 0,
+      "worksCount": 3,
       "contentPath": "./content/filosofos/locke.md",
       "accent": "#2e6b8a",
       "quote": "Onde não há lei, não há liberdade.",
-      "quoteSource": "Segundo Tratado sobre o Governo Civil, §57 (1689)",
-      "plannedWorks": [
-        {
-          "title": "Segundo Tratado sobre o Governo Civil",
-          "originalTitle": "Two Treatises of Government",
-          "year": "1689",
-          "gutenbergId": 7370,
-          "sourceLabel": "Inglês (Project Gutenberg #7370 · Domínio Público)",
-          "summary": "Direitos naturais à vida, liberdade e propriedade, consentimento político e direito de resistência.",
-          "onChannel": false
-        },
-        {
-          "title": "Ensaio acerca do Entendimento Humano",
-          "originalTitle": "An Essay Concerning Human Understanding",
-          "year": "1689",
-          "sourceLabel": "Inglês (Project Gutenberg #10615 / #10616 · Domínio Público)",
-          "summary": "Crítica às ideias inatas, mente como tábula rasa, qualidades primárias/secundárias e identidade pessoal.",
-          "onChannel": false
-        },
-        {
-          "title": "Carta acerca da Tolerância",
-          "originalTitle": "A Letter Concerning Toleration",
-          "year": "1689",
-          "sourceLabel": "Inglês (Domínio Público · Wikisource EN)",
-          "summary": "Defesa clássica da separação entre Igreja e Estado e da liberdade religiosa civil.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "Segundo Tratado sobre o Governo Civil, §57 (1689)"
     },
     {
       "slug": "hume",
@@ -289,56 +233,17 @@
       "greekName": "English · Custom & Skepticism",
       "dates": "1711–1776",
       "origin": "Edimburgo, Escócia",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Iluminismo Escocês · Empirismo Cético",
       "languageLabel": "Inglês",
       "languageCode": "en",
-      "plannedLabel": "Pipeline · Empirismo Cético (EN)",
       "summary": "Ápice do empirismo britânico e do Iluminismo escocês. No pipeline com as duas Investigações, o Tratado da Natureza Humana e os Diálogos sobre a Religião Natural.",
       "homeSummary": "Causalidade, problema da indução, Forquilha de Hume, ceticismo mitigado e ética dos sentimentos.",
-      "worksCount": 0,
+      "worksCount": 3,
       "contentPath": "./content/filosofos/hume.md",
       "accent": "#7d4e57",
       "quote": "A razão é, e só deve ser, escrava das paixões.",
-      "quoteSource": "Tratado da Natureza Humana, Livro II, III, 3 (1739)",
-      "plannedWorks": [
-        {
-          "title": "Investigação sobre o Entendimento Humano",
-          "originalTitle": "An Enquiry Concerning Human Understanding",
-          "year": "1748",
-          "gutenbergId": 9662,
-          "sourceLabel": "Inglês (Project Gutenberg #9662 · Domínio Público)",
-          "summary": "Impressões e ideias, Forquilha de Hume, problema da indução, hábito e crítica aos milagres.",
-          "onChannel": false
-        },
-        {
-          "title": "Tratado da Natureza Humana",
-          "originalTitle": "A Treatise of Human Nature",
-          "year": "1739–1740",
-          "gutenbergId": 4705,
-          "sourceLabel": "Inglês (Project Gutenberg #4705 · Domínio Público)",
-          "summary": "Obra monumental sobre entendimento, identidade pessoal (bundle theory), paixões e moral.",
-          "onChannel": false
-        },
-        {
-          "title": "Investigação sobre os Princípios da Moral",
-          "originalTitle": "An Enquiry Concerning the Principles of Morals",
-          "year": "1751",
-          "gutenbergId": 4320,
-          "sourceLabel": "Inglês (Project Gutenberg #4320 · Domínio Público)",
-          "summary": "A fundamentação da ética na simpatia, na benevolência e na utilidade social.",
-          "onChannel": false
-        },
-        {
-          "title": "Diálogos sobre a Religião Natural",
-          "originalTitle": "Dialogues Concerning Natural Religion",
-          "year": "1779",
-          "gutenbergId": 4583,
-          "sourceLabel": "Inglês (Project Gutenberg #4583 · Domínio Público)",
-          "summary": "Crítica incisiva ao argumento do desígnio e discussão clássica sobre o problema do mal.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "Tratado da Natureza Humana, Livro II, III, 3 (1739)"
     },
     {
       "slug": "maquiavel",
@@ -346,44 +251,17 @@
       "greekName": "Italiano · Virtù & Fortuna",
       "dates": "1469–1527",
       "origin": "Florença, Itália",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Renascimento · Filosofia Política",
       "languageLabel": "Italiano",
       "languageCode": "it",
-      "plannedLabel": "Pipeline · Realismo Político (IT)",
       "summary": "Fundador do realismo político moderno e pensador da liberdade republicana. No pipeline com O Príncipe, Discursos sobre a Primeira Década de Tito Lívio e A Arte da Guerra (Wikisource IT).",
       "homeSummary": "Virtù, fortuna, realismo político e conflito republicano no Renascimento italiano.",
-      "worksCount": 0,
+      "worksCount": 2,
       "contentPath": "./content/filosofos/maquiavel.md",
       "accent": "#8f2d2d",
       "quote": "É mais seguro ser temido do que amado, quando se tem de faltar a uma das duas coisas.",
-      "quoteSource": "O Príncipe, Cap. XVII (1513)",
-      "plannedWorks": [
-        {
-          "title": "O Príncipe",
-          "originalTitle": "Il Principe",
-          "year": "1513/1532",
-          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
-          "summary": "Anatomia da conquista e manutenção do poder, virtù × fortuna e a verdade efetiva da política.",
-          "onChannel": false
-        },
-        {
-          "title": "Discursos sobre a Primeira Década de Tito Lívio",
-          "originalTitle": "Discorsi sopra la prima deca di Tito Livio",
-          "year": "1531",
-          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
-          "summary": "Grande tratado republicano sobre leis, instituições mistas, conflito cívico e liberdade.",
-          "onChannel": false
-        },
-        {
-          "title": "A Arte da Guerra",
-          "originalTitle": "Dell'arte della guerra",
-          "year": "1521",
-          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
-          "summary": "Diálogo estratégico sobre milícias cívicas, disciplina e soberania política.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "O Príncipe, Cap. XVII (1513)"
     },
     {
       "slug": "galileu",
@@ -391,52 +269,17 @@
       "greekName": "Italiano / Latim · Il Saggiatore",
       "dates": "1564–1642",
       "origin": "Pisa / Florença, Itália",
-      "status": "coming_soon",
+      "status": "active",
       "era": "Revolução Científica · Filosofia Natural",
       "languageLabel": "Italiano / Latim",
       "languageCode": "it",
-      "plannedLabel": "Pipeline · Revolução Científica (IT / LA)",
       "summary": "Pioneiro do método científico experimental e da matematização da natureza. No pipeline com O Mensageiro das Estrelas, O Ensaiador, Diálogo sobre os Dois Máximos Sistemas do Mundo e Duas Novas Ciências.",
       "homeSummary": "Observação telescópica, método experimental e o livro da natureza escrito em linguagem matemática.",
-      "worksCount": 0,
+      "worksCount": 2,
       "contentPath": "./content/filosofos/galileu.md",
       "accent": "#2a5c8a",
       "quote": "O livro da natureza está escrito em linguagem matemática.",
-      "quoteSource": "O Ensaiador (1623)",
-      "plannedWorks": [
-        {
-          "title": "O Mensageiro das Estrelas",
-          "originalTitle": "Sidereus Nuncius",
-          "year": "1610",
-          "sourceLabel": "Latim (Wikisource LA · Domínio Público)",
-          "summary": "Primeiro relato telescópico das montanhas da Lua, das luas de Júpiter e da Via Láctea.",
-          "onChannel": false
-        },
-        {
-          "title": "O Ensaiador",
-          "originalTitle": "Il Saggiatore",
-          "year": "1623",
-          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
-          "summary": "Manifesto do método científico moderno e crítica ao argumento de autoridade.",
-          "onChannel": false
-        },
-        {
-          "title": "Diálogo sobre os Dois Máximos Sistemas do Mundo",
-          "originalTitle": "Dialogo sopra i due massimi sistemi del mondo",
-          "year": "1632",
-          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
-          "summary": "Célebre debate entre o modelo geocêntrico (Ptolomeu) e o heliocêntrico (Copérnico).",
-          "onChannel": false
-        },
-        {
-          "title": "Discursos e Demonstrações Matemáticas acerca de Duas Novas Ciências",
-          "originalTitle": "Discorsi e dimostrazioni matematiche",
-          "year": "1638",
-          "sourceLabel": "Italiano / Latim (Wikisource IT · Domínio Público)",
-          "summary": "Fundação da mecânica moderna, da cinemática e da análise matemática da queda dos corpos.",
-          "onChannel": false
-        }
-      ]
+      "quoteSource": "O Ensaiador (1623)"
     }
   ],
   "works": [
@@ -2590,6 +2433,697 @@
       "originalTextLabel": "Original em francês (Wikisource)",
       "youtubeVideos": [],
       "channelSearchQuery": "Descartes As Paixões da Alma"
+    },
+    {
+      "slug": "leviata",
+      "philosopher": "hobbes",
+      "order": 1,
+      "title": "Leviatã",
+      "greekTitle": "Leviathan",
+      "englishTitle": "Leviathan",
+      "period": "Contratualismo Moderno",
+      "date": "1651",
+      "structureLabel": "Introdução + 4 Partes",
+      "readTimeMinutes": 120,
+      "difficulty": "Intermediário",
+      "summary": "A obra-prima política de Hobbes: estado de natureza, leis naturais, contrato social e o soberano mortal que garante a paz civil.",
+      "themes": [
+        "Política",
+        "Contrato Social",
+        "Estado",
+        "Segurança"
+      ],
+      "keyConcepts": [
+        "leviata",
+        "estado-de-natureza",
+        "bellum-omnium",
+        "contrato-social",
+        "soberania-hobbes"
+      ],
+      "diagrams": [
+        "hobbes-leviathan"
+      ],
+      "contentPath": "./content/obras/leviata.md",
+      "bilingualPath": "./data/bilingual/leviata.json",
+      "sourcePath": "./data/sources/leviata.json",
+      "translationPath": "./data/translations/leviata.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Estado de Natureza",
+          "stephanus": "Parte I, XIII",
+          "tab": "leitura",
+          "snippet": "Vida solitária, pobre, sórdida, embrutecida e curta.",
+          "sectionId": "estado-de-natureza"
+        },
+        {
+          "title": "Pactos sem a Espada",
+          "stephanus": "Parte II, XVII",
+          "tab": "leitura",
+          "snippet": "Por que a cooperação exige soberania comum.",
+          "sectionId": "pactos-sem-espada"
+        }
+      ],
+      "gutenbergId": 3207,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/3207",
+      "sourceBadge": "Gutenberg #3207 (EN)",
+      "wordCountEn": 211919,
+      "accent": "#5c4742",
+      "authorName": "Thomas Hobbes",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/3207",
+      "originalTextLabel": "Original em inglês (Gutenberg)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Thomas Hobbes Leviatã"
+    },
+    {
+      "slug": "do-cidadao",
+      "philosopher": "hobbes",
+      "order": 2,
+      "title": "Do Cidadão",
+      "greekTitle": "De Cive",
+      "englishTitle": "Philosophicall Rudiments",
+      "period": "Contratualismo Moderno",
+      "date": "1642 / 1651",
+      "structureLabel": "Prefácio + 18 Capítulos",
+      "readTimeMinutes": 75,
+      "difficulty": "Intermediário",
+      "summary": "Exposição concisa e geométrica de Libertas, Imperium e Religio — onde surge a célebre máxima “o homem é o lobo do homem”.",
+      "themes": [
+        "Política",
+        "Guerra e Paz",
+        "Soberania",
+        "Lei Natural"
+      ],
+      "keyConcepts": [
+        "bellum-omnium",
+        "estado-de-natureza",
+        "contrato-social",
+        "direito-natural-hobbes"
+      ],
+      "diagrams": [
+        "hobbes-leviathan"
+      ],
+      "contentPath": "./content/obras/do-cidadao.md",
+      "bilingualPath": "./data/bilingual/do-cidadao.json",
+      "sourcePath": "./data/sources/do-cidadao.json",
+      "translationPath": "./data/translations/do-cidadao.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Prefácio",
+          "stephanus": "Author's Preface",
+          "tab": "leitura",
+          "snippet": "O método da ciência civil em Hobbes.",
+          "sectionId": "prefacio-de-cive"
+        },
+        {
+          "title": "Guerra de Todos contra Todos",
+          "stephanus": "Cap. I, §12",
+          "tab": "leitura",
+          "snippet": "Definição exata de guerra e paz.",
+          "sectionId": "guerra-de-todos"
+        }
+      ],
+      "sourceBadge": "Wikisource (EN)",
+      "wordCountEn": 91408,
+      "accent": "#6b534d",
+      "authorName": "Thomas Hobbes",
+      "originalTextUrl": "https://en.wikisource.org/wiki/Philosophicall_Rudiments_Concerning_Government_and_Society",
+      "originalTextLabel": "Original em inglês (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Thomas Hobbes Do Cidadão De Cive"
+    },
+    {
+      "slug": "segundo-tratado-sobre-o-governo",
+      "philosopher": "locke",
+      "order": 1,
+      "title": "Segundo Tratado sobre o Governo Civil",
+      "greekTitle": "Second Treatise of Government",
+      "englishTitle": "Second Treatise of Government",
+      "period": "Liberalismo Constitucional",
+      "date": "1689",
+      "structureLabel": "19 Capítulos",
+      "readTimeMinutes": 70,
+      "difficulty": "Introdutório",
+      "summary": "Direitos naturais à vida, liberdade e propriedade, separação de poderes, consentimento político e direito de resistência à tirania.",
+      "themes": [
+        "Liberalismo",
+        "Direitos Naturais",
+        "Política",
+        "Propriedade"
+      ],
+      "keyConcepts": [
+        "direitos-naturais",
+        "consentimento-politico",
+        "estado-de-natureza",
+        "contrato-social"
+      ],
+      "diagrams": [
+        "locke-empiricism"
+      ],
+      "contentPath": "./content/obras/segundo-tratado-sobre-o-governo.md",
+      "bilingualPath": "./data/bilingual/segundo-tratado-sobre-o-governo.json",
+      "sourcePath": "./data/sources/segundo-tratado-sobre-o-governo.json",
+      "translationPath": "./data/translations/segundo-tratado-sobre-o-governo.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Propriedade e Trabalho",
+          "stephanus": "Cap. V, §27",
+          "tab": "leitura",
+          "snippet": "Como o trabalho fundamenta a propriedade.",
+          "sectionId": "propriedade-e-trabalho"
+        },
+        {
+          "title": "Lei e Liberdade",
+          "stephanus": "Cap. VI, §57",
+          "tab": "leitura",
+          "snippet": "Onde não há lei, não há liberdade.",
+          "sectionId": "lei-e-liberdade"
+        }
+      ],
+      "gutenbergId": 7370,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/7370",
+      "sourceBadge": "Gutenberg #7370 (EN)",
+      "wordCountEn": 55468,
+      "accent": "#2e6b8a",
+      "authorName": "John Locke",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/7370",
+      "originalTextLabel": "Original em inglês (Gutenberg)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "John Locke Segundo Tratado Governo"
+    },
+    {
+      "slug": "ensaio-entendimento-humano",
+      "philosopher": "locke",
+      "order": 2,
+      "title": "Ensaio acerca do Entendimento Humano",
+      "greekTitle": "An Essay Concerning Human Understanding",
+      "englishTitle": "Essay Concerning Human Understanding",
+      "period": "Empirismo Moderno",
+      "date": "1689",
+      "structureLabel": "4 Livros",
+      "readTimeMinutes": 130,
+      "difficulty": "Avançado",
+      "summary": "A grande investigação empirista sobre a mente como tábula rasa, sensação e reflexão, qualidades primárias/secundárias e identidade pessoal.",
+      "themes": [
+        "Epistemologia",
+        "Empirismo",
+        "Linguagem",
+        "Identidade"
+      ],
+      "keyConcepts": [
+        "tabula-rasa",
+        "qualidades-primarias-secundarias",
+        "identidade-pessoal-locke"
+      ],
+      "diagrams": [
+        "locke-empiricism"
+      ],
+      "contentPath": "./content/obras/ensaio-entendimento-humano.md",
+      "bilingualPath": "./data/bilingual/ensaio-entendimento-humano.json",
+      "sourcePath": "./data/sources/ensaio-entendimento-humano.json",
+      "translationPath": "./data/translations/ensaio-entendimento-humano.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Qualidades Primárias",
+          "stephanus": "Livro II, VIII, §9",
+          "tab": "leitura",
+          "snippet": "Solidez, extensão, movimento e figura.",
+          "sectionId": "qualidades-primarias"
+        }
+      ],
+      "gutenbergId": 10615,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/10615",
+      "sourceBadge": "Gutenberg #10615/#10616",
+      "wordCountEn": 267846,
+      "accent": "#255a75",
+      "authorName": "John Locke",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/10615",
+      "originalTextLabel": "Original em inglês (Gutenberg)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "John Locke Ensaio Entendimento Humano"
+    },
+    {
+      "slug": "carta-acerca-da-tolerancia",
+      "philosopher": "locke",
+      "order": 3,
+      "title": "Carta acerca da Tolerância",
+      "greekTitle": "A Letter Concerning Toleration",
+      "englishTitle": "A Letter Concerning Toleration",
+      "period": "Liberalismo & Tolerância",
+      "date": "1689",
+      "structureLabel": "4 Partes",
+      "readTimeMinutes": 40,
+      "difficulty": "Introdutório",
+      "summary": "Defesa clássica da separação entre Igreja e Estado e da inutilidade da coerção estatal sobre a consciência religiosa.",
+      "themes": [
+        "Tolerância",
+        "Liberdade",
+        "Religião",
+        "Estado"
+      ],
+      "keyConcepts": [
+        "tolerancia-civil",
+        "direitos-naturais",
+        "consentimento-politico"
+      ],
+      "diagrams": [
+        "locke-empiricism"
+      ],
+      "contentPath": "./content/obras/carta-acerca-da-tolerancia.md",
+      "bilingualPath": "./data/bilingual/carta-acerca-da-tolerancia.json",
+      "sourcePath": "./data/sources/carta-acerca-da-tolerancia.json",
+      "translationPath": "./data/translations/carta-acerca-da-tolerancia.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O Fim Civil da República",
+          "stephanus": "Parte I",
+          "tab": "leitura",
+          "snippet": "Bens civis × salvação da alma.",
+          "sectionId": "separacao-igreja-estado"
+        }
+      ],
+      "sourceBadge": "Wikisource (EN)",
+      "wordCountEn": 19889,
+      "accent": "#377796",
+      "authorName": "John Locke",
+      "originalTextUrl": "https://en.wikisource.org/wiki/A_Letter_Concerning_Toleration",
+      "originalTextLabel": "Original em inglês (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "John Locke Carta Tolerância"
+    },
+    {
+      "slug": "investigacao-entendimento-humano",
+      "philosopher": "hume",
+      "order": 1,
+      "title": "Investigação sobre o Entendimento Humano",
+      "greekTitle": "An Enquiry Concerning Human Understanding",
+      "englishTitle": "Enquiry Concerning Human Understanding",
+      "period": "Empirismo Cético",
+      "date": "1748",
+      "structureLabel": "12 Seções",
+      "readTimeMinutes": 65,
+      "difficulty": "Intermediário",
+      "summary": "Impressões e ideias, a Forquilha de Hume, o problema da indução, o hábito como guia da vida e o ceticismo mitigado.",
+      "themes": [
+        "Epistemologia",
+        "Causalidade",
+        "Ceticismo",
+        "Ciência"
+      ],
+      "keyConcepts": [
+        "forquilha-de-hume",
+        "impressoes-e-ideias",
+        "problema-da-inducao",
+        "habito-hume",
+        "ceticismo-mitigado"
+      ],
+      "diagrams": [
+        "hume-fork"
+      ],
+      "contentPath": "./content/obras/investigacao-entendimento-humano.md",
+      "bilingualPath": "./data/bilingual/investigacao-entendimento-humano.json",
+      "sourcePath": "./data/sources/investigacao-entendimento-humano.json",
+      "translationPath": "./data/translations/investigacao-entendimento-humano.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Impressões e Ideias",
+          "stephanus": "Seção II, §12",
+          "tab": "leitura",
+          "snippet": "Graus de força e vivacidade da mente.",
+          "sectionId": "impressoes-e-ideias"
+        },
+        {
+          "title": "Forquilha de Hume",
+          "stephanus": "Seção IV, I",
+          "tab": "leitura",
+          "snippet": "Relações de Ideias × Questões de Fato.",
+          "sectionId": "forquilha-de-hume"
+        },
+        {
+          "title": "Hábito como Guia da Vida",
+          "stephanus": "Seção V, I",
+          "tab": "leitura",
+          "snippet": "Por que esperamos regularidade no futuro.",
+          "sectionId": "habito-guia-da-vida"
+        }
+      ],
+      "gutenbergId": 9662,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/9662",
+      "sourceBadge": "Gutenberg #9662 (EN)",
+      "wordCountEn": 57654,
+      "accent": "#7d4e57",
+      "authorName": "David Hume",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/9662",
+      "originalTextLabel": "Original em inglês (Gutenberg)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "David Hume Investigação Entendimento Humano"
+    },
+    {
+      "slug": "tratado-natureza-humana",
+      "philosopher": "hume",
+      "order": 2,
+      "title": "Tratado da Natureza Humana",
+      "greekTitle": "A Treatise of Human Nature",
+      "englishTitle": "A Treatise of Human Nature",
+      "period": "Iluminismo Escocês",
+      "date": "1739–1740",
+      "structureLabel": "Introdução + 3 Livros + Apêndice",
+      "readTimeMinutes": 140,
+      "difficulty": "Avançado",
+      "summary": "A monumental ciência da natureza humana de Hume: eu como feixe de percepções, razão escrava das paixões e guilhotina ser/dever-ser.",
+      "themes": [
+        "Epistemologia",
+        "Paixões",
+        "Ética",
+        "Identidade"
+      ],
+      "keyConcepts": [
+        "impressoes-e-ideias",
+        "problema-da-inducao",
+        "guilhotina-de-hume"
+      ],
+      "diagrams": [
+        "hume-fork"
+      ],
+      "contentPath": "./content/obras/tratado-natureza-humana.md",
+      "bilingualPath": "./data/bilingual/tratado-natureza-humana.json",
+      "sourcePath": "./data/sources/tratado-natureza-humana.json",
+      "translationPath": "./data/translations/tratado-natureza-humana.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Feixe de Percepções",
+          "stephanus": "Livro I, IV, VI",
+          "tab": "leitura",
+          "snippet": "Crítica ao eu substancial fixo.",
+          "sectionId": "eu-feixe-de-percepcoes"
+        },
+        {
+          "title": "Escrava das Paixões",
+          "stephanus": "Livro II, III, III",
+          "tab": "leitura",
+          "snippet": "O papel instrumental da razão.",
+          "sectionId": "razao-escrava-paixoes"
+        },
+        {
+          "title": "Guilhotina de Hume",
+          "stephanus": "Livro III, I, I",
+          "tab": "leitura",
+          "snippet": "A distância lógica entre “é” e “deve”.",
+          "sectionId": "guilhotina-de-hume"
+        }
+      ],
+      "gutenbergId": 4705,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/4705",
+      "sourceBadge": "Gutenberg #4705 (EN)",
+      "wordCountEn": 224793,
+      "accent": "#6a3e47",
+      "authorName": "David Hume",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/4705",
+      "originalTextLabel": "Original em inglês (Gutenberg)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "David Hume Tratado Natureza Humana"
+    },
+    {
+      "slug": "dialogos-religiao-natural",
+      "philosopher": "hume",
+      "order": 3,
+      "title": "Diálogos sobre a Religião Natural",
+      "greekTitle": "Dialogues Concerning Natural Religion",
+      "englishTitle": "Dialogues Concerning Natural Religion",
+      "period": "Iluminismo Escocês",
+      "date": "1779 (póst.)",
+      "structureLabel": "Introdução + 12 Partes",
+      "readTimeMinutes": 55,
+      "difficulty": "Intermediário",
+      "summary": "Debate magistral entre Cleantes, Demea e Fílon sobre o argumento do desígnio e o problema clássico do mal.",
+      "themes": [
+        "Filosofia da Religião",
+        "Ceticismo",
+        "Diálogo",
+        "Mal"
+      ],
+      "keyConcepts": [
+        "ceticismo-mitigado",
+        "forquilha-de-hume"
+      ],
+      "diagrams": [
+        "hume-fork"
+      ],
+      "contentPath": "./content/obras/dialogos-religiao-natural.md",
+      "bilingualPath": "./data/bilingual/dialogos-religiao-natural.json",
+      "sourcePath": "./data/sources/dialogos-religiao-natural.json",
+      "translationPath": "./data/translations/dialogos-religiao-natural.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Perguntas de Epicuro",
+          "stephanus": "Parte X",
+          "tab": "leitura",
+          "snippet": "O desafio clássico do problema do mal.",
+          "sectionId": "problema-do-mal"
+        }
+      ],
+      "gutenbergId": 4583,
+      "gutenbergUrl": "https://www.gutenberg.org/ebooks/4583",
+      "sourceBadge": "Gutenberg #4583 (EN)",
+      "wordCountEn": 35916,
+      "accent": "#8c5c66",
+      "authorName": "David Hume",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/4583",
+      "originalTextLabel": "Original em inglês (Gutenberg)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "David Hume Diálogos Religião Natural"
+    },
+    {
+      "slug": "o-principe",
+      "philosopher": "maquiavel",
+      "order": 1,
+      "title": "O Príncipe",
+      "greekTitle": "Il Principe",
+      "englishTitle": "The Prince",
+      "period": "Realismo Político",
+      "date": "1513 / 1532",
+      "structureLabel": "Dedicatória + 26 Capítulos",
+      "readTimeMinutes": 55,
+      "difficulty": "Introdutório",
+      "summary": "A inauguração da ciência política moderna: verità effettuale, virtù contra fortuna, a raposa e o leão e autonomia da esfera pública.",
+      "themes": [
+        "Política",
+        "Poder",
+        "Realismo",
+        "Virtù"
+      ],
+      "keyConcepts": [
+        "virtu-maquiavel",
+        "fortuna-maquiavel",
+        "verita-effettuale",
+        "raposa-e-leao",
+        "razao-de-estado"
+      ],
+      "diagrams": [
+        "machiavelli-virtu"
+      ],
+      "contentPath": "./content/obras/o-principe.md",
+      "bilingualPath": "./data/bilingual/o-principe.json",
+      "sourcePath": "./data/sources/o-principe.json",
+      "translationPath": "./data/translations/o-principe.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Verità Effettuale",
+          "stephanus": "Cap. XV",
+          "tab": "leitura",
+          "snippet": "A política como realmente é.",
+          "sectionId": "verita-effettuale"
+        },
+        {
+          "title": "Temido ou Amado",
+          "stephanus": "Cap. XVII",
+          "tab": "leitura",
+          "snippet": "Realismo sobre os afetos humanos.",
+          "sectionId": "temido-ou-amado"
+        },
+        {
+          "title": "A Raposa e o Leão",
+          "stephanus": "Cap. XVIII",
+          "tab": "leitura",
+          "snippet": "Astúcia e força combinadas.",
+          "sectionId": "raposa-e-leao"
+        }
+      ],
+      "sourceBadge": "Wikisource (IT)",
+      "wordCountEn": 27343,
+      "accent": "#8f2d2d",
+      "authorName": "Nicolau Maquiavel",
+      "originalTextUrl": "https://it.wikisource.org/wiki/Il_Principe",
+      "originalTextLabel": "Original em italiano (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Maquiavel O Príncipe"
+    },
+    {
+      "slug": "a-arte-da-guerra",
+      "philosopher": "maquiavel",
+      "order": 2,
+      "title": "A Arte da Guerra",
+      "greekTitle": "Dell'arte della guerra",
+      "englishTitle": "The Art of War",
+      "period": "Republicanismo Cívico",
+      "date": "1521",
+      "structureLabel": "Proêmio + 7 Livros",
+      "readTimeMinutes": 75,
+      "difficulty": "Intermediário",
+      "summary": "Diálogo clássico sobre milícias cidadãs, estratégia e crítica aos exércitos mercenários como ameaça à liberdade republicana.",
+      "themes": [
+        "Estratégia",
+        "República",
+        "Virtude Cívica",
+        "Defesa"
+      ],
+      "keyConcepts": [
+        "conflito-republicano",
+        "virtu-maquiavel"
+      ],
+      "diagrams": [
+        "machiavelli-virtu"
+      ],
+      "contentPath": "./content/obras/a-arte-da-guerra.md",
+      "bilingualPath": "./data/bilingual/a-arte-da-guerra.json",
+      "sourcePath": "./data/sources/a-arte-da-guerra.json",
+      "translationPath": "./data/translations/a-arte-da-guerra.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Proêmio",
+          "stephanus": "Proemio",
+          "tab": "leitura",
+          "snippet": "O vínculo entre vida civil e militar.",
+          "sectionId": "proemio-vida-civil-militar"
+        }
+      ],
+      "sourceBadge": "Wikisource (IT)",
+      "wordCountEn": 61088,
+      "accent": "#752323",
+      "authorName": "Nicolau Maquiavel",
+      "originalTextUrl": "https://it.wikisource.org/wiki/Dell%27arte_della_guerra",
+      "originalTextLabel": "Original em italiano (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Maquiavel Arte da Guerra"
+    },
+    {
+      "slug": "o-mensageiro-das-estrelas",
+      "philosopher": "galileu",
+      "order": 1,
+      "title": "O Mensageiro das Estrelas",
+      "greekTitle": "Sidereus Nuncius",
+      "englishTitle": "The Starry Messenger",
+      "period": "Revolução Científica",
+      "date": "1610",
+      "structureLabel": "4 Partes",
+      "readTimeMinutes": 35,
+      "difficulty": "Introdutório",
+      "summary": "O relato telescópico de 1610 que revelou as montanhas da Lua, a infinidade de estrelas da Via Láctea e as luas de Júpiter.",
+      "themes": [
+        "Astronomia",
+        "Observação",
+        "Ciência",
+        "Método"
+      ],
+      "keyConcepts": [
+        "planetas-mediceus",
+        "heliocentrismo",
+        "metodo-experimental",
+        "livro-da-natureza"
+      ],
+      "diagrams": [
+        "galileo-method"
+      ],
+      "contentPath": "./content/obras/o-mensageiro-das-estrelas.md",
+      "bilingualPath": "./data/bilingual/o-mensageiro-das-estrelas.json",
+      "sourcePath": "./data/sources/o-mensageiro-das-estrelas.json",
+      "translationPath": "./data/translations/o-mensageiro-das-estrelas.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Relevo da Lua",
+          "stephanus": "Introdução",
+          "tab": "leitura",
+          "snippet": "Montanhas e crateras na superfície lunar.",
+          "sectionId": "superficie-da-lua"
+        },
+        {
+          "title": "Planetas Mediceus",
+          "stephanus": "Dedicatória",
+          "tab": "leitura",
+          "snippet": "Os 4 satélites de Júpiter.",
+          "sectionId": "planetas-mediceus"
+        }
+      ],
+      "sourceBadge": "Wikisource (LA)",
+      "wordCountEn": 9998,
+      "accent": "#2a5c8a",
+      "authorName": "Galileu Galilei",
+      "originalTextUrl": "https://la.wikisource.org/wiki/Sidereus_Nuncius",
+      "originalTextLabel": "Original em latim (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Galileu Sidereus Nuncius Mensageiro Estrelas"
+    },
+    {
+      "slug": "dialogo-dois-sistemas",
+      "philosopher": "galileu",
+      "order": 2,
+      "title": "Diálogo sobre os Dois Máximos Sistemas do Mundo",
+      "greekTitle": "Dialogo sopra i due massimi sistemi",
+      "englishTitle": "Dialogue Concerning the Two Chief World Systems",
+      "period": "Revolução Científica",
+      "date": "1632",
+      "structureLabel": "Prefácio + 4 Jornadas",
+      "readTimeMinutes": 115,
+      "difficulty": "Avançado",
+      "summary": "O célebre confronto entre Ptolomeu e Copérnico: física terrestre e celeste, experimento do navio e crítica ao argumento de autoridade.",
+      "themes": [
+        "Heliocentrismo",
+        "Física",
+        "Epistemologia",
+        "Diálogo"
+      ],
+      "keyConcepts": [
+        "heliocentrismo",
+        "relatividade-galilaica",
+        "argumento-de-autoridade",
+        "livro-da-natureza",
+        "metodo-experimental"
+      ],
+      "diagrams": [
+        "galileo-method"
+      ],
+      "contentPath": "./content/obras/dialogo-dois-sistemas.md",
+      "bilingualPath": "./data/bilingual/dialogo-dois-sistemas.json",
+      "sourcePath": "./data/sources/dialogo-dois-sistemas.json",
+      "translationPath": "./data/translations/dialogo-dois-sistemas.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Experimento do Navio",
+          "stephanus": "Giornata II",
+          "tab": "leitura",
+          "snippet": "Princípio da relatividade galilaica.",
+          "sectionId": "experimento-do-navio"
+        }
+      ],
+      "sourceBadge": "Wikisource (IT)",
+      "wordCountEn": 181641,
+      "accent": "#234c73",
+      "authorName": "Galileu Galilei",
+      "originalTextUrl": "https://it.wikisource.org/wiki/Dialogo_sopra_i_due_massimi_sistemi_del_mondo_tolemaico_e_copernicano",
+      "originalTextLabel": "Original em italiano (Wikisource)",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Galileu Diálogo Dois Máximos Sistemas"
     }
   ]
 }

@@ -51,7 +51,7 @@ function loadTreeState() {
     }
   } catch (_) {}
   return {
-    philosophers: { platao: true, aristoteles: true, spinoza: true, schopenhauer: true, nietzsche: true, bergson: true, schleiermacher: true, dilthey: true, montaigne: true, descartes: true },
+    philosophers: { platao: true, aristoteles: true, spinoza: true, schopenhauer: true, nietzsche: true, bergson: true, schleiermacher: true, dilthey: true, montaigne: true, descartes: true, hobbes: true, locke: true, hume: true, maquiavel: true, galileu: true },
     works: {},
   };
 }

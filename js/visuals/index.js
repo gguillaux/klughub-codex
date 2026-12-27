@@ -1,5 +1,5 @@
-// Registro unificado das 20 ilustrações interativas em JavaScript/SVG
-// (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne & Descartes)
+// Registro unificado das 25 ilustrações interativas em JavaScript/SVG
+// (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel & Galileu)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -21,6 +21,11 @@ import { mountSpinozaSubstanceDiagram } from "./spinoza-substance.js";
 import { mountSchopenhauerWillDiagram } from "./schopenhauer-will.js";
 import { mountMontaigneBalanceDiagram } from "./montaigne-balance.js";
 import { mountDescartesCogitoDiagram } from "./descartes-cogito.js";
+import { mountHobbesLeviathanDiagram } from "./hobbes-leviathan.js";
+import { mountLockeEmpiricismDiagram } from "./locke-empiricism.js";
+import { mountHumeForkDiagram } from "./hume-fork.js";
+import { mountMachiavelliVirtuDiagram } from "./machiavelli-virtu.js";
+import { mountGalileoMethodDiagram } from "./galileo-method.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -43,6 +48,11 @@ export const DIAGRAM_MOUNTERS = {
   "schopenhauer-will": mountSchopenhauerWillDiagram,
   "montaigne-balance": mountMontaigneBalanceDiagram,
   "descartes-cogito": mountDescartesCogitoDiagram,
+  "hobbes-leviathan": mountHobbesLeviathanDiagram,
+  "locke-empiricism": mountLockeEmpiricismDiagram,
+  "hume-fork": mountHumeForkDiagram,
+  "machiavelli-virtu": mountMachiavelliVirtuDiagram,
+  "galileo-method": mountGalileoMethodDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -185,6 +195,41 @@ export const DIAGRAM_CATALOG = [
     workSlug: "meditacoes-metafisicas",
     workTitle: "Descartes · Método, Meditações & Paixões",
     description: "Passo a passo dos sentidos ao Cogito, dualismo res cogitans × res extensa e as 6 paixões primitivas.",
+  },
+  {
+    id: "hobbes-leviathan",
+    title: "Estado de Natureza → Contrato → Leviatã",
+    workSlug: "leviata",
+    workTitle: "Hobbes · Leviatã & De Cive",
+    description: "Simulador das 3 etapas do pacto hobbesiano com indicadores e comparação direta com Locke e Spinoza.",
+  },
+  {
+    id: "locke-empiricism",
+    title: "Tábula Rasa & Governo Limitado",
+    workSlug: "segundo-tratado-sobre-o-governo",
+    workTitle: "Locke · Ensaio, Tratado & Tolerância",
+    description: "Sensação e reflexão, qualidades primárias vs. secundárias e separação de poderes sobre direitos naturais.",
+  },
+  {
+    id: "hume-fork",
+    title: "A Forquilha de Hume & o Problema da Indução",
+    workSlug: "investigacao-entendimento-humano",
+    workTitle: "Hume · Investigação, Tratado & Diálogos",
+    description: "Classificador interativo entre Relações de Ideias e Questões de Fato e cadeia Impressão → Hábito → Causalidade.",
+  },
+  {
+    id: "machiavelli-virtu",
+    title: "A Balança Virtù × Fortuna",
+    workSlug: "o-principe",
+    workTitle: "Maquiavel · O Príncipe & Arte da Guerra",
+    description: "Controles deslizantes para o equilíbrio entre virtù (preparo cívico) e fortuna (força dos tempos).",
+  },
+  {
+    id: "galileo-method",
+    title: "O Livro da Natureza & os Dois Sistemas do Mundo",
+    workSlug: "dialogo-dois-sistemas",
+    workTitle: "Galileu · Sidereus Nuncius & Diálogo",
+    description: "Comparador interativo entre Copérnico, Ptolomeu e o ciclo do método experimental galileano.",
   },
 ];
 

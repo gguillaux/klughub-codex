@@ -1,0 +1,28 @@
+{
+  "slug": "ensaio-entendimento-humano",
+  "titlePt": "Ensaio acerca do Entendimento Humano",
+  "subtitle": "Edição Bilíngue Comentada — Inglês (Domínio Público) + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/10615",
+  "originalSourceLabel": "Inglês (Project Gutenberg #10615 / #10616 · 1689)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "qualidades-primarias",
+      "title": "Qualidades Primárias dos Corpos",
+      "stephanus": "Book II, Cap. VIII, §9",
+      "summary": "As propriedades geométricas e físicas inseparáveis da matéria.",
+      "pairs": [
+        {
+          "stephanus": "Livro II, VIII, §9",
+          "speaker": "Locke",
+          "original": "Concerning these qualities, we, I think, observe these primary ones in bodies that produce simple ideas in us, viz. SOLIDITY, EXTENSION, MOTION or REST, NUMBER or FIGURE. These, which I call ORIGINAL or PRIMARY qualities of body, are wholly inseparable from it; and such as in all the alterations and changes it suffers, all the force can be used upon it, it constantly keeps;",
+          "pt": "A respeito dessas qualidades, penso que observamos nos corpos estas qualidades primárias que produzem ideias simples em nós, a saber: SOLIDEZ, EXTENSÃO, MOVIMENTO ou REPOUSO, NÚMERO ou FIGURA. Estas, a que chamo qualidades ORIGINAIS ou PRIMÁRIAS do corpo, são inteiramente inseparáveis dele; e tais que, em todas as alterações e mudanças que sofre e por toda a força que lhe seja aplicada, ele as conserva constantemente;",
+          "note": "Eco direto de Galileu e Descartes na distinção das [[qualidades-primarias-secundarias|qualidades primárias e secundárias]] e na [[tabula-rasa|tábula rasa]]."
+        }
+      ]
+    }
+  ]
+}

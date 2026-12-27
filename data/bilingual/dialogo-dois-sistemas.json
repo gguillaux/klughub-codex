@@ -1,0 +1,28 @@
+{
+  "slug": "dialogo-dois-sistemas",
+  "titlePt": "Diálogo sobre os Dois Máximos Sistemas do Mundo",
+  "subtitle": "Edição Bilíngue Comentada — Italiano (Domínio Público) + PT-BR",
+  "originalLang": "it",
+  "originalLangName": "Italiano",
+  "originalSourceUrl": "https://it.wikisource.org/wiki/Dialogo_sopra_i_due_massimi_sistemi_del_mondo_tolemaico_e_copernicano",
+  "originalSourceLabel": "Italiano (Wikisource IT · 1632)",
+  "originalLicense": "Domínio Público · Wikisource IT",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Italiano.",
+  "sections": [
+    {
+      "id": "experimento-do-navio",
+      "title": "O Experimento Mental do Navio",
+      "stephanus": "Giornata seconda",
+      "summary": "A formulação clássica da relatividade galilaica.",
+      "pairs": [
+        {
+          "stephanus": "Jornada II",
+          "speaker": "Salviati (Galileu)",
+          "original": "Riserratevi con qualche amico nella maggiore stanza che sia sotto coverta di alcun gran navilio, e quivi fate d’aver mosche, farfalle e simili animaletti volanti; siavi anco un gran vaso d’acqua, e dentrovi de’ pescetti; sospendasi anco in alto qualche secchiello, che a goccia a goccia vadia versando dell’acqua in un altro vaso di angusta bocca, che sia posto a basso:",
+          "pt": "Fechai-vos com algum amigo no maior aposento que houver sob o convés de algum grande navio, e procurai ter ali moscas, borboletas e pequenos animais voadores semelhantes; haja também um grande vaso de água, e dentro dele alguns peixinhos; suspenda-se ainda no alto algum balde que, gota a gota, vá despejando água em outro vaso de boca estreita colocado abaixo:",
+          "note": "Início do célebre experimento da [[relatividade-galilaica|relatividade galilaica]] no debate contra o [[argumento-de-autoridade|argumento de autoridade]]."
+        }
+      ]
+    }
+  ]
+}

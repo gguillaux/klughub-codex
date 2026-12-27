@@ -1,0 +1,43 @@
+{
+  "slug": "segundo-tratado-sobre-o-governo",
+  "titlePt": "Segundo Tratado sobre o Governo Civil",
+  "subtitle": "Edição Bilíngue Comentada — Inglês (Domínio Público) + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/7370",
+  "originalSourceLabel": "Inglês (Project Gutenberg #7370 · 1689)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "propriedade-e-trabalho",
+      "title": "Propriedade e Trabalho",
+      "stephanus": "Chapter V, §27",
+      "summary": "A teoria lockeana de que o trabalho pessoal legitima a propriedade.",
+      "pairs": [
+        {
+          "stephanus": "Cap. V, §27",
+          "speaker": "Locke",
+          "original": "The labour of his body, and the work of his hands, we may say, are properly his. Whatsoever then he removes out of the state that nature hath provided, and left it in, he hath mixed his labour with, and joined to it something that is his own, and thereby makes it his property.",
+          "pt": "O trabalho de seu corpo e a obra de suas mãos, podemos dizer, são propriamente seus. Tudo aquilo, portanto, que ele retira do estado em que a natureza o proveu e deixou, ele mistura com o seu trabalho e junta-lhe algo que é seu — tornando-o assim sua propriedade.",
+          "note": "Núcleo da teoria dos [[direitos-naturais|direitos naturais]] em Locke: vida, liberdade e propriedade."
+        }
+      ]
+    },
+    {
+      "id": "lei-e-liberdade",
+      "title": "Onde Não Há Lei, Não Há Liberdade",
+      "stephanus": "Chapter VI, §57",
+      "summary": "A lei não anula a liberdade — protege cada cidadão do arbítrio alheio.",
+      "pairs": [
+        {
+          "stephanus": "Cap. VI, §57",
+          "speaker": "Locke",
+          "original": "where there is no law, there is no freedom: for liberty is, to be free from restraint and violence from others; which cannot be, where there is no law:",
+          "pt": "onde não há lei, não há liberdade: pois a liberdade consiste em estar livre de constrangimento e violência da parte dos outros — o que não pode existir onde não há lei:",
+          "note": "Em direta oposição ao absolutismo hobbesiano, a lei é condição do [[consentimento-politico|governo limitado]]."
+        }
+      ]
+    }
+  ]
+}

@@ -927,6 +927,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
   const isLatinSource = srcLang === "la";
   const isGermanSource = srcLang === "de";
   const isFrenchSource = srcLang === "fr";
+  const isItalianSource = srcLang === "it";
   const defaultLangLabel = isGreekSource
     ? "GRC (Original)"
     : isLatinSource
@@ -935,6 +936,8 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     ? "DE (Original)"
     : isFrenchSource
     ? "FR (Original)"
+    : isItalianSource
+    ? "IT (Original)"
     : "EN (Original)";
   const origLangLabelFull = isGreekSource
     ? "Grego Antigo"
@@ -944,6 +947,8 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     ? "Alemão"
     : isFrenchSource
     ? "Francês"
+    : isItalianSource
+    ? "Italiano"
     : "Inglês";
   const origHintPhrase = isGreekSource
     ? "em grego antigo (Burnet / Perseus)"
@@ -953,7 +958,9 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     ? "em alemão original"
     : isFrenchSource
     ? "em francês original"
-    : "em inglês";
+    : isItalianSource
+    ? "em italiano original (Wikisource IT)"
+    : "em inglês original (domínio público)";
   const defaultSubtitleLang = isGreekSource
     ? `Original em Grego Antigo (${source.translator || "John Burnet / Perseus"} · ${source.license})`
     : isLatinSource
@@ -962,7 +969,9 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     ? `Original em Alemão (${source.license})`
     : isFrenchSource
     ? `Original em Francês (${source.license})`
-    : `Domínio público em inglês (${source.translator})`;
+    : isItalianSource
+    ? `Original em Italiano (${source.license})`
+    : `Original em Inglês (${source.translator} · ${source.license})`;
 
   const metaLinks = [
     source.sourceUrl && source.sourceUrl !== source.gutenbergUrl

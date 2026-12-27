@@ -1,0 +1,58 @@
+{
+  "slug": "o-principe",
+  "titlePt": "O Príncipe",
+  "subtitle": "Edição Bilíngue Comentada — Italiano (Domínio Público) + PT-BR",
+  "originalLang": "it",
+  "originalLangName": "Italiano",
+  "originalSourceUrl": "https://it.wikisource.org/wiki/Il_Principe",
+  "originalSourceLabel": "Italiano (Wikisource IT · 1513/1532)",
+  "originalLicense": "Domínio Público · Wikisource IT",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Italiano.",
+  "sections": [
+    {
+      "id": "verita-effettuale",
+      "title": "A Verdade Efetiva da Coisa",
+      "stephanus": "Capitolo XV",
+      "summary": "Ruptura com as repúblicas imaginadas pela tradição idealista.",
+      "pairs": [
+        {
+          "stephanus": "Cap. XV",
+          "speaker": "Maquiavel",
+          "original": "mi è parso più conveniente andare dietro alla verità effettuale della cosa, che all’immaginazione di essa: e molti si sono immaginate Repubbliche e Principati, che non si sono mai visti nè cognosciuti essere in vero; perchè egli è tanto discosto da come si vive, a come si doveria vivere, che colui che lascia quello che si fa per quello che si doveria fare, impara piuttosto la rovina, che la preservazione sua;",
+          "pt": "pareceu-me mais conveniente seguir a verdade efetiva da coisa do que a sua imaginação: e muitos imaginaram repúblicas e principados que nunca foram vistos nem conhecidos como verdadeiramente existentes; pois há tamanha distância entre como se vive e como se deveria viver que aquele que deixa o que se faz pelo que se deveria fazer aprende antes a própria ruína do que a sua preservação;",
+          "note": "Certidão de nascimento do realismo político moderno: a [[verita-effettuale|verità effettuale]]."
+        }
+      ]
+    },
+    {
+      "id": "temido-ou-amado",
+      "title": "É Melhor Ser Temido ou Amado?",
+      "stephanus": "Capitolo XVII",
+      "summary": "Realismo sobre a instabilidade das paixões humanas no poder.",
+      "pairs": [
+        {
+          "stephanus": "Cap. XVII",
+          "speaker": "Maquiavel",
+          "original": "Nasce da questo una disputa: s’egli è meglio essere amato che temuto, o temuto che amato. Rispondesi, che si vorrebbe essere l’uno e l’altro; ma perchè egli è difficile, che e’ stiano insieme, è molto più sicuro l’esser temuto che amato, quando s’abbi a mancare dell’un de’ duoi.",
+          "pt": "Nasce daí uma disputa: se é melhor ser amado do que temido, ou temido do que amado. Responde-se que se desejaria ser uma coisa e outra; mas, porque é difícil que caminhem juntas, é muito mais seguro ser temido do que amado, quando se tem de faltar a uma das duas.",
+          "note": "Um exemplo célebre da [[razao-de-estado|autonomia da política]] em relação à moral privada."
+        }
+      ]
+    },
+    {
+      "id": "raposa-e-leao",
+      "title": "A Raposa e o Leão",
+      "stephanus": "Capitolo XVIII",
+      "summary": "Força e astúcia como habilidades complementares.",
+      "pairs": [
+        {
+          "stephanus": "Cap. XVIII",
+          "speaker": "Maquiavel",
+          "original": "debbe di quella pigliare la volpe e il lione; perchè il lione non si defende da’ lacci, la volpe non si defende da’ lupi. Bisogna adunque essere volpe a cognoscere i lacci, e lione a sbigottire i lupi. Coloro che stanno semplicemente in sul lione, non se ne intendono.",
+          "pt": "deve dela tomar a raposa e o leão; porque o leão não se defende dos laços e a raposa não se defende dos lobos. É necessário, portanto, ser raposa para reconhecer os laços e leão para amedrontar os lobos. Aqueles que se fiam simplesmente no leão não compreendem o ofício.",
+          "note": "Veja o verbete [[raposa-e-leao|A Raposa e o Leão]] e o conceito de [[virtu-maquiavel|virtù]]."
+        }
+      ]
+    }
+  ]
+}

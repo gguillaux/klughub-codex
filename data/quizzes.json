@@ -1095,6 +1095,426 @@
         "correctIndex": 1,
         "explanation": "Em *As Paixões da Alma*, Descartes propõe compreender e educar as paixões — não negá-las."
       }
+    ],
+    "leviata": [
+      {
+        "question": "Por que Hobbes afirma que “pactos sem a espada são apenas palavras”?",
+        "options": [
+          "Porque leis dispensam consentimento.",
+          "Porque sem um poder comum coercitivo ninguém tem garantia de que os outros cumprirão os acordos.",
+          "Porque a linguagem não comunica contratos.",
+          "Porque apenas a guerra gera virtude."
+        ],
+        "correctIndex": 1,
+        "explanation": "Na Parte II do Leviatã (cap. XVII), o soberano garante a segurança necessária para que a cooperação e os contratos sejam respeitados."
+      },
+      {
+        "question": "Como Hobbes descreve a vida humana no estado de natureza (cap. XIII)?",
+        "options": [
+          "Plácida, abundante e comunitária.",
+          "Solitária, pobre, sórdida, embrutecida e curta.",
+          "Governada por sábios filósofos.",
+          "Regulada pela justa medida."
+        ],
+        "correctIndex": 1,
+        "explanation": "Sem poder comum que inspire temor, competição, desconfiança e glória geram guerra de todos contra todos."
+      },
+      {
+        "question": "Qual é a motivação central dos indivíduos ao firmar o contrato social hobbesiano?",
+        "options": [
+          "Alcançar a contemplação platônica.",
+          "Garantir paz, autopreservação e segurança contra a morte violenta.",
+          "Eliminar todas as leis.",
+          "Instituir o governo dos poetas."
+        ],
+        "correctIndex": 1,
+        "explanation": "As leis naturais hobbesianas são preceitos racionais voltados à busca da paz e à conservação da vida."
+      }
+    ],
+    "do-cidadao": [
+      {
+        "question": "Em que obra de Hobbes aparece a célebre expressão “o homem é o lobo do homem”?",
+        "options": [
+          "Leviatã.",
+          "De Cive (Do Cidadão), Epístola Dedicatória.",
+          "Behemoth.",
+          "Os Elementos da Lei."
+        ],
+        "correctIndex": 1,
+        "explanation": "A frase aparece na dedicatória de De Cive (1642), sintetizando a vulnerabilidade mútua fora da sociedade civil."
+      },
+      {
+        "question": "Qual é a diferença fundamental entre Hobbes e Aristóteles em Do Cidadão?",
+        "options": [
+          "Hobbes nega que o ser humano nasça naturalmente apto para a sociedade política sem pacto e disciplina.",
+          "Hobbes defende a pólis grega.",
+          "Ambos defendem o mesmo estado de natureza.",
+          "Hobbes rejeita a existência de leis."
+        ],
+        "correctIndex": 0,
+        "explanation": "Contra o zoon politikon aristotélico, Hobbes argumenta que a sociedade civil é uma construção artificial nascida do medo e do interesse."
+      },
+      {
+        "question": "Quais são as três grandes divisões clássicas de De Cive?",
+        "options": [
+          "Corpo, Alma e Espírito.",
+          "Liberdade (Libertas), Poder (Imperium) e Religião (Religio).",
+          "Ética, Estética e Lógica.",
+          "Terra, Céu e Mar."
+        ],
+        "correctIndex": 1,
+        "explanation": "De Cive organiza o argumento político em três partes: estado natural, soberania civil e relação com a religião."
+      }
+    ],
+    "segundo-tratado-sobre-o-governo": [
+      {
+        "question": "Quais são os três direitos naturais centrais protegidos pelo Estado em Locke?",
+        "options": [
+          "Riqueza, fama e império.",
+          "Vida, liberdade e propriedade.",
+          "Silêncio, obediência e fé.",
+          "Guerra, honra e conquista."
+        ],
+        "correctIndex": 1,
+        "explanation": "No Segundo Tratado (1689), o governo é criado por consentimento justamente para proteger esses direitos anteriores ao Estado."
+      },
+      {
+        "question": "Como Locke justifica a apropriação legítima de bens da natureza no Cap. V?",
+        "options": [
+          "Pelo direito divino dos reis.",
+          "Pela mistura do trabalho próprio com aquilo que era comum.",
+          "Exclusivamente pela conquista militar.",
+          "Pela herança feudal."
+        ],
+        "correctIndex": 1,
+        "explanation": "Cada pessoa tem propriedade de sua própria pessoa e, portanto, do trabalho de suas mãos."
+      },
+      {
+        "question": "O que acontece quando um governo viola sistematicamente a confiança pública e os direitos naturais?",
+        "options": [
+          "Os cidadãos devem obedecer para sempre.",
+          "O povo conserva o direito de resistência e pode substituir o governo.",
+          "O rei torna-se automaticamente infalível.",
+          "As leis deixam de existir para sempre."
+        ],
+        "correctIndex": 1,
+        "explanation": "Contra o absolutismo de Hobbes, Locke defende no Cap. XIX a dissolução do governo tirânico."
+      }
+    ],
+    "ensaio-entendimento-humano": [
+      {
+        "question": "O que Locke combate no Livro I do Ensaio acerca do Entendimento Humano?",
+        "options": [
+          "A existência de palavras.",
+          "A doutrina das ideias e princípios inatos.",
+          "O valor da observação sensorial.",
+          "A ciência matemática."
+        ],
+        "correctIndex": 1,
+        "explanation": "Locke mostra que não há princípios universais gravados na mente desde o nascimento; tudo provém da experiência."
+      },
+      {
+        "question": "Quais são as duas fontes de todas as ideias segundo o Livro II?",
+        "options": [
+          "Fé e tradição.",
+          "Sensação (experiência externa) e reflexão (operações internas da mente).",
+          "Intuição mística e autoridade.",
+          "Sonhos e mitos."
+        ],
+        "correctIndex": 1,
+        "explanation": "A mente parte de uma folha em branco (white paper) preenchida por sensação e reflexão."
+      },
+      {
+        "question": "O que são qualidades secundárias em Locke?",
+        "options": [
+          "Extensão, figura e movimento nos objetos.",
+          "Cores, sons, sabores e odores produzidos em nossa percepção pela ação dos corpos.",
+          "Verdades matemáticas eternas.",
+          "Instintos políticos inatos."
+        ],
+        "correctIndex": 1,
+        "explanation": "As qualidades primárias residem nos próprios corpos; as secundárias são poderes de causar sensações em nós."
+      }
+    ],
+    "carta-acerca-da-tolerancia": [
+      {
+        "question": "Qual é o argumento central de Locke para separar Igreja e Estado?",
+        "options": [
+          "O Estado cuida dos bens civis e a Igreja é uma associação voluntária voltada à salvação interior.",
+          "O magistrado deve escolher a religião verdadeira.",
+          "Religiões são proibidas em público.",
+          "A fé pode ser imposta pela força."
+        ],
+        "correctIndex": 0,
+        "explanation": "A coerção externa pode produzir conformismo, mas jamais crença interior sincera."
+      },
+      {
+        "question": "Por que, segundo Locke, a perseguição religiosa fracassa em salvar almas?",
+        "options": [
+          "Porque a força física não altera a convicção íntima do entendimento.",
+          "Porque ninguém se importa com religião.",
+          "Porque só o rei pode pensar.",
+          "Porque os tribunais são rápidos demais."
+        ],
+        "correctIndex": 0,
+        "explanation": "A verdadeira religião consiste na persuasão interior da mente, que escapa ao poder da espada."
+      },
+      {
+        "question": "Qual pensador do Codex antecipa uma defesa semelhante da liberdade de consciência?",
+        "options": [
+          "Baruch Spinoza no Tratado Teológico-Político.",
+          "Apenas Platão na República.",
+          "Sexto Empírico.",
+          "Schopenhauer nos Aforismos."
+        ],
+        "correctIndex": 0,
+        "explanation": "Tanto Spinoza (1670) quanto Locke (1689) defendem que o Estado não deve coagir o juízo interior dos cidadãos."
+      }
+    ],
+    "investigacao-entendimento-humano": [
+      {
+        "question": "Quais são os dois ramos da chamada “Forquilha de Hume”?",
+        "options": [
+          "Fé e política.",
+          "Relações de Ideias e Questões de Fato.",
+          "Prazer e dor.",
+          "Razão e vontade."
+        ],
+        "correctIndex": 1,
+        "explanation": "Relações de ideias são demonstráveis a priori; questões de fato dependem da experiência e seu contrário é sempre concebível."
+      },
+      {
+        "question": "O que fundamenta nossa crença de que o sol nascerá amanhã, segundo Hume?",
+        "options": [
+          "Uma demonstração lógica necessária.",
+          "O hábito (costume) formado pela experiência passada repetida.",
+          "Uma ideia inata cartesiana.",
+          "A autoridade de Aristóteles."
+        ],
+        "correctIndex": 1,
+        "explanation": "Na Seção V, Hume mostra que o hábito — e não a dedução lógica — é o grande guia da vida humana."
+      },
+      {
+        "question": "O que distingue uma impressão de uma ideia em Hume?",
+        "options": [
+          "Impressões são mais fortes e vívidas; ideias são cópias mais tênues delas.",
+          "Ideias sempre precedem impressões.",
+          "Impressões só existem na matemática.",
+          "Não há diferença alguma."
+        ],
+        "correctIndex": 0,
+        "explanation": "Na Seção II, toda ideia simples deriva de uma impressão anterior correspondente."
+      }
+    ],
+    "tratado-natureza-humana": [
+      {
+        "question": "Que afirmação célebre resume a psicologia moral de Hume no Livro II?",
+        "options": [
+          "“Penso, logo existo.”",
+          "“A razão é, e só deve ser, escrava das paixões.”",
+          "“O homem é o lobo do homem.”",
+          "“Tudo é Vontade.”"
+        ],
+        "correctIndex": 1,
+        "explanation": "A razão calcula meios e fatos, mas são as paixões e sentimentos que fornecem fins e motivação para agir."
+      },
+      {
+        "question": "Em que consiste a “guilhotina de Hume” (Livro III)?",
+        "options": [
+          "Na proibição da matemática.",
+          "Na impossibilidade de deduzir prescrições morais (“deve”) diretamente de meros fatos (“é”).",
+          "Na defesa do absolutismo.",
+          "Na recusa da história."
+        ],
+        "correctIndex": 1,
+        "explanation": "Passar de enunciados descritivos para normativos exige uma justificação adicional."
+      },
+      {
+        "question": "Como Hume descreve o “eu” (self) na investigação sobre identidade pessoal?",
+        "options": [
+          "Como uma alma eterna e imutável facilmente observada.",
+          "Como um feixe ou coleção de percepções distintas em fluxo contínuo.",
+          "Como um órgão geométrico.",
+          "Como uma substância divina única."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ao olhar para dentro, encontramos apenas percepções particulares em sucessão — nunca um “eu” separado delas."
+      }
+    ],
+    "dialogos-religiao-natural": [
+      {
+        "question": "Qual personagem defende com mais força o argumento do desígnio por analogia com máquinas humanas?",
+        "options": [
+          "Fílon.",
+          "Cleantes.",
+          "Demea.",
+          "Pânfilo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Cleantes compara o mundo a uma máquina complexa para inferir um Arquiteto inteligente semelhante à mente humana."
+      },
+      {
+        "question": "Qual é a crítica central de Fílon à analogia de Cleantes?",
+        "options": [
+          "Um universo é radicalmente diferente de um relógio e não temos outros universos para comparar.",
+          "As máquinas não têm peças.",
+          "A matemática é falsa.",
+          "Os antigos nunca pensaram em Deus."
+        ],
+        "correctIndex": 0,
+        "explanation": "Fílon aponta a fraqueza da analogia e levanta outras hipóteses (geração orgânica, ordem interna, etc.)."
+      },
+      {
+        "question": "Que problema clássico é retomado com vigor na Parte X dos Diálogos?",
+        "options": [
+          "O paradoxo de Zenão.",
+          "O problema do mal (as questões atribuídas a Epicuro).",
+          "A quadratura do círculo.",
+          "O movimento das marés."
+        ],
+        "correctIndex": 1,
+        "explanation": "Fílon questiona como conciliar o sofrimento real do mundo com um criador ao mesmo tempo onipotente e infinitamente benevolente."
+      }
+    ],
+    "o-principe": [
+      {
+        "question": "O que Maquiavel entende por “verità effettuale della cosa” (Cap. XV)?",
+        "options": [
+          "Utopias perfeitas imaginadas por filósofos.",
+          "A verdade efetiva e prática das relações reais de poder.",
+          "Obediência cega às tradições.",
+          "Doutrinas teológicas medievais."
+        ],
+        "correctIndex": 1,
+        "explanation": "Maquiavel inaugura o realismo político ao analisar como as pessoas realmente agem, e não como deveriam agir."
+      },
+      {
+        "question": "Na metáfora do Cap. XVIII, por que o príncipe precisa ser tanto leão quanto raposa?",
+        "options": [
+          "Para parecer exótico.",
+          "Para ter força contra lobos (leão) e astúcia para reconhecer armadilhas (raposa).",
+          "Para evitar guerras eternamente.",
+          "Porque prefere animais domésticos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Apenas a força é ingênua; apenas a astúcia é vulnerável."
+      },
+      {
+        "question": "Como Maquiavel retrata a relação entre virtù e fortuna no Cap. XXV?",
+        "options": [
+          "A fortuna controla 100% e nada podemos fazer.",
+          "Como um rio impetuoso que pode ser contido por diques erguidos previamente pela virtù.",
+          "Como pura magia.",
+          "Como sinônimo de riqueza monetária."
+        ],
+        "correctIndex": 1,
+        "explanation": "Cerca de metade das ações depende da fortuna e metade de nossa capacidade estratégica e preparo cívico."
+      }
+    ],
+    "a-arte-da-guerra": [
+      {
+        "question": "Por que Maquiavel critica duramente as tropas mercenárias?",
+        "options": [
+          "Porque não cobram salário.",
+          "Porque não têm lealdade nem vínculo cívico com a cidade e tornam-se perigosas na paz e inúteis na guerra.",
+          "Porque só lutam no inverno.",
+          "Porque rejeitam disciplina."
+        ],
+        "correctIndex": 1,
+        "explanation": "A soberania real exige “armas próprias” sustentadas por cidadãos comprometidos com a pátria."
+      },
+      {
+        "question": "Que relação o Proêmio estabelece entre vida civil e vida militar?",
+        "options": [
+          "São opostas e jamais se tocam.",
+          "Bons ordenamentos civis e boa defesa armada sustentam-se mutuamente.",
+          "Só soldados devem ler livros.",
+          "Cidades livres não precisam de leis."
+        ],
+        "correctIndex": 1,
+        "explanation": "Maquiavel recusa a ideia de que a paz civil dispense preparo estratégico."
+      },
+      {
+        "question": "Qual modelo histórico inspira fortemente a reforma militar proposta no diálogo?",
+        "options": [
+          "O exército persa.",
+          "A milícia cidadã da República Romana.",
+          "Cavaleiros cruzados.",
+          "Mercenários suíços."
+        ],
+        "correctIndex": 1,
+        "explanation": "Assim como nos Discursos, Roma serve de laboratório institucional e cívico para Maquiavel."
+      }
+    ],
+    "o-mensageiro-das-estrelas": [
+      {
+        "question": "Que descoberta telescópica de 1610 abalou diretamente a ideia de um céu perfeito e liso?",
+        "options": [
+          "Os anéis de Marte.",
+          "Montanhas, vales e crateras na superfície da Lua.",
+          "A gravidade quântica.",
+          "A forma triangular do Sol."
+        ],
+        "correctIndex": 1,
+        "explanation": "No Sidereus Nuncius, Galileu descreve a Lua como semelhante à Terra em relevo e irregularidade."
+      },
+      {
+        "question": "O que são os “Planetas Mediceus” descritos por Galileu?",
+        "options": [
+          "Cometas de ouro.",
+          "Os quatro maiores satélites orbitando Júpiter.",
+          "As montanhas da Toscana.",
+          "Manchas no telescópio."
+        ],
+        "correctIndex": 1,
+        "explanation": "Eles provaram que existem corpos celestes que não giram em torno da Terra."
+      },
+      {
+        "question": "O que Galileu observou ao apontar o telescópio para a Via Láctea?",
+        "options": [
+          "Uma nuvem vazia.",
+          "Uma multidão incontável de estrelas invisíveis a olho nu.",
+          "A borda sólida do universo.",
+          "O reflexo da Lua."
+        ],
+        "correctIndex": 1,
+        "explanation": "A descoberta ampliou radicalmente a escala imaginada do cosmos."
+      }
+    ],
+    "dialogo-dois-sistemas": [
+      {
+        "question": "Para que serve o famoso experimento mental do navio em movimento na Giornata seconda?",
+        "options": [
+          "Para calcular o preço de velas.",
+          "Para ilustrar a relatividade do movimento e explicar por que não sentimos a rotação da Terra.",
+          "Para defender que a Terra está parada.",
+          "Para provar que o ar não existe."
+        ],
+        "correctIndex": 1,
+        "explanation": "Abaixo do convés em movimento uniforme, gotas e insetos comportam-se como se o navio estivesse em repouso."
+      },
+      {
+        "question": "Quais são os dois sistemas cosmológicos debatidos na obra de 1632?",
+        "options": [
+          "Platonismo e estoicismo.",
+          "O modelo geocêntrico (Ptolomeu) e o heliocêntrico (Copérnico).",
+          "Mecanismo e vitalismo.",
+          "Racionalismo e empirismo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Os três interlocutores — Salviati, Sagredo e Simplício — confrontam Ptolomeu e Copérnico ao longo de quatro dias."
+      },
+      {
+        "question": "Qual é a postura de Galileu diante do argumento de autoridade aristotélico?",
+        "options": [
+          "Aceitá-lo sem questionamento.",
+          "Submeter toda afirmação sobre a natureza à observação e à demonstração matemática.",
+          "Proibir o estudo da física.",
+          "Substituir livros por adivinhação."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Galileu, a autoridade de um texto antigo nunca supera a evidência empírica e a matemática."
+      }
     ]
   }
 }

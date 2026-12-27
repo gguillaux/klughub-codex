@@ -1,0 +1,28 @@
+{
+  "slug": "a-arte-da-guerra",
+  "titlePt": "A Arte da Guerra",
+  "subtitle": "Edição Bilíngue Comentada — Italiano (Domínio Público) + PT-BR",
+  "originalLang": "it",
+  "originalLangName": "Italiano",
+  "originalSourceUrl": "https://it.wikisource.org/wiki/Dell%27arte_della_guerra",
+  "originalSourceLabel": "Italiano (Wikisource IT · 1521)",
+  "originalLicense": "Domínio Público · Wikisource IT",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Italiano.",
+  "sections": [
+    {
+      "id": "proemio-vida-civil-militar",
+      "title": "Proêmio: Vida Civil e Defesa da República",
+      "stephanus": "Proemio",
+      "summary": "Por que instituições livres e preparo cívico não são opostos.",
+      "pairs": [
+        {
+          "stephanus": "Proêmio",
+          "speaker": "Maquiavel",
+          "original": "Anno, Lorenzo, molti tenuto, e tengono questa opinione, che e’ non sia cosa alcuna che minore convenienza abbia con un’altra, nè che sia tanto dissimile, quanto la vita civile dalla militare.",
+          "pt": "Têm muitos sustentado, Lorenzo, e ainda sustentam esta opinião: que não há coisa alguma que tenha menor conveniência com outra, nem que seja tão distinta, quanto a vida civil da militar.",
+          "note": "Maquiavel abre o diálogo desfazendo essa separação rígida em defesa das [[conflito-republicano|milícias próprias]]."
+        }
+      ]
+    }
+  ]
+}

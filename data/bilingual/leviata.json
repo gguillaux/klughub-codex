@@ -1,0 +1,43 @@
+{
+  "slug": "leviata",
+  "titlePt": "Leviatã",
+  "subtitle": "Edição Bilíngue Comentada — Inglês (Domínio Público) + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/3207",
+  "originalSourceLabel": "Inglês (Project Gutenberg #3207 · 1651)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "estado-de-natureza",
+      "title": "Estado de Natureza: Vida Solitária e Curta",
+      "stephanus": "Parte I, Cap. XIII",
+      "summary": "A célebre passagem sobre a insegurança sem poder comum.",
+      "pairs": [
+        {
+          "stephanus": "Parte I, XIII",
+          "speaker": "Hobbes",
+          "original": "continuall feare, and danger of violent death; And the life of man, solitary, poore, nasty, brutish, and short.\n\nIt may seem strange to some man, that has not well weighed these things; that Nature should thus dissociate, and render men apt to invade, and destroy one another:",
+          "pt": "medo contínuo e perigo de morte violenta; e a vida do homem é solitária, pobre, sórdida, embrutecida e curta.\n\nPode parecer estranho a alguém que não tenha ponderado bem essas coisas que a Natureza dissocie assim os seres humanos e os torne inclinados a invadir e destruir uns aos outros:",
+          "note": "Diagnóstico clássico do [[estado-de-natureza|estado de natureza]] e do [[bellum-omnium|bellum omnium contra omnes]]."
+        }
+      ]
+    },
+    {
+      "id": "pactos-sem-espada",
+      "title": "Pactos sem a Espada São Apenas Palavras",
+      "stephanus": "Parte II, Cap. XVII",
+      "summary": "Por que a cooperação estável exige uma autoridade soberana comum.",
+      "pairs": [
+        {
+          "stephanus": "Parte II, XVII",
+          "speaker": "Hobbes",
+          "original": "And Covenants, without the Sword, are but Words, and of no strength to secure a man at all.\n\nTherefore notwithstanding the Lawes of Nature, (which every one hath then kept, when he has the will to keep them, when he can do it safely,) if there be no Power erected, or not great enough for our security; every man will and may lawfully rely on his own strength and art, for caution against all other men.",
+          "pt": "E pactos sem a espada são apenas palavras, sem força alguma para dar segurança a um ser humano.\n\nPor isso, não obstante as leis da natureza (que cada qual cumpre quando tem vontade de cumpri-las, desde que o possa fazer com segurança), se não houver um Poder instituído, ou suficientemente grande para a nossa segurança, cada homem confiará — e poderá legitimamente confiar — apenas na própria força e astúcia para precaver-se contra todos os outros.",
+          "note": "Fundamento do [[leviata|Leviatã]] e da [[soberania-hobbes|soberania indivisível]] nascida do [[contrato-social|contrato social]]."
+        }
+      ]
+    }
+  ]
+}

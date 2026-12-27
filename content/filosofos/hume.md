@@ -4,8 +4,8 @@
 
 **David Hume** (1711–1776), filósofo, historiador e ensaísta escocês, levou o **empirismo britânico** às suas consequências mais radicais e lúcidas. Ao examinar o funcionamento real da mente humana, revelou que nossas certezas sobre **causalidade**, **indução** e o próprio **eu (self)** não repousam em demonstrações lógicas absolutas, mas no **hábito** e no **costume**. Foi o choque intelectual que despertou Immanuel Kant de seu "sono dogmático".
 
-> [!CONCEITO] No Pipeline do Klughub Codex
-> Esta coleção está planejada para trazer as quatro obras fundamentais de **David Hume** no original em **inglês** (domínio público), tradução integral comentada em **PT-BR**, glossário empirista-cético e o diagrama interativo **A Forquilha de Hume & o Problema da Indução**.
+> [!CONCEITO] No Klughub Codex
+> Esta coleção reúne **3 obras fundamentais de David Hume** no original em **inglês** (domínio público), passagens canônicas bilíngues em **PT-BR**, glossário empirista-cético e o diagrama interativo **A Forquilha de Hume & o Problema da Indução**.
 
 ## Por que Hume no arco do Codex?
 

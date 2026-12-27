@@ -1,0 +1,43 @@
+{
+  "slug": "o-mensageiro-das-estrelas",
+  "titlePt": "O Mensageiro das Estrelas",
+  "subtitle": "Edição Bilíngue Comentada — Latim (Domínio Público) + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://la.wikisource.org/wiki/Sidereus_Nuncius",
+  "originalSourceLabel": "Latim (Wikisource LA · 1610)",
+  "originalLicense": "Domínio Público · Wikisource LA",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "superficie-da-lua",
+      "title": "Montanhas e Crateras da Lua",
+      "stephanus": "Introductio",
+      "summary": "A evidência telescópica que derrubou a perfeição celeste aristotélica.",
+      "pairs": [
+        {
+          "stephanus": "Introdução",
+          "speaker": "Galileu",
+          "original": "Lunam superficie leni et perpolita nequaquam esse indutam, sed aspera et inaequali; ac, veluti ipsiusmet Telluris facies, ingentibus tumoribus, profundis lacunis atque anfractibus undiquaque confertam existere.",
+          "pt": "que a Lua não é de modo algum revestida de uma superfície lisa e polida, mas áspera e desigual; e que, exatamente como a face da própria Terra, é repleta por toda parte de enormes elevações, profundas cavidades e sinuosidades.",
+          "note": "A primeira prova visual direta do [[metodo-experimental|método experimental]] e do [[heliocentrismo|heliocentrismo]]."
+        }
+      ]
+    },
+    {
+      "id": "planetas-mediceus",
+      "title": "Batismo dos Planetas Mediceus",
+      "stephanus": "Dedicatio",
+      "summary": "Os quatro satélites de Júpiter que refutaram o geocentrismo exclusivo.",
+      "pairs": [
+        {
+          "stephanus": "Dedicatória",
+          "speaker": "Galileu",
+          "original": "quis me iure reprehendat, si iisdem quoque nomen imposuero, ac MEDICEA SIDERA appellaro?",
+          "pt": "quem poderia com justiça censurar-me se eu também lhes impusesse um nome e os chamasse de ASTROS MEDICEUS?",
+          "note": "Os [[planetas-mediceus|Planetas Mediceus]] mostraram empiricamente que nem tudo orbita a Terra."
+        }
+      ]
+    }
+  ]
+}

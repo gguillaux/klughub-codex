@@ -4,8 +4,8 @@
 
 **Galileu Galilei** (1564–1642), físico, astrônomo, matemático e filósofo natural nascido em Pisa, é um dos arquitetos decisivos da **Revolução Científica**. Ao unir **observação empírica sistematizada** (telescópio e experimentos controlados) com **matematização da natureza**, inaugurou o método científico moderno e redefiniu a fronteira entre ciência, filosofia e autoridade teológica.
 
-> [!CONCEITO] No Pipeline do Klughub Codex
-> Esta coleção está planejada para trazer as obras fundamentais de **Galileu Galilei** nos originais em **italiano e latim (Wikisource IT / LA · domínio público)**, tradução integral comentada em **PT-BR**, glossário epistemológico e o diagrama interativo **Experimento, Telescópio & Matematização da Natureza**.
+> [!CONCEITO] No Klughub Codex
+> Esta coleção reúne **2 obras fundamentais de Galileu Galilei** nos originais em **latim e italiano (Wikisource LA / IT · domínio público)**, passagens canônicas bilíngues em **PT-BR**, glossário epistemológico e o diagrama interativo **O Livro da Natureza & os Dois Sistemas do Mundo**.
 
 ## Por que Galileu no arco do Codex?
 

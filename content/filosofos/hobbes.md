@@ -4,8 +4,8 @@
 
 **Thomas Hobbes** (1588–1679), pensador inglês que atravessou as guerras civis da Inglaterra do século XVII, revolucionou a filosofia política ao explicar o Estado não pela graça divina ou pela sociabilidade natural aristotélica, mas por um **pacto racional entre indivíduos** que buscam paz e autopreservação. Seu *Leviatã* (1651) inaugura o **contratualismo moderno** e redefine os conceitos de soberania, lei e segurança.
 
-> [!CONCEITO] No Pipeline do Klughub Codex
-> Esta coleção está planejada para trazer as principais obras de **Thomas Hobbes** no original em **inglês** (e referência latina de *De Cive*) em domínio público, passagens canônicas comentadas em **PT-BR**, glossário político-contratualista e o diagrama interativo **Estado de Natureza → Contrato → Leviatã**.
+> [!CONCEITO] No Klughub Codex
+> Esta coleção reúne **2 obras centrais de Thomas Hobbes** no original em **inglês** (domínio público), passagens canônicas bilíngues em **PT-BR**, glossário político-contratualista e o diagrama interativo **Estado de Natureza → Contrato → Leviatã**.
 
 ## Por que Hobbes no arco do Codex?
 

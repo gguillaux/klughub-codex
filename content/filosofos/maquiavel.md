@@ -4,8 +4,8 @@
 
 **Nicolau Maquiavel** (*Niccolò Machiavelli*, 1469–1527), secretário da República Florentina, historiador e dramaturgo, fundou o **realismo político moderno**. Rompendo com os manuais moralistas que descreviam governantes ideais, propôs observar a política segundo a *"verità effettuale della cosa"* — a verdade efetiva das relações de poder, conflito e interesse.
 
-> [!CONCEITO] No Pipeline do Klughub Codex
-> Esta coleção está planejada para trazer as principais obras de **Nicolau Maquiavel** no original em **italiano (Wikisource IT · domínio público)**, tradução integral comentada em **PT-BR**, glossário político (*virtù*, *fortuna*, república) e o diagrama interativo **Virtù × Fortuna & Conflito Cívico**.
+> [!CONCEITO] No Klughub Codex
+> Esta coleção reúne **2 obras essenciais de Nicolau Maquiavel** no original em **italiano (Wikisource IT · domínio público)**, passagens canônicas bilíngues em **PT-BR**, glossário político e o diagrama interativo **A Balança Virtù × Fortuna**.
 
 ## Por que Maquiavel no arco do Codex?
 

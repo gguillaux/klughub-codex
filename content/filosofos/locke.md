@@ -4,8 +4,8 @@
 
 **John Locke** (1632–1704), médico e filósofo inglês, é um dos pilares do **empirismo moderno** e do **liberalismo político**. De um lado, desmonta o inatismo cartesiano ao afirmar que a mente nasce como uma *tábula rasa* moldada pela experiência; de outro, fundamenta os **direitos naturais** à vida, à liberdade e à propriedade, a divisão de poderes, a tolerância religiosa e o direito de resistência contra a tirania.
 
-> [!CONCEITO] No Pipeline do Klughub Codex
-> Esta coleção está planejada para trazer as três obras centrais de **John Locke** no original em **inglês** (domínio público), tradução integral comentada em **PT-BR**, glossário epistemológico e político e o diagrama interativo **Da Tábula Rasa aos Direitos Naturais**.
+> [!CONCEITO] No Klughub Codex
+> Esta coleção reúne **3 obras centrais de John Locke** no original em **inglês** (domínio público), passagens canônicas bilíngues em **PT-BR**, glossário epistemológico e político e o diagrama interativo **Tábula Rasa & Governo Limitado**.
 
 ## Por que Locke no arco do Codex?
 

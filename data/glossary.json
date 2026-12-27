@@ -1208,6 +1208,411 @@
       "works": [
         "as-paixoes-da-alma"
       ]
+    },
+    {
+      "id": "leviata",
+      "term": "Leviatã",
+      "greek": "Leviathan",
+      "translit": "Inglês / Hebraico · Estado",
+      "tradition": "Hobbes",
+      "category": "Política",
+      "short": "O “Deus Mortal” criado pelo pacto social para garantir paz, leis e segurança.",
+      "definition": "Em Hobbes (1651), metáfora do Estado soberano como um homem artificial formado pela união das vontades e da força de todos os cidadãos sob uma autoridade comum.",
+      "works": [
+        "leviata"
+      ]
+    },
+    {
+      "id": "estado-de-natureza",
+      "term": "Estado de Natureza",
+      "greek": "State of Nature",
+      "translit": "Inglês · Hipótese Política",
+      "tradition": "Hobbes",
+      "category": "Política",
+      "short": "A condição hipotética anterior às leis civis e a um poder político comum.",
+      "definition": "Para Hobbes, um estado de guerra latente e vulnerabilidade; para Locke, uma condição regulada pela razão e pelos direitos naturais, mas carente de juiz imparcial.",
+      "works": [
+        "leviata",
+        "do-cidadao",
+        "segundo-tratado-sobre-o-governo"
+      ]
+    },
+    {
+      "id": "bellum-omnium",
+      "term": "Guerra de Todos contra Todos",
+      "greek": "bellum omnium contra omnes",
+      "translit": "Latim · Conflito Natural",
+      "tradition": "Hobbes",
+      "category": "Política",
+      "short": "A desconfiança mútua no estado de natureza hobbesiano onde não há poder comum.",
+      "definition": "Formulada em De Cive e desenvolvida no Leviatã (cap. XIII): competição, desconfiança e glória tornam a vida “solitária, pobre, sórdida, embrutecida e curta”.",
+      "works": [
+        "leviata",
+        "do-cidadao"
+      ]
+    },
+    {
+      "id": "contrato-social",
+      "term": "Contrato Social",
+      "greek": "Social Contract / Covenant",
+      "translit": "Inglês · Pacto Político",
+      "tradition": "Hobbes",
+      "category": "Política",
+      "short": "Acordo racional pelo qual indivíduos instituem uma autoridade civil comum.",
+      "definition": "No contratualismo moderno (Hobbes, Locke e Spinoza), a legitimidade do Estado não provém do direito divino, mas do pacto ou consentimento dos governados.",
+      "works": [
+        "leviata",
+        "do-cidadao",
+        "segundo-tratado-sobre-o-governo"
+      ]
+    },
+    {
+      "id": "soberania-hobbes",
+      "term": "Soberania Indivisível",
+      "greek": "Sovereignty",
+      "translit": "Inglês · Poder Supremo",
+      "tradition": "Hobbes",
+      "category": "Política",
+      "short": "A autoridade suprema e indivisível encarregada de criar leis e manter a paz.",
+      "definition": "Para Hobbes, dividir o poder soberano é semear guerra civil. Apenas um poder capaz de impor sanções transforma pactos verbais em leis efetivas.",
+      "works": [
+        "leviata",
+        "do-cidadao"
+      ]
+    },
+    {
+      "id": "direito-natural-hobbes",
+      "term": "Direito Natural (Hobbes)",
+      "greek": "jus naturale",
+      "translit": "Latim · Autopreservação",
+      "tradition": "Hobbes",
+      "category": "Política",
+      "short": "A liberdade que cada ser humano tem de usar seu poder para preservar a própria vida.",
+      "definition": "Distinto da lei natural (preceito da razão que busca a paz), o direito natural hobbesiano consiste na liberdade de autopreservação.",
+      "works": [
+        "leviata",
+        "do-cidadao"
+      ]
+    },
+    {
+      "id": "tabula-rasa",
+      "term": "Tábula Rasa",
+      "greek": "white paper",
+      "translit": "Latim / Inglês · Mente",
+      "tradition": "Locke",
+      "category": "Epistemologia",
+      "short": "A tese empirista de que a mente nasce como uma folha em branco sem ideias inatas.",
+      "definition": "No Livro II do Ensaio acerca do Entendimento Humano, Locke sustenta que todo o material do conhecimento vem da experiência — por sensação e reflexão.",
+      "works": [
+        "ensaio-entendimento-humano"
+      ]
+    },
+    {
+      "id": "direitos-naturais",
+      "term": "Direitos Naturais (Locke)",
+      "greek": "Natural Rights",
+      "translit": "Inglês · Vida, Liberdade, Propriedade",
+      "tradition": "Locke",
+      "category": "Política",
+      "short": "Direitos anteriores ao Estado: vida, liberdade e propriedade.",
+      "definition": "No Segundo Tratado (1689), o governo só é legítimo enquanto protege os direitos naturais; se os viola sistematicamente, perde autoridade.",
+      "works": [
+        "segundo-tratado-sobre-o-governo"
+      ]
+    },
+    {
+      "id": "qualidades-primarias-secundarias",
+      "term": "Qualidades Primárias e Secundárias",
+      "greek": "Primary / Secondary Qualities",
+      "translit": "Inglês · Percepção",
+      "tradition": "Locke",
+      "category": "Epistemologia",
+      "short": "Distinção entre propriedades geométricas do objeto e sensações produzidas em nós.",
+      "definition": "Solidez, extensão, figura e movimento pertencem aos corpos (primárias); cores, sons, sabores e odores dependem da interação com nossos órgãos sensoriais (secundárias).",
+      "works": [
+        "ensaio-entendimento-humano"
+      ]
+    },
+    {
+      "id": "consentimento-politico",
+      "term": "Consentimento Político",
+      "greek": "Consent of the Governed",
+      "translit": "Inglês · Legitimidade",
+      "tradition": "Locke",
+      "category": "Política",
+      "short": "Princípio de que ninguém pode ser submetido ao poder político sem seu consentimento.",
+      "definition": "Base da democracia constitucional e do governo limitado em Locke: a lei emana da confiança (trust) depositada pelo povo no legislativo.",
+      "works": [
+        "segundo-tratado-sobre-o-governo"
+      ]
+    },
+    {
+      "id": "tolerancia-civil",
+      "term": "Tolerância Civil",
+      "greek": "Toleration",
+      "translit": "Inglês · Liberdade de Consciência",
+      "tradition": "Locke",
+      "category": "Política",
+      "short": "A separação entre a missão do Estado (bens civis) e a da religião (salvação interior).",
+      "definition": "Na Carta acerca da Tolerância (1689), Locke demonstra que a coerção estatal não pode produzir crença sincera e defende o pluralismo religioso pacífico.",
+      "works": [
+        "carta-acerca-da-tolerancia"
+      ]
+    },
+    {
+      "id": "identidade-pessoal-locke",
+      "term": "Identidade Pessoal (Locke)",
+      "greek": "Personal Identity",
+      "translit": "Inglês · Consciência",
+      "tradition": "Locke",
+      "category": "Epistemologia",
+      "short": "A continuidade da pessoa fundada na memória e na consciência reflexiva.",
+      "definition": "Diferenciando pessoa de mera substância biológica, Locke liga o “eu” à extensão da consciência capaz de reconhecer ações passadas como suas.",
+      "works": [
+        "ensaio-entendimento-humano"
+      ]
+    },
+    {
+      "id": "forquilha-de-hume",
+      "term": "Forquilha de Hume",
+      "greek": "Hume's Fork",
+      "translit": "Inglês · Epistemologia",
+      "tradition": "Hume",
+      "category": "Epistemologia",
+      "short": "Divisão rigorosa do conhecimento em Relações de Ideias e Questões de Fato.",
+      "definition": "Na Seção IV da Investigação, matemática e lógica tratam de relações de ideias (necessárias); ciências empíricas tratam de questões de fato (contingentes).",
+      "works": [
+        "investigacao-entendimento-humano"
+      ]
+    },
+    {
+      "id": "impressoes-e-ideias",
+      "term": "Impressões e Ideias",
+      "greek": "Impressions & Ideas",
+      "translit": "Inglês · Percepções",
+      "tradition": "Hume",
+      "category": "Epistemologia",
+      "short": "Percepções imediatas e vívidas (impressões) contra suas cópias mais tênues (ideias).",
+      "definition": "Hume testa qualquer conceito filosófico perguntando de qual impressão sensorial ou afetiva ele deriva.",
+      "works": [
+        "investigacao-entendimento-humano",
+        "tratado-natureza-humana"
+      ]
+    },
+    {
+      "id": "problema-da-inducao",
+      "term": "Problema da Indução",
+      "greek": "Problem of Induction",
+      "translit": "Inglês · Causalidade",
+      "tradition": "Hume",
+      "category": "Epistemologia",
+      "short": "A impossibilidade lógica de provar que o futuro será sempre idêntico ao passado.",
+      "definition": "A uniformidade da natureza não pode ser demonstrada sem circularidade: confiamos nela não pela razão pura, mas pelo hábito.",
+      "works": [
+        "investigacao-entendimento-humano",
+        "tratado-natureza-humana"
+      ]
+    },
+    {
+      "id": "habito-hume",
+      "term": "Hábito / Costume (Hume)",
+      "greek": "Custom / Habit",
+      "translit": "Inglês · Guia da Vida",
+      "tradition": "Hume",
+      "category": "Epistemologia",
+      "short": "A propensão psicológica de esperar o mesmo efeito após a conjunção constante.",
+      "definition": "Para Hume, o costume — e não a demonstração lógica — é o “grande guia da vida humana” na ciência e no cotidiano.",
+      "works": [
+        "investigacao-entendimento-humano"
+      ]
+    },
+    {
+      "id": "guilhotina-de-hume",
+      "term": "Guilhotina de Hume (Ser / Dever-Ser)",
+      "greek": "Is–Ought Problem",
+      "translit": "Inglês · Ética",
+      "tradition": "Hume",
+      "category": "Ética",
+      "short": "A impossibilidade lógica de deduzir um juízo moral (“deve”) apenas de fatos (“é”).",
+      "definition": "No Livro III do Tratado da Natureza Humana, Hume observa o salto ilícito entre constatar como o mundo é e prescrever como ele deve ser.",
+      "works": [
+        "tratado-natureza-humana"
+      ]
+    },
+    {
+      "id": "ceticismo-mitigado",
+      "term": "Ceticismo Mitigado",
+      "greek": "Mitigated Scepticism",
+      "translit": "Inglês · Filosofia Acadêmica",
+      "tradition": "Hume",
+      "category": "Epistemologia",
+      "short": "Dúvida equilibrada que rejeita dogmatismos sem paralisar a vida prática.",
+      "definition": "Na Seção XII da Investigação e nos Diálogos, Hume propõe modéstia epistêmica e foco naquilo que a experiência comum e a ciência podem investigar.",
+      "works": [
+        "investigacao-entendimento-humano",
+        "dialogos-religiao-natural"
+      ]
+    },
+    {
+      "id": "virtu-maquiavel",
+      "term": "Virtù (Maquiavel)",
+      "greek": "virtù",
+      "translit": "Italiano · Energia Política",
+      "tradition": "Maquiavel",
+      "category": "Política",
+      "short": "Capacidade prática, audácia, prudência e domínio estratégico diante das crises.",
+      "definition": "Diferente da virtude moral cristã, a virtù maquiaveliana designa a competência e energia cívica necessárias para fundar, defender e manter um Estado.",
+      "works": [
+        "o-principe",
+        "a-arte-da-guerra"
+      ]
+    },
+    {
+      "id": "fortuna-maquiavel",
+      "term": "Fortuna (Maquiavel)",
+      "greek": "fortuna",
+      "translit": "Italiano · Acaso & Contingência",
+      "tradition": "Maquiavel",
+      "category": "Política",
+      "short": "As circunstâncias imprevisíveis e a força mutável dos tempos na política.",
+      "definition": "Comparada a um rio impetuoso no Cap. XXV de O Príncipe, a fortuna decide metade das ações humanas — mas pode ser contida por diques erguidos com virtù.",
+      "works": [
+        "o-principe"
+      ]
+    },
+    {
+      "id": "verita-effettuale",
+      "term": "Verità Effettuale",
+      "greek": "verità effettuale della cosa",
+      "translit": "Italiano · Realismo Político",
+      "tradition": "Maquiavel",
+      "category": "Política",
+      "short": "O compromisso de analisar a política como ela realmente é, não como deveria ser.",
+      "definition": "No Cap. XV de O Príncipe, Maquiavel recusa repúblicas imaginadas para fundar a ciência política realista.",
+      "works": [
+        "o-principe"
+      ]
+    },
+    {
+      "id": "raposa-e-leao",
+      "term": "A Raposa e o Leão",
+      "greek": "la volpe e il lione",
+      "translit": "Italiano · Metáfora Política",
+      "tradition": "Maquiavel",
+      "category": "Política",
+      "short": "União de astúcia (reconhecer armadilhas) e força (intimidar inimigos).",
+      "definition": "No Cap. XVIII de O Príncipe, Maquiavel recorre à fábula para mostrar que o governante precisa combinar sagacidade estratégica e firmeza.",
+      "works": [
+        "o-principe"
+      ]
+    },
+    {
+      "id": "conflito-republicano",
+      "term": "Milícias Próprias & Virtude Cívica",
+      "greek": "armi proprie",
+      "translit": "Italiano · Defesa da República",
+      "tradition": "Maquiavel",
+      "category": "Política",
+      "short": "A tese de que um Estado livre não pode depender de exércitos mercenários.",
+      "definition": "Tanto em O Príncipe quanto em A Arte da Guerra, Maquiavel vincula autonomia política ao engajamento direto dos cidadãos na defesa comum.",
+      "works": [
+        "o-principe",
+        "a-arte-da-guerra"
+      ]
+    },
+    {
+      "id": "razao-de-estado",
+      "term": "Autonomia da Política",
+      "greek": "stato",
+      "translit": "Italiano · Esfera Política",
+      "tradition": "Maquiavel",
+      "category": "Política",
+      "short": "A separação entre os critérios da sobrevivência estatal e a moral privada.",
+      "definition": "Legado decisivo de Maquiavel: a esfera pública possui dinâmicas próprias que exigem análise realista de poder, ordem e segurança.",
+      "works": [
+        "o-principe"
+      ]
+    },
+    {
+      "id": "livro-da-natureza",
+      "term": "Livro da Natureza",
+      "greek": "il libro della natura",
+      "translit": "Italiano · Matematização",
+      "tradition": "Galileu",
+      "category": "Epistemologia",
+      "short": "A natureza concebida como um livro escrito em caracteres matemáticos.",
+      "definition": "Em O Ensaiador (1623), Galileu afirma que sem geometria e matemática é impossível compreender a estrutura real do universo físico.",
+      "works": [
+        "dialogo-dois-sistemas",
+        "o-mensageiro-das-estrelas"
+      ]
+    },
+    {
+      "id": "heliocentrismo",
+      "term": "Heliocentrismo",
+      "greek": "sistema copernicano",
+      "translit": "Italiano · Cosmologia",
+      "tradition": "Galileu",
+      "category": "Epistemologia",
+      "short": "O modelo astronômico em que a Terra e os planetas orbitam o Sol.",
+      "definition": "Defendido e evidenciado por Galileu contra a cosmologia geocêntrica aristotélico-ptolemaica no Diálogo sobre os Dois Máximos Sistemas do Mundo.",
+      "works": [
+        "dialogo-dois-sistemas",
+        "o-mensageiro-das-estrelas"
+      ]
+    },
+    {
+      "id": "relatividade-galilaica",
+      "term": "Relatividade Galilaica",
+      "greek": "esperienza della nave",
+      "translit": "Italiano · Física Clássica",
+      "tradition": "Galileu",
+      "category": "Epistemologia",
+      "short": "No interior de um navio em movimento uniforme, os fenômenos ocorrem como em repouso.",
+      "definition": "O célebre experimento mental da Giornata seconda (1632) explica por que não sentimos o movimento de rotação da Terra.",
+      "works": [
+        "dialogo-dois-sistemas"
+      ]
+    },
+    {
+      "id": "metodo-experimental",
+      "term": "Método Experimental",
+      "greek": "sensate esperienze",
+      "translit": "Italiano · Ciência Moderna",
+      "tradition": "Galileu",
+      "category": "Epistemologia",
+      "short": "A aliança entre observação controlada e demonstração matemática.",
+      "definition": "Base da Revolução Científica: testar hipóteses quantitativas na experiência em vez de repetir passivamente autoridades antigas.",
+      "works": [
+        "dialogo-dois-sistemas",
+        "o-mensageiro-das-estrelas"
+      ]
+    },
+    {
+      "id": "argumento-de-autoridade",
+      "term": "Crítica ao Argumento de Autoridade",
+      "greek": "ipse dixit",
+      "translit": "Latim · Dogmatismo",
+      "tradition": "Galileu",
+      "category": "Epistemologia",
+      "short": "Recusa em aceitar uma tese física apenas porque Aristóteles ou a tradição a afirmou.",
+      "definition": "No Diálogo (1632), Galileu argumenta que se o próprio Aristóteles visse as descobertas telescópicas, mudaria de opinião.",
+      "works": [
+        "dialogo-dois-sistemas"
+      ]
+    },
+    {
+      "id": "planetas-mediceus",
+      "term": "Planetas Mediceus (Luas de Júpiter)",
+      "greek": "Sidera Medicea",
+      "translit": "Latim · Astronomia",
+      "tradition": "Galileu",
+      "category": "Epistemologia",
+      "short": "Os quatro maiores satélites de Júpiter observados por Galileu em 1610.",
+      "definition": "Descritos no Sidereus Nuncius, provaram empiricamente que existem astros orbitando um centro que não é a Terra.",
+      "works": [
+        "o-mensageiro-das-estrelas"
+      ]
     }
   ]
 }

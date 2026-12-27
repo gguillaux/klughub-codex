@@ -1,0 +1,28 @@
+{
+  "slug": "dialogos-religiao-natural",
+  "titlePt": "Diálogos sobre a Religião Natural",
+  "subtitle": "Edição Bilíngue Comentada — Inglês (Domínio Público) + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/4583",
+  "originalSourceLabel": "Inglês (Project Gutenberg #4583 · 1779)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "problema-do-mal",
+      "title": "As Perguntas de Epicuro sobre o Mal",
+      "stephanus": "Part X",
+      "summary": "O desafio clássico à conciliação entre onipotência e bondade infinita.",
+      "pairs": [
+        {
+          "stephanus": "Parte X",
+          "speaker": "Fílon (Hume)",
+          "original": "EPICURUS's old questions are yet unanswered. Is he willing to prevent evil, but not able? then is he impotent. Is he able, but not willing? then is he malevolent. Is he both able and willing? whence then is evil?",
+          "pt": "As velhas perguntas de Epicuro continuam sem resposta. Ele quer impedir o mal, mas não pode? Então é impotente. Pode, mas não quer? Então é malévolo. Pode e quer? De onde vem então o mal?",
+          "note": "Momento culminante do [[ceticismo-mitigado|ceticismo mitigado]] nos *Diálogos* sobre teologia natural."
+        }
+      ]
+    }
+  ]
+}

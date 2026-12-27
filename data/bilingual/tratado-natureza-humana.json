@@ -1,0 +1,58 @@
+{
+  "slug": "tratado-natureza-humana",
+  "titlePt": "Tratado da Natureza Humana",
+  "subtitle": "Edição Bilíngue Comentada — Inglês (Domínio Público) + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/4705",
+  "originalSourceLabel": "Inglês (Project Gutenberg #4705 · 1739–1740)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução integral e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "eu-feixe-de-percepcoes",
+      "title": "O Eu como Feixe de Percepções",
+      "stephanus": "Book I, Parte IV, Seção VI",
+      "summary": "A crítica radical à substância do eu permanente.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, IV, VI",
+          "speaker": "Hume",
+          "original": "a bundle or collection of different perceptions, which succeed each other with an inconceivable rapidity, and are in a perpetual flux and movement.",
+          "pt": "um feixe ou coleção de diferentes percepções, que se sucedem umas às outras com uma rapidez inconcebível e estão em perpétuo fluxo e movimento.",
+          "note": "A famosa *bundle theory* do eu — contrastando com o *Cogito* cartesiano e dialogando com a [[identidade-pessoal-locke|identidade pessoal]] em Locke."
+        }
+      ]
+    },
+    {
+      "id": "razao-escrava-paixoes",
+      "title": "A Razão é Escrava das Paixões",
+      "stephanus": "Book II, Parte III, Seção III",
+      "summary": "A razão instrumental não move a vontade sozinha.",
+      "pairs": [
+        {
+          "stephanus": "Livro II, III, III",
+          "speaker": "Hume",
+          "original": "Reason is, and ought only to be the slave of the passions, and can never pretend to any other office than to serve and obey them.",
+          "pt": "A razão é, e só deve ser, a escrava das paixões, e jamais pode pretender outro ofício além de servi-las e obedecê-las.",
+          "note": "Provocação célebre contra o racionalismo intelectualista: são os afetos que põem fins para a ação."
+        }
+      ]
+    },
+    {
+      "id": "guilhotina-de-hume",
+      "title": "Do 'É' ao 'Deve' (Guilhotina de Hume)",
+      "stephanus": "Book III, Parte I, Seção I",
+      "summary": "A diferença lógica entre fatos descritivos e normas morais.",
+      "pairs": [
+        {
+          "stephanus": "Livro III, I, I",
+          "speaker": "Hume",
+          "original": "not connected with an ought, or an ought not. This change is imperceptible; but is, however, of the last consequence. For as this ought, or ought not, expresses some new relation or affirmation, it is necessary that it should be observed and explained;",
+          "pt": "não está ligada a um ‘deve’ ou a um ‘não deve’. Essa mudança é imperceptível, mas é, contudo, da máxima consequência. Pois, como esse ‘deve’ ou ‘não deve’ exprime alguma nova relação ou afirmação, é necessário que seja observado e explicado;",
+          "note": "Formulação original da [[guilhotina-de-hume|Guilhotina de Hume]] (problema ser / dever-ser)."
+        }
+      ]
+    }
+  ]
+}
