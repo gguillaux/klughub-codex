@@ -432,6 +432,7 @@ function renderPhilosopherTreeItem(p, route, idPrefix = "") {
     `;
   }
 
+  const displayName = getPhilosopherSortKey(p);
   return `
     <li class="nav-tree-item">
       <div class="nav-tree-row">
@@ -443,10 +444,10 @@ function renderPhilosopherTreeItem(p, route, idPrefix = "") {
           aria-controls="${escapeHtml(childrenId)}"
           aria-label="Expandir obras de ${escapeHtml(p.name)}"
         >${CHEVRON_SVG}</button>
-        <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
+        <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}" title="${escapeHtml(p.name)}">
           <span class="nav-link-inner">
             <span class="nav-dot" style="background:${escapeHtml(p.accent)}"></span>
-            <span>${escapeHtml(p.name)}</span>
+            <span>${escapeHtml(displayName)}</span>
           </span>
           ${badge}
         </a>
