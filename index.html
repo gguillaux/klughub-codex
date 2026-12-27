@@ -42,10 +42,10 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="./styles/tokens.css?v=14" />
-  <link rel="stylesheet" href="./styles/base.css?v=14" />
-  <link rel="stylesheet" href="./styles/layout.css?v=14" />
-  <link rel="stylesheet" href="./styles/components.css?v=14" />
+  <link rel="stylesheet" href="./styles/tokens.css?v=15" />
+  <link rel="stylesheet" href="./styles/base.css?v=15" />
+  <link rel="stylesheet" href="./styles/layout.css?v=15" />
+  <link rel="stylesheet" href="./styles/components.css?v=15" />
 
   <script>
     // Evita flash de tema/layout antes do CSS/JS principal carregar
@@ -223,6 +223,18 @@
     </div>
   </dialog>
 
-  <script type="module" src="./js/app.js?v=14"></script>
+  <!-- Modal de Compartilhamento de Trecho -->
+  <dialog class="codex-dialog" id="share-dialog" aria-label="Compartilhar trecho">
+    <div class="dialog-head">
+      <div>
+        <h3>Compartilhar trecho</h3>
+        <div class="glossary-greek">Link direto com destaque automático · WhatsApp e redes sociais</div>
+      </div>
+      <button type="button" class="dialog-close" data-close-dialog aria-label="Fechar compartilhamento">✕</button>
+    </div>
+    <div class="dialog-body" id="share-dialog-body"></div>
+  </dialog>
+
+  <script type="module" src="./js/app.js?v=15"></script>
 </body>
 </html>

@@ -2,6 +2,7 @@
 
 import { escapeHtml, formatInline } from "./markdown.js";
 import { makeBookmarkId, isBookmarked, toggleBookmark } from "./bookmarks.js";
+import { buildSharePayload, openShareDialog, applySharedQuoteHighlight } from "./share.js";
 import {
   computeSectionWeights,
   computeWeightedPercent,
@@ -424,17 +425,23 @@ function renderRetryBox(container, title, message, onRetry) {
   container.querySelector("[data-retry]")?.addEventListener("click", onRetry);
 }
 
-function syncDeepLink(slug, tab, sectionId) {
+function syncDeepLink(slug, tab, sectionId, preserveQuery = false) {
   if (!sectionId) return;
-  const targetHash = `#/obra/${slug}/${tab}/${encodeURIComponent(sectionId)}`;
-  if (window.location.hash !== targetHash) {
+  const baseHash = `#/obra/${slug}/${tab}/${encodeURIComponent(sectionId)}`;
+  if (preserveQuery) {
+    const curHash = window.location.hash || "";
+    if (curHash.split("?")[0] === baseHash && curHash.includes("?")) {
+      return;
+    }
+  }
+  if (window.location.hash !== baseHash) {
     try {
-      history.replaceState(null, "", targetHash);
+      history.replaceState(null, "", baseHash);
     } catch (_) {}
   }
 }
 
-export async function renderBilingualReader(container, work, initialSectionId = null) {
+export async function renderBilingualReader(container, work, initialSectionId = null, shareTarget = null) {
   container.innerHTML = `<div class="state-box">Carregando edição bilíngue comentada de <strong>${escapeHtml(work.title)}</strong>…</div>`;
 
   let data;
@@ -568,12 +575,18 @@ export async function renderBilingualReader(container, work, initialSectionId = 
     },
   });
 
+  let pendingShareTarget =
+    shareTarget && (shareTarget.quote || (typeof shareTarget.paraIdx === "number" && shareTarget.paraIdx >= 0))
+      ? shareTarget
+      : null;
+
   function paint() {
     const sec = data.sections[activeSectionIdx];
     saveSection(progressKey, activeSectionIdx);
-    syncDeepLink(work.slug, "leitura", sec.id);
+    const keepQuery = Boolean(pendingShareTarget);
+    syncDeepLink(work.slug, "leitura", sec.id, keepQuery);
     const gridClass = viewMode === "pt" ? "pair-grid mode-pt" : viewMode === "orig" ? "pair-grid mode-orig" : "pair-grid";
-    const showResume = !resumeShown && resumeItemHint && activeSectionIdx === initialProg?.sectionIdx && resumeItemHint.itemIdx < sec.pairs.length;
+    const showResume = !pendingShareTarget && !resumeShown && resumeItemHint && activeSectionIdx === initialProg?.sectionIdx && resumeItemHint.itemIdx < sec.pairs.length;
     if (showResume) resumeShown = true;
 
     stage.innerHTML = `
@@ -663,6 +676,9 @@ export async function renderBilingualReader(container, work, initialSectionId = 
                   <button type="button" class="copy-quote-btn" data-copy-idx="${pi}" title="Copiar citação em português">
                     Copiar citação
                   </button>
+                  <button type="button" class="share-inline-btn" data-share-idx="${pi}" title="Compartilhar este trecho">
+                    Compartilhar
+                  </button>
                 </div>
               </div>
               ${bodyHtml}
@@ -751,6 +767,23 @@ export async function renderBilingualReader(container, work, initialSectionId = 
       });
     });
 
+    stage.querySelectorAll("[data-share-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const pi = Number(btn.dataset.shareIdx);
+        const pair = sec.pairs[pi];
+        if (!pair) return;
+        const payload = buildSharePayload({
+          quote: pair.pt,
+          author: work.authorName || "Filosofia",
+          workTitle: work.title,
+          sectionTitle: pair.stephanus || sec.title,
+          baseHash: `#/obra/${work.slug}/leitura/${encodeURIComponent(sec.id)}`,
+          paraIdx: pi,
+        });
+        openShareDialog(payload);
+      });
+    });
+
     stage.querySelector('[data-nav="prev"]')?.addEventListener("click", () => {
       if (activeSectionIdx > 0) {
         activeSectionIdx--;
@@ -770,6 +803,11 @@ export async function renderBilingualReader(container, work, initialSectionId = 
     });
 
     tracker.bindSection(activeSectionIdx, sec.pairs.length, ".pair-card", 0);
+    if (pendingShareTarget) {
+      const target = pendingShareTarget;
+      pendingShareTarget = null;
+      applySharedQuoteHighlight(stage, target);
+    }
   }
 
   select.addEventListener("change", () => {
@@ -820,10 +858,21 @@ export async function renderBilingualReader(container, work, initialSectionId = 
       container.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   }
-  return { prevSection: goPrev, nextSection: goNext };
+  return {
+    prevSection: goPrev,
+    nextSection: goNext,
+    getShareContext() {
+      const sec = data.sections[activeSectionIdx];
+      return {
+        sectionId: sec?.id || "",
+        sectionTitle: sec ? `${sec.title}${sec.stephanus ? ` · ${sec.stephanus}` : ""}` : "",
+        baseHash: sec ? `#/obra/${work.slug}/leitura/${encodeURIComponent(sec.id)}` : `#/obra/${work.slug}/leitura`,
+      };
+    },
+  };
 }
 
-export async function renderFullTextReader(container, work, initialSectionId = null) {
+export async function renderFullTextReader(container, work, initialSectionId = null, shareTarget = null) {
   container.innerHTML = `<div class="state-box">Carregando texto integral em domínio público de <strong>${escapeHtml(work.title)}</strong>…</div>`;
 
   let source;
@@ -1018,6 +1067,11 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     },
   });
 
+  let pendingShareTarget =
+    shareTarget && (shareTarget.quote || (typeof shareTarget.paraIdx === "number" && shareTarget.paraIdx >= 0))
+      ? shareTarget
+      : null;
+
   function paint() {
     const q = searchQuery.trim();
     if (q.length >= 2) {
@@ -1088,14 +1142,14 @@ export async function renderFullTextReader(container, work, initialSectionId = n
 
     saveSection(progressKey, activeSectionIdx);
     const sec = source.sections[activeSectionIdx];
-    syncDeepLink(work.slug, "integral", sec.id);
+    syncDeepLink(work.slug, "integral", sec.id, Boolean(pendingShareTarget));
     const ptSec = ptSectionsById.get(sec.id);
     const hasPt = Boolean(ptSec && ptSec.paragraphs.length > 0);
     const useBoth = langMode === "both" && hasPt;
     const usePt = langMode === "pt" && hasPt;
     const paragraphs = usePt ? ptSec.paragraphs : sec.paragraphs;
 
-    const showResume = !resumeShown && resumeItemHint && activeSectionIdx === initialProg?.sectionIdx && resumeItemHint.itemIdx < sec.paragraphs.length;
+    const showResume = !pendingShareTarget && !resumeShown && resumeItemHint && activeSectionIdx === initialProg?.sectionIdx && resumeItemHint.itemIdx < sec.paragraphs.length;
     if (showResume) resumeShown = true;
 
     stage.innerHTML = `
@@ -1113,9 +1167,14 @@ export async function renderFullTextReader(container, work, initialSectionId = n
       <article class="source-reader${useBoth ? " source-reader-bilingual" : ""}" lang="${usePt ? "pt-BR" : escapeHtml(srcLang)}">
         <div class="section-head-row" style="margin-bottom:0.35rem;">
           <h2 style="margin:0;">${escapeHtml(sec.title)}</h2>
-          <button type="button" class="copy-link-btn" data-copy-integral-link title="Copiar link direto para este capítulo">
-            Copiar link
-          </button>
+          <div style="display:inline-flex; gap:0.4rem; flex-wrap:wrap;">
+            <button type="button" class="copy-link-btn" data-copy-integral-link title="Copiar link direto para este capítulo">
+              Copiar link
+            </button>
+            <button type="button" class="share-inline-btn" data-share-integral-chapter title="Compartilhar este capítulo">
+              Compartilhar
+            </button>
+          </div>
         </div>
         <div class="source-subtitle">
           ${escapeHtml(sec.subtitle || "")}
@@ -1177,6 +1236,17 @@ export async function renderFullTextReader(container, work, initialSectionId = n
       } catch (_) {}
     });
 
+    stage.querySelector("[data-share-integral-chapter]")?.addEventListener("click", () => {
+      const payload = buildSharePayload({
+        quote: "",
+        author: work.authorName || "Filosofia",
+        workTitle: work.title,
+        sectionTitle: sec.title,
+        baseHash: `#/obra/${work.slug}/integral/${encodeURIComponent(sec.id)}`,
+      });
+      openShareDialog(payload);
+    });
+
     stage.querySelector('[data-nav="prev"]')?.addEventListener("click", () => {
       if (activeSectionIdx > 0) {
         activeSectionIdx--;
@@ -1201,6 +1271,11 @@ export async function renderFullTextReader(container, work, initialSectionId = n
       useBoth ? ".source-para-bilingual" : ".source-para",
       0
     );
+    if (pendingShareTarget) {
+      const target = pendingShareTarget;
+      pendingShareTarget = null;
+      applySharedQuoteHighlight(stage, target);
+    }
   }
 
   select.addEventListener("change", () => {
@@ -1258,6 +1333,14 @@ export async function renderFullTextReader(container, work, initialSectionId = n
         paint();
         container.scrollIntoView({ behavior: "smooth", block: "start" });
       }
+    },
+    getShareContext() {
+      const sec = source.sections[activeSectionIdx];
+      return {
+        sectionId: sec?.id || "",
+        sectionTitle: sec?.title || "",
+        baseHash: sec ? `#/obra/${work.slug}/integral/${encodeURIComponent(sec.id)}` : `#/obra/${work.slug}/integral`,
+      };
     },
   };
 }

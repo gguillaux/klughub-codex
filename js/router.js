@@ -2,7 +2,15 @@
 
 export function parseRoute(hash = window.location.hash) {
   const clean = (hash || "#/").replace(/^#/, "").trim();
-  const path = clean.startsWith("/") ? clean : `/${clean}`;
+  const qIdx = clean.indexOf("?");
+  const rawPath = qIdx >= 0 ? clean.slice(0, qIdx) : clean;
+  const rawQuery = qIdx >= 0 ? clean.slice(qIdx + 1) : "";
+  const params = new URLSearchParams(rawQuery);
+  const paraRaw = params.get("p");
+  const paraIdx = paraRaw !== null && /^\d+$/.test(paraRaw) ? Number(paraRaw) : null;
+  const quote = params.get("q") ? params.get("q").trim() : null;
+
+  const path = rawPath.startsWith("/") ? rawPath : `/${rawPath}`;
   const parts = path.split("/").filter(Boolean);
 
   if (parts.length === 0) {
@@ -15,10 +23,18 @@ export function parseRoute(hash = window.location.hash) {
         ? decodeURIComponent(parts[3])
         : null;
     const suffix = tab !== "estudo" ? `/${tab}${sectionId ? `/${encodeURIComponent(sectionId)}` : ""}` : "";
-    return { name: "work", slug: parts[1], tab, sectionId, raw: `#/obra/${parts[1]}${suffix}` };
+    return {
+      name: "work",
+      slug: parts[1],
+      tab,
+      sectionId,
+      paraIdx,
+      quote,
+      raw: `#/obra/${parts[1]}${suffix}`,
+    };
   }
   if (parts[0] === "filosofo" && parts[1]) {
-    return { name: "philosopher", slug: parts[1], raw: `#/filosofo/${parts[1]}` };
+    return { name: "philosopher", slug: parts[1], paraIdx, quote, raw: `#/filosofo/${parts[1]}` };
   }
   if (parts[0] === "salvos") {
     return { name: "bookmarks", raw: "#/salvos" };

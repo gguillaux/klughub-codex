@@ -2494,3 +2494,310 @@ dialog.codex-dialog::backdrop {
     padding: 0.45rem 0.65rem;
   }
 }
+
+/* === Compartilhamento de Trechos Selecionados (barra flutuante + modal + destaque) === */
+
+.share-inline-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--border));
+  background: var(--bg-elevated);
+  color: var(--accent);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  cursor: pointer;
+  transition: background-color var(--t-fast), border-color var(--t-fast), color var(--t-fast);
+}
+
+.share-inline-btn:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.selection-share-bar {
+  position: fixed;
+  z-index: 320;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.28rem 0.36rem;
+  border-radius: var(--radius-pill);
+  background: #1b2230;
+  color: #f8f6f1;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: var(--shadow-lg);
+  animation: share-pop 140ms var(--ease);
+}
+
+.selection-share-bar[hidden] {
+  display: none !important;
+}
+
+.selection-share-bar::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -6px;
+  width: 10px;
+  height: 10px;
+  background: #1b2230;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.selection-share-bar.below::after {
+  bottom: auto;
+  top: -6px;
+  border-right: 0;
+  border-bottom: 0;
+  border-left: 1px solid rgba(255, 255, 255, 0.14);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.selection-share-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.34rem;
+  padding: 0.36rem 0.68rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: #f8f6f1;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--t-fast), color var(--t-fast);
+}
+
+.selection-share-btn:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.selection-share-btn.selection-share-wa:hover {
+  background: rgba(37, 211, 102, 0.22);
+  color: #7bf0a5;
+}
+
+.selection-share-btn.copied {
+  color: #7bf0a5;
+}
+
+.selection-share-sep {
+  width: 1px;
+  height: 18px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.share-quote-preview {
+  margin: 0 0 1.1rem;
+  padding: 0.95rem 1.15rem;
+  border-left: 3px solid var(--gold);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  background: var(--bg-subtle);
+}
+
+.share-quote-preview p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  line-height: 1.55;
+  color: var(--text);
+}
+
+.share-quote-preview--meta p {
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+}
+
+.share-quote-preview footer {
+  margin-top: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.share-field-label {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.share-link-row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.05rem;
+}
+
+.share-url-input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.45rem 0.7rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+}
+
+.share-url-input:focus {
+  outline: 2px solid var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.share-social-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.55rem;
+  margin-bottom: 1rem;
+}
+
+.share-social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.6rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--text);
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform var(--t-fast), border-color var(--t-fast), background-color var(--t-fast);
+}
+
+.share-social-btn:hover {
+  transform: translateY(-1px);
+  text-decoration: none;
+}
+
+.share-social-btn.share-wa {
+  border-color: color-mix(in srgb, #1f9d55 40%, var(--border));
+  color: #187a42;
+  background: color-mix(in srgb, #25d366 10%, var(--bg-elevated));
+}
+
+:root[data-theme="dark"] .share-social-btn.share-wa {
+  color: #6ee79c;
+  background: rgba(37, 211, 102, 0.14);
+}
+
+.share-social-btn.share-tg {
+  color: #1f7ab8;
+  border-color: color-mix(in srgb, #229ed9 35%, var(--border));
+}
+
+:root[data-theme="dark"] .share-social-btn.share-tg {
+  color: #7ccbf2;
+}
+
+.share-social-btn.share-li {
+  color: #0a66c2;
+  border-color: color-mix(in srgb, #0a66c2 35%, var(--border));
+}
+
+:root[data-theme="dark"] .share-social-btn.share-li {
+  color: #7db7f5;
+}
+
+.share-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
+}
+
+.shared-quote-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.7rem;
+  margin-bottom: 1.15rem;
+  padding: 0.72rem 0.95rem;
+  border-radius: var(--radius-md);
+  background: var(--gold-soft);
+  border: 1px solid color-mix(in srgb, var(--gold) 40%, transparent);
+  font-size: 0.85rem;
+  color: var(--text);
+}
+
+.shared-quote-banner-text strong {
+  color: var(--gold);
+}
+
+.shared-quote-banner-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+mark.shared-quote-highlight {
+  background: var(--mark-bg);
+  color: var(--mark-text);
+  padding: 0.08em 0.16em;
+  border-radius: 4px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  animation: shared-pulse 1.2s var(--ease);
+}
+
+.shared-para-highlight {
+  border-left: 3px solid var(--gold) !important;
+  padding-left: 0.85rem !important;
+  background: color-mix(in srgb, var(--gold-soft) 55%, transparent);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+  transition: background-color var(--t-med);
+}
+
+@keyframes share-pop {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes shared-pulse {
+  0% {
+    box-shadow: 0 0 0 4px color-mix(in srgb, var(--gold) 45%, transparent);
+  }
+  100% {
+    box-shadow: 0 0 0 0 transparent;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .selection-share-bar,
+  mark.shared-quote-highlight {
+    animation: none;
+  }
+}
+
+@media (max-width: 520px) {
+  .share-social-grid {
+    grid-template-columns: 1fr;
+  }
+  .selection-share-btn span {
+    font-size: 0.74rem;
+  }
+}

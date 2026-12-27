@@ -9,6 +9,7 @@ import { DIAGRAM_CATALOG, mountAllDiagramSlots, mountDiagram } from "./visuals/i
 import { getBookmarks, renderBookmarksPage } from "./bookmarks.js";
 import { renderWorkQuiz } from "./quiz.js";
 import { getBestWorkProgress } from "./reading-progress.js";
+import { initSelectionShare, applySharedQuoteHighlight } from "./share.js";
 
 const APP_ROOT = new URL("../", import.meta.url);
 const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
@@ -25,6 +26,7 @@ const state = {
   homeFilter: "all",
   expanded: loadTreeState(),
   activeReaderNav: null,
+  activeShareContext: null,
   deferredInstallPrompt: null,
   isAppInstalled:
     (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) ||
@@ -876,7 +878,7 @@ function buildKlughubVideosHtml(work) {
   `;
 }
 
-async function renderWork(view, slug, tab, sectionId, seq) {
+async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
   const work = state.catalog.works.find((w) => w.slug === slug);
   if (!work) {
     renderHome(view);
@@ -957,6 +959,12 @@ async function renderWork(view, slug, tab, sectionId, seq) {
   });
 
   const panel = view.querySelector("#work-tab-panel");
+  state.activeShareContext = {
+    author: philName,
+    workTitle: work.title,
+    sectionTitle: tab === "estudo" ? "Estudo & Análise" : "",
+    baseHash: tab === "estudo" ? `#/obra/${work.slug}` : `#/obra/${work.slug}/${tab}`,
+  };
 
   if (tab === "estudo") {
     panel.innerHTML = `<div class="state-box">Carregando artigo analítico…</div>`;
@@ -969,6 +977,9 @@ async function renderWork(view, slug, tab, sectionId, seq) {
       mountAllDiagramSlots(panel);
       renderWorkQuiz(panel.querySelector("#work-quiz-mount"), work.slug, state.quizzes);
       renderToc(parsed.toc);
+      if (shareTarget && (shareTarget.quote || shareTarget.paraIdx !== null)) {
+        applySharedQuoteHighlight(panel, shareTarget);
+      }
     } catch (err) {
       if (seq !== state.renderSeq) return;
       renderErrorBox(panel, "Erro ao carregar conteúdo", err.message, () => renderCurrentRoute());
@@ -976,12 +987,12 @@ async function renderWork(view, slug, tab, sectionId, seq) {
     }
   } else if (tab === "leitura") {
     renderToc([]);
-    const nav = await renderBilingualReader(panel, work, sectionId);
+    const nav = await renderBilingualReader(panel, work, sectionId, shareTarget);
     if (seq !== state.renderSeq) return;
     state.activeReaderNav = nav;
   } else {
     renderToc([]);
-    const nav = await renderFullTextReader(panel, work, sectionId);
+    const nav = await renderFullTextReader(panel, work, sectionId, shareTarget);
     if (seq !== state.renderSeq) return;
     state.activeReaderNav = nav;
   }
@@ -1099,14 +1110,19 @@ function renderDiagramsLab(view) {
 async function renderCurrentRoute() {
   const seq = ++state.renderSeq;
   state.activeReaderNav = null;
+  state.activeShareContext = null;
   const route = parseRoute();
   renderSidebar(route);
   const view = document.getElementById("app-view");
+  const shareTarget =
+    route.quote || (typeof route.paraIdx === "number" && route.paraIdx >= 0)
+      ? { paraIdx: route.paraIdx, quote: route.quote }
+      : null;
 
   if (route.name === "home") {
     renderHome(view);
   } else if (route.name === "work") {
-    await renderWork(view, route.slug, route.tab, route.sectionId || null, seq);
+    await renderWork(view, route.slug, route.tab, route.sectionId || null, seq, shareTarget);
   } else if (route.name === "bookmarks") {
     view.classList.remove("wide");
     renderToc([]);
@@ -1119,6 +1135,12 @@ async function renderCurrentRoute() {
       renderHome(view);
       return;
     }
+    state.activeShareContext = {
+      author: phil.name,
+      workTitle: phil.name,
+      sectionTitle: "Perfil filosófico",
+      baseHash: `#/filosofo/${phil.slug}`,
+    };
     await renderMarkdownPage(
       view,
       {
@@ -1129,6 +1151,9 @@ async function renderCurrentRoute() {
       },
       seq
     );
+    if (seq === state.renderSeq && shareTarget) {
+      applySharedQuoteHighlight(view, shareTarget);
+    }
   } else if (route.name === "glossary") {
     view.classList.add("wide");
     renderToc([]);
@@ -1138,6 +1163,12 @@ async function renderCurrentRoute() {
   } else if (route.name === "diagrams") {
     renderDiagramsLab(view);
   } else if (route.name === "about") {
+    state.activeShareContext = {
+      author: "Klughub Codex",
+      workTitle: "Sobre o Klughub Codex",
+      sectionTitle: "",
+      baseHash: "#/sobre",
+    };
     await renderMarkdownPage(
       view,
       {
@@ -1149,7 +1180,7 @@ async function renderCurrentRoute() {
     );
   }
 
-  if (seq === state.renderSeq) {
+  if (seq === state.renderSeq && !shareTarget) {
     window.scrollTo({ top: 0, behavior: "instant" });
   }
 }
@@ -1228,6 +1259,18 @@ async function boot() {
     state.quizzes = quizzes;
 
     initSearch({ catalog, glossary });
+    initSelectionShare(() => {
+      const base = state.activeShareContext || {};
+      const readerCtx = state.activeReaderNav?.getShareContext?.();
+      if (readerCtx) {
+        return {
+          ...base,
+          sectionTitle: readerCtx.sectionTitle || base.sectionTitle || "",
+          baseHash: readerCtx.baseHash || base.baseHash || window.location.hash,
+        };
+      }
+      return base;
+    });
     window.addEventListener("hashchange", renderCurrentRoute);
     await renderCurrentRoute();
   } catch (err) {
