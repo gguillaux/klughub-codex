@@ -339,6 +339,104 @@
           "onChannel": false
         }
       ]
+    },
+    {
+      "slug": "maquiavel",
+      "name": "Nicolau Maquiavel",
+      "greekName": "Italiano · Virtù & Fortuna",
+      "dates": "1469–1527",
+      "origin": "Florença, Itália",
+      "status": "coming_soon",
+      "era": "Renascimento · Filosofia Política",
+      "languageLabel": "Italiano",
+      "languageCode": "it",
+      "plannedLabel": "Pipeline · Realismo Político (IT)",
+      "summary": "Fundador do realismo político moderno e pensador da liberdade republicana. No pipeline com O Príncipe, Discursos sobre a Primeira Década de Tito Lívio e A Arte da Guerra (Wikisource IT).",
+      "homeSummary": "Virtù, fortuna, realismo político e conflito republicano no Renascimento italiano.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/maquiavel.md",
+      "accent": "#8f2d2d",
+      "quote": "É mais seguro ser temido do que amado, quando se tem de faltar a uma das duas coisas.",
+      "quoteSource": "O Príncipe, Cap. XVII (1513)",
+      "plannedWorks": [
+        {
+          "title": "O Príncipe",
+          "originalTitle": "Il Principe",
+          "year": "1513/1532",
+          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
+          "summary": "Anatomia da conquista e manutenção do poder, virtù × fortuna e a verdade efetiva da política.",
+          "onChannel": false
+        },
+        {
+          "title": "Discursos sobre a Primeira Década de Tito Lívio",
+          "originalTitle": "Discorsi sopra la prima deca di Tito Livio",
+          "year": "1531",
+          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
+          "summary": "Grande tratado republicano sobre leis, instituições mistas, conflito cívico e liberdade.",
+          "onChannel": false
+        },
+        {
+          "title": "A Arte da Guerra",
+          "originalTitle": "Dell'arte della guerra",
+          "year": "1521",
+          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
+          "summary": "Diálogo estratégico sobre milícias cívicas, disciplina e soberania política.",
+          "onChannel": false
+        }
+      ]
+    },
+    {
+      "slug": "galileu",
+      "name": "Galileu Galilei",
+      "greekName": "Italiano / Latim · Il Saggiatore",
+      "dates": "1564–1642",
+      "origin": "Pisa / Florença, Itália",
+      "status": "coming_soon",
+      "era": "Revolução Científica · Filosofia Natural",
+      "languageLabel": "Italiano / Latim",
+      "languageCode": "it",
+      "plannedLabel": "Pipeline · Revolução Científica (IT / LA)",
+      "summary": "Pioneiro do método científico experimental e da matematização da natureza. No pipeline com O Mensageiro das Estrelas, O Ensaiador, Diálogo sobre os Dois Máximos Sistemas do Mundo e Duas Novas Ciências.",
+      "homeSummary": "Observação telescópica, método experimental e o livro da natureza escrito em linguagem matemática.",
+      "worksCount": 0,
+      "contentPath": "./content/filosofos/galileu.md",
+      "accent": "#2a5c8a",
+      "quote": "O livro da natureza está escrito em linguagem matemática.",
+      "quoteSource": "O Ensaiador (1623)",
+      "plannedWorks": [
+        {
+          "title": "O Mensageiro das Estrelas",
+          "originalTitle": "Sidereus Nuncius",
+          "year": "1610",
+          "sourceLabel": "Latim (Wikisource LA · Domínio Público)",
+          "summary": "Primeiro relato telescópico das montanhas da Lua, das luas de Júpiter e da Via Láctea.",
+          "onChannel": false
+        },
+        {
+          "title": "O Ensaiador",
+          "originalTitle": "Il Saggiatore",
+          "year": "1623",
+          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
+          "summary": "Manifesto do método científico moderno e crítica ao argumento de autoridade.",
+          "onChannel": false
+        },
+        {
+          "title": "Diálogo sobre os Dois Máximos Sistemas do Mundo",
+          "originalTitle": "Dialogo sopra i due massimi sistemi del mondo",
+          "year": "1632",
+          "sourceLabel": "Italiano (Wikisource IT · Domínio Público)",
+          "summary": "Célebre debate entre o modelo geocêntrico (Ptolomeu) e o heliocêntrico (Copérnico).",
+          "onChannel": false
+        },
+        {
+          "title": "Discursos e Demonstrações Matemáticas acerca de Duas Novas Ciências",
+          "originalTitle": "Discorsi e dimostrazioni matematiche",
+          "year": "1638",
+          "sourceLabel": "Italiano / Latim (Wikisource IT · Domínio Público)",
+          "summary": "Fundação da mecânica moderna, da cinemática e da análise matemática da queda dos corpos.",
+          "onChannel": false
+        }
+      ]
     }
   ],
   "works": [

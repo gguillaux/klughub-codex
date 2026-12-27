@@ -42,6 +42,9 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
   - **Thomas Hobbes:** *Leviatã* (1651), *Do Cidadão* (1642) e *Os Elementos da Lei Natural e Política* (1640)
   - **John Locke:** *Segundo Tratado sobre o Governo Civil* (1689), *Ensaio acerca do Entendimento Humano* (1689) e *Carta acerca da Tolerância* (1689)
   - **David Hume:** *Investigação sobre o Entendimento Humano* (1748), *Tratado da Natureza Humana* (1739–1740), *Investigação sobre os Princípios da Moral* (1751) e *Diálogos sobre a Religião Natural* (1779)
+- **Pipeline de autores (Renascimento & Revolução Científica · Italiano / Latim):**
+  - **Nicolau Maquiavel:** *O Príncipe* (1513/1532), *Discursos sobre a Primeira Década de Tito Lívio* (1531) e *A Arte da Guerra* (1521)
+  - **Galileu Galilei:** *O Mensageiro das Estrelas* (1610), *O Ensaiador* (1623), *Diálogo sobre os Dois Máximos Sistemas do Mundo* (1632) e *Duas Novas Ciências* (1638)
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
