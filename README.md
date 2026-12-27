@@ -36,7 +36,7 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
   - **O Mundo como Vontade e Representação — Vol. I** (1819, Zeno.org)
   - **Aforismos para a Sabedoria de Vida** (1851, Project Gutenberg `#47406`)
 - **Michel de Montaigne (3 obras · Original em Francês — Wikisource FR):**
-  - **Ensaios — Livro I** (1580–1595, *Au lecteur* + 57 capítulos completos), **Livro II** (*Apologia de Raymond Sebond*, 1580) e **Livro III** (1588, 13 capítulos completos)
+  - **Ensaios — Livro I** (1580–1595, *Au lecteur* + 57 capítulos completos ★), **Livro II** (1580–1595, 37 capítulos completos ★ · *Apologia de Raymond Sebond*) e **Livro III** (1588, 13 capítulos completos ★)
 - **René Descartes (3 obras · Original em Francês — Wikisource FR):**
   - **Discurso do Método** (1637), **Meditações Metafísicas** (1641/1647) e **As Paixões da Alma** (1649)
 - **Thomas Hobbes (2 obras · Original em Inglês):**
@@ -47,9 +47,8 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
   - **Investigação sobre o Entendimento Humano** (1748), **Tratado da Natureza Humana** (1739–1740) e **Diálogos sobre a Religião Natural** (1779)
 - **Nicolau Maquiavel (2 obras · Original em Italiano — Wikisource IT):**
   - **O Príncipe** (1513/1532) e **A Arte da Guerra** (1521)
-- **Galileu Galilei (2 obras publicadas + 1 no pipeline · Original em Latim / Italiano — Wikisource LA/IT):**
-  - **O Mensageiro das Estrelas** (1610) e **Diálogo sobre os Dois Máximos Sistemas do Mundo** (1632)
-  - *No pipeline:* **O Ensaiador** (*Il Saggiatore*, 1623 · Wikisource IT)
+- **Galileu Galilei (3 obras · Original em Latim / Italiano — Wikisource LA/IT):**
+  - **O Mensageiro das Estrelas** (1610 ★), **Diálogo sobre os Dois Máximos Sistemas do Mundo** (1632) e **O Ensaiador** (*Il Saggiatore*, 1623 · Edizione Nazionale Favaro)
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
@@ -87,22 +86,24 @@ klughub-codex/
 ├── styles/                      # Design system (tokens, base, layout, components)
 ├── js/                          # Engine ES Modules (router, markdown, reader, search, glossary)
 │   └── visuals/                 # 9 ilustrações/simuladores interativos em SVG/JS
-├── content/                     # 65 artigos editoriais em Markdown (sobre, filósofos e obras)
+├── content/                     # 66 artigos editoriais em Markdown (sobre, filósofos e obras)
 ├── data/
-│   ├── catalog.json             # Metadados do site, 15 filósofos, 49 obras e passagens canônicas
+│   ├── catalog.json             # Metadados do site, 15 filósofos, 50 obras e passagens canônicas
 │   ├── glossary.json            # 132 termos filosóficos em 6 tradições linguísticas
-│   ├── articles.json            # Bundle de fallback dos 65 artigos Markdown
-│   ├── bilingual/               # 10 edições bilíngues comentadas (Original + PT-BR IA)
-│   └── sources/                 # 10 textos integrais em domínio público
+│   ├── articles.json            # Bundle de fallback dos 66 artigos Markdown
+│   ├── bilingual/               # 50 edições bilíngues comentadas (Original + PT-BR IA)
+│   └── sources/                 # 50 textos integrais em domínio público
 └── scripts/
     ├── build_plato_greek_sources.py # Reconstrói fontes integrais de Platão em Grego Antigo (Perseus OCT)
     ├── fetch_sources.py         # Baixa os 4 diálogos de Platão (Gutenberg EN, referência)
     ├── fetch_nietzsche.py       # Baixa e segmenta por capítulos as 6 obras de Nietzsche (DE)
+    ├── fetch_il_saggiatore.py   # Baixa Il Saggiatore (Edizione Nazionale Favaro · Wikisource IT)
     ├── build_bilingual.py       # Constrói bilíngues de Platão (Grego Antigo Perseus OCT)
     ├── build_bilingual_nietzsche.py # Constrói bilíngues de Nietzsche (Alemão Original)
     ├── build_articles_bundle.py # Atualiza data/articles.json após editar content/**/*.md
-    ├── audit_codex.py           # Auditoria automatizada de integridade, parágrafos 1:1 e zero referências a edições
-    └── translate_gemini.py      # Pipeline de tradução integral via Gemini (GRC/DE/FR/EN → PT-BR)
+    ├── audit_codex.py           # Auditoria automatizada de integridade, parágrafos 1:1 e metadados
+    ├── smoke_test.mjs           # Smoke test automatizado de UI em Headless Chrome (CDP)
+    └── translate_gemini.py      # Pipeline de tradução integral via Gemini (GRC/DE/FR/EN/IT/LA → PT-BR)
 ```
 
 ## Backlog · Próximos Autores
@@ -123,10 +124,13 @@ Depois acesse `http://localhost:8000`.
 # Atualizar bundle de artigos após editar content/**/*.md
 python3 -B scripts/build_articles_bundle.py
 
-# Traduzir uma obra inteira para PT-BR com Gemini (opcional; suporta EN e DE)
-pip install google-genai
+# Auditoria de integridade e smoke test de UI (Headless Chrome)
+python3 -B scripts/audit_codex.py
+node scripts/smoke_test.mjs
+
+# Traduzir uma obra inteira para PT-BR com Gemini (opcional; suporta GRC/LA/DE/FR/EN/IT)
 export GEMINI_API_KEY="sua-chave"
-python3 -B scripts/translate_gemini.py genealogia-da-moral
+python3 -B scripts/translate_gemini.py o-ensaiador
 ```
 
 ## Licença e Fontes

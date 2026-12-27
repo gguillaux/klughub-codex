@@ -1725,6 +1725,41 @@
         "answer": 2,
         "explanation": "O diálogo para subitamente em 'e, tendo-os reunido, falou—', tornando-se um dos cortes mais célebres da Antiguidade."
       }
+    ],
+    "o-ensaiador": [
+      {
+        "question": "Na Seção VI de O Ensaiador, em que linguagem Galileu afirma que o «grandíssimo livro» do universo está escrito?",
+        "options": [
+          "Na língua latina dos comentaristas medievais.",
+          "Em língua matemática, cujos caracteres são triângulos, círculos e outras figuras geométricas.",
+          "Na linguagem poética da Ilíada e do Orlando Furioso.",
+          "Exclusivamente em silogismos aristotélicos qualitativos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Galileu, o [[livro-da-natureza|livro da natureza]] só é inteligível pela matemática e pela geometria — sem elas, o investigador vaga em vão por um labirinto obscuro."
+      },
+      {
+        "question": "Qual é a lição epistemológica da «fábula dos sons» (Seção XXI), encerrada pelo enigma da cigarra?",
+        "options": [
+          "Que todos os sons naturais obedecem a uma única causa facilmente dedutível.",
+          "Que quanto menos se sabe sobre um fenômeno, menos confiança se tem ao falar dele.",
+          "Que a riqueza da natureza excede nossa imaginação e o verdadeiro sábio reconhece os limites do próprio saber.",
+          "Que os sentidos humanos são inteiramente enganosos e devem ser descartados."
+        ],
+        "correctIndex": 2,
+        "explanation": "A parábola reforça a humildade do [[metodo-experimental|método experimental]]: conhecer muitos modos de produzir som torna o investigador mais cauteloso diante de novas causas desconhecidas."
+      },
+      {
+        "question": "Com a metáfora da pena que faz cócegas (Seção XLVIII), o que Galileu sustenta sobre cores, odores e sabores?",
+        "options": [
+          "Que são propriedades geométricas essenciais da matéria, independentes do observador.",
+          "Que residem exclusivamente no corpo sensitivo e, removido o animal, não passam de puros nomes.",
+          "Que existem apenas nos astros e não nos corpos terrestres.",
+          "Que provam a superioridade do argumento de autoridade sobre a experiência."
+        ],
+        "correctIndex": 1,
+        "explanation": "Trata-se da distinção moderna entre [[qualidades-primarias-secundarias|qualidades primárias e secundárias]], retomada por Descartes e sistematizada por John Locke."
+      }
     ]
   }
 }

@@ -1,6 +1,6 @@
 # Ensaios — Livro II
 
-O **Livro II dos *Essais*** (1580) abriga o coração filosófico de **Michel de Montaigne**: a monumental ***Apologia de Raymond Sebond*** (capítulo 12), onde a divisa **[[que-sais-je|"Que sais-je?"]]** (*Que sei eu?*) é formulada como manifesto contra a presunção da razão dogmática.
+O **Livro II dos *Essais*** (1580–1595) está disponível **na íntegra com todos os 37 capítulos** (*Exemplaire de Bordeaux*). Ele abriga o coração filosófico de **Michel de Montaigne**: a monumental ***Apologia de Raymond Sebond*** (capítulo 12), onde a divisa **[[que-sais-je|"Que sais-je?"]]** (*Que sei eu?*) é formulada como manifesto contra a presunção da razão dogmática.
 
 ## Capítulos em Destaque no Codex
 

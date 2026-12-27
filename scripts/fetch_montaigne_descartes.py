@@ -232,11 +232,11 @@ def fetch_rest_html_paras(page_title: str, *, split_long: bool = False, strip_he
                 raw = urllib.request.urlopen(req, timeout=30).read()
                 html_str = raw.decode("utf-8", errors="replace")
                 cpath.write_text(html_str, encoding="utf-8")
-                time.sleep(0.35)
+                time.sleep(0.55)
                 break
             except Exception as exc:
                 last_err = exc
-                time.sleep(2.0 * attempt)
+                time.sleep(3.0 * attempt)
         if not html_str:
             raise RuntimeError(f"Falha em {page_title}: {last_err}")
 
@@ -358,6 +358,47 @@ LIVRE_I_PARTS: list[tuple[str, str, str, str]] = [
 ]
 
 
+LIVRE_II_PARTS: list[tuple[str, str, str, str]] = [
+    ("cap-1", "Capítulo 1 — Da Inconstância de Nossas Ações", "De l’inconstance de nos actions", "Essais/Livre II/Chapitre 1"),
+    ("cap-2", "Capítulo 2 — Da Embriaguez", "De l’ivrognerie", "Essais/Livre II/Chapitre 2"),
+    ("cap-3", "Capítulo 3 — Costume da Ilha de Ceos", "Coustume de l’isle de Cea", "Essais/Livre II/Chapitre 3"),
+    ("cap-4", "Capítulo 4 — Para Amanhã os Negócios", "À demain les affaires", "Essais/Livre II/Chapitre 4"),
+    ("cap-5", "Capítulo 5 — Da Consciência", "De la conscience", "Essais/Livre II/Chapitre 5"),
+    ("cap-6", "Capítulo 6 — Do Exercício", "De l’exercitation", "Essais/Livre II/Chapitre 6"),
+    ("cap-7", "Capítulo 7 — Das Recompensas de Honra", "Des recompenses d’honneur", "Essais/Livre II/Chapitre 7"),
+    ("cap-8", "Capítulo 8 — Da Afeição dos Pais pelos Filhos", "De l’affection des peres aux enfans", "Essais/Livre II/Chapitre 8"),
+    ("cap-9", "Capítulo 9 — Das Armas dos Partos", "Des armes des Parthes", "Essais/Livre II/Chapitre 9"),
+    ("cap-10", "Capítulo 10 — Dos Livros", "Des livres", "Essais/Livre II/Chapitre 10"),
+    ("cap-11", "Capítulo 11 — Da Crueldade", "De la cruauté", "Essais/Livre II/Chapitre 11"),
+    ("cap-12", "Capítulo 12 — Apologia de Raymond Sebond", "Apologie de Raimond Sebond ('Que sais-je?')", "Essais/Livre II/Chapitre 12"),
+    ("cap-13", "Capítulo 13 — De Julgar a Morte de Outrem", "De juger de la mort d’autruy", "Essais/Livre II/Chapitre 13"),
+    ("cap-14", "Capítulo 14 — Como Nosso Espírito se Embaraça a Si Mesmo", "Comme nostre esprit s’empesche soy-mesmes", "Essais/Livre II/Chapitre 14"),
+    ("cap-15", "Capítulo 15 — Que Nosso Desejo Cresce pela Dificuldade", "Que nostre desir s’accroist par la malaisance", "Essais/Livre II/Chapitre 15"),
+    ("cap-16", "Capítulo 16 — Da Glória", "De la gloire", "Essais/Livre II/Chapitre 16"),
+    ("cap-17", "Capítulo 17 — Da Presunção", "De la présomption", "Essais/Livre II/Chapitre 17"),
+    ("cap-18", "Capítulo 18 — Do Desmentir", "Du démentir", "Essais/Livre II/Chapitre 18"),
+    ("cap-19", "Capítulo 19 — Da Liberdade de Consciência", "De la liberté de conscience", "Essais/Livre II/Chapitre 19"),
+    ("cap-20", "Capítulo 20 — Não Provamos Nada Puro", "Nous ne goustons rien de pur", "Essais/Livre II/Chapitre 20"),
+    ("cap-21", "Capítulo 21 — Contra a Preguiça", "Contre la faineantise", "Essais/Livre II/Chapitre 21"),
+    ("cap-22", "Capítulo 22 — Dos Correios", "Des postes", "Essais/Livre II/Chapitre 22"),
+    ("cap-23", "Capítulo 23 — Dos Maus Meios Empregados para Bom Fim", "Des mauvais moyens employez à bonne fin", "Essais/Livre II/Chapitre 23"),
+    ("cap-24", "Capítulo 24 — Da Grandeza Romana", "De la grandeur Romaine", "Essais/Livre II/Chapitre 24"),
+    ("cap-25", "Capítulo 25 — De Não Fingir Estar Doente", "De ne contrefaire le malade", "Essais/Livre II/Chapitre 25"),
+    ("cap-26", "Capítulo 26 — Dos Polegares", "Des pouces", "Essais/Livre II/Chapitre 26"),
+    ("cap-27", "Capítulo 27 — A Covardia É Mãe da Crueldade", "Couardise mere de cruauté", "Essais/Livre II/Chapitre 27"),
+    ("cap-28", "Capítulo 28 — Todas as Coisas Têm Sua Estação", "Toutes choses ont leur saison", "Essais/Livre II/Chapitre 28"),
+    ("cap-29", "Capítulo 29 — Da Virtude", "De la vertu", "Essais/Livre II/Chapitre 29"),
+    ("cap-30", "Capítulo 30 — De uma Criança Monstruosa", "D’un enfant monstrueux", "Essais/Livre II/Chapitre 30"),
+    ("cap-31", "Capítulo 31 — Da Cólera", "De la colere", "Essais/Livre II/Chapitre 31"),
+    ("cap-32", "Capítulo 32 — Defesa de Sêneca e de Plutarco", "Defense de Seneque et de Plutarque", "Essais/Livre II/Chapitre 32"),
+    ("cap-33", "Capítulo 33 — A História de Espurina", "L’histoire de Spurina", "Essais/Livre II/Chapitre 33"),
+    ("cap-34", "Capítulo 34 — Observações sobre os Meios de Fazer a Guerra de Júlio César", "Observations sur les moyens de faire la guerre de Julius Cæsar", "Essais/Livre II/Chapitre 34"),
+    ("cap-35", "Capítulo 35 — De Três Boas Mulheres", "De trois bonnes femmes", "Essais/Livre II/Chapitre 35"),
+    ("cap-36", "Capítulo 36 — Dos Homens Mais Excelentes", "Des plus excellens hommes", "Essais/Livre II/Chapitre 36"),
+    ("cap-37", "Capítulo 37 — Da Semelhança dos Filhos aos Pais", "De la ressemblance des enfans aux peres", "Essais/Livre II/Chapitre 37"),
+]
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--only", help="Reconstrói apenas um slug específico (ex.: ensaios-livro-1)")
@@ -429,21 +470,37 @@ def main() -> None:
         ))
 
     if not only or only == "ensaios-livro-2":
-        print("→ Montaigne · Ensaios Livro II (capítulos canônicos)...")
-        save(build_from_parts(
-            "ensaios-livro-2",
-            "Ensaios — Livro II",
-            "Essais, Livre II (1580)",
-            "Michel de Montaigne (original em francês)",
-            "https://fr.wikisource.org/wiki/Essais/Livre_II",
-            [
-                ("cap-10", "Capítulo 10 — Dos Livros", "Des livres", "Essais/Livre II/Chapitre 10"),
-                ("cap-11", "Capítulo 11 — Da Crueldade", "De la cruauté", "Essais/Livre II/Chapitre 11"),
-                ("cap-12", "Capítulo 12 — Apologia de Raymond Sebond", "Apologie de Raimond Sebond ('Que sais-je?')", "Essais/Livre II/Chapitre 12"),
-                ("cap-17", "Capítulo 17 — Da Presunção", "De la présomption", "Essais/Livre II/Chapitre 17"),
-                ("cap-18", "Capítulo 18 — Do Desmentir", "Du démentir", "Essais/Livre II/Chapitre 18"),
-            ],
-        ))
+        print("→ Montaigne · Ensaios Livro II (37 capítulos completos, preservando os 5 já traduzidos)...")
+        preserved: dict[str, list[str]] = {}
+        existing_l2 = OUT_DIR / "ensaios-livro-2.json"
+        if existing_l2.exists():
+            prev_l2 = json.loads(existing_l2.read_text(encoding="utf-8"))
+            for sec in prev_l2.get("sections", []):
+                if sec.get("id") in ("cap-10", "cap-11", "cap-12", "cap-17", "cap-18"):
+                    preserved[sec["id"]] = sec["paragraphs"]
+        sections_l2 = []
+        for sid, title, sub, ws_t in LIVRE_II_PARTS:
+            if sid in preserved:
+                paras = preserved[sid]
+            else:
+                paras = fetch_rest_html_paras(ws_t, split_long=True, strip_header=True)
+            if not paras:
+                print(f"  ⚠ Vazio: {ws_t}")
+                continue
+            sections_l2.append({"id": sid, "title": title, "subtitle": sub, "paragraphs": paras})
+        wc_l2 = sum(len(p.split()) for s in sections_l2 for p in s["paragraphs"])
+        save({
+            "slug": "ensaios-livro-2",
+            "titlePt": "Ensaios — Livro II",
+            "titleOriginal": "Essais, Livre II (1580–1595 · Exemplaire de Bordeaux)",
+            "language": "fr",
+            "translator": "Michel de Montaigne (original em francês · camadas A/B/C)",
+            "license": "Domínio Público · Wikisource FR",
+            "sourceUrl": "https://fr.wikisource.org/wiki/Essais/Livre_II",
+            "wordCount": wc_l2,
+            "sectionCount": len(sections_l2),
+            "sections": sections_l2,
+        })
 
     if not only or only == "ensaios-livro-3":
         print("→ Montaigne · Ensaios Livro III (13 capítulos completos)...")

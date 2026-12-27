@@ -1,0 +1,102 @@
+{
+  "slug": "o-ensaiador",
+  "titlePt": "O Ensaiador",
+  "subtitle": "Edição Bilíngue Comentada — Italiano (Edizione Nazionale Favaro · 1623) + PT-BR",
+  "originalLang": "it",
+  "originalLangName": "Italiano",
+  "originalSourceUrl": "https://it.wikisource.org/wiki/Il_Saggiatore_(Favaro)",
+  "originalSourceLabel": "Italiano (Wikisource IT · Edizione Nazionale Favaro · 1623)",
+  "originalLicense": "Domínio Público · Wikisource IT",
+  "translationMethod": "Tradução comentada por IA (PT-BR) a partir do original em Italiano (Edizione Nazionale Antonio Favaro).",
+  "sections": [
+    {
+      "id": "livro-da-natureza",
+      "title": "O Grande Livro da Natureza em Linguagem Matemática",
+      "stephanus": "Seção VI",
+      "summary": "A célebre formulação segundo a qual o universo não é obra de ficção nem disputa de autoridades, mas um livro escrito em caracteres geométricos.",
+      "pairs": [
+        {
+          "stephanus": "Seção VI",
+          "speaker": "Galileu Galilei",
+          "original": "La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi a gli occhi (io dico l'universo), ma non si può intendere se prima non s'impara a intender la lingua, e conoscer i caratteri, ne' quali è scritto. Egli è scritto in lingua matematica, e i caratteri son triangoli, cerchi, ed altre figure geometriche, senza i quali mezi è impossibile a intenderne umanamente parola; senza questi è un aggirarsi vanamente per un oscuro laberinto.",
+          "pt": "A filosofia está escrita neste grandíssimo livro que continuamente se encontra aberto diante dos nossos olhos (quero dizer, o universo), mas não se pode entendê-lo se antes não se aprende a entender a língua e a conhecer os caracteres nos quais está escrito. Ele está escrito em língua matemática, e os caracteres são triângulos, círculos e outras figuras geométricas, sem os quais meios é humanamente impossível entender dele uma só palavra; sem eles, é um vagar em vão por um labirinto obscuro.",
+          "note": "Texto fundador da [[livro-da-natureza|matematização da natureza]] na Revolução Científica: sem geometria, a investigação empírica perde sua gramática."
+        }
+      ]
+    },
+    {
+      "id": "filosofia-nao-e-ficcao",
+      "title": "A Filosofia Não É Ficção nem Argumento de Autoridade",
+      "stephanus": "Seção VI",
+      "summary": "Galileu ironiza a crença de Lotario Sarsi (Orazio Grassi) de que filosofar depende de apoiar-se na opinião de um autor célebre.",
+      "pairs": [
+        {
+          "stephanus": "Seção VI",
+          "speaker": "Galileu Galilei",
+          "original": "Parmi, oltre a ciò, di scorgere nel Sarsi ferma credenza, che nel filosofare sia necessario appoggiarsi all’opinioni di qualche celebre autore, sì che la mente nostra, quando non si maritasse col discorso d’un altro, ne dovesse in tutto rimanere sterile ed infeconda; e forse stima che la filosofia sia un libro e una fantasia d’un uomo, come l’ Iliade e l’ Orlando furioso, libri ne’ quali la meno importante cosa è che quello che vi è scritto sia vero. Signor Sarsi, la cosa non istà così.",
+          "pt": "Parece-me, além disso, divisar em Sarsi a firme crença de que, ao filosofar, seja necessário apoiar-se nas opiniões de algum autor célebre, de modo que a nossa mente, se não se casasse com o discurso de outrem, deveria permanecer inteiramente estéril e infecunda; e talvez estime que a filosofia seja um livro e a fantasia de um homem, como a Ilíada e o Orlando Furioso — livros nos quais a coisa menos importante é que aquilo que neles está escrito seja verdadeiro. Senhor Sarsi, a coisa não é assim.",
+          "note": "Crítica direta ao [[argumento-de-autoridade|argumento de autoridade]] escolástico (*ipse dixit*). Na poesia épica a verdade fatual é secundária; na filosofia natural ela é o critério decisivo."
+        }
+      ]
+    },
+    {
+      "id": "favola-dei-suoni",
+      "title": "A Fábula dos Sons e a Cigarra",
+      "stephanus": "Seção XXI",
+      "summary": "Quanto mais se conhece a natureza, mais cauteloso se torna o investigador — a parábola do homem curioso que encontra uma cigarra.",
+      "pairs": [
+        {
+          "stephanus": "Seção XXI",
+          "speaker": "Galileu Galilei",
+          "original": "Parmi d’aver per lunghe esperienze osservato, tale esser la condizione umana intorno alle cose intellettuali, che quanto altri meno ne intende e ne sa, tanto più risolutamente voglia discorrerne; e che, all’incontro, la moltitudine delle cose conosciute ed intese renda più lento ed irresoluto al sentenziare circa qualche novità.",
+          "pt": "Parece-me ter observado, por longas experiências, ser tal a condição humana em torno das coisas intelectuais que, quanto menos alguém entende e sabe delas, tanto mais resolutamente deseja discorrer sobre elas; e que, ao contrário, a multidão das coisas conhecidas e compreendidas torna mais lento e irresoluto ao sentenciar acerca de alguma novidade.",
+          "note": "Abertura da célebre *favola dei suoni*: uma defesa exemplar da humildade epistemológica no [[metodo-experimental|método experimental]]."
+        },
+        {
+          "stephanus": "Seção XXI",
+          "speaker": "Galileu Galilei",
+          "original": "onde si ridusse a tanta diffidenza del suo sapere, che domandato come si generavano i suoni, generosamente rispondeva di sapere alcuni modi, ma che teneva per fermo potervene essere cento altri incogniti ed inopinabili.",
+          "pt": "pelo que se reduziu a tamanha desconfiança do seu saber que, indagado sobre como se geravam os sons, respondia generosamente que conhecia alguns modos, mas que tinha por certo poder haver cem outros desconhecidos e inimagináveis.",
+          "note": "Depois de descobrir aves, flautas, instrumentos de corda e, por fim, o enigma da cigarra, o investigador reconhece os limites da própria imaginação diante da riqueza da natureza."
+        }
+      ]
+    },
+    {
+      "id": "qualidades-primarias-e-secundarias",
+      "title": "Qualidades Primárias, Secundárias e a Pena que Faz Cócegas",
+      "stephanus": "Seção XLVIII",
+      "summary": "A separação moderna entre propriedades geométrico-objetivas da matéria e qualidades sensíveis que só existem no corpo senciente.",
+      "pairs": [
+        {
+          "stephanus": "Seção XLVIII",
+          "speaker": "Galileu Galilei",
+          "original": "Per lo che vo io pensando che questi sapori, odori, colori, etc., per la parte del suggetto nel quale ci par che riseggano, non sieno altro che puri nomi, ma tengano solamente lor residenza nel corpo sensitivo, sì che rimosso l’animale, sieno levate ed annichilate tutte queste qualità; tuttavolta però che noi, sì come gli abbiamo imposti nomi particolari e differenti da quelli de gli altri primi e reali accidenti, volessimo credere ch’esse ancora fussero veramente e realmente da quelli diverse.",
+          "pt": "Pelo que vou pensando que estes sabores, odores, cores etc., do lado do sujeito no qual nos parece que residam, não sejam senão puros nomes, mas tenham sua residência somente no corpo sensitivo, de modo que, removido o animal, sejam retiradas e aniquiladas todas essas qualidades — ainda que, assim como lhes impusemos nomes particulares e diferentes dos outros primeiros e reais acidentes, quiséssemos crer que elas fossem também verdadeira e realmente distintas daqueles.",
+          "note": "Marco decisivo da teoria das [[qualidades-primarias-secundarias|qualidades primárias e secundárias]]: figura, quantidade, lugar, tempo e movimento pertencem à matéria; cor, odor e sabor dependem do sujeito que sente."
+        },
+        {
+          "stephanus": "Seção XLVIII",
+          "speaker": "Galileu Galilei",
+          "original": "Or quella titillazione è tutta di noi, e non della penna, e rimosso il corpo animato e sensitivo, ella non è più altro che un puro nome. Ora, di simile e non maggiore essistenza credo io che possano esser molte qualità che vengono attribuite a i corpi naturali, come sapori, odori, colori ed altre.",
+          "pt": "Ora, essa cócega é toda nossa, e não da pena; e, removido o corpo animado e sensitivo, ela não é mais do que um puro nome. Agora, de existência semelhante e não maior creio eu que possam ser muitas qualidades atribuídas aos corpos naturais, como sabores, odores, cores e outras.",
+          "note": "A analogia da pena (*penna*) desfaz a confusão ingênua entre propriedade física do objeto e reação fisiológica do organismo."
+        }
+      ]
+    },
+    {
+      "id": "calor-como-movimento",
+      "title": "O Calor como Movimento de Corpúsculos Mínimos",
+      "stephanus": "Seção XLVIII",
+      "summary": "Galileu antecipa o mecanicismo e a física corpuscular ao interpretar o calor como efeito do movimento de partículas sutis.",
+      "pairs": [
+        {
+          "stephanus": "Seção XLVIII",
+          "speaker": "Galileu Galilei",
+          "original": "dico che inclino assai a credere che il calore sia di questo genere, e che quelle materie che in noi producono e fanno sentire il caldo, le quali noi chiamiamo con nome generale fuoco, siano una moltitudine di corpicelli minimi, in tal e tal modo figurati, mossi con tanta e tanta velocità; li quali, incontrando il nostro corpo, lo penetrino con la lor somma sottilità, e che il lor toccamento, fatto nel lor passaggio per la nostra sostanza e sentito da noi, sia l’affezzione che noi chiamiamo caldo",
+          "pt": "digo que me inclino bastante a crer que o calor seja deste gênero, e que aquelas matérias que em nós produzem e fazem sentir o quente — as quais chamamos pelo nome geral de fogo — sejam uma multidão de corpúsculos mínimos, figurados de tal e tal modo, movidos com tanta e tanta velocidade; os quais, encontrando o nosso corpo, o penetram com sua suma sutileza, e que o seu toque, feito durante a passagem pela nossa substância e sentido por nós, seja a afecção que chamamos calor.",
+          "note": "Exemplo notável da transição do mundo qualitativo aristotélico para uma explicação quantitativa e geométrica dos fenômenos físicos."
+        }
+      ]
+    }
+  ]
+}

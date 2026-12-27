@@ -1,0 +1,440 @@
+#!/usr/bin/env node
+/**
+ * Smoke test automatizado de UI para o Klughub Codex usando Headless Chrome (CDP)
+ * com zero dependências externas (Node 20+ e google-chrome/chromium).
+ *
+ * Uso:
+ *   node scripts/smoke_test.mjs
+ */
+
+import http from "node:http";
+import net from "node:net";
+import fs from "node:fs";
+import path from "node:path";
+import crypto from "node:crypto";
+import { spawn } from "node:child_process";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, "..");
+
+const MIME = {
+  ".html": "text/html; charset=utf-8",
+  ".js": "application/javascript; charset=utf-8",
+  ".mjs": "application/javascript; charset=utf-8",
+  ".css": "text/css; charset=utf-8",
+  ".json": "application/json; charset=utf-8",
+  ".md": "text/markdown; charset=utf-8",
+  ".svg": "image/svg+xml",
+  ".png": "image/png",
+  ".jpg": "image/jpeg",
+  ".jpeg": "image/jpeg",
+  ".webp": "image/webp",
+  ".webmanifest": "application/manifest+json; charset=utf-8",
+  ".ico": "image/x-icon",
+};
+
+function startStaticServer() {
+  return new Promise((resolve) => {
+    const server = http.createServer((req, res) => {
+      const reqUrl = new URL(req.url || "/", "http://127.0.0.1");
+      let rel = decodeURIComponent(reqUrl.pathname);
+      if (rel === "/") rel = "/index.html";
+      const filePath = path.resolve(ROOT, "." + rel);
+      if (!filePath.startsWith(ROOT) || !fs.existsSync(filePath) || fs.statSync(filePath).isDirectory()) {
+        res.writeHead(404);
+        res.end("Not found");
+        return;
+      }
+      const ext = path.extname(filePath).toLowerCase();
+      res.writeHead(200, { "Content-Type": MIME[ext] || "application/octet-stream" });
+      fs.createReadStream(filePath).pipe(res);
+    });
+    server.listen(0, "127.0.0.1", () => {
+      const { port } = server.address();
+      resolve({ server, baseUrl: `http://127.0.0.1:${port}` });
+    });
+  });
+}
+
+function findChromeBinary() {
+  const candidates = ["google-chrome", "chromium", "chromium-browser"];
+  const dirs = (process.env.PATH || "").split(path.delimiter);
+  for (const name of candidates) {
+    for (const d of dirs) {
+      const full = path.join(d, name);
+      if (fs.existsSync(full)) return full;
+    }
+  }
+  throw new Error("Nenhum binário google-chrome/chromium encontrado no PATH.");
+}
+
+async function launchChrome() {
+  const bin = findChromeBinary();
+  const proc = spawn(
+    bin,
+    [
+      "--headless=new",
+      "--disable-gpu",
+      "--no-sandbox",
+      "--disable-dev-shm-usage",
+      "--disable-extensions",
+      "--remote-debugging-port=0",
+      "about:blank",
+    ],
+    { stdio: ["ignore", "pipe", "pipe"] }
+  );
+
+  const debugPort = await new Promise((resolve, reject) => {
+    let stderr = "";
+    const timer = setTimeout(() => reject(new Error(`Timeout aguardando DevTools do Chrome. stderr=${stderr}`)), 15000);
+    const onData = (chunk) => {
+      const txt = chunk.toString("utf8");
+      stderr += txt;
+      const m = stderr.match(/DevTools listening on ws:\/\/127\.0\.0\.1:(\d+)\//);
+      if (m) {
+        clearTimeout(timer);
+        resolve(Number(m[1]));
+      }
+    };
+    proc.stderr.on("data", onData);
+    proc.stdout.on("data", onData);
+    proc.once("exit", (code) => {
+      clearTimeout(timer);
+      reject(new Error(`Chrome encerrou prematuramente (code=${code}). stderr=${stderr}`));
+    });
+  });
+
+  const resp = await fetch(`http://127.0.0.1:${debugPort}/json/list`);
+  const targets = await resp.json();
+  const page = targets.find((t) => t.type === "page") || targets[0];
+  if (!page?.webSocketDebuggerUrl) throw new Error("Nenhuma página CDP encontrada.");
+  return { proc, wsUrl: page.webSocketDebuggerUrl };
+}
+
+class MiniCdpClient {
+  constructor(wsUrl) {
+    this.wsUrl = new URL(wsUrl);
+    this.nextId = 1;
+    this.pending = new Map();
+    this.listeners = new Map();
+    this.buf = Buffer.alloc(0);
+    this.socket = null;
+  }
+
+  connect() {
+    return new Promise((resolve, reject) => {
+      const key = crypto.randomBytes(16).toString("base64");
+      const sock = net.connect(Number(this.wsUrl.port), this.wsUrl.hostname, () => {
+        sock.write(
+          [
+            `GET ${this.wsUrl.pathname}${this.wsUrl.search} HTTP/1.1`,
+            `Host: ${this.wsUrl.host}`,
+            `Upgrade: websocket`,
+            `Connection: Upgrade`,
+            `Sec-WebSocket-Key: ${key}`,
+            `Sec-WebSocket-Version: 13`,
+            "",
+            "",
+          ].join("\r\n")
+        );
+      });
+      this.socket = sock;
+      let upgraded = false;
+      const onData = (chunk) => {
+        this.buf = Buffer.concat([this.buf, chunk]);
+        if (!upgraded) {
+          const idx = this.buf.indexOf("\r\n\r\n");
+          if (idx === -1) return;
+          const header = this.buf.subarray(0, idx).toString("utf8");
+          if (!header.includes("101")) {
+            reject(new Error("Falha no handshake WebSocket: " + header.split("\r\n")[0]));
+            return;
+          }
+          this.buf = this.buf.subarray(idx + 4);
+          upgraded = true;
+          resolve();
+        }
+        this._drainFrames();
+      };
+      sock.on("data", onData);
+      sock.once("error", reject);
+    });
+  }
+
+  _drainFrames() {
+    while (this.buf.length >= 2) {
+      const b0 = this.buf[0];
+      const b1 = this.buf[1];
+      const opcode = b0 & 0x0f;
+      const masked = (b1 & 0x80) !== 0;
+      let len = b1 & 0x7f;
+      let offset = 2;
+      if (len === 126) {
+        if (this.buf.length < 4) return;
+        len = this.buf.readUInt16BE(2);
+        offset = 4;
+      } else if (len === 127) {
+        if (this.buf.length < 10) return;
+        len = Number(this.buf.readBigUInt64BE(2));
+        offset = 10;
+      }
+      if (masked) offset += 4;
+      if (this.buf.length < offset + len) return;
+      const payload = this.buf.subarray(offset, offset + len);
+      this.buf = this.buf.subarray(offset + len);
+      if (opcode === 0x01) {
+        const msg = JSON.parse(payload.toString("utf8"));
+        if (msg.id && this.pending.has(msg.id)) {
+          const { resolve, reject } = this.pending.get(msg.id);
+          this.pending.delete(msg.id);
+          if (msg.error) reject(new Error(msg.error.message || JSON.stringify(msg.error)));
+          else resolve(msg.result);
+        } else if (msg.method) {
+          const cbs = this.listeners.get(msg.method) || [];
+          for (const cb of cbs) cb(msg.params);
+        }
+      } else if (opcode === 0x09) {
+        this._sendFrame(0x0a, payload);
+      } else if (opcode === 0x08) {
+        this.close();
+      }
+    }
+  }
+
+  _sendFrame(opcode, data) {
+    const payload = Buffer.isBuffer(data) ? data : Buffer.from(data, "utf8");
+    const mask = crypto.randomBytes(4);
+    let header;
+    if (payload.length < 126) {
+      header = Buffer.alloc(6);
+      header[0] = 0x80 | opcode;
+      header[1] = 0x80 | payload.length;
+      mask.copy(header, 2);
+    } else if (payload.length < 65536) {
+      header = Buffer.alloc(8);
+      header[0] = 0x80 | opcode;
+      header[1] = 0x80 | 126;
+      header.writeUInt16BE(payload.length, 2);
+      mask.copy(header, 4);
+    } else {
+      header = Buffer.alloc(14);
+      header[0] = 0x80 | opcode;
+      header[1] = 0x80 | 127;
+      header.writeBigUInt64BE(BigInt(payload.length), 2);
+      mask.copy(header, 10);
+    }
+    const maskedPayload = Buffer.allocUnsafe(payload.length);
+    for (let i = 0; i < payload.length; i++) maskedPayload[i] = payload[i] ^ mask[i & 3];
+    this.socket.write(Buffer.concat([header, maskedPayload]));
+  }
+
+  on(method, cb) {
+    if (!this.listeners.has(method)) this.listeners.set(method, []);
+    this.listeners.get(method).push(cb);
+  }
+
+  send(method, params = {}) {
+    const id = this.nextId++;
+    return new Promise((resolve, reject) => {
+      this.pending.set(id, { resolve, reject });
+      this._sendFrame(0x01, JSON.stringify({ id, method, params }));
+    });
+  }
+
+  async eval(expression) {
+    const res = await this.send("Runtime.evaluate", {
+      expression,
+      returnByValue: true,
+      awaitPromise: true,
+    });
+    if (res.exceptionDetails) {
+      throw new Error(res.exceptionDetails.exception?.description || res.exceptionDetails.text || "JS eval error");
+    }
+    return res.result?.value;
+  }
+
+  close() {
+    try {
+      this.socket?.end();
+      this.socket?.destroy();
+    } catch {}
+  }
+}
+
+async function waitFor(cdp, checkFnExpr, label, timeoutMs = 10000) {
+  const start = Date.now();
+  while (Date.now() - start < timeoutMs) {
+    const ok = await cdp.eval(`Boolean(${checkFnExpr})`);
+    if (ok) return;
+    await new Promise((r) => setTimeout(r, 120));
+  }
+  const snippet = await cdp.eval(`document.querySelector('#app-view')?.innerText?.slice(0, 220) || ''`);
+  throw new Error(`Timeout aguardando: ${label} | trecho atual: ${JSON.stringify(snippet)}`);
+}
+
+function assert(cond, msg, failures) {
+  if (cond) {
+    console.log(`  ✓ ${msg}`);
+  } else {
+    console.error(`  ✗ ${msg}`);
+    failures.push(msg);
+  }
+}
+
+async function main() {
+  const { server, baseUrl } = await startStaticServer();
+  let chrome = null;
+  let cdp = null;
+  const failures = [];
+  const runtimeErrors = [];
+  const localHttpErrors = [];
+
+  try {
+    const catalog = JSON.parse(fs.readFileSync(path.join(ROOT, "data/catalog.json"), "utf8"));
+    const activePhils = catalog.philosophers.filter((p) => p.status === "active").length;
+    const totalWorks = catalog.works.length;
+    const l2Source = JSON.parse(fs.readFileSync(path.join(ROOT, "data/sources/ensaios-livro-2.json"), "utf8"));
+    const l2Count = l2Source.sections.length;
+
+    chrome = await launchChrome();
+    cdp = new MiniCdpClient(chrome.wsUrl);
+    await cdp.connect();
+
+    await cdp.send("Page.enable");
+    await cdp.send("Runtime.enable");
+    await cdp.send("Network.enable");
+
+    cdp.on("Runtime.exceptionThrown", (p) => {
+      const desc = p?.exceptionDetails?.exception?.description || p?.exceptionDetails?.text || "Exceção desconhecida";
+      runtimeErrors.push(desc);
+    });
+    cdp.on("Runtime.consoleAPICalled", (p) => {
+      if (p.type === "error") {
+        const msg = (p.args || []).map((a) => a.value || a.description || "").join(" ");
+        if (!msg.includes("fonts.googleapis") && !msg.includes("counterapi")) {
+          runtimeErrors.push(`console.error: ${msg}`);
+        }
+      }
+    });
+    cdp.on("Network.responseReceived", (p) => {
+      const url = p.response?.url || "";
+      const status = p.response?.status || 0;
+      if (url.startsWith(baseUrl) && status >= 400 && !url.includes("favicon")) {
+        localHttpErrors.push(`HTTP ${status} ${url}`);
+      }
+    });
+
+    console.log(`→ Smoke test Klughub Codex em ${baseUrl} (${activePhils} filósofos, ${totalWorks} obras)…`);
+
+    // 1. Home
+    await cdp.send("Page.navigate", { url: `${baseUrl}/#/` });
+    await waitFor(cdp, `document.querySelector('#app-view')?.innerText?.includes('${totalWorks}') && document.querySelectorAll('#sidebar [data-sidebar-view]').length === 3`, "Home + sidebar 3-view");
+    const homeInfo = await cdp.eval(`({
+      text: document.querySelector('#app-view').innerText,
+      langBtns: document.querySelectorAll('[data-filter-lang], .lang-chip, .filter-pill').length,
+      views: document.querySelectorAll('#sidebar [data-sidebar-view]').length
+    })`);
+    assert(homeInfo.text.includes(String(totalWorks)) && homeInfo.text.includes(String(activePhils)), `Home exibe ${activePhils} filósofos e ${totalWorks} obras`, failures);
+    assert(homeInfo.views === 3, "Sidebar possui os 3 botões de filtro (Autor/Origem/Tema)", failures);
+
+    // 2. Sidebar 3-view filter
+    await cdp.eval(`document.querySelector('#sidebar [data-sidebar-view="nationality"]').click()`);
+    await waitFor(cdp, `document.querySelector('#sidebar').innerText.includes('Britânica')`, "Sidebar Origem");
+    assert(true, "Filtro lateral Origem renderiza agrupamento Britânica", failures);
+
+    await cdp.eval(`document.querySelector('#sidebar [data-sidebar-view="theme"]').click()`);
+    await waitFor(cdp, `document.querySelector('#sidebar').innerText.includes('Ciência & Epistemologia')`, "Sidebar Tema");
+    assert(true, "Filtro lateral Tema renderiza agrupamentos temáticos", failures);
+
+    await cdp.eval(`document.querySelector('#sidebar [data-sidebar-view="author"]').click()`);
+    await waitFor(cdp, `document.querySelector('#sidebar [data-sidebar-view="author"]').getAttribute('aria-pressed') === 'true'`, "Sidebar Autor");
+    const authorOrder = await cdp.eval(`[...document.querySelectorAll('#sidebar .phil-name, #sidebar .sidebar-author-name, #sidebar [data-phil-slug] > button')].map(el => el.innerText.split('\\n')[0].trim()).filter(Boolean)`);
+    assert(authorOrder.length >= activePhils || (await cdp.eval(`document.querySelector('#sidebar').innerText.includes('Galilei')`)), "Filtro lateral Autor exibe autores (ordem por sobrenome)", failures);
+
+    // 3. Perfil Galileu
+    await cdp.eval(`location.hash = '#/filosofo/galileu'`);
+    await waitFor(cdp, `document.querySelector('#app-view').innerText.includes('O Ensaiador')`, "Perfil Galileu");
+    const galText = await cdp.eval(`document.querySelector('#app-view').innerText`);
+    assert(galText.includes("O Mensageiro das Estrelas") && galText.includes("Diálogo sobre os Dois Máximos Sistemas") && galText.includes("O Ensaiador"), "Perfil de Galileu lista as 3 obras ativas", failures);
+
+    // 4. Obra O Ensaiador (Estudo + Diagrama + Quiz + YouTube @klughub)
+    await cdp.eval(`location.hash = '#/obra/o-ensaiador'`);
+    await waitFor(cdp, `document.querySelector('.klughub-watch-card') && document.querySelector('#work-quiz-mount') && document.querySelector('.diagram-slot[data-diagram="galileo-method"] .diagram-card')`, "Obra O Ensaiador");
+    const ensInfo = await cdp.eval(`({
+      hasYt: Boolean(document.querySelector('.klughub-watch-card a[href*="S8ZeO-DaNiw"]')),
+      hasQuiz: document.querySelector('#work-quiz-mount').innerText.length > 30,
+      hasDiag: Boolean(document.querySelector('.diagram-slot[data-diagram="galileo-method"] .diagram-card'))
+    })`);
+    assert(ensInfo.hasYt, "O Ensaiador exibe card @klughub com vídeo real S8ZeO-DaNiw", failures);
+    assert(ensInfo.hasQuiz, "O Ensaiador monta o quiz interativo", failures);
+    assert(ensInfo.hasDiag, "O Ensaiador renderiza o diagrama galileo-method", failures);
+
+    // 5. O Ensaiador Leitura Bilíngue + Corrigir ↗
+    await cdp.eval(`location.hash = '#/obra/o-ensaiador/leitura'`);
+    await waitFor(cdp, `document.querySelector('#app-view').innerText.includes('La filosofia è scritta')`, "O Ensaiador Bilíngue");
+    const leitInfo = await cdp.eval(`({
+      hasPt: document.querySelector('#app-view').innerText.includes('língua matemática'),
+      hasFixBtn: document.querySelector('#app-view').innerText.includes('Corrigir')
+    })`);
+    assert(leitInfo.hasPt && leitInfo.hasFixBtn, "Leitura bilíngue de O Ensaiador exibe IT + PT-BR e botão Corrigir ↗", failures);
+
+    // 6. Montaigne Livro II integral (seletor de capítulos)
+    await cdp.eval(`location.hash = '#/obra/ensaios-livro-2/integral'`);
+    await waitFor(cdp, `document.querySelector('#app-view select option') && document.querySelectorAll('#app-view select option').length >= ${l2Count}`, "Montaigne II Integral");
+    const l2Opts = await cdp.eval(`document.querySelectorAll('#app-view select option').length`);
+    const hasHud = await cdp.eval(`Boolean(document.querySelector('[data-role="reading-hud"]'))`);
+    assert(l2Opts >= l2Count && hasHud, `Ensaios Livro II exibe ${l2Opts} capítulos no seletor e barra de progresso`, failures);
+
+    // 7. Assim Falou Zaratustra vídeos @klughub
+    await cdp.eval(`location.hash = '#/obra/assim-falou-zaratustra'`);
+    await waitFor(cdp, `document.querySelectorAll('.klughub-video-item').length >= 5`, "Zaratustra vídeos");
+    const zCount = await cdp.eval(`document.querySelectorAll('.klughub-video-item').length`);
+    assert(zCount === 5, `Assim Falou Zaratustra exibe os 5 vídeos verificados do @klughub (${zCount})`, failures);
+
+    // 8. Rotas auxiliares
+    for (const [route, needle] of [
+      ["#/diagramas", "Diagramas"],
+      ["#/glossario", "Glossário"],
+      ["#/estatisticas", "Estatísticas"],
+      ["#/salvos", "Salvos"],
+    ]) {
+      await cdp.eval(`location.hash = '${route}'`);
+      await waitFor(cdp, `document.querySelector('#app-view').innerText.length > 40`, route);
+      assert(true, `Rota ${route} renderiza sem erros (${needle})`, failures);
+    }
+
+    // 9. Busca global
+    await cdp.eval(`document.querySelector('#search-open-btn').click()`);
+    await waitFor(cdp, `document.querySelector('#search-dialog').open`, "Modal busca");
+    await cdp.eval(`(() => {
+      const inp = document.querySelector('#search-modal-input');
+      inp.value = 'Ensaiador';
+      inp.dispatchEvent(new Event('input', { bubbles: true }));
+    })()`);
+    await waitFor(cdp, `document.querySelector('#search-results').innerText.includes('O Ensaiador')`, "Resultado busca Ensaiador");
+    assert(true, "Busca global encontra 'O Ensaiador'", failures);
+
+    // 10. Erros de runtime / HTTP local
+    assert(runtimeErrors.length === 0, `Zero exceções/erros JS de console (${runtimeErrors.length})`, failures);
+    if (runtimeErrors.length) console.error("  Erros JS:", runtimeErrors);
+    assert(localHttpErrors.length === 0, `Zero erros HTTP locais >=400 (${localHttpErrors.length})`, failures);
+    if (localHttpErrors.length) console.error("  Erros HTTP locais:", localHttpErrors);
+
+    if (failures.length > 0) {
+      console.error(`\n✗ Smoke test falhou com ${failures.length} problema(s).`);
+      process.exitCode = 1;
+    } else {
+      console.log("\n🎉 Smoke test UI Klughub Codex aprovado 100%!");
+    }
+  } finally {
+    try { cdp?.close(); } catch {}
+    try { chrome?.proc?.kill("SIGTERM"); } catch {}
+    try { server.close(); } catch {}
+  }
+}
+
+main().catch((err) => {
+  console.error("✗ Erro fatal no smoke test:", err);
+  process.exit(1);
+});

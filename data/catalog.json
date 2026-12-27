@@ -367,18 +367,18 @@
       "era": "Revolução Científica · Filosofia Natural",
       "languageLabel": "Italiano / Latim",
       "languageCode": "it",
-      "summary": "Pioneiro do método científico experimental e da matematização da natureza. No acervo com O Mensageiro das Estrelas e Diálogo sobre os Dois Máximos Sistemas do Mundo, com O Ensaiador (Il Saggiatore) no pipeline.",
+      "summary": "Pioneiro do método científico experimental e da matematização da natureza. No acervo com O Mensageiro das Estrelas, Diálogo sobre os Dois Máximos Sistemas do Mundo e O Ensaiador (Il Saggiatore).",
       "homeSummary": "Observação telescópica, método experimental e o livro da natureza escrito em linguagem matemática.",
-      "worksCount": 2,
+      "worksCount": 3,
       "plannedLabel": "No pipeline",
       "plannedWorks": [
         {
-          "title": "O Ensaiador",
-          "originalTitle": "Il Saggiatore",
-          "year": "1623",
+          "title": "Discursos e Demonstrações Matemáticas acerca de Duas Novas Ciências",
+          "originalTitle": "Discorsi e dimostrazioni matematiche",
+          "year": "1638",
           "sourceLabel": "Wikisource IT · Domínio Público",
-          "sourceUrl": "https://it.wikisource.org/wiki/Il_Saggiatore",
-          "summary": "Manifesto epistemológico sobre o «livro da natureza escrito em linguagem matemática», a distinção entre propriedades geométricas objetivas e sensações subjetivas, e o rigor experimental contra o argumento de autoridade."
+          "sourceUrl": "https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze",
+          "summary": "Obra da maturidade que funda a mecânica moderna, a resistência dos materiais e a análise matemática da queda livre e do movimento parabólico."
         }
       ],
       "contentPath": "./content/filosofos/galileu.md",
@@ -1184,7 +1184,12 @@
       "originalTextLabel": "Original em Alemão (#7206)",
       "wordCountEn": 41998,
       "accent": "#9e3b2e",
-      "youtubeVideos": [],
+      "youtubeVideos": [
+        {
+          "title": "Nietzsche - O Nascimento da Tragédia (1872)",
+          "url": "https://www.youtube.com/watch?v=B74IaI2reFo"
+        }
+      ],
       "channelSearchQuery": "Nietzsche O Nascimento da Tragédia",
       "sourceLanguage": "de"
     },
@@ -1341,7 +1346,28 @@
       "originalTextLabel": "Original em Alemão (#7205)",
       "wordCountEn": 82231,
       "accent": "#b55228",
-      "youtubeVideos": [],
+      "youtubeVideos": [
+        {
+          "title": "Nietzsche - Assim Falou Zaratustra (1883)",
+          "url": "https://www.youtube.com/watch?v=v2PCyKdE62g"
+        },
+        {
+          "title": "Zaratustra - Um Livro de Perguntas, Não Respostas",
+          "url": "https://www.youtube.com/watch?v=x81QjEfOiU4"
+        },
+        {
+          "title": "Eterno Retorno - Você Amaria Sua Vida Infinitamente?",
+          "url": "https://www.youtube.com/watch?v=rjuKCimOzQk"
+        },
+        {
+          "title": "Autonomia Moral - Criando Seus Próprios Valores",
+          "url": "https://www.youtube.com/watch?v=ON87qmfxq_o"
+        },
+        {
+          "title": "Nietzsche - Thus Spoke Zarathustra (1883) [ENGLISH]",
+          "url": "https://www.youtube.com/watch?v=elJQwjYsnGI"
+        }
+      ],
       "channelSearchQuery": "Nietzsche Assim Falou Zaratustra",
       "sourceLanguage": "de"
     },
@@ -1767,7 +1793,12 @@
       "originalTextLabel": "Original em Francês (Wikisource)",
       "wordCountEn": 115903,
       "accent": "#467563",
-      "youtubeVideos": [],
+      "youtubeVideos": [
+        {
+          "title": "Bergson - A Evolução Criadora (1907)",
+          "url": "https://www.youtube.com/watch?v=ERwKWv3fgEs"
+        }
+      ],
       "channelSearchQuery": "Bergson A Evolução Criadora",
       "sourceLanguage": "fr"
     },
@@ -2507,7 +2538,12 @@
       "authorName": "Arthur Schopenhauer",
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Schopenhauer,+Arthur/Die+Welt+als+Wille+und+Vorstellung/Erster+Band",
       "originalTextLabel": "Original em alemão (Zeno.org)",
-      "youtubeVideos": [],
+      "youtubeVideos": [
+        {
+          "title": "Schopenhauer - The World as Will and Representation (1818 | 1844) [ENGLISH]",
+          "url": "https://www.youtube.com/watch?v=8fUiq9sHY_E"
+        }
+      ],
       "channelSearchQuery": "Schopenhauer O Mundo como Vontade e Representação",
       "sourceLanguage": "de"
     },
@@ -2654,8 +2690,8 @@
       "englishTitle": "Essays, Book II",
       "period": "Renascimento · Ceticismo Humanista",
       "date": "1580",
-      "structureLabel": "5 Capítulos Canônicos",
-      "readTimeMinutes": 95,
+      "structureLabel": "37 Capítulos Completos",
+      "readTimeMinutes": 140,
       "difficulty": "Intermediário",
       "summary": "O coração filosófico de Montaigne com a monumental Apologia de Raymond Sebond ('Que sais-je?'), Dos livros, Da crueldade e o autorretrato.",
       "themes": [
@@ -2696,7 +2732,7 @@
         }
       ],
       "sourceBadge": "Wikisource (FR)",
-      "wordCountEn": 84684,
+      "wordCountEn": 162530,
       "accent": "#9c6a3a",
       "authorName": "Michel de Montaigne",
       "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_II",
@@ -2833,7 +2869,12 @@
       "authorName": "René Descartes",
       "originalTextUrl": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_(%C3%A9d._Cousin)",
       "originalTextLabel": "Original em francês (Wikisource)",
-      "youtubeVideos": [],
+      "youtubeVideos": [
+        {
+          "title": "Descartes - Discurso do Método (1633)",
+          "url": "https://www.youtube.com/watch?v=n0vstKA72gg"
+        }
+      ],
       "channelSearchQuery": "Descartes Discurso do Método",
       "sourceLanguage": "fr"
     },
@@ -3508,7 +3549,12 @@
       "authorName": "Nicolau Maquiavel",
       "originalTextUrl": "https://it.wikisource.org/wiki/Il_Principe",
       "originalTextLabel": "Original em italiano (Wikisource)",
-      "youtubeVideos": [],
+      "youtubeVideos": [
+        {
+          "title": "Maquiavel - O Príncipe (1513)",
+          "url": "https://www.youtube.com/watch?v=msdWcyhxOtE"
+        }
+      ],
       "channelSearchQuery": "Maquiavel O Príncipe",
       "sourceLanguage": "it"
     },
@@ -3672,6 +3718,77 @@
       "originalTextLabel": "Original em italiano (Wikisource)",
       "youtubeVideos": [],
       "channelSearchQuery": "Galileu Diálogo Dois Máximos Sistemas",
+      "sourceLanguage": "it"
+    },
+    {
+      "slug": "o-ensaiador",
+      "philosopher": "galileu",
+      "order": 3,
+      "title": "O Ensaiador",
+      "greekTitle": "Il Saggiatore",
+      "englishTitle": "The Assayer",
+      "period": "Revolução Científica",
+      "date": "1623",
+      "structureLabel": "Dedica + Prefazione + 53 Seções (Favaro)",
+      "readTimeMinutes": 75,
+      "difficulty": "Intermediário",
+      "summary": "Manifesto epistemológico sobre o «livro da natureza escrito em linguagem matemática», a fábula dos sons, a crítica à autoridade e a distinção entre qualidades primárias e secundárias.",
+      "themes": [
+        "Epistemologia",
+        "Método",
+        "Ciência",
+        "Matemática"
+      ],
+      "keyConcepts": [
+        "livro-da-natureza",
+        "qualidades-primarias-secundarias",
+        "argumento-de-autoridade",
+        "metodo-experimental"
+      ],
+      "diagrams": [
+        "galileo-method"
+      ],
+      "contentPath": "./content/obras/o-ensaiador.md",
+      "bilingualPath": "./data/bilingual/o-ensaiador.json",
+      "sourcePath": "./data/sources/o-ensaiador.json",
+      "translationPath": "./data/translations/o-ensaiador.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Livro da Natureza",
+          "stephanus": "Seção VI",
+          "tab": "leitura",
+          "snippet": "O universo está escrito em linguagem matemática.",
+          "sectionId": "livro-da-natureza"
+        },
+        {
+          "title": "Fábula dos Sons",
+          "stephanus": "Seção XXI",
+          "tab": "leitura",
+          "snippet": "Humildade epistemológica e o enigma da cigarra.",
+          "sectionId": "favola-dei-suoni"
+        },
+        {
+          "title": "Qualidades Primárias e Secundárias",
+          "stephanus": "Seção XLVIII",
+          "tab": "leitura",
+          "snippet": "A pena que faz cócegas e a subjetividade dos sentidos.",
+          "sectionId": "qualidades-primarias-e-secundarias"
+        }
+      ],
+      "sourceBadge": "Wikisource (IT)",
+      "wordCountEn": 79634,
+      "accent": "#2a5c8a",
+      "authorName": "Galileu Galilei",
+      "originalTextUrl": "https://it.wikisource.org/wiki/Il_Saggiatore_(Favaro)",
+      "originalTextLabel": "Original em italiano (Wikisource · Favaro)",
+      "youtubeVideos": [
+        {
+          "title": "Galileu - O Ensaiador (1623)",
+          "url": "https://www.youtube.com/watch?v=S8ZeO-DaNiw"
+        }
+      ],
+      "channelSearchQuery": "Galileu O Ensaiador Il Saggiatore",
       "sourceLanguage": "it"
     }
   ]
