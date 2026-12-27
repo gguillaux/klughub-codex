@@ -13,6 +13,25 @@ import {
   toggleSectionCompleted,
 } from "./reading-progress.js";
 
+function truncateAtWord(str, maxLen = 52) {
+  const s = (str || "").trim();
+  if (s.length <= maxLen) return s;
+  const sliced = s.slice(0, maxLen);
+  const lastSpace = sliced.lastIndexOf(" ");
+  const cut = lastSpace >= Math.floor(maxLen * 0.6) ? sliced.slice(0, lastSpace) : sliced;
+  return `${cut.replace(/[\s,.;:—–-]+$/, "")}…`;
+}
+
+function formatSectionOptionLabel(sec) {
+  const title = (sec?.title || "").trim();
+  const sub = (sec?.subtitle || "").trim();
+  if (!sub) return title;
+  const tLow = title.toLowerCase();
+  const sLow = sub.toLowerCase();
+  if (sLow === tLow || tLow.includes(sLow)) return title;
+  return `${title} — ${truncateAtWord(sub, 52)}`;
+}
+
 function buildReadingHudHtml(mode, sectionsCount) {
   const unitLabel = mode === "integral" ? "Cap." : "Passagem";
   return `
@@ -1016,7 +1035,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
         <label for="${escapeHtml(selectId)}" class="sr-only">Selecionar seção ou livro</label>
         <select id="${escapeHtml(selectId)}" class="reader-select">
           ${source.sections
-            .map((s, i) => `<option value="${i}"${i === activeSectionIdx ? " selected" : ""}>${escapeHtml(s.title)}${s.subtitle ? ` — ${escapeHtml(s.subtitle.slice(0, 38))}` : ""}</option>`)
+            .map((s, i) => `<option value="${i}"${i === activeSectionIdx ? " selected" : ""}>${escapeHtml(formatSectionOptionLabel(s))}</option>`)
             .join("")}
         </select>
 
@@ -1186,8 +1205,18 @@ export async function renderFullTextReader(container, work, initialSectionId = n
           </div>
         </div>
         <div class="source-subtitle">
-          ${escapeHtml(sec.subtitle || "")}
-          ${useBoth ? " · Texto Integral Bilíngue (PT-BR IA + Original)" : usePt ? " · Tradução Integral por IA (PT-BR)" : ` · ${escapeHtml(defaultSubtitleLang)}`}
+          ${(() => {
+            const cleanSub =
+              sec.subtitle && sec.subtitle.trim().toLowerCase() !== (sec.title || "").trim().toLowerCase()
+                ? sec.subtitle.trim()
+                : "";
+            const modeLabel = useBoth
+              ? "Texto Integral Bilíngue (PT-BR IA + Original)"
+              : usePt
+              ? "Tradução Integral por IA (PT-BR)"
+              : defaultSubtitleLang;
+            return `${cleanSub ? `${escapeHtml(cleanSub)} · ` : ""}${escapeHtml(modeLabel)}`;
+          })()}
         </div>
 
         ${

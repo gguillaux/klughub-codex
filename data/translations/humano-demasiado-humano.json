@@ -12,8 +12,8 @@
   "sections": [
     {
       "id": "vorrede",
-      "title": "Vorrede (Prólogo)",
-      "subtitle": "Aos espíritos livres (1886)",
+      "title": "Prólogo — Aos Espíritos Livres (1886)",
+      "subtitle": "Vorrede",
       "paragraphs": [
         "Em vez de um prólogo.",
         "— Por algum tempo considerei as diversas ocupações a que os homens se entregam nesta vida e fiz a tentativa de escolher a melhor dentre elas. Mas não é necessário relatar aqui em que espécie de pensamentos isso redundou: basta dizer que, por minha parte, nada me pareceu melhor do que permanecer estritamente fiel ao meu propósito, a saber: gastar todo o prazo da vida em cultivar minha razão e avançar no rastro da verdade, segundo o método que eu tinha proposto a mim mesmo. Pois os frutos que eu já colhera por essa via eram tais que, a meu juízo, nada mais agradável nem mais inocente pode ser encontrado nesta vida; além disso, desde que passei a me valer desse modo de contemplação, cada dia me fazia descobrir algo novo que sempre possuía algum peso e de modo algum era de conhecimento geral. Minha alma encheu-se então de tanta alegria que todas as outras coisas já não podiam lhe causar mal algum.",
@@ -32,8 +32,8 @@
     },
     {
       "id": "cap-1-ersten-und-letzten-dingen",
-      "title": "1. Hauptstück · Von den ersten und letzten Dingen",
-      "subtitle": "Das primeiras e últimas coisas (§§1–34)",
+      "title": "Capítulo 1 — Das Primeiras e Últimas Coisas (§§1–34)",
+      "subtitle": "Von den ersten und letzten Dingen",
       "paragraphs": [
         "Primeiro Capítulo.",
         "Das primeiras e últimas coisas.",
@@ -75,8 +75,8 @@
     },
     {
       "id": "cap-2-moralischen-empfindungen",
-      "title": "2. Hauptstück · Zur Geschichte der moralischen Empfindungen",
-      "subtitle": "História dos sentimentos morais (§§35–107)",
+      "title": "Capítulo 2 — História dos Sentimentos Morais (§§35–107)",
+      "subtitle": "Zur Geschichte der moralischen Empfindungen",
       "paragraphs": [
         "Segundo Capítulo.",
         "Sobre a história dos sentimentos morais.",
@@ -158,8 +158,8 @@
     },
     {
       "id": "cap-3-religiose-leben",
-      "title": "3. Hauptstück · Das religiöse Leben",
-      "subtitle": "A vida religiosa (§§108–144)",
+      "title": "Capítulo 3 — A Vida Religiosa (§§108–144)",
+      "subtitle": "Das religiöse Leben",
       "paragraphs": [
         "Terceiro Capítulo.",
         "A vida religiosa.",
@@ -212,8 +212,8 @@
     },
     {
       "id": "cap-4-kunstler-schriftsteller",
-      "title": "4. Hauptstück · Aus der Seele der Künstler und Schriftsteller",
-      "subtitle": "Da alma dos artistas e escritores (§§145–223)",
+      "title": "Capítulo 4 — Da Alma dos Artistas e Escritores (§§145–223)",
+      "subtitle": "Aus der Seele der Künstler und Schriftsteller",
       "paragraphs": [
         "Quarto Capítulo.",
         "Da alma dos artistas e escritores.",
@@ -300,8 +300,8 @@
     },
     {
       "id": "cap-5-hohere-niedere-cultur",
-      "title": "5. Hauptstück · Anzeichen höherer und niederer Cultur",
-      "subtitle": "Sinais de cultura superior e inferior (§§224–291)",
+      "title": "Capítulo 5 — Sinais de Cultura Superior e Inferior (§§224–291)",
+      "subtitle": "Anzeichen höherer und niederer Cultur",
       "paragraphs": [
         "Quinto Capítulo.",
         "Sinais de cultura superior e inferior.",
@@ -378,8 +378,8 @@
     },
     {
       "id": "cap-6-mensch-im-verkehr",
-      "title": "6. Hauptstück · Der Mensch im Verkehr",
-      "subtitle": "O ser humano em sociedade (§§292–376)",
+      "title": "Capítulo 6 — O Ser Humano em Sociedade (§§292–376)",
+      "subtitle": "Der Mensch im Verkehr",
       "paragraphs": [
         "Sexto Capítulo.",
         "O Homem na Convivência.",
@@ -472,8 +472,8 @@
     },
     {
       "id": "cap-7-weib-und-kind",
-      "title": "7. Hauptstück · Weib und Kind",
-      "subtitle": "Mulher e criança (§§377–437)",
+      "title": "Capítulo 7 — Mulher e Criança (§§377–437)",
+      "subtitle": "Weib und Kind",
       "paragraphs": [
         "Sétimo capítulo.",
         "Mulher e criança.",
@@ -542,8 +542,8 @@
     },
     {
       "id": "cap-8-staat",
-      "title": "8. Hauptstück · Ein Blick auf den Staat",
-      "subtitle": "Um olhar sobre o Estado (§§438–482)",
+      "title": "Capítulo 8 — Um Olhar sobre o Estado (§§438–482)",
+      "subtitle": "Ein Blick auf den Staat",
       "paragraphs": [
         "Oitavo Capítulo.",
         "Um Olhar sobre o Estado.",
@@ -596,8 +596,8 @@
     },
     {
       "id": "cap-9-mensch-mit-sich-allein",
-      "title": "9. Hauptstück · Der Mensch mit sich allein",
-      "subtitle": "O ser humano a sós consigo mesmo (§§483–638)",
+      "title": "Capítulo 9 — O Ser Humano a Sós Consigo Mesmo (§§483–638)",
+      "subtitle": "Der Mensch mit sich allein",
       "paragraphs": [
         "Nono capítulo.",
         "O homem consigo mesmo.",

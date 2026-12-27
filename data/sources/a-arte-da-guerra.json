@@ -11,8 +11,8 @@
   "sections": [
     {
       "id": "proemio",
-      "title": "Proemio",
-      "subtitle": "O vínculo entre a vida civil e a defesa armada da república",
+      "title": "Proêmio",
+      "subtitle": "Proemio · Vínculo entre vida civil e defesa da república",
       "paragraphs": [
         "A LORENZO DI FILIPPO STROZZI.",
         "Anno, Lorenzo, molti tenuto, e tengono questa opinione, che e’ non sia cosa alcuna che minore convenienza abbia con un’altra, nè che sia tanto dissimile, quanto la vita civile dalla militare. Donde si vede spesso, se alcuno disegna nell'esercito del soldo prevalersi, che subito non solamente cangia abito, ma ancora ne’ costumi, nell'usanze, nella voce, e nella presenza d'ogni civile uso si disforma; perchè non crede potere vestire un abito civile colui, che vuole essere espedito e pronto a ogni violenza; nè i civili costumi e usanze puote avere quello, il quale giudica e quegli costumi essere effeminati, e quelle usanze non favorevoli alle sue operazioni; nè pare conveniente mantenere la presenza e le parole ordinarie a quello, che con la barba e con le bestemmie vuole fare paura agli altri uomini; il che fa in questi tempi tale opinione essere verissima. Ma se si considerassino gli antichi ordini, non si troverebbono cose più unite, più conformi, e che di necessità tanto l’una amasse l’altra, quanto queste; perchè tutte l’arti, che si ordinano in una civiltà per cagione del bene comune degli uomini, tutti gli ordini fatti per vivere con timor delle leggi e d’Iddio, sarebbono vani, se non fussino preparate le difese loro, le quali bene ordinate mantengono quegli ancora, che sono non bene ordinati. E così per il contrario i buoni ordini, senza il militare ajuto, non altrimenti si disordinano, che l’abitazioni d’un superbo e regale palazzo, ancorachè ornato di gemme e d’oro, quando senza essere coperte non avessino cosa che dalla pioggia le difendesse.",
@@ -22,7 +22,7 @@
     },
     {
       "id": "livro-1",
-      "title": "Libro primo",
+      "title": "Livro I",
       "subtitle": "Escolha dos soldados e milícias próprias",
       "paragraphs": [
         "DELLA GUERRA",
@@ -120,7 +120,7 @@
     },
     {
       "id": "livro-2",
-      "title": "Libro secondo",
+      "title": "Livro II",
       "subtitle": "Armamento, infantaria e disciplina",
       "paragraphs": [
         "DELLA GUERRA",
@@ -200,7 +200,7 @@
     },
     {
       "id": "livro-3",
-      "title": "Libro terzo",
+      "title": "Livro III",
       "subtitle": "Ordem de batalha e combate",
       "paragraphs": [
         "DELLA GUERRA",
@@ -260,7 +260,7 @@
     },
     {
       "id": "livro-4",
-      "title": "Libro quarto",
+      "title": "Livro IV",
       "subtitle": "Estratégia e terreno",
       "paragraphs": [
         "DELLA GUERRA",
@@ -299,7 +299,7 @@
     },
     {
       "id": "livro-5",
-      "title": "Libro quinto",
+      "title": "Livro V",
       "subtitle": "Marcha e logística",
       "paragraphs": [
         "DELLA GUERRA",
@@ -342,7 +342,7 @@
     },
     {
       "id": "livro-6",
-      "title": "Libro sesto",
+      "title": "Livro VI",
       "subtitle": "Acampamento e fortificação",
       "paragraphs": [
         "DELLA GUERRA",
@@ -398,7 +398,7 @@
     },
     {
       "id": "livro-7",
-      "title": "Libro settimo",
+      "title": "Livro VII",
       "subtitle": "Defesa de cidades e regras gerais",
       "paragraphs": [
         "DELLA GUERRA",

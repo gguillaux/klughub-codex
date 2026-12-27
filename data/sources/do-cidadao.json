@@ -11,8 +11,8 @@
   "sections": [
     {
       "id": "prefacio",
-      "title": "Author's Preface",
-      "subtitle": "A célebre máxima homo homini lupus e o método civil",
+      "title": "Prefácio do Autor",
+      "subtitle": "Author's Preface · Homo homini lupus e o método civil",
       "paragraphs": [
         "Reader, I promise thee here such things, which ordinarily promised, doe seeme to challenge the greatest attention, and I lay them here before thine eyes, whether thou regard the dignity or profit of the matter treated of, or the right method of handling it, or the honest motive, and good advice to undertake it, or lastly the moderation of the Authour. In this Book thou shalt finde briefly described the duties of men, First as Men, then as Subjects, Lastly, as Christians; under which duties are contained not only the elements of the Lawes of Nature, and of Nations, together with the true originall, and power of Justice, but also the very essence of Christian Religion it selfe, so farre forth as the measure of this my purpose could well bear it.",
         "Which kinde of doctrine (excepting what relates to Christian Religion) the most antient Sages did judge fittest to be delivered to posterity, either curiously adorned with Verse, or clouded with Allegories, as a most beautifull and hallowed mystery of Royall authority; lest by the disputations of private men, it might be defiled; Other philosophers in the mean time, to the advantage of mankinde, did contemplate the faces, and motions of things; others, without disadvantage, their natures, and causes. But in after times, Socrates is said to have been the first, who truly loved this civill Science, although hitherto not throughly understood, yet glimmering forth as through a cloud in the government of the Common weale, and that he set so great a value on this, that utterly abandoning, and despising all other parts of philosophy, he wholly embraced this, as judging it onely worthy the labour of his minde. After him comes Plato, Aristotle, Cicero, and other philosophers, as well Greeke, as Latine. And now at length all men of all Nations, not only philosophers, but even the vulgar, have, and doe still deale with this as a matter of ease, exposed and prostitute to every Mother-wit, and to be attained without any great care or study. And which makes mainly for its dignity, those who suppose themselves to have it, or are in such employment, as they ought to have it, doe so wonderfully please themselves in its Idaea, as they easily brooke the followers of other arts to be esteemed and styled ingenuous, learned, skilfull, what you will; except prudent: for this Name, in regard of civill knowledge, they presume to be due to themselves onely.",
@@ -37,7 +37,7 @@
     },
     {
       "id": "cap-1",
-      "title": "Chapter I",
+      "title": "Capítulo I",
       "subtitle": "Do estado dos homens fora da sociedade civil",
       "paragraphs": [
         "I. The faculties of Humane nature may be reduc'd unto four kinds; Bodily strength, Experience, Reason, Passion. Taking the beginning of this following Doctrine from these, we will declare in the first place what manner of inclinations men who are endued with these faculties bare towards each other, and whether, and by what faculty, they are born apt for Society, and so preserve themselves against mutuall violence; then proceeding, we will shew what advice was necessary to be taken for this businesse, and what are the conditions of Society, or of Humane Peace; that is to say, (changing the words onely) what are the fundamentall Lawes of Nature.",
@@ -63,7 +63,7 @@
     },
     {
       "id": "cap-2",
-      "title": "Chapter II",
+      "title": "Capítulo II",
       "subtitle": "Da lei de natureza acerca dos contratos",
       "paragraphs": [
         "I. All Authors agree not concerning the definition of the Naturall Law, who notwithstanding doe very often make use of this terme in their Writings. The Method therefore, wherein we begin from definitions, and exclusion of all equivocation, is only proper to them who leave no place for contrary Disputes; for the rest, if any man say, that somwhat is done against the Law of Nature, one proves it hence, because it was done against the generall Agreement of all the most wise, and learned Nations: But this declares not who shall be the judg of the wisdome and learning of all Nations: Another hence, That it was done against the Generall consent of all Man-kind; which definition is by no means to be admitted; for then it were impossible for any but Children, and Fools, to offend against such a Law; for sure, under the notion of Man-kind, they comprehend all men actually endued with Reason. These therefore either doe Naught against it, or if they doe Ought, it is without their joint accord, and therefore ought to be excus'd; but to receive the Lawes of Nature from the Consents of them, who oftner Break, then Observe them, is in truth unreasonable: besides, Men condemne the same things in others, which they approve in themselves; on the other side, they publickly commend what they privately condemne; and they deliver their Opinions more by Hear-say, then any Speculation of their own; and they accord more through hatred of some object, through fear, hope, love, or some other perturbation of mind, then true Reason.",
@@ -97,7 +97,7 @@
     },
     {
       "id": "cap-3",
-      "title": "Chapter III",
+      "title": "Capítulo III",
       "subtitle": "Das demais leis de natureza",
       "paragraphs": [
         "I. Another of the Lawes of Nature is, to performe Contracts, or to keep trust; for it hath been shewed in the foregoing Chapter that the Law of Nature commands every man, as a thing necessary, to obtain Peace; to conveigh certain rights from each to other, and that this (as often as it shall happen to be done) is called a Contract: But this is so farre forth onely conducible to peace, as we shall performe Our selves, what we contract with others, shall be done, or omitted; and in vaine would Contracts be made, unlesse we stood to them. Because therefore, to stand to our Covenants, Or to keep faith, is a thing necessary for the obtaining of peace, it will prove by the second Article of the second Chapter to be a precept of the naturall Law.",
@@ -142,7 +142,7 @@
     },
     {
       "id": "cap-4",
-      "title": "Chapter IV",
+      "title": "Capítulo IV",
       "subtitle": "Que a lei de natureza é lei divina",
       "paragraphs": [
         "I. The same Law which is Naturall, and Morall, is also wont to be called Divine, nor undeservedly, as well because Reason, which is the law of Nature, is given by God to every man for the rule of his actions; as because the precepts of living which are thence derived, are the same with those which have been delivered from the divine Majesty, for the LAWES of his heavenly Kingdome, by our Lord Jesus Christ, and his holy Prophets and Apostles. What therefore by reasoning we have understood above concerning the law of nature, we will endeavour to confirme the same in this Chapter by holy writ.",
@@ -175,7 +175,7 @@
     },
     {
       "id": "cap-5",
-      "title": "Chapter V",
+      "title": "Capítulo V",
       "subtitle": "Das causas e da geração de uma cidade",
       "paragraphs": [
         "I. It is of it selfe manifest, that the actions of men proceed from the will, and the will from hope, and feare, insomuch as when they shall see a greater good, or lesse evill, likely to happen to them by the breach, then observation of the Lawes, they'l wittingly violate them. The hope therefore which each man hath of his security, and self-preservation, consists in this, that by force or craft he may disappoint his neighbour, either openly, or by stratagem. Whence we may understand, that the naturall lawes, though well understood, doe not instantly secure any man in their practise, and consequently, that as long as there is no caution had from the invasion of others, there remains to every man that same primitive Right of selfe-defence, by such means as either he can or will make use of (that is) a Right to all things, or the Right of warre; and it is sufficient for the fulfiling of the naturall law, that a man be prepared in mind to embrace Peace when it may be had.",
@@ -196,7 +196,7 @@
     },
     {
       "id": "cap-6",
-      "title": "Chapter VI",
+      "title": "Capítulo VI",
       "subtitle": "Do direito do soberano sobre os súditos",
       "paragraphs": [
         "I. We must consider first of all what a multitude* of men (gathering themselves of their owne free wills into society) is, namely, that it is not any one body, but many men, whereof each one hath his owne will, and his peculiar judgment concerning all things that may be propos'd. And though by particular Contracts each single man may have his own Right, and Propriety, so as one may say This is mine, the other, That is his; yet will there not be any thing of which the whole multitude, as a Person distinct from a single man, can rightly say, This is mine, more then anothers. Neither must we ascribe any action to the multitude, as it's one, but (if all, or more of them doe agree) it will not be an Action, but as many actions, as Men. For although in some great Sedition, it's commonly said, That the People of that City have taken up Armes; yet is it true of those onely who are in Armes, or who consent to them. For the City, which is one Person, cannot take up Armes against it selfe. Whatsoever therefore is done by the multitude, must be understood to be done by every one of those by whom it is made up; and that he, who being in the Multitude, and yet consented not, nor gave any helps to the things that were done by it, must be judg'd to have done nothing.",
@@ -232,7 +232,7 @@
     },
     {
       "id": "cap-7",
-      "title": "Chapter VII",
+      "title": "Capítulo VII",
       "subtitle": "Das três espécies de governo",
       "paragraphs": [
         "I. We have already spoken of a City by institution in its Genus; we will now say somewhat of its species. As for the difference of Cities, it is taken from the difference of the Persons, to whom the Supreme Power is committed; this Power is committed either to one Man, or Councell, or some one Court consisting of many men. Furthermore, a Councell of many men, consists either of all the Citizens, (insomuch as every man of them hath a Right to Vote, and an interest in the ordering of the greatest affaires, if he will himselfe) or of a part onely; from whence there arise three sorts of Government: The one, when the Power is in a Councell, where every Citizen hath a right to Vote, and it is call'd a DEMOCRATY. The other, when it is in a Councell, where not all, but some part onely have their suffrages, and we call it an ARISTOCRATY. The third is that, when the Supreme Authority rests onely in one, and it is stiled a MONARCHY. In the first, he that governes is called demos, The PEOPLE. In the second, the NOBLES. In the third, the MONARCH.",
@@ -265,7 +265,7 @@
     },
     {
       "id": "cap-8",
-      "title": "Chapter VIII",
+      "title": "Capítulo VIII",
       "subtitle": "Do direito dos senhores sobre os servos",
       "paragraphs": [
         "I. In the two fore-going Chapters we have treated of an institutive, or fram'd Government, as being that which receives its originall from the consent of many, who by Contract and Faith mutually given, have oblig'd each other. Now followes, what may be said, concerning a naturall Government, which may also be call'd, Acquired, because it is that which is gotten by power, and naturall force. But we must know in the first place by what means the Right of Dominion may be gotten over the Persons of men. Where such a Right is gotten, there is a kind of a little Kingdome; for to be a King, is nothing else but to have Dominion over many Persons; and thus a Great Family is a Kingdom, & a Little Kingdome a Family. Let us return again to the state of nature, and consider men as if but even now sprung out of the earth, and suddainly (like Mushromes) come to full maturity without all kind of engagement to each other: There are but three wayes only whereby one can have the Dominion over the Person of another; whereof the first is, if by mutuall Contract made between themselves (for Peace, & self-defences sake) they have willingly given up themselves to the Power and Authority of some man, or Councel of Men, & of this we have already spoken.",
@@ -284,7 +284,7 @@
     },
     {
       "id": "cap-9",
-      "title": "Chapter IX",
+      "title": "Capítulo IX",
       "subtitle": "Do direito dos pais sobre os filhos",
       "paragraphs": [
         "I. Socrates is a man, and therefore a living creature, is a right reasoning, and that most evident, because there is nothing needfull to the acknowledging of the truth of the consequence, but that the word Man be understood, because a living creature is in the definition it selfe of a Man, and every one makes up the proposition which was desired, namely this, Man is a living Creature; And this, Sophroniscus is Socrates his Father, and therefore his Lord, is perhaps a true inference, but not evident, because the word Lord is not in the definition of a Father: wherefore it is necessary to make it more evident, that the connexion of Father and Lord be somewhat unfolded. Those that have hitherto endeavoured to prove the Dominion of a Parent over his children, have brought no other argument then that of generation, as if it were of it selfe evident, that what is begotten by me, is mine; just as if a man should think, that because there is a triangle, it appeares presently without any farther discourse, that its angles are equall to two Rights. Besides, since Dominion (that is) supreme Power is indivisible, insomuch as no man can serve two Masters, but two Persons male and female, must concurre in the act of generation, its impossible that Dominion should at all be acquired by generation onely. Wherefore we will with the more diligence in this place, enquire into the original of paternal Government.",
@@ -313,7 +313,7 @@
     },
     {
       "id": "cap-10",
-      "title": "Chapter X",
+      "title": "Capítulo X",
       "subtitle": "Comparação entre os três regimes de governo",
       "paragraphs": [
         "I. What Democraty, Aristocraty, and monarchy are, hath already been spoken, but which of them tends most to the preservation of the subjects Peace, and procuring their advantages, we must see by comparing them together. But first let us set forth the advantages, and disadvantages of a City in generall, lest some perhaps should think it better, that every man be left to live at his own will, then to constitute any civill society at all. Every man indeed out of the state of civill government hath a most entire, but unfruitfull liberty; because that he who by reason of his own liberty acts all at his own will, must also by reason of the same liberty in others, suffer al at anothers wil; but in a constituted City, every subject retains to himselfe as much freedom as suffices him to live well, and quietly, & there is so much taken away from others, as may make them not to be feared. Out of this state, every man hath such a Right to all, as yet he can enjoy nothing; in it, each one securely enjoyes his limited Right; Out of it, any man may rightly spoyle, or kill one another; in it, none but one. Out of it we are protected by our own forces; in it, by the power of all. Out of it no man is sure of the fruit of his labours; in it, all men are. Lastly, out of it, there is a Dominion of Passions, war, fear, poverty, slovinlinesse, solitude, barbarisme, ignorance, cruelty. In it, the Dominion of reason, peace, security, riches, decency, society, elegancy, sciences, and benevolence.",
@@ -345,7 +345,7 @@
     },
     {
       "id": "cap-11",
-      "title": "Chapter XI",
+      "title": "Capítulo XI",
       "subtitle": "Passagens da Escritura sobre o direito do governo",
       "paragraphs": [
         "I. We have in the 6. Chapter, and the 2. Article, so derived the Originall of institutive, or politicall Government from the consent of the Multitude, that it appears they must either all consent, or be esteem'd as Enemies. Such was the beginning of Gods Government over the Jewes instituted by Moses, If ye will obey my voice indeed, & c. Ye shall be unto me a Kingdome of Priests, & c. And Moses came, and called the Elders of the People, & c. And all the people answered, and said: All that the Lord hath spoken we will do, Exod. 19. ver. 5, 6, 7, 8. Such also was the beginning of Moyses his power under God, or of his Vicegerency. And all the people saw the thunderings and lightenings, and the noyse of the Trumpet, &c. And they said unto Moyses, speak thou unto us, and we will hear. Exod. 20. 18, 19. The like beginning also had Sauls Kingdome. When yee saw that Nahash King of the children of Ammon came out against you, yee said unto me, nay, but a King shall raign over us, when the Lord your God was your King; Now therefore behold the King whom yee have chosen, and whom yee have desired. 1 Sam. 12. 12. But the major part only consenting, and not all (for there were certain Sons of Belial, who said, How shall this man save us? and they dispised him, 1 Sam. 10. 27.) those who did not consent were put to death as Enemies; And the people said unto Samuel, Who is he that said, shall Saul reign over us?",
@@ -362,7 +362,7 @@
     },
     {
       "id": "cap-12",
-      "title": "Chapter XII",
+      "title": "Capítulo XII",
       "subtitle": "Das causas internas que dissolvem uma cidade",
       "paragraphs": [
         "I. Hitherto hath been spoken by what causes, and Pacts, Common-weals are constituted, and what the Rights of Princes are over their subjects; Now we will briefly say somewhat concerning the causes which dissolve them, or the reasons of seditions. Now as in the motion of naturall bodies, three things are to be considered, namely, internall disposition, that they be susceptible of the motion to be produced; the externall Agent, whereby a certain and determined motion may in act be produced; and the action it selfe: So also in a Common-weale where the subjects begin to raise tumults, three things present themselves to our regard; First the Doctrines and the Passions contrary to Peace, wherewith the mindes of men are fitted and disposed; next their quality and condition who sollicite, assemble, and direct them already thus disposed, to take up armes, and quit their allegiance; Lastly, the manner how this is done, or the faction it selfe. But one, and the first which disposeth them to sedition, is this, That the knowledge of good and evill belongs to each single man. In the state of nature indeed, where every man lives by equall Right, and have not by any mutuall Pacts submitted to the command of others, we have granted this to be true, nay in the first Chapter, Article 9. we have demonstrated it. But in the civil state it is false.",
@@ -389,7 +389,7 @@
     },
     {
       "id": "cap-13",
-      "title": "Chapter XIII",
+      "title": "Capítulo XIII",
       "subtitle": "Dos deveres daqueles que exercem o poder supremo",
       "paragraphs": [
         "I. By what hath hitherto been said, the duties of Citizens and in any kind of government whatsoever, and the Power of the supreme Ruler over them are apparent; but we have as yet said nothing of the duties of Rulers, and how they ought to behave themselves towards their Subjects; We must then distinguish between the Right, and the exercise of supreme authority, for they can be divided; as for example, when he who hath the Right, either cannot, or will not be present in judging trespasses, or deliberating of affaires: For Kings sometimes by reason of their age cannot order their affaires, sometimes also though they can doe it themselves, yet they judge it fitter, being satisfied in the choyce of their Officers and Counsellors, to exercise their power by them. Now where the Right and exercise are severed, there the government of the Commonweale, is like the ordinary government of the world, in which God, the mover of all things, produceth naturall effects by the means of secondary causes; but where he, to whom the Right of ruling doth belong, is himselfe present in all judicatures, consultations, and publique actions, there the administration is such, as if God beyond the ordinary course of nature, should immediately apply himself unto all matters. We will therefore in this Chapter summarily and briefly speak somewhat concerning their duties who exercise authority, whether by their own or others Right. Nor is it my purpose to descend into those things, which being divers from others, some Princes may doe, for this is to be left to the Politicall Practices of each Common weale.",
@@ -418,7 +418,7 @@
     },
     {
       "id": "cap-14",
-      "title": "Chapter XIV",
+      "title": "Capítulo XIV",
       "subtitle": "Das leis e dos pecados",
       "paragraphs": [
         "I. Hey who lesse seriously consider the force of words, doe sometimes confound Law with Counsell, sometimes with Covenant, sometimes with Right. They confound Law with Counsell, who think, that it is the duty of Monarchs not onely to give ear to their Counsellours, but also to obey them, as though it were in vaine to take Counsell, unlesse it were also followed. We must fetch the distinction between Counsell, and Law, from the difference between Counsell, and Command. Now COUNSELL is a precept in which the reason of my obeying it, is taken from the thing it self which is advised; but COMMAND is a precept in which the cause of my obedience depends on the will of the Commander. For it is not properly said, Thus I will, and thus I Command, except the will stand for a Reason. Now when obedience is yielded to the Lawes, not for the thing it self, but by reason of the advisers will, the Law is not a Counsell, but a Command, and is defined thus, LAW is the command of that Person (whether Man, or Court) whose precept containes in it the reason of obedience; as the Precepts of God in regard of Men, of Magistrates in respect of their Subjects, and universally of all the powerfull in respect of them who cannot resist, may be termed their Lawes. Law and Counsell therefore differ many ways; Law belongs to him who hath power over them whom he adviseth, Counsell to them who have no power. To follow what is prescribed by Law, is duty, what by Counsell, is free-will.",
@@ -458,7 +458,7 @@
     },
     {
       "id": "cap-15",
-      "title": "Chapter XV",
+      "title": "Capítulo XV",
       "subtitle": "Do reino de Deus pela natureza",
       "paragraphs": [
         "I. Wee have already in the foregoing Chapters, proved both by reason, and testimonies of holy Writ, that the estate of nature, that is to say, of absolute liberty, such as is theirs, who neither govern, nor are governed, is an Anarchy, or hostile state; that the precepts whereby to avoyd this state, are the Lawes of nature; that there can be no civill government without a Soveraigne; and that they who have gotten this Soveraigne command must be obey'd simply, that is to say, in all things which repugne not the Commandments of God: There is this one thing only wanting to the complete understanding of all civill duty, & that is, to know which are the Laws and Commandments of God. For else we cannot tell whether that which the civill power commands us, be against the Lawes of God, or not; whence it must necessarily happen, that either by too much obedience to the civill authority, we become stubborne against the divine Majesty; or for feare of sinning against God, we runne into disobedience against the civill power: To avoid both these rocks, its necessary to know the Divine Lawes. now because the knowledge of the Lawes, depends on the knowledge of the Kingdome, we must in what followes, speak somewhat concerning the Kingdome of God.",
@@ -504,7 +504,7 @@
     },
     {
       "id": "cap-16",
-      "title": "Chapter XVI",
+      "title": "Capítulo XVI",
       "subtitle": "Do reino de Deus pelo antigo pacto",
       "paragraphs": [
         "I. Mankind, from conscience of its own weaknesse, and admiration of naturall events, hath this, that most men beleeve God to be the invisible Maker of all visible things, whom they also fear, conceiving that they have not a sufficient protection in themselves; but the imperfect use they had of their Reason, the violence of their Passions did so clowd them, that they could not rightly worship him. Now the fear of invisible things, when it is sever'd from right reason is superstition. It was therefore almost impossible for men without the speciall assistance of God to avoyd both Rocks of Atheisme and Superstition: for this proceeds from fear without right reason, that, from an opinion of right reason, without feare. Idolatry therefore did easily fasten upon the greatest part of men, and almost all nations did worship God in Images, and resemblances of finite things; and they worshipt spirits, or vain visions, perhaps out of fear calling them Devills. But it pleased the Divine Majesty (as we read it written in the sacred history) out of all mankind to call forth Abraham, by whose means he might bring men to the true worship of him, and to reveal himselfe supernaturally to him, and to make that most famous Covenant with him and his seed, which is called the old Covenant, or Testament. He therefore is the head of true Religion; he was the first that after the Deluge taught, that there was one God, the Creatour of the Universe; And from him the Kingdome of God by way of Covenants, takes its beginning. Joseph. Antiq. Jewes. lib. I. cap. 7.",
@@ -544,7 +544,7 @@
     },
     {
       "id": "cap-17",
-      "title": "Chapter XVII",
+      "title": "Capítulo XVII",
       "subtitle": "Do reino de Deus pelo novo pacto",
       "paragraphs": [
         "I. There are many cleare prophesies extant in the old Testament concerning our Saviour Jesus Christ, who was to restore the Kingdome of God by a new Covenant, partly foretelling his regall Dignity, partly his Humility and Passion. Among others concerning his Dignity, these; God blessing Abraham, makes him a promise of his sonne Isaac, and addes, And Kings of People shall be of him, Gen. 17. vers. 16. Jacob blessing his sonne Judah, The Scepter (quoth he) shall not depart from Judah, Gen. 49. vers. 10. God to Moyses, A Prophet (saith he) will I raise them up from among their brethren like unto thee, and will put my words in his mouth, and he shall speak unto them all that I shall command him, and it shall come to Passe, that whosoever will not hearken unto my words, which he shall speak in my name, I will require it of him, Deut. 18. vers. 18. Isaias, The Lord himselfe shall give thee a signe, Behold a Virgin shall conceive, and bear a Sonne, and shall call his name Emanuel, Isai 7. v. 14. The same Prophet, Unto us a child is born, unto us a Sonne is given, and the government shall be upon his shoulders; and his name shall be called Wonderfull, Counsellour, the mighty God, the Everlasting Father, the Prince of Peace, Isai 9. vers. 6.",
@@ -617,7 +617,7 @@
     },
     {
       "id": "cap-18",
-      "title": "Chapter XVIII",
+      "title": "Capítulo XVIII",
       "subtitle": "Do que é necessário para entrar no Reino dos Céus",
       "paragraphs": [
         "I. It was ever granted that all authority in secular matters deriv'd from him who had the Soveraigne power, whether he were one Man, or an Assembly of Men. That the same in spirituall matters depended on the authority of the Church, is manifest by the next foregoing proofs; and besides this, that all Christian Cities are Churches endued with this kind of authority From whence a man though but dull of apprehension may collect, that in a Christian City, (that is to say, in a City whose Soveraignty belongs to a Christian Prince, or Councell) all Power, as well spiritual, as secular, is united under Christ; and therefore it is to be obey'd in all things. But on the other side, because we must rather obey God then Wen, there is a difficulty risen, how obedience may safely be yeelded to them, if at any time somewhat should be commanded by them to be done which CHRIST hath prohibited. The reason of this difficulty is, that seeing God no longer speakes to us by CHRIST, and his Prophets in open voice, but by the holy Scriptures, which by divers men are diversly understood, they know indeed what Princes, and a congregated Church doe command; but whether that which they doe command be contrary to the word of God, or not, this they know not, but with a wavering obedience between the punishments of temporall, and spirituall death, as it were sailing betweene Scilla and Carybdis, they often run themselves upon both. But they who rightly distinguish betweene the things necessary to Salvation, and those which are not necessary, can have none of this kind of doubt.",

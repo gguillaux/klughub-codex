@@ -16,15 +16,15 @@
   "sections": [
     {
       "id": "vorbemerkung",
-      "title": "[Vorbemerkung]",
-      "subtitle": "[Vorbemerkung]",
+      "title": "Nota Preliminar",
+      "subtitle": "Vorbemerkung",
       "paragraphs": [
         "Den Grundstock der nachfolgenden Arbeit bilden die in der Akademie der Wissenschaften durch mehrere Jahre bis zum 20. Januar 1910 gelesenen Abhandlungen über die Abgrenzung der Geisteswissenschaften, den Strukturzusammenhang des Wissens, das Erleben und das Verstehen. Von ihnen hat die über den Strukturzusammenhang des Wissens ihre Grundlage in der über den psychischen Strukturzusammenhang, die am 2. März 1905 gelesen, im Sitzungsbericht des 16. März gedruckt ist und sonach hier nur kurz zusammengefaßt und ergänzt werden konnte. Von den in die vorliegende Arbeit aufgenommenen ungedruckten Abhandlungen ist die eine über Abgrenzung der Geisteswissenschaften hier einfach reproduziert, die über Erleben und über Verstehen sind erweitert. Im übrigen schloß sich das hier Vorgelegte an meine Vorlesungen über Logik und über System der Philosophie an."
       ]
     },
     {
       "id": "i-abgrenzung-der-geisteswissenschaften",
-      "title": "I. Abgrenzung der Geisteswissenschaften",
+      "title": "I. Delimitação das Ciências do Espírito",
       "subtitle": "I. Abgrenzung der Geisteswissenschaften",
       "paragraphs": [
         "I. Abgrenzung der Geisteswissenschaften",
@@ -54,8 +54,8 @@
     },
     {
       "id": "ii-die-verschiedenheit-des-aufbaus-in-den-naturwissens",
-      "title": "II. Die Verschiedenheit des Aufbaus in den Naturwissenschaften und den Geisteswissenschaften",
-      "subtitle": "II. Die Verschiedenheit des Aufbaus in den Naturwissenschaften und den Geisteswissenschaften",
+      "title": "II. Diferença de Construção entre Ciências da Natureza e do Espírito",
+      "subtitle": "II. Die Verschiedenheit des Aufbaus…",
       "paragraphs": [
         "II. Die Verschiedenheit des Aufbaus in den Naturwissenschaften und den Geisteswissenschaften",
         "In den Geisteswissenschaften vollzieht sich nun der Aufbau der geschichtlichen Welt. Mit diesem bildlichen Ausdruck bezeichne ich den ideellen Zusammenhang, in welchem auf der Grundlage des Erlebens und Verstehens in einer Stufenfolge von Leistungen sich ausbreitend das objektive Wissen von der geschichtlichen Welt sein Dasein hat.",
@@ -124,7 +124,7 @@
     },
     {
       "id": "1-das-gegenstandliche-auffassen",
-      "title": "1. Das gegenständliche Auffassen",
+      "title": "1. A Apreensão Objetiva",
       "subtitle": "1. Das gegenständliche Auffassen",
       "paragraphs": [
         "Das gegenständliche Auffassen",
@@ -153,8 +153,8 @@
     },
     {
       "id": "3-die-objektivation-des-lebens",
-      "title": "3. Die Objektivation des Lebens",
-      "subtitle": "Inclui notas introdutórias sobre a vida e a compreensão nas ciências do espírito",
+      "title": "3. A Objetivação da Vida",
+      "subtitle": "3. Die Objektivation des Lebens · Vida e compreensão",
       "paragraphs": [
         "1. Das Leben und die Geisteswissenschaften: Ich habe es hier nur mit den allgemeinen Sätzen, welche für die Einsicht in den Zusammenhang der Geisteswissenschaften entscheidend sind, zu tun, denn die Darstellung der Methoden gehört der Darlegung des Aufbaus der Geisteswissenschaften an. Zwei Namenerklärungen sende ich voraus. Unter psychischen Lebenseinheiten werde ich die Bestandteile der gesellschaftlich-geschichtlichen Welt verstehen. Mit psychischer Struktur bezeichne ich den Zusammenhang, in welchem in den psychischen Lebenseinheiten verschiedene Leistungen miteinander verbunden sind.",
         "2. Die Verfahrungsweisen, in denen die geistige Welt gegeben ist: Der Zusammenhang der Geisteswissenschaften ist bestimmt durch ihre Grundlage im Erleben und Verstehen, und in beiden machen sich sogleich durchgreifende Unterschiede von den Naturwissenschaften geltend, welche dem Aufbau der Geisteswissenschaften seinen eigenen Charakter geben.",
@@ -181,7 +181,7 @@
     },
     {
       "id": "4-die-geistige-welt-als-wirkungszusammenhang",
-      "title": "4. Die geistige Welt als Wirkungszusammenhang",
+      "title": "4. O Mundo Espiritual como Conexão Dinâmica",
       "subtitle": "4. Die geistige Welt als Wirkungszusammenhang",
       "paragraphs": [
         "So tut sich uns im Erleben und Verstehen vermittels der Objektivation des Lebens die geistige Welt auf. Und diese Welt des Geistes, die historische wie die gesellschaftliche Welt, ihrem Wesen nach als Objekt der Geisteswissenschaften näher zu bestimmen, muß nun die Aufgabe sein.",

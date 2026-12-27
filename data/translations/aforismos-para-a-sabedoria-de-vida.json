@@ -12,8 +12,8 @@
   "sections": [
     {
       "id": "einleitung",
-      "title": "Einleitung (Introdução)",
-      "subtitle": "O conceito de eudemonologia",
+      "title": "Introdução — O Conceito de Eudemonologia",
+      "subtitle": "Einleitung",
       "paragraphs": [
         "Introdução.",
         "Tomo aqui o conceito de eudemonologia inteiramente no sentido imanente, a saber, o da arte de conduzir a vida da maneira mais agradável e feliz possível, cuja orientação poderia ser chamada de eudemonologia: seria, portanto, a instrução para uma existência feliz. Esta, por sua vez, poderia ser definida como aquela que, considerada puramente de forma objetiva, ou melhor (já que aqui se trata de um juízo subjetivo), após uma reflexão fria e madura, seria decididamente preferível ao não-ser. Desse conceito decorre que nos apegaríamos a ela por si mesma, e não apenas por medo da morte; e, disto, que desejaríamos que ela tivesse uma duração infinita. Se a vida humana corresponde ao conceito de tal existência, ou se sequer pode corresponder, é uma questão que, como é sabido, minha filosofia nega; enquanto a eudemonologia pressupõe a sua afirmação. Esta, de fato, baseia-se justamente no erro inato, cuja censura o capítulo 49 do segundo volume da minha obra principal revela. Para poder elaborar tal obra, apesar disso, tive, portanto, de me afastar inteiramente do ponto de vista metafísico-ético superior, ao qual minha filosofia propriamente dita conduz. Consequentemente, toda a exposição aqui apresentada baseia-se, de certa forma, em uma acomodação, na medida em que permanece no ponto de vista empírico comum e mantém o seu erro. Portanto, seu valor só pode ser condicional, uma vez que a própria palavra eudemonologia é apenas um eufemismo. Além disso, ela não reivindica completude; em parte porque o tema é inesgotável; em parte porque, de outro modo, eu teria de repetir o que outros já disseram.",
@@ -22,8 +22,8 @@
     },
     {
       "id": "kap-1-grundeinteilung",
-      "title": "Kapitel I · Grundeinteilung",
-      "subtitle": "O que se é, o que se tem e o que se representa",
+      "title": "Capítulo I — Divisão Fundamental",
+      "subtitle": "Grundeinteilung · O que se é, tem e representa",
       "paragraphs": [
         "Capítulo I.",
         "Classificação Fundamental.",
@@ -48,8 +48,8 @@
     },
     {
       "id": "kap-2-was-einer-ist",
-      "title": "Kapitel II · Von dem, was einer ist",
-      "subtitle": "Personalidade, saúde, serenidade e espírito",
+      "title": "Capítulo II — Daquilo Que Alguém É",
+      "subtitle": "Von dem, was einer ist · Personalidade e espírito",
       "paragraphs": [
         "Capítulo II.",
         "Do que alguém é.",
@@ -98,8 +98,8 @@
     },
     {
       "id": "kap-3-was-einer-hat",
-      "title": "Kapitel III · Von dem, was einer hat",
-      "subtitle": "Bens materiais e seus limites",
+      "title": "Capítulo III — Daquilo Que Alguém Tem",
+      "subtitle": "Von dem, was einer hat · Bens materiais",
       "paragraphs": [
         "Capítulo III.",
         "Do que alguém possui.",
@@ -126,8 +126,8 @@
     },
     {
       "id": "kap-4-was-einer-vorstellt",
-      "title": "Kapitel IV · Von dem, was einer vorstellt",
-      "subtitle": "Opinião alheia, honra, orgulho e fama",
+      "title": "Capítulo IV — Daquilo Que Alguém Representa",
+      "subtitle": "Von dem, was einer vorstellt · Honra e fama",
       "paragraphs": [
         "Capítulo IV.",
         "Sobre o que alguém representa.",
@@ -216,8 +216,8 @@
     },
     {
       "id": "kap-5-paraenesen",
-      "title": "Kapitel V · Paränesen und Maximen",
-      "subtitle": "Máximas práticas sobre solidão, prudência e vida",
+      "title": "Capítulo V — Parêneses e Máximas",
+      "subtitle": "Paränesen und Maximen · Solidão e prudência",
       "paragraphs": [
         "Capítulo V.",
         "Parêneses e Máximas.",
@@ -406,8 +406,8 @@
     },
     {
       "id": "kap-6-lebensalter",
-      "title": "Kapitel VI · Vom Unterschiede der Lebensalter",
-      "subtitle": "Diferenças entre juventude, maturidade e velhice",
+      "title": "Capítulo VI — Das Diferenças entre as Idades da Vida",
+      "subtitle": "Vom Unterschiede der Lebensalter",
       "paragraphs": [
         "Capítulo VI.",
         "Sobre a diferença das idades da vida.",

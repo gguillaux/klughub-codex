@@ -155,18 +155,23 @@ def main() -> int:
 
     # 6. Full sources hygiene
     s_issues = []
+    generic_sec_re = re.compile(r"^Seção \d+$")
     for w in cat["works"]:
         slug = w["slug"]
         src = json.loads((ROOT / "data" / "sources" / f"{slug}.json").read_text(encoding="utf-8"))
         for sec in src.get("sections", []):
-            if sec.get("title", "").startswith("Seção "):
-                s_issues.append(f"{slug}/{sec['id']}: título genérico '{sec['title']}'")
+            title = (sec.get("title") or "").strip()
+            sub = (sec.get("subtitle") or "").strip()
+            if generic_sec_re.match(title):
+                s_issues.append(f"{slug}/{sec['id']}: título genérico '{title}'")
+            if title and sub and title.lower() == sub.lower():
+                s_issues.append(f"{slug}/{sec['id']}: subtítulo duplicado do título '{title}'")
             if any("\ufffd" in p for p in sec.get("paragraphs", [])):
                 s_issues.append(f"{slug}/{sec['id']}: contém '\\ufffd'")
     if s_issues:
         errors.append("Problemas em data/sources/:\n  " + "\n  ".join(s_issues))
     else:
-        print(f"✓ [6/6] Todas as {len(cat['works'])} fontes têm títulos reais e zero \\ufffd")
+        print(f"✓ [6/6] Todas as {len(cat['works'])} fontes têm títulos reais, sem subtítulos duplicados e zero \\ufffd")
 
     if warnings:
         print("\nAvisos:")

@@ -12,7 +12,7 @@
   "sections": [
     {
       "id": "vorrede",
-      "title": "Vorrede",
+      "title": "Prefácio",
       "subtitle": "Vorrede",
       "paragraphs": [
         "O livro, cuja primeira metade publico aqui, vincula um procedimento histórico a um sistemático, a fim de resolver a questão sobre os fundamentos filosóficos das Ciências do Espírito com o mais alto grau de certeza que me é alcançável. O procedimento histórico segue o curso do desenvolvimento no qual a filosofia tem lutado até agora por tal fundamentação; busca determinar o lugar histórico das teorias individuais dentro desse desenvolvimento e orientar sobre o valor das mesmas, condicionado pelo contexto histórico; mais ainda, a partir da imersão nesse contexto do desenvolvimento até aqui, pretende obter um juízo sobre o impulso mais íntimo do movimento científico contemporâneo. Assim, a exposição histórica prepara a fundamentação epistemológica, que será o objeto da outra metade deste ensaio.",
@@ -30,8 +30,8 @@
     },
     {
       "id": "i-absicht-dieser-einleitung-in-die-geisteswissenschaft",
-      "title": "I. Absicht dieser Einleitung in die Geisteswissenschaften",
-      "subtitle": "I. Absicht dieser Einleitung in die Geisteswissenschaften",
+      "title": "I. Propósito desta Introdução às Ciências do Espírito",
+      "subtitle": "Absicht dieser Einleitung in die Geisteswissenschaften",
       "paragraphs": [
         "I. Intenção desta introdução às Ciências do Espírito",
         "Desde a célebre obra de Bacon, escritos que discutem o fundamento e o método das ciências naturais, introduzindo assim ao seu estudo, têm sido redigidos especialmente por pesquisadores da natureza, sendo o mais conhecido entre eles o de Sir John Herschel. Pareceu haver a necessidade de prestar um serviço semelhante àqueles que se ocupam com a história, a política, a jurisprudência ou a economia política, a teologia, a literatura ou a arte. Aqueles que se dedicam às ciências designadas costumam aproximar-se delas a partir das necessidades práticas da sociedade, a partir do propósito de uma formação profissional que equipe a sociedade com os órgãos dirigentes dotados dos conhecimentos necessários para sua tarefa. Contudo, essa formação profissional só capacitará o indivíduo para desempenhos mais notáveis na medida em que ultrapassar a medida de um adestramento técnico. A sociedade é comparável a uma grande operação de máquinas, mantida em funcionamento pelos serviços de inúmeras pessoas: aquele que está equipado apenas com a técnica isolada de sua profissão individual dentro dela, por mais excelente que domine essa técnica, encontra-se na posição de um trabalhador que, durante toda a vida, ocupa-se de um único ponto dessa operação, sem conhecer as forças que a colocam em movimento, e até mesmo sem ter uma ideia das outras partes dessa operação e de sua interação para o propósito do todo. Ele é um instrumento servil da sociedade, não um órgão que a coforma conscientemente. Esta introdução gostaria de facilitar ao político e ao jurista, ao teólogo e ao pedagogo a tarefa de conhecer a posição das proposições e regras que o orientam em relação à realidade abrangente da sociedade humana, à qual, no ponto em que ele intervém, o trabalho de sua vida está, em última análise, dedicado.",
@@ -41,8 +41,8 @@
     },
     {
       "id": "ii-die-geisteswissenschaften-ein-selbstandiges-ganzes-",
-      "title": "II. Die Geisteswissenschaften ein selbständiges Ganzes neben den Naturwissenschaften",
-      "subtitle": "II. Die Geisteswissenschaften ein selbständiges Ganzes neben den Naturwissenschaften",
+      "title": "II. As Ciências do Espírito como um Todo Autônomo",
+      "subtitle": "Die Geisteswissenschaften ein selbständiges Ganzes",
       "paragraphs": [
         "II. As Ciências do Espírito como um todo independente ao lado das Ciências da Natureza",
         "O conjunto das ciências que têm como objeto a realidade histórico-social é reunido nesta obra sob o nome de Ciências do Espírito. O conceito dessas ciências, em virtude do qual elas formam um todo, e a delimitação desse todo frente às Ciências da Natureza, só podem ser esclarecidos e fundamentados definitivamente na própria obra; aqui, no seu início, estabelecemos apenas o significado no qual utilizaremos a expressão e indicamos provisoriamente o conjunto de fatos no qual se baseia a delimitação de tal todo unitário das Ciências do Espírito frente às ciências da natureza.",
@@ -61,8 +61,8 @@
     },
     {
       "id": "iii-das-verhaltnis-dieses-ganzen-zu-dem-der-naturwisse",
-      "title": "III. Das Verhältnis dieses Ganzen zu dem der Naturwissenschaften",
-      "subtitle": "III. Das Verhältnis dieses Ganzen zu dem der Naturwissenschaften",
+      "title": "III. Relação deste Todo com as Ciências da Natureza",
+      "subtitle": "Das Verhältnis dieses Ganzen zu den Naturwissenschaften",
       "paragraphs": [
         "III. A relação deste todo com o das ciências da natureza.",
         "Contudo, em uma ampla extensão, as ciências do espírito contêm fatos da natureza em si mesmas e têm o conhecimento da natureza como fundamento.",
@@ -80,8 +80,8 @@
     },
     {
       "id": "iv-die-ubersichten-uber-die-geisteswissenschaften",
-      "title": "IV. Die Übersichten über die Geisteswissenschaften",
-      "subtitle": "IV. Die Übersichten über die Geisteswissenschaften",
+      "title": "IV. Panoramas sobre as Ciências do Espírito",
+      "subtitle": "Die Übersichten über die Geisteswissenschaften",
       "paragraphs": [
         "IV. As Visões Gerais sobre as Ciências do Espírito",
         "É necessário tentar dar àquele que adentra a presente obra sobre as Ciências do Espírito uma visão geral preliminar da extensão desta outra metade do globus intellectualis e, por meio dela, determinar a tarefa da obra.",
@@ -94,8 +94,8 @@
     },
     {
       "id": "v-ihr-material",
-      "title": "V. Ihr Material",
-      "subtitle": "V. Ihr Material",
+      "title": "V. Seu Material",
+      "subtitle": "Ihr Material",
       "paragraphs": [
         "O material destas ciências é formado pela realidade histórico-social, na medida em que esta se preservou na consciência da humanidade como conhecimento histórico e foi tornada acessível à ciência como conhecimento social que se estende para além do estado presente. Por mais imensurável que seja este material, sua imperfeição é evidente. Interesses que de modo algum correspondem à necessidade da ciência, condições de transmissão que não guardam relação com esta necessidade, determinaram o acervo do nosso conhecimento histórico. Desde o tempo em que, reunidos ao redor da fogueira, companheiros de tribo e de guerra narravam os feitos de seus heróis e a origem divina de seu povo, o forte interesse dos contemporâneos elevou e preservou fatos do fluxo obscuro da vida humana comum. O interesse de uma época posterior e o destino histórico decidiram o que, desses fatos, deveria chegar até nós. A historiografia, como uma arte livre de representação, sintetiza uma parte individual deste todo imensurável que parece digna de interesse sob algum ponto de vista. Acrescente-se a isso: a sociedade atual vive, por assim dizer, sobre as camadas e ruínas do passado; os sedimentos do trabalho cultural na linguagem e na superstição, no costume e no direito, assim como, por outro lado, nas transformações materiais que vão além dos registros, contêm uma tradição que apoia os registros de maneira inestimável. Contudo, também sobre a sua preservação decidiu a mão do destino histórico. Apenas em dois pontos existe um estado do material que corresponde às exigências da ciência. O curso dos movimentos espirituais na Europa moderna encontra-se preservado com uma completude suficiente nos escritos que são seus componentes. E os trabalhos de estatística permitem, para o período restrito e o distrito limitado de países nos quais foram aplicados, uma visão numericamente estabelecida dos fatos da sociedade por eles abrangidos: eles possibilitam dar uma base exata ao conhecimento do estado atual da sociedade.",
         "A falta de intuitividade na conexão deste material imensurável soma-se a essa lacunaridade, tendo, inclusive, contribuído não pouco para aumentá-la. Quando o espírito humano começou a submeter a realidade aos seus pensamentos, voltou-se primeiro, atraído pelo espanto, em direção ao céu; esta abóbada sobre nós, que parece repousar sobre a circunferência do horizonte, ocupou-o: um todo espacial conectado em si mesmo, que circunda o homem sempre e em toda parte; assim, a orientação na estrutura do mundo foi o ponto de partida da investigação científica, tanto nos países orientais quanto na Europa. O cosmos dos fatos espirituais não é visível ao olho em sua imensidão, mas apenas ao espírito que coleta do pesquisador; ele emerge em alguma parte individual, onde um erudito conecta, examina e estabelece fatos: no interior do ânimo, ele então se constrói. Uma triagem crítica das tradições, a constatação dos fatos e a coleta dos mesmos formam, portanto, um primeiro trabalho abrangente das Ciências do Espírito. Depois que a filologia desenvolveu uma técnica exemplar sobre o material mais difícil e belo da história, a antiguidade clássica, este trabalho é realizado em parte em inúmeras pesquisas individuais, e em parte constitui um componente de investigações de maior alcance. A conexão desta descrição pura da realidade histórico-social, tal como tem por objetivo descrever, sobre o fundamento da física da Terra e apoiada na geografia, a distribuição do espiritual e de suas diferenças sobre o todo da Terra no tempo e no espaço, só pode receber sua intuitividade através da recondução a medidas espaciais claras, relações numéricas, determinações temporais e através dos recursos da representação gráfica. A mera coleta e triagem do material passa aqui gradualmente para um processamento e estruturação pensados do mesmo."
@@ -103,8 +103,8 @@
     },
     {
       "id": "vi-drei-klassen-von-aussagen-in-ihnen",
-      "title": "VI. Drei Klassen von Aussagen in ihnen",
-      "subtitle": "VI. Drei Klassen von Aussagen in ihnen",
+      "title": "VI. Três Classes de Enunciados",
+      "subtitle": "Drei Klassen von Aussagen in ihnen",
       "paragraphs": [
         "VI. Três classes de enunciados nelas",
         "As Ciências do Espírito, tais como são e atuam, em virtude da razão da coisa que esteve ativa em sua história (e não como desejam os arquitetos audazes que pretendem reconstruí-las), entrelaçam em si três classes distintas de enunciados. Uns exprimem um real que é dado na percepção; contêm o componente histórico do conhecimento. Outros desenvolvem o comportamento uniforme de conteúdos parciais dessa realidade, os quais são isolados por abstração: formam o componente teórico das mesmas. Os últimos exprimem juízos de valor e prescrevem regras: neles está contido o componente prático das Ciências do Espírito. Fatos, teoremas, juízos de valor e regras: destas três classes de proposições consistem as Ciências do Espírito. E a relação entre a direção histórica na apreensão, a direção abstrato-teórica e a prática atravessa as Ciências do Espírito como uma relação fundamental comum. A apreensão do singular, do individual, constitui nelas (visto que são a refutação constante da proposição de Spinoza: ›omnis determinatio est negatio‹) um fim último tão importante quanto o desenvolvimento de uniformidades abstratas. Desde a primeira raiz na consciência até o ponto mais elevado, a conexão dos juízos de valor e dos imperativos é independente daquela das duas primeiras classes. A relação dessas três tarefas entre si na consciência pensante só pode ser desenvolvida no curso da análise epistemológica (mais abrangente: da autorreflexão). De qualquer modo, os enunciados sobre a realidade permanecem separados dos juízos de valor e dos imperativos, mesmo em sua raiz: assim surgem dois tipos de proposições que são primariamente distintos. E, ao mesmo tempo, deve-se reconhecer que essa distinção, dentro das Ciências do Espírito, resulta em uma dupla conexão nas mesmas. Como cresceram, as Ciências do Espírito contêm, ao lado do conhecimento daquilo que é, a consciência da conexão dos juízos de valor e dos imperativos, como aquilo em que valores, ideais, regras e a direção para a configuração do futuro estão unidos. Um juízo político que rejeita uma instituição não é verdadeiro ou falso, mas correto ou incorreto, na medida em que sua direção e seu objetivo são avaliados; verdadeiro ou falso, por outro lado, pode ser um juízo político que discute as relações dessa instituição com outras instituições. Somente quando essa percepção se torna orientadora para a teoria da proposição, do enunciado e do juízo, surge um fundamento epistemológico que não comprime o estado de coisas das Ciências do Espírito na estreiteza de um conhecimento de uniformidades segundo a analogia das ciências naturais, mutilando-as, mas que as compreende e fundamenta tal como elas cresceram."
@@ -112,8 +112,8 @@
     },
     {
       "id": "vii-aussonderung-der-einzelwissenschaften-aus-der-gesc",
-      "title": "VII. Aussonderung der Einzelwissenschaften aus der geschichtlich - gesellschaftlichen Wirklichkeit",
-      "subtitle": "VII. Aussonderung der Einzelwissenschaften aus der geschichtlich - gesellschaftlichen Wirklichkeit",
+      "title": "VII. Separação das Ciências Particulares da Realidade Histórico-Social",
+      "subtitle": "Aussonderung der Einzelwissenschaften",
       "paragraphs": [
         "VII. Separação das ciências particulares da realidade histórico-social.",
         "Os objetivos das Ciências do Espírito — apreender o singular e o individual da realidade histórico-social, reconhecer as uniformidades que atuam em sua configuração e determinar os fins e as regras de seu desenvolvimento contínuo — só podem ser alcançados por meio dos artifícios do pensamento, por meio da análise e da abstração. A expressão abstrata, na qual se prescinde de certos aspectos do fato enquanto outros são desenvolvidos, não é o objetivo final e exclusivo destas ciências, mas seu recurso indispensável. Assim como o conhecimento abstrativo não deve dissolver em si a independência dos outros objetivos destas ciências, tampouco o conhecimento histórico, o conhecimento teórico ou o desenvolvimento das regras que efetivamente guiam a sociedade podem prescindir deste conhecimento abstrativo. A disputa entre a escola histórica e a escola abstrata surgiu porque a escola abstrata cometeu o primeiro erro, e a histórica, o segundo. Cada ciência particular nasce apenas através do artifício de destacar um conteúdo parcial da realidade histórico-social. Até mesmo a história prescinde dos traços na vida dos indivíduos e da sociedade que, na época por ela representada, são iguais aos de todas as outras épocas; seu olhar está voltado para o que é distintivo e singular. O historiador individual pode se enganar a respeito disso, uma vez que a seleção dos traços em suas fontes já deriva de tal direção do olhar; mas quem compara o desempenho real do mesmo com o conjunto dos fatos da realidade histórico-social deve reconhecê-lo. Disso resulta a importante proposição de que cada ciência particular do espírito só reconhece a realidade histórico-social de forma relativa, em sua relação conscientemente apreendida com as outras ciências do espírito. A estruturação destas ciências e seu crescimento saudável em sua especialização estão, portanto, vinculados à compreensão da relação de cada uma de suas verdades com o todo da realidade em que estão contidas, bem como à consciência constante da abstração, em virtude da qual estas verdades existem, e do valor de conhecimento limitado que lhes cabe conforme seu caráter abstrato.",
@@ -122,8 +122,8 @@
     },
     {
       "id": "viii-wissenschaften-der-einzelmenschen-als-der-element",
-      "title": "VIII. Wissenschaften der Einzelmenschen als der Elemente dieser Wirklichkeit",
-      "subtitle": "VIII. Wissenschaften der Einzelmenschen als der Elemente dieser Wirklichkeit",
+      "title": "VIII. Ciências dos Indivíduos como Elementos da Realidade",
+      "subtitle": "Wissenschaften der Einzelmenschen",
       "paragraphs": [
         "VIII. Ciências dos indivíduos como elementos desta realidade.",
         "A análise encontra nas unidades de vida, nos indivíduos psicofísicos, os elementos a partir dos quais a sociedade e a história se constroem, e o estudo dessas unidades de vida constitui o grupo mais fundamental das ciências do espírito. Para as ciências naturais, a aparência sensível de corpos de diferentes tamanhos, que se movem no espaço, expandem-se e contraem-se, aumentam e diminuem, nos quais ocorrem mudanças de propriedades, é dada como ponto de partida de suas investigações. Elas aproximaram-se apenas lentamente de visões mais corretas sobre a constituição da matéria. Neste ponto, existe uma relação muito mais favorável entre a realidade histórico-social e a inteligência. Nesta última, a unidade que é o elemento na estrutura complexa da sociedade é dada imediatamente, enquanto nas ciências naturais ela deve ser deduzida. Os sujeitos, nos quais o pensamento fixa as predicações — através das quais todo conhecimento ocorre — segundo sua lei inevitável, são nas ciências naturais elementos obtidos apenas hipoteticamente através de uma divisão da realidade externa, um despedaçamento e fragmentação das coisas; nas ciências do espírito, são unidades reais, dadas como fatos na experiência interna. A ciência natural constrói a matéria a partir de partículas elementares pequenas, incapazes de existência independente, pensáveis apenas como componentes das moléculas; as unidades que interagem no todo maravilhosamente entrelaçado da história e da sociedade são indivíduos, totalidades psicofísicas, cada uma das quais distinta de todas as outras, cada uma das quais é um mundo. Pois o mundo não está em lugar nenhum senão justamente na representação de tal indivíduo. Essa imensidão de uma totalidade psicofísica, na qual, em última análise, a imensidão da natureza está contida, pode ser esclarecida pela análise do mundo das representações, como aquele no qual uma intuição individual se constrói a partir de sensações e representações, mas que, independentemente da abundância de elementos de que consista, entra como um elemento na conexão e separação consciente das representações. E essa singularidade de cada um desses indivíduos, que atua em qualquer ponto do imenso cosmos espiritual, pode, de acordo com o axioma: Individuum est ineffabile, ser seguida até seus componentes individuais, pelos quais ela só é reconhecida em toda a sua significação.",
@@ -141,8 +141,8 @@
     },
     {
       "id": "ix-stellung-des-erkennens-zu-dem-zusammenhang-geschich",
-      "title": "IX. Stellung des Erkennens zu dem Zusammenhang geschichtlich-gesellschaftlicher Wirklichkeit",
-      "subtitle": "IX. Stellung des Erkennens zu dem Zusammenhang geschichtlich-gesellschaftlicher Wirklichkeit",
+      "title": "IX. Posição do Conhecimento na Realidade Histórico-Social",
+      "subtitle": "Stellung des Erkennens",
       "paragraphs": [
         "IX. Posição do conhecimento em relação ao nexo da realidade histórico-social.",
         "Desta dissecação das unidades psico-físicas individuais distingue-se aquela que tem por objeto o todo da realidade histórico-social. Franceses e ingleses conceberam o conceito de uma ciência total que desenvolve a teoria deste todo e a designaram como sociologia. De fato, o conhecimento do desenvolvimento da sociedade não pode ser separado do conhecimento do seu status atual. Ambas as classes de fatos formam um nexo. O estado atual em que a sociedade se encontra é o resultado do anterior e é, ao mesmo tempo, a condição do próximo. O status determinado do mesmo no momento presente já pertence à história no momento seguinte. Cada corte que representa o status da sociedade em um dado instante deve, portanto, ser considerado como um estado histórico, tão logo nos elevemos acima do momento. O conceito de sociedade pode, assim, ser usado para designar este todo em desenvolvimento.",
@@ -155,8 +155,8 @@
     },
     {
       "id": "x-das-wissenschaftliche-studium-der-naturlichen-gliede",
-      "title": "X. Das wissenschaftliche Studium der natürlichen Gliederung der Menschheit sowie der einzelnen Völker",
-      "subtitle": "X. Das wissenschaftliche Studium der natürlichen Gliederung der Menschheit sowie der einzelnen Völker",
+      "title": "X. Estudo Científico da Humanidade e dos Povos",
+      "subtitle": "Das wissenschaftliche Studium der Menschheit",
       "paragraphs": [
         "X. O estudo científico da articulação natural da humanidade, bem como dos povos individuais.",
         "Esta exposição descritiva, que se pode designar como ciência da história e da sociedade no sentido mais amplo, abrange os fatos complexos do mundo do espírito em sua conexão, tal como esta é apreendida na arte da historiografia e na estatística do presente. Vimos anteriormente (p. 24) como a mera coleta e triagem do material, em uma variada multiplicidade de trabalhos, transita gradualmente, em contínuo incremento do processamento reflexivo, para a ciência. A posição da historiografia nesta conexão, entre a coleta dos fatos e a separação do que é semelhante entre eles em uma teoria individual, foi enfaticamente destacada em seu significado independente. Ela foi para nós uma arte, porque nela, como na fantasia do próprio artista, o universal é contemplado no particular, ainda não separado dele por abstração e representado por si mesmo, o que só ocorre na teoria. O particular aqui é apenas saturado e conformado pela ideia no espírito do historiador, e onde uma generalização surge, ela ilumina os fatos apenas como um relâmpago e, por um momento, libera o pensamento abstrato. Assim, a generalização também serve ao poeta, na medida em que, a partir do ímpeto, dos sofrimentos e dos afetos que ele representa, eleva por um instante a alma de seu ouvinte à região livre dos pensamentos.",
@@ -167,8 +167,8 @@
     },
     {
       "id": "xi-unterscheidung-von-zwei-weiteren-klassen-von-einzel",
-      "title": "XI. Unterscheidung von zwei weiteren Klassen von Einzelwissenschaften",
-      "subtitle": "XI. Unterscheidung von zwei weiteren Klassen von Einzelwissenschaften",
+      "title": "XI. Duas Outras Classes de Ciências Particulares",
+      "subtitle": "Unterscheidung von zwei weiteren Klassen",
       "paragraphs": [
         "XI. Distinção de duas outras classes de ciências particulares.",
         "Quem estuda os fenômenos da história e da sociedade depara-se por toda parte com entidades abstratas, tais como arte, ciência, Estado, sociedade, religião. Elas assemelham-se a névoas aglomeradas que impedem o olhar de penetrar no que é real e que, contudo, não se deixam apreender. Assim como outrora as formas substanciais, os espíritos dos astros e as essências interpunham-se entre o olhar do pesquisador e as leis que regem os átomos e as moléculas, essas entidades obscurecem a realidade da vida histórico-social, a interação das unidades vitais psicofísicas sob as condições do todo natural e de sua articulação genealógica inata. Desejo ensinar a ver essa realidade — uma arte que exige longo exercício, tal como a da intuição de formas espaciais — e afugentar essas névoas e fantasmas.",
@@ -189,8 +189,8 @@
     },
     {
       "id": "xii-die-wissenschaften-von-den-systemen-der-kultur",
-      "title": "XII. Die Wissenschaften von den Systemen der Kultur",
-      "subtitle": "XII. Die Wissenschaften von den Systemen der Kultur",
+      "title": "XII. As Ciências dos Sistemas da Cultura",
+      "subtitle": "Die Wissenschaften von den Systemen der Kultur",
       "paragraphs": [
         "XII. As Ciências dos Sistemas da Cultura",
         "O ponto de partida para a compreensão do conceito de sistemas da vida social é a própria riqueza vital do indivíduo singular, que, como parte integrante da sociedade, é objeto do primeiro grupo de ciências. Imaginemos, por um momento, essa riqueza vital em um dado indivíduo como sendo totalmente incomparável à de outro e intransferível a este. Nesse caso, tais indivíduos poderiam subjugar e dominar uns aos outros por meio da força física, mas não possuiriam nenhum conteúdo comum; cada um estaria fechado em si mesmo contra todos os outros. De fato, existe em cada indivíduo um ponto no qual ele simplesmente não se integra a tal coordenação de suas atividades com as dos outros. O que, a partir desse ponto, é condicionado na plenitude vital do indivíduo, não entra em nenhum dos sistemas da vida social. A semelhança dos indivíduos é a condição para que exista uma comunalidade de seu conteúdo vital. Imaginemos, então, a vida em cada um desses indivíduos como sendo comparável e transferível, porém simples e indivisível; nesse caso, a atividade da sociedade formaria um único sistema. Esclareçamos as propriedades mais simples de tal sistema fundamental. Ele baseia-se, primeiramente, na interação dos indivíduos na sociedade, na medida em que, sobre a base de um mesmo componente comum da natureza humana, resulta um entrelaçamento de atividades no qual esse componente da natureza humana alcança sua satisfação. Por isso, tal sistema fundamental distingue-se de qualquer organização que contenha apenas um sistema de meios para as necessidades da sociedade. Se partirmos da interação dos indivíduos, a interação direta, na qual um indivíduo A estende seu efeito sobre B, C e D e recebe deles influência, distingue-se das indiretas, que se baseiam nos efeitos subsequentes da mudança em B sobre R e Z. Em virtude da primeira, surge um horizonte de interações diretas dos indivíduos singulares, e este é muito distinto para cada um deles. As indiretas, na sociedade, são limitadas apenas pelas condições do mundo exterior que as medeiam. Tal sistema, como aquele que se baseia nas interações diretas e indiretas dos indivíduos na sociedade, possui necessariamente as propriedades de incremento e desenvolvimento. Pois, às leis da unidade vital psíquica, que condicionam o incremento e o desenvolvimento, soma-se a relação fundamental correspondente de suas interações, segundo a qual sensações, sentimentos e representações, ao serem transferidos do indivíduo A para o B, permanecem em A com sua força original, enquanto passam para B. Se existisse apenas um único sistema desse tipo, ele constituiria toda a vida da sociedade; o processo de transferência nele e seu conteúdo seriam um só e simples. Na realidade, a riqueza vital do indivíduo está dividida em percepções e pensamentos, em sentimentos, em atos de vontade. Portanto, independentemente de quais outras separações e conexões ocorram nele, já por isso, em virtude da articulação natural da vida psíquica, esse conteúdo vital possibilita uma diversidade de sistemas na vida da sociedade.",
@@ -203,8 +203,8 @@
     },
     {
       "id": "xiv-philosophie-der-geschichte-und-soziologie-sind-kei",
-      "title": "XIV. Philosophie der Geschichte und Soziologie sind keine wirklichen Wissenschaften",
-      "subtitle": "XIV. Philosophie der Geschichte und Soziologie sind keine wirklichen Wissenschaften",
+      "title": "XIV. Filosofia da História e Sociologia Não São Ciências Reais",
+      "subtitle": "Philosophie der Geschichte und Soziologie",
       "paragraphs": [
         "XIV. A filosofia da história e a sociologia não são ciências reais.",
         "Encontramo-nos na fronteira das ciências particulares da realidade histórico-social que até agora alcançaram um desenvolvimento. Estas investigaram, primeiramente, a estrutura e as funções dos fatos duradouros mais importantes no mundo das interações psicofísicas entre indivíduos dentro do todo da natureza. É necessária uma prática contínua para imaginar esses nexos de interação mais estreitos, que se sobrepõem e se interceptam, e que se cruzam em seus portadores, os indivíduos, simultaneamente como conteúdos parciais da realidade, e não como abstrações. Existem várias pessoas em cada um de nós: o membro da família, o cidadão, o colega de profissão; encontramo-nos no contexto de obrigações éticas, em uma ordem jurídica, em um nexo de finalidades da vida voltado para a satisfação: somente na autorreflexão encontramos a unidade da vida e sua continuidade em nós, que sustenta e mantém todas essas relações. Assim, a sociedade humana também tem sua vida na produção e configuração, particularização e vinculação desses fatos duradouros, sem que ela ou qualquer um dos indivíduos que a sustentam possua, por isso, uma consciência do nexo dos mesmos. Que processo de diferenciação, no qual o direito romano separou a esfera do direito privado, a igreja medieval ajudou a esfera religiosa a alcançar plena independência! Desde os eventos que servem ao domínio do homem sobre a natureza até as mais altas criações da religião e da arte, o espírito trabalha assim constantemente na separação, na configuração desses sistemas, no desenvolvimento da organização externa da sociedade. Uma imagem não menos sublime do que qualquer uma que a investigação da natureza possa projetar sobre a origem e a estrutura do cosmos: enquanto os indivíduos vêm e vão, cada um deles é, contudo, portador e coautor desta imensa construção da realidade histórico-social.",
@@ -221,8 +221,8 @@
     },
     {
       "id": "xv-ihre-aufgabe-ist-unlosbar",
-      "title": "XV. Ihre Aufgabe ist unlösbar",
-      "subtitle": "XV. Ihre Aufgabe ist unlösbar",
+      "title": "XV. Sua Tarefa É Insolúvel",
+      "subtitle": "Ihre Aufgabe ist unlösbar",
       "paragraphs": [
         "XV. Sua tarefa é insolúvel.",
         "Determinação da tarefa da ciência histórica no contexto das ciências do espírito.",
@@ -245,8 +245,8 @@
     },
     {
       "id": "xvi-ihre-methoden-sind-falsch",
-      "title": "XVI. Ihre Methoden sind falsch",
-      "subtitle": "XVI. Ihre Methoden sind falsch",
+      "title": "XVI. Seus Métodos São Falsos",
+      "subtitle": "Ihre Methoden sind falsch",
       "paragraphs": [
         "XVI. Seus métodos estão errados",
         "Se a tarefa que as ciências se propuseram é, em si mesma, insolúvel, então os métodos das mesmas são, além disso, bem aproveitáveis para cegar através de generalizações, mas não para provocar uma ampliação duradoura do conhecimento.",
@@ -260,8 +260,8 @@
     },
     {
       "id": "xvii-sie-erkennen-nicht-die-stellung-der-geschichtswis",
-      "title": "XVII. Sie erkennen nicht die Stellung der Geschichtswissenschaft zu den Einzelwissenschaften der Gesellschaft",
-      "subtitle": "XVII. Sie erkennen nicht die Stellung der Geschichtswissenschaft zu den Einzelwissenschaften der Gesellschaft",
+      "title": "XVII. A Posição da Ciência Histórica",
+      "subtitle": "Stellung der Geschichtswissenschaft",
       "paragraphs": [
         "XVII. Você não reconhece a posição da ciência histórica em relação às ciências particulares da sociedade.",
         "Com esses erros sobre a tarefa e o método, a falsa posição desses sonhos de ciência em relação às ciências particulares realmente existentes está em estreita conexão. Elas esperam de seus esforços tumultuosos aquilo que sempre pode ser apenas o trabalho da atividade persistente de muitas gerações. Por isso, todos esses projetos isolados assemelham-se a construções de tijolos que, por meio de reboco, imitam blocos, colunas e ornamentos em granito, os quais só surgem no paciente e lento trabalho de uma matéria quebradiça.",
@@ -274,8 +274,8 @@
     },
     {
       "id": "xviii-wachsende-ausdehnung-und-vervollkommnung-der-ein",
-      "title": "XVIII. Wachsende Ausdehnung und Vervollkommnung der Einzelwissenschaften",
-      "subtitle": "XVIII. Wachsende Ausdehnung und Vervollkommnung der Einzelwissenschaften",
+      "title": "XVIII. Extensão e Aperfeiçoamento das Ciências Particulares",
+      "subtitle": "Wachsende Ausdehnung und Vervollkommnung",
       "paragraphs": [
         "XVIII. Crescente expansão e aperfeiçoamento das ciências particulares.",
         "Entretanto, as ciências particulares do espírito submetem a si grupos de fatos cada vez novos; elas adquirem, por meio do método comparativo e da fundamentação psicológica, cada vez mais o caráter de teorias gerais, e, à medida que se tornam mais claramente conscientes das relações entre si na realidade, deve tornar-se evidente que, em seu nexo, aproximam-se gradualmente de uma solução aqueles problemas da sociologia, da filosofia do espírito ou da história que são, de modo geral, acessíveis a tal tratamento.",
@@ -288,8 +288,8 @@
     },
     {
       "id": "xix-die-notwendigkeit-einer-erkenntnistheoretischen-gr",
-      "title": "XIX. Die Notwendigkeit einer erkenntnistheoretischen Grundlegung für die Einzelwissenschaften des Geistes",
-      "subtitle": "XIX. Die Notwendigkeit einer erkenntnistheoretischen Grundlegung für die Einzelwissenschaften des Geistes",
+      "title": "XIX. Necessidade de uma Fundamentação Epistemológica",
+      "subtitle": "Notwendigkeit einer erkenntnistheoretischen Grundlegung",
       "paragraphs": [
         "XIX. A necessidade de um fundamento epistemológico para as ciências particulares do espírito.",
         "Todos os fios das considerações até aqui convergem na seguinte percepção: o conhecimento da realidade histórico-social realiza-se nas ciências particulares do espírito. Estas, contudo, necessitam de uma consciência sobre a relação de suas verdades com a realidade, da qual são conteúdos parciais, bem como com as outras verdades que, tal como elas, são abstraídas dessa realidade; e apenas tal consciência pode conferir aos seus conceitos a plena clareza e aos seus enunciados a plena evidência.",

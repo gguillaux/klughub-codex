@@ -16,8 +16,8 @@
   "sections": [
     {
       "id": "vorrede",
-      "title": "Vorrede (Prólogo)",
-      "subtitle": "Supondo que a verdade seja uma mulher...",
+      "title": "Prólogo",
+      "subtitle": "Vorrede · Supondo que a verdade seja uma mulher...",
       "paragraphs": [
         "Vorrede.",
         "Vorausgesetzt, dass die Wahrheit ein Weib ist -, wie? ist der Verdacht nicht gegründet, dass alle Philosophen, sofern sie Dogmatiker waren, sich schlecht auf Weiber verstanden? dass der schauerliche Ernst, die linkische Zudringlichkeit, mit der sie bisher auf die Wahrheit zuzugehen pflegten, ungeschickte und unschickliche Mittel waren, um gerade ein Frauenzimmer für sich einzunehmen? Gewiss ist, dass sie sich nicht hat einnehmen lassen: - und jede Art Dogmatik steht heute mit betrübter und muthloser Haltung da. Wenn sie überhaupt noch steht! Denn es giebt Spötter, welche behaupten, sie sei gefallen, alle Dogmatik liege zu Boden, mehr noch, alle Dogmatik liege in den letzten Zügen. Ernstlich geredet, es giebt gute Gründe zu der Hoffnung, dass alles Dogmatisiren in der Philosophie, so feierlich, so end- und letztgültig es sich auch gebärdet hat, doch nur eine edle Kinderei und Anfängerei gewesen sein möge; und die Zeit ist vielleicht sehr nahe, wo man wieder und wieder begreifen wird, was eigentlich schon ausgereicht hat, um den Grundstein zu solchen erhabenen und unbedingten Philosophen-Bauwerken abzugeben, welche die Dogmatiker bisher aufbauten, - irgend ein Volks-Aberglaube aus unvordenklicher Zeit (wie der Seelen-Aberglaube, der als Subjekt- und Ich-Aberglaube auch heute noch nicht aufgehört hat, Unfug zu stiften), irgend ein Wortspiel vielleicht, eine Verführung von Seiten der Grammatik her oder eine verwegene Verallgemeinerung von sehr engen, sehr persönlichen, sehr menschlich-allzumenschlichen Thatsachen. Die Philosophie der Dogmatiker war hoffentlich nur ein Versprechen über Jahrtausende hinweg: wie es in noch früherer Zeit die Astrologie war, für deren Dienst vielleicht mehr Arbeit, Geld, Scharfsinn, Geduld aufgewendet worden ist, als bisher für irgend eine wirkliche Wissenschaft: - man verdankt ihr und ihren \"überirdischen\" Ansprüchen in Asien und Agypten den grossen Stil der Baukunst. Es scheint, dass alle grossen Dinge, um der Menschheit sich mit ewigen Forderungen in das Herz einzuschreiben, erst als ungeheure und furchteinflössende Fratzen über die Erde hinwandeln müssen: eine solche Fratze war die dogmatische Philosophie, zum Beispiel die Vedanta-Lehre in Asien, der Platonismus in Europa. Seien wir nicht undankbar gegen sie, so gewiss es auch zugestanden werden muss, dass der schlimmste, langwierigste und gefährlichste aller Irrthümer bisher ein Dogmatiker-Irrthum gewesen ist, nämlich Plato's Erfindung vom reinen Geiste und vom Guten an sich. Aber nunmehr, wo er überwunden ist, wo Europa von diesem Alpdrucke aufathmet und zum Mindesten eines gesunderen - Schlafs geniessen darf, sind wir, deren Aufgabe das Wachsein selbst ist, die Erben von all der Kraft, welche der Kampf gegen diesen Irrthum grossgezüchtet hat. Es hiess allerdings die Wahrheit auf den Kopf stellen und das Perspektivische, die Grundbedingung alles Lebens, selber verleugnen, so vom Geiste und vom Guten zu reden, wie Plato gethan hat; ja man darf, als Arzt, fragen: \"woher eine solche Krankheit am schönsten Gewächse des Alterthums, an Plato? hat ihn doch der böse Sokrates verdorben? wäre Sokrates doch der Verderber der Jugend gewesen? und hätte seinen Schlierling verdient?\" - Aber der Kampf gegen Plato, oder, um es verständlicher und für's \"Volk\" zu sagen, der Kampf gegen den christlich-kirchlichen Druck von Jahrtausenden - denn Christenthum ist Platonismus für's \"Volk\" - hat in Europa eine prachtvolle Spannung des Geistes geschaffen, wie sie auf Erden noch nicht da war: mit einem so gespannten Bogen kann man nunmehr nach den fernsten Zielen schiessen. Freilich, der europäische Mensch empfindet diese Spannung als Nothstand; und es ist schon zwei Mal im grossen Stile versucht worden, den Bogen abzuspannen, einmal durch den Jesuitismus, zum zweiten Mal durch die demokratische Aufklärung: - als welche mit Hülfe der Pressfreiheit und des Zeitunglesens es in der That erreichen dürfte, dass der Geist sich selbst nicht mehr so leicht als \"Noth\" empfindet! (Die Deutschen haben das Pulver erfunden - alle Achtung! aber sie haben es wieder quitt gemacht - sie erfanden die Presse.) Aber wir, die wir weder Jesuiten, noch Demokraten, noch selbst Deutsche genug sind, wir guten Europäer und freien, sehr freien Geister - wir haben sie noch, die ganze Noth des Geistes und die ganze Spannung seines Bogens! Und vielleicht auch den Pfeil, die Aufgabe, wer weiss? das Ziel.....",
@@ -27,8 +27,8 @@
     },
     {
       "id": "cap-1-vorurtheilen",
-      "title": "1. Hauptstück · Von den Vorurtheilen der Philosophen",
-      "subtitle": "Dos preconceitos dos filósofos (§§1–23)",
+      "title": "Capítulo 1 — Dos Preconceitos dos Filósofos (§§1–23)",
+      "subtitle": "Von den Vorurtheilen der Philosophen",
       "paragraphs": [
         "Erstes Hauptstück:",
         "Von den Vorurtheilen der Philosophen.",
@@ -62,8 +62,8 @@
     },
     {
       "id": "cap-2-freie-geist",
-      "title": "2. Hauptstück · Der freie Geist",
-      "subtitle": "O espírito livre (§§24–44)",
+      "title": "Capítulo 2 — O Espírito Livre (§§24–44)",
+      "subtitle": "Der freie Geist",
       "paragraphs": [
         "Zweites Hauptstück:",
         "Der freie Geist.",
@@ -92,8 +92,8 @@
     },
     {
       "id": "cap-3-religiose-wesen",
-      "title": "3. Hauptstück · Das religiöse Wesen",
-      "subtitle": "A natureza religiosa (§§45–62)",
+      "title": "Capítulo 3 — A Natureza Religiosa (§§45–62)",
+      "subtitle": "Das religiöse Wesen",
       "paragraphs": [
         "Drittes Hauptstück:",
         "Das religiöse Wesen.",
@@ -119,8 +119,8 @@
     },
     {
       "id": "cap-4-spruche",
-      "title": "4. Hauptstück · Sprüche und Zwischenspiele",
-      "subtitle": "Máximas e interlúdios (§§63–185)",
+      "title": "Capítulo 4 — Máximas e Interlúdios (§§63–185)",
+      "subtitle": "Sprüche und Zwischenspiele",
       "paragraphs": [
         "Viertes Hauptstück:",
         "Sprüche und Zwischenspiele.",
@@ -255,8 +255,8 @@
     },
     {
       "id": "cap-5-naturgeschichte-moral",
-      "title": "5. Hauptstück · Zur Naturgeschichte der Moral",
-      "subtitle": "Para a história natural da moral (§§186–203)",
+      "title": "Capítulo 5 — Para a História Natural da Moral (§§186–203)",
+      "subtitle": "Zur Naturgeschichte der Moral",
       "paragraphs": [
         "Fünftes Hauptstück:",
         "Zur Naturgeschichte der Moral.",
@@ -282,8 +282,8 @@
     },
     {
       "id": "cap-6-wir-gelehrten",
-      "title": "6. Hauptstück · Wir Gelehrten",
-      "subtitle": "Nós, eruditos (§§204–213)",
+      "title": "Capítulo 6 — Nós, Eruditos (§§204–213)",
+      "subtitle": "Wir Gelehrten",
       "paragraphs": [
         "Sechstes Hauptstück:",
         "Wir Gelehrten.",
@@ -301,8 +301,8 @@
     },
     {
       "id": "cap-7-unsere-tugenden",
-      "title": "7. Hauptstück · Unsere Tugenden",
-      "subtitle": "Nossas virtudes (§§214–239)",
+      "title": "Capítulo 7 — Nossas Virtudes (§§214–239)",
+      "subtitle": "Unsere Tugenden",
       "paragraphs": [
         "Siebentes Hauptstück:",
         "Unsere Tugenden.",
@@ -345,8 +345,8 @@
     },
     {
       "id": "cap-8-volker-vaterlander",
-      "title": "8. Hauptstück · Völker und Vaterländer",
-      "subtitle": "Povos e pátrias (§§240–256)",
+      "title": "Capítulo 8 — Povos e Pátrias (§§240–256)",
+      "subtitle": "Völker und Vaterländer",
       "paragraphs": [
         "Achtes Hauptstück:",
         "Völker und Vaterländer.",
@@ -375,8 +375,8 @@
     },
     {
       "id": "cap-9-was-ist-vornehm",
-      "title": "9. Hauptstück · Was ist vornehm?",
-      "subtitle": "O que é nobre? (§§257–296)",
+      "title": "Capítulo 9 — O Que É Nobre? (§§257–296)",
+      "subtitle": "Was ist vornehm?",
       "paragraphs": [
         "Neuntes Hauptstück:",
         "Was ist vornehm?",
@@ -424,8 +424,8 @@
     },
     {
       "id": "aus-hohen-bergen",
-      "title": "Aus hohen Bergen · Nachgesang",
-      "subtitle": "Dos altos montes (canto final)",
+      "title": "Dos Altos Montes (Canto Final)",
+      "subtitle": "Aus hohen Bergen · Nachgesang",
       "paragraphs": [
         "Aus hohen Bergen.",
         "Nachgesang.",

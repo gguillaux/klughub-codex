@@ -11,8 +11,8 @@
   "sections": [
     {
       "id": "dedica",
-      "title": "Dedica",
-      "subtitle": "A Lorenzo de' Medici",
+      "title": "Dedicatória",
+      "subtitle": "Dedica · A Lorenzo de' Medici",
       "paragraphs": [
         "NICC. MACHIAVELLI",
         "MAGNIFICO LORENZO",
@@ -23,7 +23,7 @@
     },
     {
       "id": "cap-1",
-      "title": "Capitolo I",
+      "title": "Capítulo I",
       "subtitle": "Quantas espécies de principados existem",
       "paragraphs": [
         "NICC. MACHIAVELLI.",
@@ -33,8 +33,8 @@
     },
     {
       "id": "cap-2",
-      "title": "Capitolo II",
-      "subtitle": "O Príncipe — Capítulo II",
+      "title": "Capítulo II",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO II.",
         "Io lascerò indietro il ragionare delle Repubbliche, perchè altra volta ne ragionai a lungo. Volterommi solo al Principato, e anderò, nel ritessere queste orditure di sopra, disputando come questi Principati si possono governare e mantenere. Dico adunque, che nelli Stati ereditari, ed assuefatti al sangue del loro Principe, sono assai minori difficultà a mantenergli, che ne’ nuovi; perchè basta solo non trapassare l’ordine de’ suoi antenati, e dipoi temporeggiare con gli accidenti, in modo che se tal Principe è di ordinaria industria, sempre si manterrà nel suo Stato, se non è una straordinaria ed eccessiva forza che ne lo priva; e privato che ne sia, quantunque di sinistro abbia lo occupatore, lo racquista. Noi abbiamo in Italia, per esempio, il Duca di Ferrara, il quale non ha retto agli assalti de’ Viniziani nell’84, nè a quelli di Papa Iulio nel 10 per altre cagioni che per essere antiquato in quel Dominio. Perchè il Principe naturale ha minori cagioni e minori necessità di offendere; donde conviene che sia più amato; e se strasordinarii vizi non lo fanno odiare, è ragionevole che naturalmente sia ben voluto da’ suoi; e nell’antichità e continuazione del dominio sono spente le memorie e le cagioni delle innovazioni; perchè sempre una mutazione lascia lo addentellato per la edificazione dell’altra."
@@ -42,8 +42,8 @@
     },
     {
       "id": "cap-3",
-      "title": "Capitolo III",
-      "subtitle": "O Príncipe — Capítulo III",
+      "title": "Capítulo III",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO III.",
         "Ma nel Principato nuovo consistono le difficultà. E prima se non è tutto nuovo, ma come membro, che si può chiamare tutto insieme quasi misto, le variazioni sue nascono in prima da una natural difficultà, quale è in tutti i Principati nuovi; perchè gli uomini mutano volentieri Signore, credendo migliorare; e questa credenza gli fa pigliar l’arme contro a chi regge; di che s’ingannano, perchè veggono poi per esperienza aver peggiorato. Il che dipende da un’altra necessità naturale ed ordinaria, quale fa che sempre bisogni offendere quelli, di chi si diventa nuovo Principe; e con gente d’arme, e con infinite altre ingiurie che si tira dietro il nuovo acquisto. Dimodochè ti trovi avere inimici tutti quelli che tu hai offesi in occupare quel Principato; e non ti puoi mantenere amici quelli, che vi ti hanno messo, per non gli potere satisfare in quel modo che si erano presupposto, e per non potere tu usare contra di loro medicine forti, essendo loro obbligato; perchè sempre, ancorchè uno sia fortissimo in su gli eserciti, ha bisogno del favore de’ provinciali ad entrare in una provincia. Per queste ragioni Luigi XII Re di Francia occupò subito Milano, e subito lo perdè, e bastarono a toglierlo la prima volta le forze proprie di Lodovico; perchè quelli popoli, che gli avevano aperte le porte, trovandosi ingannati della opinione loro, e di quel futuro bene che si aveano presupposto, non potevano sopportare fastidi del nuovo Principe.",
@@ -63,8 +63,8 @@
     },
     {
       "id": "cap-4",
-      "title": "Capitolo IV",
-      "subtitle": "O Príncipe — Capítulo IV",
+      "title": "Capítulo IV",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO IV.",
         "Perchè il Regno di Dario da Alessandro occupato non si ribellò dalli successori di Alessandro dopo la sua morte.",
@@ -77,8 +77,8 @@
     },
     {
       "id": "cap-5",
-      "title": "Capitolo V",
-      "subtitle": "O Príncipe — Capítulo V",
+      "title": "Capítulo V",
+      "subtitle": "",
       "paragraphs": [
         "In che modo siano da governare le città o Principati, quali, prima che occupati fussino, vivevano con le loro leggi.",
         "Quando quelli Stati che si acquistano, come è detto, sono consueti a vivere con le loro leggi e in libertà, a volergli tenere ci sono tre modi. Il primo è rovinargli. L’altro andarvi ad abitare personalmente. Il terzo lasciargli vivere con le sue leggi, tirandone una pensione, e creandovi dentro uno Stato di pochi, che te lo conservino amico. Perchè essendo quello Stato creato da quel Principe, sa che non può stare senza l’amicizia e potenza sua, e ha da fare il tutto per mantenerlo; e più facilmente si tiene una città usa a vivere libera con il mezzo de’ suoi cittadini, che in alcuno altro modo, volendola preservare.",
@@ -87,7 +87,7 @@
     },
     {
       "id": "cap-6",
-      "title": "Capitolo VI",
+      "title": "Capítulo VI",
       "subtitle": "Dos principados novos adquiridos com armas próprias e virtù",
       "paragraphs": [
         "CAPITOLO VI.",
@@ -101,8 +101,8 @@
     },
     {
       "id": "cap-7",
-      "title": "Capitolo VII",
-      "subtitle": "O Príncipe — Capítulo VII",
+      "title": "Capítulo VII",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO VII.",
         "De’ Principati nuovi, che con forze d’altri e per fortuna si acquistano.",
@@ -120,8 +120,8 @@
     },
     {
       "id": "cap-8",
-      "title": "Capitolo VIII",
-      "subtitle": "O Príncipe — Capítulo VIII",
+      "title": "Capítulo VIII",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO VIII.",
         "Di quelli che per scelleratezze sono pervenuti al Principato.",
@@ -136,8 +136,8 @@
     },
     {
       "id": "cap-9",
-      "title": "Capitolo IX",
-      "subtitle": "O Príncipe — Capítulo IX",
+      "title": "Capítulo IX",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO IX.",
         "Ma venendo all’altra parte quando un Principe cittadino, non per scelleratezza o altra intollerabile violenza, ma con il favore degli altri suoi cittadini diventa Principe della sua patria, il qual si può chiamare Principato civile, nè al pervenirvi è necessario o tutta virtù, o tutta fortuna, ma piuttosto un’astuzia fortunata; dico, che si ascende a questo Principato o col favore del popolo, o col favore de’ grandi. Perchè in ogni città si trovano questi duoi umori diversi, e nascono da questo, che il popolo desidera non esser comandato nè oppresso da’ grandi, e i grandi desiderano comandare e opprimere il popolo; e da questi duoi appetiti diversi surge nelle città uno de’ tre effetti, o Principato, o Libertà, o Licenza. Il Principato è causato o dal popolo, o da’ grandi, secondochè l’una, o l’altra di queste parte ne ha l’occasione; perchè vedendo i grandi non poter resistere al popolo, cominciano a voltare la riputazione ad uno di loro, e lo fanno Principe, per poter sotto l’ombra sua sfogare l’appetito loro. Il popolo ancora volta la riputazione ad un solo, vedendo non poter resistere alli grandi, e lo fa Principe, per essere con l’autorità sua difeso. Colui che viene al Principato con l’aiuto de’ grandi, si mantiene con più difficultà, che quello che diventa con l’aiuto del popolo; perchè si trova Principe con di molti intorno che a loro pare essere eguali a lui; e per questo non gli può nè comandare, nè maneggiare a suo modo. Ma colui che arriva al Principato con il favor popolare, vi si trova solo, e ha intorno o nessuno o pochissimi che non sieno parati ad ubbidire.",
@@ -150,8 +150,8 @@
     },
     {
       "id": "cap-10",
-      "title": "Capitolo X",
-      "subtitle": "O Príncipe — Capítulo X",
+      "title": "Capítulo X",
+      "subtitle": "",
       "paragraphs": [
         "In che modo le forze di tutti i Principati si debbino misurare.",
         "Conviene avere, nell’esaminare le qualità di questi Principati, un’altra considerazione; cioè se un Principe ha tanto Stato, che possa, bisognando, per sè medesimo reggersi, ovvero se ha sempre necessità della defensione d’altri. E, per chiarire meglio questa parte, dico, come io giudico potersi coloro reggere per sè medesimi, che possono o per abbondanzia d’uomini, o di danari, mettere insieme un esercito giusto, e fare una giornata con qualunque li viene ad assaltare; e così giudico coloro aver sempre necessità d’altri, che non possono comparire contro gli inimici in campagna, ma sono necessitati rifuggirsi dentro alle mura, e guardare quelle. Nel primo caso si è discorso; e per l’avvenire diremo quello che ne occorre. Nel secondo caso non si può dire altro, salvo che confortare tali Principi a munire e fortificare la terra propria, e del paese non tenere alcun conto. E qualunque arà bene fortificata la sua terra, e circa gli altri governi con i sudditi si sia maneggiato, come di sopra è detto, e di sotto si dirà, sarà sempre assaltato con gran rispetto; perchè gli uomini sono sempre nimici delle imprese, dove si vegga difficultà; nè si può vedere facilità assaltando uno che abbia la sua terra gagliarda, e non sia odiato dal popolo.",
@@ -161,8 +161,8 @@
     },
     {
       "id": "cap-11",
-      "title": "Capitolo XI",
-      "subtitle": "O Príncipe — Capítulo XI",
+      "title": "Capítulo XI",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XI.",
         "Restaci solamente al presente a ragionare de’ Principati Ecclesiastici, circa i quali tutte le difficultà sono avanti che si possegghino; perchè si acquistano o per virtù o per fortuna, e senza l’una e l’altra si mantengono; perchè sono sostentati dagli ordini anticati nella Religione, quali sono tutti potenti, e di qualità, che tengono i loro Principi in istato in qualunque modo si procedino e vivino. Costoro soli hanno Stati e non gli difendono, hanno sudditi e non gli governano; e gli Stati, per essere indifesi, non sono loro tolti; e li sudditi, per non essere governati, non se ne curano, nè pensano nè possono alienarsi da loro. Solo adunque questi Principati sono sicuri e felici. Ma essendo quelli retti da cagioni superiori, alle quali la mente umana non aggiugne, lascerò il parlarne, perchè essendo esaltati e mantenuti da Dio, sarebbe ufficio d’uomo presuntuoso e temerario il discorrerne. Nondimanco se alcuno mi ricerca donde viene che la Chiesa nel temporale sia venuta a tanta grandezza, conciossiachè da Alessandro indietro i potentati Italiani, e non solamente quelli che si chiamano potentati, ma ogni Barone e Signore, benchè minimo, quanto al temporale, la stimava poco; e ora un Re di Francia ne trema, e l’ha potuto cavare d’Italia, e rovinare i Viniziani; ancorachè ciò noto sia, non mi pare superfluo ridurlo in qualche parte alla memoria.",
@@ -173,8 +173,8 @@
     },
     {
       "id": "cap-12",
-      "title": "Capitolo XII",
-      "subtitle": "O Príncipe — Capítulo XII",
+      "title": "Capítulo XII",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XII.",
         "Quante siano le spezie della milizia, e de’ soldati mercenari.",
@@ -189,8 +189,8 @@
     },
     {
       "id": "cap-13",
-      "title": "Capitolo XIII",
-      "subtitle": "O Príncipe — Capítulo XIII",
+      "title": "Capítulo XIII",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XIII.",
         "L’armi ausiliarie, che sono le altre armi inutili, sono quando si chiama un potente, che con l’armi sue ti venga ad aiutare e difendere, come fece ne’ prossimi tempi Papa Iulio, il quale avendo visto nell’impresa di Ferrara la trista prova delle sue armi mercenarie, si volse alle ausiliari, e convenne con Ferrando Re di Spagna, che con le sue genti ed eserciti dovesse aiutarlo. Queste armi possono essere utili e buone per loro medesime, ma sono per chi le chiama sempre dannose; perchè perdendo rimani disfatto, vincendo resti loro prigione. E ancora che di questi esempi ne sieno piene l’antiche istorie; nondimanco io non mi voglio partire da questo esempio di Papa Iulio II, quale è ancora fresco, il partito del quale non potè essere manco considerato, per volere Ferrara, mettendosi tutto nelle mani d’uno forestiere. Ma la sua buona fortuna fece nascere una terza causa, acciò non cogliesse il frutto della sua mala elezione; perchè, essendo gli ausiliari suoi rotti a Ravenna, e surgendo gli Svizzeri che cacciarono i vincitori fuora d’ogni opinione e sua, e d’altri, venne a non rimanere prigione degli inimici, essendo fugati, nè degli ausiliari suoi, avendo vinto con altre armi, che con le loro.",
@@ -203,8 +203,8 @@
     },
     {
       "id": "cap-14",
-      "title": "Capitolo XIV",
-      "subtitle": "O Príncipe — Capítulo XIV",
+      "title": "Capítulo XIV",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XIV.",
         "Quello che al Principe si appartenga circa la milizia.",
@@ -216,7 +216,7 @@
     },
     {
       "id": "cap-15",
-      "title": "Capitolo XV",
+      "title": "Capítulo XV",
       "subtitle": "A verità effettuale contra repúblicas imaginadas",
       "paragraphs": [
         "CAPITOLO XV.",
@@ -227,8 +227,8 @@
     },
     {
       "id": "cap-16",
-      "title": "Capitolo XVI",
-      "subtitle": "O Príncipe — Capítulo XVI",
+      "title": "Capítulo XVI",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XVI.",
         "Cominciando adunque dalle prime soprascritte qualità, dico come sarebbe bene esser tenuto liberale. Nondimanco la liberalità usata in modo che tu non sia temuto, ti offende; perchè se la si usa virtuosamente e come la si deve usare, la non fia conosciuta, e non ti cadrà l’infamia del suo contrario. E però a volersi mantenere tra gli uomini il nome del liberale, è necessario non lasciare indietro alcuna qualità di sontuosità; talmentechè sempre un Principe così fatto consumerà in simili opere tutte le sue facultà, e sarà necessitato alla fine, se egli si vorrà mantenere nome del liberale, gravare i popoli straordinariamente, ed esser fiscale, e fare tutte quelle cose che si possono fare per avere danari. Il che comincerà a farlo odioso con li sudditi, e poco stimare da ciascuno, diventando povero; in modo che, avendo con questa sua liberalità offeso molti, e premiato pochi, sente ogni primo disagio, e periclita in qualunque primo pericolo; il che cognoscendo lui, e volendosene ritrarre, incorre subito nell’infamia del misero.",
@@ -238,7 +238,7 @@
     },
     {
       "id": "cap-17",
-      "title": "Capitolo XVII",
+      "title": "Capítulo XVII",
       "subtitle": "Da crueldade e da clemência: ser temido ou amado",
       "paragraphs": [
         "CAPITOLO XVII.",
@@ -253,7 +253,7 @@
     },
     {
       "id": "cap-18",
-      "title": "Capitolo XVIII",
+      "title": "Capítulo XVIII",
       "subtitle": "A raposa e o leão: como os príncipes devem manter a palavra",
       "paragraphs": [
         "CAPITOLO XVIII.",
@@ -267,8 +267,8 @@
     },
     {
       "id": "cap-19",
-      "title": "Capitolo XIX",
-      "subtitle": "O Príncipe — Capítulo XIX",
+      "title": "Capítulo XIX",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XIX.",
         "Che si debbe fuggire l’essere disprezzato e odiato.",
@@ -291,8 +291,8 @@
     },
     {
       "id": "cap-20",
-      "title": "Capitolo XX",
-      "subtitle": "O Príncipe — Capítulo XX",
+      "title": "Capítulo XX",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XX.",
         "Se le fortezze, e molte altre cose che spesse volte i Principi fanno, sono utili o dannose.",
@@ -307,8 +307,8 @@
     },
     {
       "id": "cap-21",
-      "title": "Capitolo XXI",
-      "subtitle": "O Príncipe — Capítulo XXI",
+      "title": "Capítulo XXI",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XXI.",
         "Come si debba governare un Principe per acquistarsi riputazione.",
@@ -321,8 +321,8 @@
     },
     {
       "id": "cap-22",
-      "title": "Capitolo XXII",
-      "subtitle": "O Príncipe — Capítulo XXII",
+      "title": "Capítulo XXII",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XXII.",
         "Non è di poca importanza a un Principe la elezione de’ ministri, li quali sono buoni o no, secondo la prudenza del Principe. E la prima coniettura che si fa di un signore, e del cervel suo, è vedere gli uomini che lui ha d’intorno; e quando sono sufficienti e fedeli, sempre si può riputarlo savio, perchè ha saputo cognoscergli sufficienti e mantenerseli fedeli. Ma quando siano altrimenti, sempre si può fare non buono giudizio di lui; perchè il primo errore che e’ fa, lo fa in questa elezione. Non era alcuno che cognoscesse Messer Antonio da Venafro per ministro di Pandolfo Petrucci Principe di Siena, che non giudicasse Pandolfo essere prudentissimo uomo, avendo quello per suo ministro. E perchè sono di tre generazioni cervelli; l’uno intende per sè, l’altro intende quanto da altri gli è mostro, il terzo non intende nè sè stesso nè per dimostrazione d’altri. Quel primo è eccellentissimo, il secondo eccellente, il terzo inutile.",
@@ -331,8 +331,8 @@
     },
     {
       "id": "cap-23",
-      "title": "Capitolo XXIII",
-      "subtitle": "O Príncipe — Capítulo XXIII",
+      "title": "Capítulo XXIII",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XXIII.",
         "Non voglio lasciare indietro un capo importante, ed un errore, dal quale i Principi con difficultà si difendono, se non sono prudentissimi, o se non hanno buona elezione. E questo è quello degli adulatori, delli quali le corti sono piene, perchè gli uomini si compiacciono tanto nelle cose lor proprie, e in modo vi s’ingannano, che con difficultà si difendono da questa peste; ed a volersene difendere si porta pericolo di non diventare disprezzato. Perchè non ci è altro modo a guardarsi dalle adulazioni, se non che gli uomini intendino che non ti offendono a dirti il vero; ma quando ciascuno può dirti il vero, ti manca la riverenza. Pertanto un Principe prudente deve tenere un terzo modo, eleggendo nel suo Stato uomini savi, e solo a quelli deve dare libero arbitrio a parlargli la verità, e di quelle cose sole che lui domanda, e non di altro; ma deve domandargli di ogni cosa, e udire le opinioni loro, dipoi deliberare da sè a suo modo; e con questi consigli, e con ciascun di loro portarsi in modo, che ognuno conosca che quanto più liberamente si parlerà, tanto più gli sarà accettato; fuori di quelli, non volere udire alcuno, andar dietro alla cosa deliberata, ed essere ostinato nelle deliberazioni sue. Chi fa altrimenti o precipita per gli adulatori, o si muta spesso per la variazione de’ pareri; di che nasce la poca estimazione sua. Io voglio a questo proposito addurre un esempio moderno.",
@@ -342,8 +342,8 @@
     },
     {
       "id": "cap-24",
-      "title": "Capitolo XXIV",
-      "subtitle": "O Príncipe — Capítulo XXIV",
+      "title": "Capítulo XXIV",
+      "subtitle": "",
       "paragraphs": [
         "CAPITOLO XXIV.",
         "Perchè i Principi d’Italia abbino perduto i loro Stati.",
@@ -353,7 +353,7 @@
     },
     {
       "id": "cap-25",
-      "title": "Capitolo XXV",
+      "title": "Capítulo XXV",
       "subtitle": "Quanto pode a fortuna nas coisas humanas e como resistir-lhe",
       "paragraphs": [
         "CAPITOLO XXV.",
@@ -367,7 +367,7 @@
     },
     {
       "id": "cap-26",
-      "title": "Capitolo XXVI",
+      "title": "Capítulo XXVI",
       "subtitle": "Exortação a libertar a Itália dos bárbaros",
       "paragraphs": [
         "CAPITOLO XXVI.",

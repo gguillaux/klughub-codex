@@ -12,8 +12,8 @@
   "sections": [
     {
       "id": "vorrede",
-      "title": "Vorrede (Prólogo)",
-      "subtitle": "Supondo que a verdade seja uma mulher...",
+      "title": "Prólogo",
+      "subtitle": "Vorrede · Supondo que a verdade seja uma mulher...",
       "paragraphs": [
         "Prólogo.",
         "Supondo que a verdade seja uma mulher — como? não é fundamentada a suspeita de que todos os filósofos, na medida em que foram dogmáticos, entenderam pouco de mulheres? que a seriedade assustadora, a importunação desajeitada com que até agora costumavam abordar a verdade, eram meios inábeis e impróprios para conquistar justamente uma mulher? É certo que ela não se deixou conquistar — e todo tipo de dogmatismo encontra-se hoje em uma postura abatida e desanimada. Se é que ainda se encontra de pé! Pois há zombadores que afirmam que ele caiu, que todo dogmatismo jaz por terra, mais ainda, que todo dogmatismo está em seus últimos suspiros. Falando seriamente, há bons motivos para a esperança de que todo dogmatizar na filosofia, por mais solene, definitivo e final que tenha se apresentado, tenha sido apenas uma nobre infantilidade e um começo; e o tempo talvez esteja muito próximo em que se compreenderá, repetidas vezes, o que na verdade já foi suficiente para fornecer a pedra fundamental de tais sublimes e incondicionais construções filosóficas que os dogmáticos edificaram até agora — algum preconceito popular de tempos imemoriais (como o preconceito da alma, que como preconceito do sujeito e do eu ainda hoje não cessou de causar estragos), talvez um jogo de palavras, uma sedução por parte da gramática ou uma generalização audaciosa de fatos muito estreitos, muito pessoais, muito humanos, demasiado humanos. A filosofia dos dogmáticos foi, esperemos, apenas uma promessa ao longo de milênios: como foi em tempos ainda mais remotos a astrologia, a cujo serviço talvez tenha sido despendido mais trabalho, dinheiro, perspicácia e paciência do que até agora para qualquer ciência real — deve-se a ela e às suas pretensões \"sobrenaturais\" na Ásia e no Egito o grande estilo da arquitetura. Parece que todas as grandes coisas, para se inscreverem no coração da humanidade com exigências eternas, precisam primeiro vagar pela terra como caretas imensas e aterrorizantes: uma dessas caretas foi a filosofia dogmática, por exemplo, a doutrina Vedanta na Ásia, o platonismo na Europa. Não sejamos ingratos para com eles, embora se deva admitir que o pior, o mais prolongado e o mais perigoso de todos os erros até agora tenha sido um erro de dogmático, a saber, a invenção de Platão sobre o espírito puro e o Bem em si. Mas agora, quando ele foi superado, quando a Europa respira aliviada desse pesadelo e pode desfrutar, ao menos, de um sono mais saudável, nós, cuja tarefa é o próprio despertar, somos os herdeiros de toda a força que a luta contra esse erro fez crescer. Significava, sem dúvida, colocar a verdade de cabeça para baixo e negar o perspectivismo, a condição fundamental de toda vida, ao falar do espírito e do Bem como Platão fez; aliás, pode-se perguntar, como médico: \"de onde tal doença na mais bela planta da antiguidade, em Platão? será que o malvado Sócrates o corrompeu? teria Sócrates sido o corruptor da juventude? e teria merecido a sua cicuta?\" — Mas a luta contra Platão, ou, para dizê-lo de forma mais compreensível e para o \"povo\", a luta contra a pressão cristão-eclesiástica de milênios — pois o cristianismo é platonismo para o \"povo\" — criou na Europa uma magnífica tensão do espírito, como ainda não existia na terra: com um arco tão tenso pode-se agora disparar para os alvos mais distantes. Certamente, o homem europeu sente essa tensão como um estado de necessidade; e já foi tentado duas vezes, em grande estilo, afrouxar o arco, uma vez pelo jesuitismo, a segunda vez pela ilustração democrática — a qual, com a ajuda da liberdade de imprensa e da leitura de jornais, poderia de fato conseguir que o espírito não se sentisse mais tão facilmente como uma \"necessidade\"! (Os alemães inventaram a pólvora — todo respeito! mas eles se livraram dela novamente — eles inventaram a imprensa.) Mas nós, que não somos nem jesuítas, nem democratas, nem mesmo alemães o suficiente, nós bons europeus e espíritos livres, muito livres — nós ainda a temos, toda a necessidade do espírito e toda a tensão do seu arco! E talvez também a flecha, a tarefa, quem sabe? o alvo...",
@@ -23,8 +23,8 @@
     },
     {
       "id": "cap-1-vorurtheilen",
-      "title": "1. Hauptstück · Von den Vorurtheilen der Philosophen",
-      "subtitle": "Dos preconceitos dos filósofos (§§1–23)",
+      "title": "Capítulo 1 — Dos Preconceitos dos Filósofos (§§1–23)",
+      "subtitle": "Von den Vorurtheilen der Philosophen",
       "paragraphs": [
         "Primeiro Capítulo:",
         "Dos Preconceitos dos Filósofos.",
@@ -58,8 +58,8 @@
     },
     {
       "id": "cap-2-freie-geist",
-      "title": "2. Hauptstück · Der freie Geist",
-      "subtitle": "O espírito livre (§§24–44)",
+      "title": "Capítulo 2 — O Espírito Livre (§§24–44)",
+      "subtitle": "Der freie Geist",
       "paragraphs": [
         "Segundo Capítulo:",
         "O Espírito Livre.",
@@ -88,8 +88,8 @@
     },
     {
       "id": "cap-3-religiose-wesen",
-      "title": "3. Hauptstück · Das religiöse Wesen",
-      "subtitle": "A natureza religiosa (§§45–62)",
+      "title": "Capítulo 3 — A Natureza Religiosa (§§45–62)",
+      "subtitle": "Das religiöse Wesen",
       "paragraphs": [
         "Terceiro Capítulo:",
         "A Essência Religiosa.",
@@ -115,8 +115,8 @@
     },
     {
       "id": "cap-4-spruche",
-      "title": "4. Hauptstück · Sprüche und Zwischenspiele",
-      "subtitle": "Máximas e interlúdios (§§63–185)",
+      "title": "Capítulo 4 — Máximas e Interlúdios (§§63–185)",
+      "subtitle": "Sprüche und Zwischenspiele",
       "paragraphs": [
         "Quarto Capítulo:",
         "Sentenças e Interlúdios.",
@@ -251,8 +251,8 @@
     },
     {
       "id": "cap-5-naturgeschichte-moral",
-      "title": "5. Hauptstück · Zur Naturgeschichte der Moral",
-      "subtitle": "Para a história natural da moral (§§186–203)",
+      "title": "Capítulo 5 — Para a História Natural da Moral (§§186–203)",
+      "subtitle": "Zur Naturgeschichte der Moral",
       "paragraphs": [
         "Quinto Capítulo: Da História Natural da Moral.",
         "§186 — O sentimento moral na Europa é hoje tão refinado, tardio, múltiplo, irritável e sofisticado quanto a \"ciência da moral\" a ele correspondente é ainda jovem, incipiente, desajeitada e grosseira: um contraste atraente que, por vezes, torna-se visível e encarnado na própria pessoa de um moralista. Já a palavra \"ciência da moral\" é, em relação ao que designa, pretensiosa demais e contrária ao bom gosto, que costuma ser sempre um prenúncio para palavras mais modestas. Dever-se-ia, com todo o rigor, admitir o que aqui ainda é necessário por muito tempo, o que provisoriamente tem o único direito de existir: a saber, a coleta de material, a formulação conceitual e o ordenamento de um imenso reino de delicados sentimentos e distinções de valor que vivem, crescem, geram e perecem — e, talvez, tentativas de tornar compreensíveis as configurações recorrentes e mais frequentes dessa cristalização viva, como preparação para uma tipologia da moral. Certamente, não se foi tão modesto até agora. Os filósofos, em sua totalidade, exigiam de si mesmos, com uma seriedade rígida que faz rir, algo muito mais elevado, pretensioso e solene assim que se ocupavam da moral como ciência: eles queriam a fundamentação da moral — e cada filósofo até hoje acreditou ter fundamentado a moral; a moral em si, porém, era considerada \"dada\". Quão distante de seu orgulho desajeitado estava aquela tarefa, que parecia insignificante e deixada na poeira e no bolor, de uma descrição, embora para ela dificilmente as mãos e os sentidos mais finos seriam finos o bastante! Justamente pelo fato de os filósofos da moral conhecerem os fatos morais apenas grosseiramente, em um extrato arbitrário ou como um resumo casual, por exemplo, como a moralidade de seu ambiente, de sua classe, de sua igreja, de seu espírito do tempo, de seu clima e região — justamente pelo fato de serem mal informados e pouco curiosos a respeito de povos, épocas e passados, eles não chegaram a vislumbrar os verdadeiros problemas da moral, os quais só surgem com a comparação de muitas morais.",
@@ -278,8 +278,8 @@
     },
     {
       "id": "cap-6-wir-gelehrten",
-      "title": "6. Hauptstück · Wir Gelehrten",
-      "subtitle": "Nós, eruditos (§§204–213)",
+      "title": "Capítulo 6 — Nós, Eruditos (§§204–213)",
+      "subtitle": "Wir Gelehrten",
       "paragraphs": [
         "Sexto Capítulo:",
         "Nós, os eruditos.",
@@ -297,8 +297,8 @@
     },
     {
       "id": "cap-7-unsere-tugenden",
-      "title": "7. Hauptstück · Unsere Tugenden",
-      "subtitle": "Nossas virtudes (§§214–239)",
+      "title": "Capítulo 7 — Nossas Virtudes (§§214–239)",
+      "subtitle": "Unsere Tugenden",
       "paragraphs": [
         "Sétimo Capítulo:",
         "Nossas Virtudes.",
@@ -341,8 +341,8 @@
     },
     {
       "id": "cap-8-volker-vaterlander",
-      "title": "8. Hauptstück · Völker und Vaterländer",
-      "subtitle": "Povos e pátrias (§§240–256)",
+      "title": "Capítulo 8 — Povos e Pátrias (§§240–256)",
+      "subtitle": "Völker und Vaterländer",
       "paragraphs": [
         "Oitavo Capítulo:",
         "Povos e Pátrias.",
@@ -371,8 +371,8 @@
     },
     {
       "id": "cap-9-was-ist-vornehm",
-      "title": "9. Hauptstück · Was ist vornehm?",
-      "subtitle": "O que é nobre? (§§257–296)",
+      "title": "Capítulo 9 — O Que É Nobre? (§§257–296)",
+      "subtitle": "Was ist vornehm?",
       "paragraphs": [
         "Nono capítulo:",
         "O que é nobre?",
@@ -420,8 +420,8 @@
     },
     {
       "id": "aus-hohen-bergen",
-      "title": "Aus hohen Bergen · Nachgesang",
-      "subtitle": "Dos altos montes (canto final)",
+      "title": "Dos Altos Montes (Canto Final)",
+      "subtitle": "Aus hohen Bergen · Nachgesang",
       "paragraphs": [
         "Das Altas Montanhas.",
         "Epílogo.",

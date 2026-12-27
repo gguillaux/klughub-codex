@@ -11,8 +11,8 @@
   "sections": [
     {
       "id": "vorreden",
-      "title": "Vorreden (Prefácios)",
-      "subtitle": "Prefácios às edições de 1818, 1844 e 1859",
+      "title": "Prefácios",
+      "subtitle": "Vorreden · Edições de 1818, 1844 e 1859",
       "paragraphs": [
         "Wie dieses Buch zu lesen sei, um möglicherweise verstanden werden zu können, habe ich hier anzugeben mir vorgesetzt. – Was durch dasselbe mitgetheilt werden soll, ist ein einziger Gedanke. Dennoch konnte ich, aller Bemühungen ungeachtet, keinen kürzeren Weg ihn mitzutheilen finden, als dieses ganze Buch. – Ich halte jenen Gedanken für Dasjenige, was man unter dem Namen der Philosophie sehr lange gesucht hat, und dessen Auffindung, eben daher, von den historisch Gebildeten für so unmöglich gehalten wird, wie die des Steines der Weisen, obgleich ihnen schon Plinius sagte: Quam multa fieri non posse, priusquam sint facta, judicantur? (Hist. nat., 7, 1.)",
         "Je nachdem man jenen einen mitzutheilenden Gedanken von verschiedenen Seiten betrachtet, zeigt er sich als Das, was man Metaphysik, Das, was man Ethik und Das, was man Aesthetik genannt hat; und freilich müßte er auch dieses alles seyn, wenn er wäre, wofür ich ihn, wie schon eingestanden, halte.",
@@ -45,8 +45,8 @@
     },
     {
       "id": "erstes-buch",
-      "title": "Erstes Buch — Die Welt als Vorstellung",
-      "subtitle": "O mundo como representação (§§1–16)",
+      "title": "Livro I — O Mundo como Representação",
+      "subtitle": "Erstes Buch · Die Welt als Vorstellung (§§1–16)",
       "paragraphs": [
         "Erstes Buch.",
         "Der Welt als Vorstellung erste Betrachtung:",
@@ -182,8 +182,8 @@
     },
     {
       "id": "zweites-buch",
-      "title": "Zweites Buch — Die Welt als Wille",
-      "subtitle": "O mundo como vontade (§§17–29)",
+      "title": "Livro II — O Mundo como Vontade",
+      "subtitle": "Zweites Buch · Die Welt als Wille (§§17–29)",
       "paragraphs": [
         "Zweites Buch.",
         "Der Welt als Wille erste Betrachtung:",
@@ -280,8 +280,8 @@
     },
     {
       "id": "drittes-buch",
-      "title": "Drittes Buch — Die Platonische Idee / Kunst",
-      "subtitle": "A arte e o objeto da contemplação (§§30–52)",
+      "title": "Livro III — A Ideia Platônica e a Arte",
+      "subtitle": "Drittes Buch · Die Platonische Idee / Kunst (§§30–52)",
       "paragraphs": [
         "Drittes Buch.",
         "Der Welt als Vorstellung zweite Betrachtung:",
@@ -463,8 +463,8 @@
     },
     {
       "id": "viertes-buch",
-      "title": "Viertes Buch — Bejahung und Verneinung des Willens",
-      "subtitle": "Ética, dor, tédio, compaixão e negação da vontade (§§53–71)",
+      "title": "Livro IV — Afirmação e Negação da Vontade",
+      "subtitle": "Viertes Buch · Ética, dor, tédio e compaixão (§§53–71)",
       "paragraphs": [
         "Viertes Buch.",
         "Der Welt als Wille zweite Betrachtung:",
@@ -734,8 +734,8 @@
     },
     {
       "id": "kritik-kant",
-      "title": "Anhang — Kritik der Kantischen Philosophie",
-      "subtitle": "Apêndice: crítica da filosofia kantiana",
+      "title": "Apêndice — Crítica da Filosofia Kantiana",
+      "subtitle": "Anhang · Kritik der Kantischen Philosophie",
       "paragraphs": [
         "C'est le privilège du vrai genie, et surtout du génie, qui ouvre une carrière, de faire impunément de grandes fautes.",
         "Voltaire.",

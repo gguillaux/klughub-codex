@@ -13,8 +13,8 @@
   "sections": [
     {
       "id": "einleitung",
-      "title": "Einleitung (Introdução)",
-      "subtitle": "O conceito de eudemonologia",
+      "title": "Introdução — O Conceito de Eudemonologia",
+      "subtitle": "Einleitung",
       "paragraphs": [
         "Einleitung.",
         "Ich nehme den Begriff der Lebensweisheit hier gänzlich im immanenten Sinne, nämlich in dem der Kunst, das Leben möglichst angenehm und glücklich durchzuführen, die Anleitung zu welcher auch Eudämonologie genannt werden könnte: sie wäre demnach die Anweisung zu einem glücklichen Dasein. Dieses nun wieder ließe sich allenfalls definieren als ein solches, welches, rein objektiv betrachtet, oder vielmehr (da es hier auf ein subjektives Urteil ankommt) bei kalter und reiflicher Überlegung, dem Nichtsein entschieden vorzuziehn wäre. Aus diesem Begriffe desselben folgt, daß wir daran hingen, seiner selbst wegen, nicht aber bloß aus Furcht vor dem Tode; und hieraus wieder, daß wir es von endloser Dauer sehn möchten. Ob nun das menschliche Leben dem Begriff eines solchen Daseins entspreche, oder auch nur entsprechen könne, ist eine Frage, welche bekanntlich meine Philosophie verneint; während die Eudämonologie die Bejahung derselben voraussetzt. Diese nämlich beruht eben auf dem angeborenen Irrtum, dessen Rüge das 49. Kapitel im 2. Bande meines Hauptwerks eröffnet. Um eine solche dennoch ausarbeiten zu können, habe ich daher gänzlich abgehn müssen von dem höheren, metaphysisch-ethischen Standpunkte, zu welchem meine eigentliche Philosophie hinleitet. Folglich beruht die ganze hier zu gebende Auseinandersetzung gewissermaßen auf einer Akkommodation, sofern sie nämlich auf dem gewöhnlichen, empirischen Standpunkte bleibt und dessen Irrtum festhält. Demnach kann auch ihr Wert nur ein bedingter sein, da selbst das Wort Eudämonologie nur ein Euphemismus ist. -- Ferner macht auch dieselbe keinen Anspruch auf Vollständigkeit; teils weil das Thema unerschöpflich ist; teils weil ich sonst das von andern bereits Gesagte hätte wiederholen müssen.",
@@ -23,8 +23,8 @@
     },
     {
       "id": "kap-1-grundeinteilung",
-      "title": "Kapitel I · Grundeinteilung",
-      "subtitle": "O que se é, o que se tem e o que se representa",
+      "title": "Capítulo I — Divisão Fundamental",
+      "subtitle": "Grundeinteilung · O que se é, tem e representa",
       "paragraphs": [
         "Kapitel I.",
         "Grundeinteilung.",
@@ -49,8 +49,8 @@
     },
     {
       "id": "kap-2-was-einer-ist",
-      "title": "Kapitel II · Von dem, was einer ist",
-      "subtitle": "Personalidade, saúde, serenidade e espírito",
+      "title": "Capítulo II — Daquilo Que Alguém É",
+      "subtitle": "Von dem, was einer ist · Personalidade e espírito",
       "paragraphs": [
         "Kapitel II.",
         "Von dem, was einer ist.",
@@ -99,8 +99,8 @@
     },
     {
       "id": "kap-3-was-einer-hat",
-      "title": "Kapitel III · Von dem, was einer hat",
-      "subtitle": "Bens materiais e seus limites",
+      "title": "Capítulo III — Daquilo Que Alguém Tem",
+      "subtitle": "Von dem, was einer hat · Bens materiais",
       "paragraphs": [
         "Kapitel III.",
         "Von dem, was einer hat.",
@@ -127,8 +127,8 @@
     },
     {
       "id": "kap-4-was-einer-vorstellt",
-      "title": "Kapitel IV · Von dem, was einer vorstellt",
-      "subtitle": "Opinião alheia, honra, orgulho e fama",
+      "title": "Capítulo IV — Daquilo Que Alguém Representa",
+      "subtitle": "Von dem, was einer vorstellt · Honra e fama",
       "paragraphs": [
         "Kapitel IV.",
         "Von dem, was einer vorstellt.",
@@ -217,8 +217,8 @@
     },
     {
       "id": "kap-5-paraenesen",
-      "title": "Kapitel V · Paränesen und Maximen",
-      "subtitle": "Máximas práticas sobre solidão, prudência e vida",
+      "title": "Capítulo V — Parêneses e Máximas",
+      "subtitle": "Paränesen und Maximen · Solidão e prudência",
       "paragraphs": [
         "Kapitel V.",
         "Paränesen und Maximen.",
@@ -407,8 +407,8 @@
     },
     {
       "id": "kap-6-lebensalter",
-      "title": "Kapitel VI · Vom Unterschiede der Lebensalter",
-      "subtitle": "Diferenças entre juventude, maturidade e velhice",
+      "title": "Capítulo VI — Das Diferenças entre as Idades da Vida",
+      "subtitle": "Vom Unterschiede der Lebensalter",
       "paragraphs": [
         "Kapitel VI.",
         "Vom Unterschiede der Lebensalter.",

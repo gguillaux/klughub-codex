@@ -11,8 +11,8 @@
   "sections": [
     {
       "id": "dedica",
-      "title": "Dedica",
-      "subtitle": "A Ferdinando II de' Medici",
+      "title": "Dedicatória",
+      "subtitle": "Dedica · A Ferdinando II de' Medici",
       "paragraphs": [
         "I DUE MASSIMI SISTEMI DEL MONDO.",
         "DIALOGO DI GALILEO GALILEI LINCEO MATEMATICO SOPRAORDINARIO DELLO STUDIO DI PISA. E Filosofo, e Matematico primario del SERENISSIMO",
@@ -35,8 +35,8 @@
     },
     {
       "id": "leitor",
-      "title": "Al discreto lettore",
-      "subtitle": "Prefácio de Galileu ao leitor atento",
+      "title": "Ao Discreto Leitor",
+      "subtitle": "Al discreto lettore · Prefácio de Galileu",
       "paragraphs": [
         "AL DISCRETO LETTORE.",
         "Si promulgò a gli anni passati in Roma un salutifero editto, che, per ovviare a’ pericolosi scandoli dell’età presente, imponeva opportuno silenzio all’opinione Pittagorica della mobilità della Terra. Non mancò chi temerariamente asserì, quel decreto essere stato parto non di giudizioso esame, ma di passione troppo poco informata, e si udirono querele che consultori totalmente inesperti delle osservazioni astronomiche non dovevano con proibizione repentina tarpar l’ale a gl’intelletti speculativi. Non potè tacer il mio zelo in udir la temerità di sì fatti lamenti. Giudicai, come pienamente instrutto di quella prudentissima determinazione, comparir publicamente nel teatro del mondo, come testimonio di sincera verità. Mi trovai allora presente in Roma; ebbi non solo udienze, ma ancora applausi de i più eminenti prelati di quella Corte; nè senza qualche mia antecedente informazione seguì poi la publicazione di quel decreto. Per tanto è mio consiglio nella presente fatica mostrare alle nazioni forestiere, che di questa materia se ne sa tanto in Italia, e particolarmente in Roma, quanto possa mai averne imaginato la diligenza oltramontana; e raccogliendo insieme tutte le speculazioni proprie intorno al sistema Copernicano, far sapere che precedette la notizia di tutte alla censura romana, e che escono da questo clima non solo i dogmi per la salute dell’anima, ma ancora gl’ingegnosi trovati per delizie degl’ingegni.",
@@ -50,7 +50,7 @@
     },
     {
       "id": "giornata-1",
-      "title": "Giornata prima",
+      "title": "Primeira Jornada",
       "subtitle": "Crítica à divisão aristotélica entre céu e Terra",
       "paragraphs": [
         "GIORNATA PRIMA.",
@@ -438,7 +438,7 @@
     },
     {
       "id": "giornata-2",
-      "title": "Giornata seconda",
+      "title": "Segunda Jornada",
       "subtitle": "Rotação da Terra e relatividade galilaica (o navio)",
       "paragraphs": [
         "GIORNATA SECONDA.",
@@ -1286,7 +1286,7 @@
     },
     {
       "id": "giornata-3",
-      "title": "Giornata terza",
+      "title": "Terceira Jornada",
       "subtitle": "Movimento anual da Terra e argumentos astronômicos",
       "paragraphs": [
         "GIORNATA TERZA.",
@@ -1733,7 +1733,7 @@
     },
     {
       "id": "giornata-4",
-      "title": "Giornata quarta",
+      "title": "Quarta Jornada",
       "subtitle": "A teoria das marés como prova do sistema copernicano",
       "paragraphs": [
         "GIORNATA QUARTA.",

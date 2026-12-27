@@ -16,7 +16,7 @@
   "sections": [
     {
       "id": "vorrede",
-      "title": "Vorrede",
+      "title": "Prefácio",
       "subtitle": "Vorrede",
       "paragraphs": [
         "Das Buch, dessen erste Hälfte ich hier veröffentliche, verknüpft ein historisches mit einem systematischen Verfahren, um die Frage nach den philosophischen Grundlagen der Geisteswissenschaften mit dem höchsten mir erreichbaren Grad von Gewißheit zu lösen. Das historische Verfahren folgt dem Gang der Entwicklung, in welcher die Philosophie bisher nach einer solchen Begründung gerungen hat; es sucht den geschichtlichen Ort der einzelnen Theorien innerhalb dieser Entwicklung zu bestimmen und über den vom historischen Zusammenhang bedingten Wert derselben zu orientieren; ja aus der Versenkung in diesen Zusammenhang der bisherigen Entwicklung will es ein Urteil über den innersten Antrieb der gegenwärtigen wissenschaftlichen Bewegung gewinnen. So bereitet die geschichtliche Darstellung die erkenntnistheoretische Grundlegung vor, welche Gegenstand der anderen Hälfte dieses Versuchs sein wird.",
@@ -34,8 +34,8 @@
     },
     {
       "id": "i-absicht-dieser-einleitung-in-die-geisteswissenschaft",
-      "title": "I. Absicht dieser Einleitung in die Geisteswissenschaften",
-      "subtitle": "I. Absicht dieser Einleitung in die Geisteswissenschaften",
+      "title": "I. Propósito desta Introdução às Ciências do Espírito",
+      "subtitle": "Absicht dieser Einleitung in die Geisteswissenschaften",
       "paragraphs": [
         "I. Absicht dieser Einleitung in die Geisteswissenschaften",
         "Seit Bacons berühmtem Werke sind Schriften, welche Grundlage und Methode der Naturwissenschaften erörtern und so in das Studium derselben einführen, insbesondere von Naturforschern verfaßt worden, die bekannteste unter ihnen die von Sir John Herschel. Es erschien als ein Bedürfnis, denen, welche sich mit der Geschichte, der Politik, Jurisprudenz oder politischen Ökonomie, der Theologie, Literatur oder Kunst beschäftigen, einen ähnlichen Dienst zu leisten. Von den praktischen Bedürfnissen der Gesellschaft, von dem Zweck einer Berufsbildung aus, welche der Gesellschaft ihre leitenden Organe mit den für ihre Aufgabe notwendigen Kenntnissen ausrüstet, pflegen diejenigen, welche sich den bezeichneten Wissenschaften widmen, an sie heranzutreten. Doch wird diese Berufsbildung nur in dem Verhältnis den einzelnen zu hervorragenderen Leistungen befähigen, als sie das Maß einer technischen Abrichtung überschreitet. Die Gesellschaft ist einem großen Maschinenbetrieb vergleichbar, welcher durch die Dienste unzähliger Personen in Gang erhalten wird: der mit der isolierten Technik seines Einzelberufs innerhalb ihrer Ausgerüstete ist, wie vortrefflich er auch diese Technik inne habe, in der Lage eines Arbeiters, der ein Leben hindurch an einem einzelnen Punkte dieses Betriebs beschäftigt ist, ohne die Kräfte zu kennen, welche ihn in Bewegung setzen, ja ohne von den anderen Teilen dieses Betriebs und ihrem Zusammenwirken zu dem Zweck des Ganzen eine Vorstellung zu haben. Er ist ein dienendes Werkzeug der Gesellschaft, nicht ihr bewußt mitgestaltendes Organ. Diese Einleitung möchte dem Politiker und Juristen, dem Theologen und Pädagogen die Aufgabe erleichtern, die Stellung der Sätze und Regeln, welche ihn leiten, zu der umfassenden Wirklichkeit der menschlichen Gesellschaft kennen zu lernen, welcher doch, an dem Punkte, an welchem er eingreift, schließlich die Arbeit seines Lebens gewidmet ist.",
@@ -45,8 +45,8 @@
     },
     {
       "id": "ii-die-geisteswissenschaften-ein-selbstandiges-ganzes-",
-      "title": "II. Die Geisteswissenschaften ein selbständiges Ganzes neben den Naturwissenschaften",
-      "subtitle": "II. Die Geisteswissenschaften ein selbständiges Ganzes neben den Naturwissenschaften",
+      "title": "II. As Ciências do Espírito como um Todo Autônomo",
+      "subtitle": "Die Geisteswissenschaften ein selbständiges Ganzes",
       "paragraphs": [
         "II. Die Geisteswissenschaften ein selbständiges Ganzes neben den Naturwissenschaften",
         "Das Ganze der Wissenschaften, welche die geschichtlich-gesellschaftliche Wirklichkeit zu ihrem Gegenstande haben, wird in diesem Werke unter dem Namen der Geisteswissenschaften zusammengefaßt. Der Begriff dieser Wissenschaften, vermöge dessen sie ein Ganzes bilden, die Abgrenzung dieses Ganzen gegen die Naturwissenschaft kann endgültig erst in dem Werke selber aufgeklärt und begründet werden; hier an seinem Beginn stellen wir nur die Bedeutung fest, in welcher wir den Ausdruck gebrauchen werden, und deuten vorläufig auf den Tatsacheninbegriff hin, in welchem die Abgrenzung eines solchen einheitlichen Ganzen der Geisteswissenschaften von den Wissenschaften der Natur gegründet ist.",
@@ -65,8 +65,8 @@
     },
     {
       "id": "iii-das-verhaltnis-dieses-ganzen-zu-dem-der-naturwisse",
-      "title": "III. Das Verhältnis dieses Ganzen zu dem der Naturwissenschaften",
-      "subtitle": "III. Das Verhältnis dieses Ganzen zu dem der Naturwissenschaften",
+      "title": "III. Relação deste Todo com as Ciências da Natureza",
+      "subtitle": "Das Verhältnis dieses Ganzen zu den Naturwissenschaften",
       "paragraphs": [
         "III. Das Verhältnis dieses Ganzen zu dem der Naturwissenschaften",
         "Jedoch in einem weiten Umfang fassen die Geisteswissenschaften Naturtatsachen in sich, haben Naturerkenntnis zur Grundlage.",
@@ -84,8 +84,8 @@
     },
     {
       "id": "iv-die-ubersichten-uber-die-geisteswissenschaften",
-      "title": "IV. Die Übersichten über die Geisteswissenschaften",
-      "subtitle": "IV. Die Übersichten über die Geisteswissenschaften",
+      "title": "IV. Panoramas sobre as Ciências do Espírito",
+      "subtitle": "Die Übersichten über die Geisteswissenschaften",
       "paragraphs": [
         "IV. Die Übersichten über die Geisteswissenschaften",
         "Es muß versucht werden, dem, welcher in das vorliegende Werk über die Geisteswissenschaften eintritt, einen vorläufigen Überblick über den Umfang dieser anderen Hälfte des globus intellectualis zu geben, und vermittels desselben die Aufgabe des Werkes zu bestimmen.",
@@ -98,8 +98,8 @@
     },
     {
       "id": "v-ihr-material",
-      "title": "V. Ihr Material",
-      "subtitle": "V. Ihr Material",
+      "title": "V. Seu Material",
+      "subtitle": "Ihr Material",
       "paragraphs": [
         "Das Material dieser Wissenschaften bildet die geschichtlich-gesellschaftliche Wirklichkeit, soweit sie als geschichtliche Kunde im Bewußtsein der Menschheit sich erhalten hat, als gesellschaftliche, über den gegenwärtigen Zustand sich erstreckende Kunde der Wissenschaft zugänglich gemacht worden ist. So unermeßlich dieses Material ist, so ist doch seine Unvollkommenheit augenscheinlich. Interessen, welche dem Bedürfnis der Wissenschaft keineswegs entsprechen, Bedingungen der Überlieferung, welche in keiner Beziehung zu diesem Bedürfnis stehen, haben den Bestand unserer geschichtlichen Kunde bestimmt. Von der Zeit ab, in welcher, um das Lagerfeuer versammelt, Stammes- und Kriegsgenossen von den Taten ihrer Helden und dem göttlichen Ursprung ihres Stammes erzählten, hat das starke Interesse der Mitlebenden aus dem dunklen Flusse des gewöhnlichen menschlichen Lebens Tatsachen emporgehoben und bewahrt. Das Interesse einer späteren Zeit und geschichtliche Fügung haben darüber entschieden, was von diesen Tatsachen auf uns gelangen sollte. Geschichtschreibung, als eine freie Kunst der Darstellung, faßt einen einzelnen Teil dieses unermeßlichen Ganzen zusammen, der des Interesses unter Irgendeinem Gesichtspunkt wert erscheint. Dazu kommt: die heutige Gesellschaft lebt sozusagen auf den Schichten und Trümmern der Vergangenheit, die Niederschläge der Kulturarbeit in Sprache und Aberglaube, in Sitte und Recht, wie andererseits in materiellen Veränderungen, die über Aufzeichnungen hinausgehen, enthalten eine Überlieferung, welche in unschätzbarer Weise die Aufzeichnungen unterstützt. Auch über ihre Erhaltung hat doch die Hand der geschichtlichen Fügung entschieden. Nur an zwei Punkten besteht ein den Anforderungen der Wissenschaft entsprechender Zustand des Materials. Der Verlauf der geistigen Bewegungen in dem neueren Europa ist in den Schriften, welche seine Bestandteile sind, mit einer zureichenden Vollständigkeit erhalten. Und die Arbeiten der Statistik gestatten für den engen Zeitraum und den engen Bezirk von Ländern, innerhalb deren sie zur Anwendung gekommen sind, einen zahlenmäßig festgestellten Einblick in die von ihnen umfaßten Tatsachen der Gesellschaft: sie ermöglichen, der Kunde des gegenwärtigen Zustandes der Gesellschaft eine exakte Grundlage zu geben.",
         "Die Unanschaulichkeit in dem Zusammenhang dieses unermeßlichen Materials kommt zu dieser Lückenhaftigkeit, ja hat nicht wenig dazu beigetragen, die letztere zu steigern. Als der menschliche Geist die Wirklichkeit seinen Gedanken zu unterwerfen begann, wandte er sich zuerst, von Staunen angezogen, dem Himmel entgegen; diese Wölbung über uns, die auf dem Rund des Horizonts zu ruhen scheint, beschäftigte ihn: ein in sich verbundenes räumliches, den Menschen stets und überall umgehendes Ganzes; so war die Orientierung im Weltgebäude der Ausgangspunkt wissenschaftlicher Forschung, in den östlichen Ländern wie in Europa. Der Kosmos der geistigen Tatsachen ist nicht dem Auge in seiner Unermeßlichkeit sichtbar, sondern nur dem sammelnden Geiste des Forschers; in irgendeinem einzelnen Teile tritt er hervor, wo ein Gelehrter Tatsachen verbindet, und prüft und feststellt: im Inneren des Gemütes baut er sich dann auf. Eine kritische Sichtung der Überlieferungen, Feststellung der Tatsachen, Sammlung derselben bildet daher eine erste umfassende Arbeit der Geisteswissenschaften. Nachdem die Philologie eine mustergültige Technik an dem schwierigsten und schönsten Stoff der Geschichte, dem klassischen Altertum, herausgebildet hat, wird diese Arbeit teils in unzähligen Einzelforschungen geleistet, teils bildet sie einen Bestandteil von weiterreichenden Untersuchungen. Der Zusammenhang dieser reinen Deskription der geschichtlich-gesellschaftlichen Wirklichkeit, wie er auf dem Grunde der Physik der Erde, angelehnt an die Geographie, die Verteilung des Geistigen und seiner Unterschiede auf dem Erdganzen in Zeit und Raum zu beschreiben zum Ziel hat, kann seine Anschaulichkeit immer nur durch Zurückführung auf klare räumliche Maße, Zahlenverhältnisse, Zeitbestimmungen, durch die Hilfsmittel graphischer Darstellung empfangen. Bloße Sammlung und Sichtung des Materials geht hier in eine gedankenmäßige Bearbeitung und Gliederung desselben allmählich über."
@@ -107,8 +107,8 @@
     },
     {
       "id": "vi-drei-klassen-von-aussagen-in-ihnen",
-      "title": "VI. Drei Klassen von Aussagen in ihnen",
-      "subtitle": "VI. Drei Klassen von Aussagen in ihnen",
+      "title": "VI. Três Classes de Enunciados",
+      "subtitle": "Drei Klassen von Aussagen in ihnen",
       "paragraphs": [
         "VI. Drei Klassen von Aussagen in ihnen",
         "Die Geisteswissenschaften, wie sie sind und wirken, kraft der Vernunft der Sache, die in ihrer Geschichte tätig war (nicht wie die kühnen Architekten, die sie neu bauen wollen, wünschen), verknüpfen in sich drei unterschiedene Klassen von Aussagen. Die einen von ihnen sprechen ein Wirkliches aus, das in der Wahrnehmung gegeben ist; sie enthalten den historischen Bestandteil der Erkenntnis. Die anderen entwickeln das gleichförmige Verhalten von Teilinhalten dieser Wirklichkeit, welche durch Abstraktion ausgesondert sind: sie bilden den theoretischen Bestandteil derselben. Die letzten drücken Werturteile aus und schreiben Regeln vor: in ihnen ist der praktische Bestandteil der Geisteswissenschaften befaßt. Tatsachen, Theoreme, Werturteile und Regeln: aus diesen drei Klassen von Sätzen bestehen die Geisteswissenschaften. Und die Beziehung zwischen der historischen Richtung in der Auffassung, der abstrakt-theoretischen und der praktischen geht als ein gemeinsames Grundverhältnis durch die Geisteswissenschaften. Die Auffassung des Singularen, Individualen bildet in ihnen (da sie die beständige Widerlegung des Satzes von Spinoza: ›omnis determinatio est negatio‹ sind) so gut einen letzten Zweck als die Entwicklung abstrakter Gleichförmigkeiten. Von der ersten Wurzel im Bewußtsein bis zur höchsten Spitze ist der Zusammenhang der Werturteile und Imperative unabhängig von dem der zwei ersten Klassen. Die Beziehung dieser drei Aufgaben zueinander im denkenden Bewußtsein kann erst im Verlauf der erkenntnistheoretischen Analysis (umfassender; der Selbstbesinnung) entwickelt werden. Jedenfalls bleiben Aussagen über Wirklichkeit von Werturteilen und Imperativen auch in der Wurzel gesondert: so entstehen zwei Arten von Sätzen, die primär verschieden sind. Und zugleich muß anerkannt werden, daß diese Verschiedenheit innerhalb der Geisteswissenschaften einen doppelten Zusammenhang in denselben zur Folge hat. Wie sie gewachsen sind, enthalten die Geisteswissenschaften neben der Erkenntnis dessen, was ist, das Bewußtsein des Zusammenhangs der Werturteile und Imperative, als in welchem Werte, Ideale, Regeln, die Richtung auf Gestaltung der Zukunft verbunden sind. Ein politisches Urteil, das eine Institution verwirft, ist nicht wahr oder falsch, sondern richtig oder unrichtig, insofern seine Richtung, sein Ziel abgeschätzt wird; wahr oder falsch kann dagegen ein politisches Urteil sein, welches die Beziehungen dieser Institution zu anderen Institutionen erörtert. Erst indem diese Einsicht für die Theorie von Satz, Aussage, Urteil leitend wird, entsteht eine erkenntnis-theoretische Grundlage, die den Tatbestand der Geisteswissenschaften nicht in die Enge einer Erkenntnis von Gleichförmigkeiten nach Analogie der Naturwissenschaft zusammendrängt und solchergestalt verstümmelt, sondern wie sie gewachsen sind, begreift und begründet."
@@ -116,8 +116,8 @@
     },
     {
       "id": "vii-aussonderung-der-einzelwissenschaften-aus-der-gesc",
-      "title": "VII. Aussonderung der Einzelwissenschaften aus der geschichtlich - gesellschaftlichen Wirklichkeit",
-      "subtitle": "VII. Aussonderung der Einzelwissenschaften aus der geschichtlich - gesellschaftlichen Wirklichkeit",
+      "title": "VII. Separação das Ciências Particulares da Realidade Histórico-Social",
+      "subtitle": "Aussonderung der Einzelwissenschaften",
       "paragraphs": [
         "VII. Aussonderung der Einzelwissenschaften aus der geschichtlich – gesellschaftlichen Wirklichkeit",
         "Die Zwecke der Geisteswissenschaften, das Singulare, Individuale der geschichtlich-gesellschaftlichen Wirklichkeit zu erfassen, die in seiner Gestaltung wirksamen Gleichförmigkeiten zu erkennen, Ziele und Regeln seiner Fortgestaltung festzustellen, können nur vermittels der Kunstgriffe des Denkens, vermittels der Analysis und der Abstraktion erreicht werden. Der abstrakte Ausdruck, in welchem von bestimmten Seiten des Tatbestandes abgesehen wird, andere aber entwickelt werden, ist nicht das ausschließliche letzte Ziel dieser Wissenschaften, aber ihr unentbehrliches Hilfsmittel. Wie das abstrahierende Erkennen nicht die Selbständigkeit der anderen Zwecke dieser Wissenschaften in sich auflösen darf: so kann weder die geschichtliche, die theoretische Erkenntnis noch die Entwicklung der die Gesellschaft tatsächlich leitenden Regeln dieses abstrahierenden Erkennens entraten. Der Streit zwischen der historischen und der abstrakten Schule entstand, indem die abstrakte Schule den ersten, die historische den anderen Fehler beging. Jede Einzelwissenschaft entsteht nur durch den Kunstgriff der Herauslösung eines Teilinhaltes aus der geschichtlich-gesellschaftlichen Wirklichkeit. Selbst die Geschichte sieht von den Zügen im Leben der einzelnen Menschen und der Gesellschaft, welche in der von ihr darzustellenden Epoche denen aller anderen Epochen gleich sind, ab; ihr Blick ist auf das Unterscheidende und Singulare gerichtet. Hierüber kann sich der einzelne Geschichtschreiber täuschen, da aus einer solchen Richtung des Blickes schon die Auswahl der Züge in seinen Quellen entspringt; aber wer die wirkliche Leistung desselben mit dem ganzen Tatbestand der gesellschaftlich-geschichtlichen Wirklichkeit vergleicht, muß es anerkennen. Hieraus ergibt sich der wichtige Satz, daß jede einzelne Wissenschaft des Geistes nur relativ, in ihrer Beziehung zu den anderen Wissenschaften des Geistes mit Bewußtsein erfaßt, die gesellschaftlich-geschichtliche Wirklichkeit erkennt. Die Gliederung dieser Wissenschaften, ihr gesundes Wachstum in ihrer Besonderung ist sonach an die Einsicht in die Beziehung jeder ihrer Wahrheiten auf das Ganze der Wirklichkeit, in der sie enthalten sind, sowie an das stete Bewußtsein der Abstraktion, vermöge deren diese Wahrheiten da sind, und des begrenzten Erkenntniswertes, der ihnen gemäß ihrem abstrakten Charakter zukommt, gebunden.",
@@ -126,8 +126,8 @@
     },
     {
       "id": "viii-wissenschaften-der-einzelmenschen-als-der-element",
-      "title": "VIII. Wissenschaften der Einzelmenschen als der Elemente dieser Wirklichkeit",
-      "subtitle": "VIII. Wissenschaften der Einzelmenschen als der Elemente dieser Wirklichkeit",
+      "title": "VIII. Ciências dos Indivíduos como Elementos da Realidade",
+      "subtitle": "Wissenschaften der Einzelmenschen",
       "paragraphs": [
         "VIII. Wissenschaften der Einzelmenschen als der Elemente dieser Wirklichkeit",
         "Die Analysis findet in den Lebenseinheiten, den psychophysischen Individuis die Elemente, aus welchen Gesellschaft und Geschichte sich aufbauen, und das Studium dieser Lebenseinheiten bildet die am meisten fundamentale Gruppe von Wissenschaften des Geistes. Den Naturwissenschaften ist der Sinnenschein von Körpern verschiedener Größe, die sich im Räume bewegen, sich ausdehnen und erweitern, zusammenziehen und verringern, in welchen Veränderungen der Beschaffenheiten vorgehen, als Ausgangspunkt ihrer Untersuchungen gegeben. Sie haben sich nur langsam richtigeren Ansichten über die Konstitution der Materie genähert. In diesem Punkte besteht ein viel günstigeres Verhältnis zwischen der geschichtlich-gesellschaftlichen Wirklichkeit und der Intelligenz. Dieser ist in ihr selber die Einheit unmittelbar gegeben, welche das Element in dem vielverwickelten Gebilde der Gesellschaft ist, während dasselbe in den Naturwissenschaften erschlossen werden muß. Die Subjekte, in welche das Denken die Prädizierungen, durch die alles Erkennen stattfindet, nach seinem unweigerlichen Gesetz heftet, sind in den Naturwissenschaften Elemente, welche durch eine Zerteilung der äußeren Wirklichkeit, ein Zerschlagen, Zersplittern der Dinge nur hypothetisch gewonnen sind; in den Geisteswissenschaften sind es reale, in der inneren Erfahrung als Tatsachen gegebene Einheiten. Die Naturwissenschaft baut die Materie aus kleinen, keiner selbständigen Existenz mehr fähigen, nur noch als Bestandteile der Moleküle denkbaren Elementarteilchen auf; die Einheiten, welche in dem wunderbar verschlungenen Ganzen der Geschichte und der Gesellschaft aufeinanderwirken, sind Individua, psycho-physische Ganze, deren jedes von jedem anderen unterschieden, deren jedes eine Welt ist. Ist doch die Welt nirgend anders als eben in der Vorstellung eines solchen Individuums. Diese Unermeßlichkeit eines psycho-physischen Ganzen, in der schließlich die Unermeßlichkeit der Natur nur enthalten ist, läßt sich an der Analysis der Vorstellungswelt verdeutlichen, als in welcher aus Empfindungen und Vorstellungen eine Einzelanschauung sich aufbaut, dann aber, aus welcher Fülle von Elementen sie auch bestehe, als ein Element in die bewußte Verknüpfung und Trennung der Vorstellungen eintritt. Und diese Singularität eines jeden solchen einzelnen Individuums, das an irgendeinem Punkte des unermeßlichen geistigen Kosmos wirkt, läßt sich, gemäß dem Satz: Individuum est ineffabile, in seine einzelnen Bestandteile verfolgen, wodurch sie erst in ihrer ganzen Bedeutung erkannt wird.",
@@ -145,8 +145,8 @@
     },
     {
       "id": "ix-stellung-des-erkennens-zu-dem-zusammenhang-geschich",
-      "title": "IX. Stellung des Erkennens zu dem Zusammenhang geschichtlich-gesellschaftlicher Wirklichkeit",
-      "subtitle": "IX. Stellung des Erkennens zu dem Zusammenhang geschichtlich-gesellschaftlicher Wirklichkeit",
+      "title": "IX. Posição do Conhecimento na Realidade Histórico-Social",
+      "subtitle": "Stellung des Erkennens",
       "paragraphs": [
         "IX. Stellung des Erkennens zu dem Zusammenhang geschichtlich-gesellschaftlicher Wirklichkeit",
         "Von dieser Zergliederung der einzelnen psycho-physischen Einheiten ist diejenige unterschieden, welche das Ganze der geschichtlich-gesellschaftlichen Wirklichkeit zu ihrem Gegenstande hat. Franzosen und Engländer haben den Begriff einer die Theorie dieses Ganzen entwickelnden Gesamtwissenschaft entworfen und dieselbe als Soziologie bezeichnet. In der Tat kann die Erkenntnis der Entwicklung der Gesellschaft nicht von der Erkenntnis ihres gegenwärtigen Status getrennt werden. Beide Klassen von Tatsachen bilden einen Zusammenhang. Der gegenwärtige Zustand, in welchem die Gesellschaft sich befindet, ist das Ergebnis des früheren, und er ist zugleich die Bedingung des nächsten. Der ermittelte Status desselben in dem jetzigen Moment gehört im nächsten bereits der Geschichte an. Jeder Durchschnitt, der den Status der Gesellschaft in einem gegebenen Augenblick darstellt, ist daher, sobald man sich über den Moment erhebt, als ein geschichtlicher Zustand zu betrachten. Der Begriff der Gesellschaft kann sonach gebraucht werden, dieses sich entwickelnde Ganze zu bezeichnen.14",
@@ -159,8 +159,8 @@
     },
     {
       "id": "x-das-wissenschaftliche-studium-der-naturlichen-gliede",
-      "title": "X. Das wissenschaftliche Studium der natürlichen Gliederung der Menschheit sowie der einzelnen Völker",
-      "subtitle": "X. Das wissenschaftliche Studium der natürlichen Gliederung der Menschheit sowie der einzelnen Völker",
+      "title": "X. Estudo Científico da Humanidade e dos Povos",
+      "subtitle": "Das wissenschaftliche Studium der Menschheit",
       "paragraphs": [
         "X. Das wissenschaftliche Studium der natürlichen Gliederung der Menschheit sowie der einzelnen Völker",
         "Diese deskriptive Darstellung, die man als Geschichts- und Gesellschaftskunde im weitesten Verstande bezeichnen kann, umfaßt die komplexen Tatsachen der geistigen Welt in ihrem Zusammenhang, wie derselbe in der Kunst der Geschichtschreibung und in der Statistik der Gegenwart erfaßt wird. Wir sahen früher (S. 24), wie die bloße Sammlung und Sichtung des Materials in einer bunten Mannigfaltigkeit von Arbeiten allmählich, in kontinuierlicher Steigerung der denkenden Bearbeitung, in Wissenschaft übergeht. Die Stellung der Geschichtschreibung in diesem Zusammenhang, zwischen der Sammlung der Tatsachen und der Ausscheidung des Gleichartigen aus ihnen in einer einzelnen Theorie, ward in ihrer selbständigen Bedeutung nachdrücklich hervorgehoben. Sie war uns eine Kunst, weil in ihr, wie in der Phantasie des Künstlers selber, das Allgemeine in dem Besonderen angeschaut, noch nicht durch Abstraktion von ihm gesondert und für sich dargestellt wird, was erst in der Theorie geschieht. Das Besondere ist hier nur von der Idee im Geiste des Geschichtschreibers gesättigt und gestaltet, und wo eine Generalisation auftritt, beleuchtet sie nur blitzartig die Tatsachen und entbindet auf einen Moment das abstrakte Denken. So dient ja auch dem Dichter die Generalisation, indem sie aus dem Ungestüm, den Leiden und Affekten, welche er darstellt, einen Augenblick die Seele seines Zuhörers in die freie Region der Gedanken erhebt.",
@@ -171,8 +171,8 @@
     },
     {
       "id": "xi-unterscheidung-von-zwei-weiteren-klassen-von-einzel",
-      "title": "XI. Unterscheidung von zwei weiteren Klassen von Einzelwissenschaften",
-      "subtitle": "XI. Unterscheidung von zwei weiteren Klassen von Einzelwissenschaften",
+      "title": "XI. Duas Outras Classes de Ciências Particulares",
+      "subtitle": "Unterscheidung von zwei weiteren Klassen",
       "paragraphs": [
         "XI. Unterscheidung von zwei weiteren Klassen von Einzelwissenschaften",
         "Wer die Erscheinungen der Geschichte und Gesellschaft studiert, dem treten abstrakte Wesenheiten überall gegenüber, dergleichen Kunst, Wissenschaft, Staat, Gesellschaft, Religion sind. Sie gleichen zusammengeballten Nebeln, die den Blick hindern, zum Wirklichen zu dringen, und die sich doch nicht greifen lassen. Wie einst die substantialen Formen, die Gestirngeister und Essenzen zwischen dem Auge des Forschers und den Gesetzen standen, welche unter den Atomen und Molekülen walten, so verschleiern diese Wesenheiten die Wirklichkeit des geschichtlich-gesellschaftlichen Lebens, die Wechselwirkung der psychophysischen Lebenseinheiten unter den Bedingungen des Naturganzen und ihrer naturgeborenen genealogischen Gliederung. Ich möchte diese Wirklichkeit sehen lehren – eine Kunst, die lange geübt sein will wie die der Anschauung von räumlichen Gebilden – und diese Nebel und Phantome verscheuchen.",
@@ -193,8 +193,8 @@
     },
     {
       "id": "xii-die-wissenschaften-von-den-systemen-der-kultur",
-      "title": "XII. Die Wissenschaften von den Systemen der Kultur",
-      "subtitle": "XII. Die Wissenschaften von den Systemen der Kultur",
+      "title": "XII. As Ciências dos Sistemas da Cultura",
+      "subtitle": "Die Wissenschaften von den Systemen der Kultur",
       "paragraphs": [
         "XII. Die Wissenschaften von den Systemen",
         "Den Ausgangspunkt für das Verständnis des Begriffs von Systemen des gesellschaftlichen Lebens bildet der Lebensreichtum des einzelnen Individuums selber, das als Bestandteil der Gesellschaft Gegenstand der ersten Gruppe von Wissenschaften ist. Denken wir uns einmal diesen Lebensreichtum in einem gegebenen Individuum als gänzlich unvergleichbar mit dem in einem anderen und auf dasselbe nicht übertragbar. Alsdann könnten diese Individua einander durch physische Gewalt bewältigen und unterjochen, allein sie besäßen keinen gemeinsamen Inhalt, jedes wäre in sich selber verschlossen gegen alle anderen. In der Tat gibt es in jedem Individuum einen Punkt, an welchem es sich schlechterdings nicht einordnet in eine solche Koordination seiner Tätigkeiten mit anderen. Was von diesem Punkte aus in der Lebensfülle des Individuums bedingt ist, das geht in keines der Systeme des gesellschaftlichen Lebens ein. Die Gleichartigkeit der Individuen ist die Bedingung dafür, daß eine Gemeinsamkeit ihres Lebensinhaltes da ist. – Denken wir uns dann das Leben in einem jeden dieser Individua wohl vergleichbar und übertragbar, aber einfach und unzerleglich, alsdann würde die Tätigkeit der Gesellschaft ein einziges System bilden. Wir machen uns die einfachsten Eigenschaften eines solchen Grundsystems klar. Dasselbe beruht zunächst auf der Wechselwirkung der Individuen in der Gesellschaft, sofern sie, auf der Grundlage eines denselben gemeinsamen Bestandteils der Menschennatur, ein Ineinandergreifen der Tätigkeiten zur Folge hat, in welchem dieser Bestandteil der Menschennatur zu seiner Befriedigung gelangt. Hierdurch unterscheidet sich ein solches Grundsystem von jeder Veranstaltung, welche nur ein System von Mitteln für die Bedürfnisse der Gesellschaft in sich faßt. Geht man von der Wechselwirkung von Individuen aus, so unterscheidet sich die direkte, in welcher ein Individuum A seine Wirkung auf B C D erstreckt und von ihnen Einwirkung empfängt, von den indirekten, welche auf den Fortwirkungen der Veränderung in B auf R Z beruhen. Vermöge der ersteren entsteht ein Horizont direkter Wechselwirkungen der einzelnen Individuen, und dieser ist für sie ein sehr verschiedener. Die indirekten sind in der Gesellschaft nur begrenzt durch die sie vermittelnden Bedingungen der Außenwelt. Ein solches System, wie es auf den direkten und indirekten Wechselwirkungen von Individuen in der Gesellschaft beruht, hat notwendig die Eigenschaften der Steigerung und Entwicklung. Denn zu den Gesetzen der psychischen Lebenseinheit, welche Steigerung und Entwicklung bedingen, tritt das entsprechende Grundverhältnis ihrer Wechselwirkungen, welchem gemäß Empfindungen, Gefühle, Vorstellungen bei ihrer Übertragung von dem Individuum A auf das B in A mit ihrer alten Stärke verbleiben, während sie auf B übergehen. – Bestünde nun ein einziges solches System, so würde es das ganze Leben der Gesellschaft ausmachen; der Vorgang der Übertragung in ihm und sein Inhalt wären eins und einfach. In Wirklichkeit ist der Lebensreichtum des Individuums in Wahrnehmungen und Gedanken, in Gefühle, in Willensakte geschieden. Gleichviel also, welche Sonderungen und Verbindungen in ihm sonst noch stattfinden, schon hierdurch, vermöge der natürlichen Gliederung des psychischen Lebens, ermöglicht dieser Lebensinhalt eine Verschiedenheit der Systeme im Leben der Gesellschaft.",
@@ -207,8 +207,8 @@
     },
     {
       "id": "xiv-philosophie-der-geschichte-und-soziologie-sind-kei",
-      "title": "XIV. Philosophie der Geschichte und Soziologie sind keine wirklichen Wissenschaften",
-      "subtitle": "XIV. Philosophie der Geschichte und Soziologie sind keine wirklichen Wissenschaften",
+      "title": "XIV. Filosofia da História e Sociologia Não São Ciências Reais",
+      "subtitle": "Philosophie der Geschichte und Soziologie",
       "paragraphs": [
         "XIV. Philosophie der Geschichte und Soziologie sind keine wirklichen Wissenschaften",
         "Wir stehen an der Grenze der bisher zur Ausbildung gelangten Einzelwissenschaften der geschichtlich-gesellschaftlichen Wirklichkeit. Diese haben zunächst Bau und Funktionen der wichtigsten dauernden Tatbestände in der Welt der psychophysischen Wechselwirkungen zwischen Individuen innerhalb des Naturganzen erforscht. Es bedarf anhaltender Übung, um diese übereinander sich lagernden, einander sich schneidenden engeren Zusammenhänge von Wechselwirkung, die sich in ihren Trägern, den Individuen, kreuzen, gleichzeitig als Teilinhalte der Wirklichkeit, nicht als Abstraktionen, vorzustellen. Verschiedene Personen sind in jedem von uns, das Familienglied, der Bürger, der Berufsgenosse; wir finden uns im Zusammenhang sittlicher Verpflichtungen, in einer Rechtsordnung, in einem Zweckzusammenhang des Lebens, der auf Befriedigung gerichtet ist: nur in der Selbstbesinnung finden wir die Lebenseinheit und ihre Kontinuität in uns, welche alle diese Beziehungen trägt und hält. So hat auch die menschliche Gesellschaft ihr Leben in der Hervorbringung und Gestaltung, Besonderung und Verknüpfung dieser dauernden Tatbestände, ohne daß sie oder eines der sie mittragenden Individuen darum ein Bewußtsein von dem Zusammenhang derselben besäße. Welch ein Vorgang von Differenzierung, in welchem das römische Recht die Privatrechtssphäre absonderte, die mittelalterliche Kirche der religiösen Sphäre zu voller Selbständigkeit verhalf! Von den Veranstaltungen ab, welche der Herrschaft des Menschen über die Natur dienen, bis zu den höchsten Gebilden der Religion und Kunst arbeitet so der Geist beständig an Scheidung, Gestaltung dieser Systeme, an der Entwicklung der äußeren Organisation der Gesellschaft. Ein Bild, nicht weniger erhaben als jedes, das Naturforschen von Entstehung und Bau des Kosmos entwerfen kann: während die Individuen kommen und gehen, ist doch jedes von ihnen Träger und Mitbildner an diesem ungeheuren Bau der geschichtlich-gesellschaftlichen Wirklichkeit.",
@@ -225,8 +225,8 @@
     },
     {
       "id": "xv-ihre-aufgabe-ist-unlosbar",
-      "title": "XV. Ihre Aufgabe ist unlösbar",
-      "subtitle": "XV. Ihre Aufgabe ist unlösbar",
+      "title": "XV. Sua Tarefa É Insolúvel",
+      "subtitle": "Ihre Aufgabe ist unlösbar",
       "paragraphs": [
         "XV. Ihre Aufgabe ist unlösbar",
         "Bestimmung der Aufgabe der Geschichtswissenschaft im Zusammenhang der Geisteswissenschaften",
@@ -249,8 +249,8 @@
     },
     {
       "id": "xvi-ihre-methoden-sind-falsch",
-      "title": "XVI. Ihre Methoden sind falsch",
-      "subtitle": "XVI. Ihre Methoden sind falsch",
+      "title": "XVI. Seus Métodos São Falsos",
+      "subtitle": "Ihre Methoden sind falsch",
       "paragraphs": [
         "XVI. Ihre Methoden sind falsch",
         "Ist sonach die Aufgabe, welche die Wissenschaften sich stellten, an sich unlösbar, so sind ferner die Methoden derselben wohl dazu verwertbar, durch Generalisationen zu blenden, aber nicht dazu, eine bleibende Erweiterung der Erkenntnis herbeizuführen.",
@@ -264,8 +264,8 @@
     },
     {
       "id": "xvii-sie-erkennen-nicht-die-stellung-der-geschichtswis",
-      "title": "XVII. Sie erkennen nicht die Stellung der Geschichtswissenschaft zu den Einzelwissenschaften der Gesellschaft",
-      "subtitle": "XVII. Sie erkennen nicht die Stellung der Geschichtswissenschaft zu den Einzelwissenschaften der Gesellschaft",
+      "title": "XVII. A Posição da Ciência Histórica",
+      "subtitle": "Stellung der Geschichtswissenschaft",
       "paragraphs": [
         "XVII. Sie erkennen nicht die Stellung der Geschichtswissenschaft zu den Einzelwissenschaften der Gesellschaft",
         "Mit diesen Irrtümern über Aufgabe und Methode steht die falsche Stellung dieser Träume von Wissenschaften zu den wirklich existenten Einzelwissenschaften im nächsten Zusammenhang. Dieselben erwarten von ihren tumultuarischen Bestrebungen, was stets nur das Werk der anhaltenden Arbeit vieler Generationen sein kann. Daher gleichen alle diese isolierten Entwürfe Backsteinbauten, welche durch Tünche die Blöcke, Säulen und Verzierungen in Granit nachahmen, die nur in der geduldigen und langsamen Bearbeitung eines spröden Stoffes entstehen.",
@@ -278,8 +278,8 @@
     },
     {
       "id": "xviii-wachsende-ausdehnung-und-vervollkommnung-der-ein",
-      "title": "XVIII. Wachsende Ausdehnung und Vervollkommnung der Einzelwissenschaften",
-      "subtitle": "XVIII. Wachsende Ausdehnung und Vervollkommnung der Einzelwissenschaften",
+      "title": "XVIII. Extensão e Aperfeiçoamento das Ciências Particulares",
+      "subtitle": "Wachsende Ausdehnung und Vervollkommnung",
       "paragraphs": [
         "XVIII. Wachsende Ausdehnung und Vervollkommnung der Einzelwissenschaften",
         "Inzwischen unterwerfen sich die Einzelwissenschaften des Geistes immer neue Gruppen von Tatsachen, sie erhalten durch vergleichende Methode und psychologische Grundlegung immer mehr den Charakter allgemeiner Theorien, und wenn sie sich der Beziehungen zueinander in der Wirklichkeit immer deutlicher bewußt werden: so muß wohl klar werden, daß in ihrem Zusammenhang allmählich diejenigen unter den Problemen der Soziologie, der Philosophie des Geistes oder der Geschichte einer Lösung sich nähern, die einer solchen überhaupt zugänglich sind.",
@@ -292,8 +292,8 @@
     },
     {
       "id": "xix-die-notwendigkeit-einer-erkenntnistheoretischen-gr",
-      "title": "XIX. Die Notwendigkeit einer erkenntnistheoretischen Grundlegung für die Einzelwissenschaften des Geistes",
-      "subtitle": "XIX. Die Notwendigkeit einer erkenntnistheoretischen Grundlegung für die Einzelwissenschaften des Geistes",
+      "title": "XIX. Necessidade de uma Fundamentação Epistemológica",
+      "subtitle": "Notwendigkeit einer erkenntnistheoretischen Grundlegung",
       "paragraphs": [
         "XIX. Die Notwendigkeit einer erkenntnistheoretischen Grundlegung für die Einzelwissenschaften des Geistes",
         "Alle Fäden der bisherigen Erwägungen laufen in der folgenden Einsicht zusammen. Das Erkennen der geschichtlich-gesellschaftlichen Wirklichkeit vollzieht sich in den Einzelwissenschaften des Geistes. Diese aber bedürfen ein Bewußtsein über das Verhältnis ihrer Wahrheiten zu der Wirklichkeit, deren Teilinhalte sie sind, sowie zu den anderen Wahrheiten, die gleich ihnen aus dieser Wirklichkeit abstrahiert sind, und nur ein solches Bewußtsein kann ihren Begriffen die volle Klarheit, ihren Sätzen die volle Evidenz gewähren.",
