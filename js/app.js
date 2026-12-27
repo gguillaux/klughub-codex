@@ -22,6 +22,42 @@ function attachDiagramTracking(rootEl, opts) {
 const APP_ROOT = new URL("../", import.meta.url);
 const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
 const SIDEBAR_COLLAPSED_KEY = "klughub-codex-sidebar-collapsed";
+const SIDEBAR_FILTER_KEY = "klughub-codex-sidebar-filter";
+const VALID_SIDEBAR_VIEWS = ["author", "nationality", "theme"];
+
+function loadSidebarFilter() {
+  try {
+    const raw = localStorage.getItem(SIDEBAR_FILTER_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      const view = VALID_SIDEBAR_VIEWS.includes(parsed?.view) ? parsed.view : "author";
+      const value = typeof parsed?.value === "string" ? parsed.value : "";
+      return { view, value };
+    }
+  } catch (_) {}
+  return { view: "author", value: "" };
+}
+
+function saveSidebarFilter() {
+  try {
+    localStorage.setItem(SIDEBAR_FILTER_KEY, JSON.stringify(state.sidebarFilter));
+  } catch (_) {}
+}
+
+function comparePt(a, b) {
+  return String(a).localeCompare(String(b), "pt-BR", { sensitivity: "base" });
+}
+
+function getPhilosopherSortKey(p) {
+  const explicit = (p?.sortName || "").trim();
+  if (explicit) return explicit;
+  const parts = String(p?.name || "").trim().split(/\s+/);
+  return parts[parts.length - 1] || "";
+}
+
+function sortPhilosophersBySurname(list) {
+  return [...list].sort((a, b) => comparePt(getPhilosopherSortKey(a), getPhilosopherSortKey(b)));
+}
 
 const state = {
   catalog: null,
@@ -33,6 +69,7 @@ const state = {
   renderSeq: 0,
   homeFilter: "all",
   expanded: loadTreeState(),
+  sidebarFilter: loadSidebarFilter(),
   activeReaderNav: null,
   activeShareContext: null,
   deferredInstallPrompt: null,
@@ -289,6 +326,136 @@ function setupReadingProgress() {
 
 const CHEVRON_SVG = `<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 4 4 4-4 4"/></svg>`;
 
+function renderPhilosopherTreeItem(p, route, idPrefix = "") {
+  const philWorks = state.catalog.works.filter((w) => w.philosopher === p.slug);
+  const isPhilOpen = Boolean(state.expanded.philosophers[p.slug]);
+  const isPhilActive = route.name === "philosopher" && route.slug === p.slug;
+  const childrenId = `nav-children-${idPrefix}${p.slug}`;
+  const badge =
+    p.status === "coming_soon"
+      ? `<span class="nav-badge soon">Em breve</span>`
+      : `<span class="nav-badge">${philWorks.length} obras</span>`;
+
+  const plannedItems =
+    Array.isArray(p.plannedWorks) && p.plannedWorks.length > 0
+      ? p.plannedWorks
+          .map(
+            (pw) => `
+              <li>
+                <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link planned" title="No pipeline — ver no perfil de ${escapeHtml(p.name)}">
+                  <span class="nav-link-inner">
+                    <span class="nav-dot"></span>
+                    <span>${escapeHtml(pw.title)}</span>
+                  </span>
+                  <span class="nav-badge soon">Em breve</span>
+                </a>
+              </li>
+            `
+          )
+          .join("")
+      : "";
+
+  let childrenHtml = "";
+  if (philWorks.length > 0) {
+    const worksItems = philWorks
+      .map((w) => {
+        const isWorkOpen = Boolean(state.expanded.works[w.slug]);
+        const isWorkActive = route.name === "work" && route.slug === w.slug;
+        const subId = `nav-sub-${idPrefix}${w.slug}`;
+        const activeTab = isWorkActive ? route.tab : null;
+        const prog = getBestWorkProgress(w.slug);
+        const progBadge =
+          prog && prog.percent > 0
+            ? `<span class="nav-progress-badge${prog.percent >= 100 ? " done" : ""}" data-nav-prog="${escapeHtml(w.slug)}">${prog.percent >= 100 ? "✓" : `${prog.percent}%`}</span>`
+            : `<span class="nav-progress-badge" data-nav-prog="${escapeHtml(w.slug)}" hidden></span>`;
+
+        return `
+          <li class="nav-tree-item">
+            <div class="nav-tree-row">
+              <button
+                type="button"
+                class="nav-chevron-btn"
+                data-toggle-work="${escapeHtml(w.slug)}"
+                aria-expanded="${isWorkOpen}"
+                aria-controls="${escapeHtml(subId)}"
+                aria-label="Expandir seções de ${escapeHtml(w.title)}"
+              >${CHEVRON_SVG}</button>
+              <a href="#/obra/${escapeHtml(w.slug)}" class="nav-link${isWorkActive ? " active" : ""}">
+                <span class="nav-link-inner">
+                  <span class="nav-dot" style="background:${escapeHtml(w.accent)}"></span>
+                  <span>${escapeHtml(w.title)}</span>
+                </span>
+                ${progBadge}
+              </a>
+            </div>
+            <ul class="nav-subchildren" id="${escapeHtml(subId)}"${isWorkOpen ? "" : " hidden"}>
+              <li>
+                <a href="#/obra/${escapeHtml(w.slug)}" class="nav-sublink${activeTab === "estudo" ? " active" : ""}">Estudo &amp; Análise</a>
+              </li>
+              <li>
+                <a href="#/obra/${escapeHtml(w.slug)}/leitura" class="nav-sublink${activeTab === "leitura" ? " active" : ""}">Passagens Bilíngues</a>
+              </li>
+              ${
+                w.isExcerptOnly
+                  ? ""
+                  : `<li>
+                      <a href="#/obra/${escapeHtml(w.slug)}/integral" class="nav-sublink${activeTab === "integral" ? " active" : ""}">${w.hasFullTranslation ? "Texto Integral ★" : "Texto Integral"}</a>
+                    </li>`
+              }
+            </ul>
+          </li>
+        `;
+      })
+      .join("");
+
+    childrenHtml = `
+      <ul class="nav-children" id="${escapeHtml(childrenId)}"${isPhilOpen ? "" : " hidden"}>
+        <li>
+          <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
+            <span class="nav-link-inner">Visão Geral</span>
+          </a>
+        </li>
+        ${worksItems}
+        ${plannedItems}
+      </ul>
+    `;
+  } else if (plannedItems) {
+    childrenHtml = `
+      <ul class="nav-children" id="${escapeHtml(childrenId)}"${isPhilOpen ? "" : " hidden"}>
+        <li>
+          <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
+            <span class="nav-link-inner">Visão Geral &amp; @klughub</span>
+          </a>
+        </li>
+        ${plannedItems}
+      </ul>
+    `;
+  }
+
+  return `
+    <li class="nav-tree-item">
+      <div class="nav-tree-row">
+        <button
+          type="button"
+          class="nav-chevron-btn"
+          data-toggle-phil="${escapeHtml(p.slug)}"
+          aria-expanded="${isPhilOpen}"
+          aria-controls="${escapeHtml(childrenId)}"
+          aria-label="Expandir obras de ${escapeHtml(p.name)}"
+        >${CHEVRON_SVG}</button>
+        <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
+          <span class="nav-link-inner">
+            <span class="nav-dot" style="background:${escapeHtml(p.accent)}"></span>
+            <span>${escapeHtml(p.name)}</span>
+          </span>
+          ${badge}
+        </a>
+      </div>
+      ${childrenHtml}
+    </li>
+  `;
+}
+
 function renderSidebar(route) {
   const sidebar = document.getElementById("sidebar");
 
@@ -303,137 +470,86 @@ function renderSidebar(route) {
     }
   }
 
-  const philosophersTreeHtml = state.catalog.philosophers
-    .map((p) => {
-      const philWorks = state.catalog.works.filter((w) => w.philosopher === p.slug);
-      const isPhilOpen = Boolean(state.expanded.philosophers[p.slug]);
-      const isPhilActive = route.name === "philosopher" && route.slug === p.slug;
-      const childrenId = `nav-children-${p.slug}`;
-      const badge =
-        p.status === "coming_soon"
-          ? `<span class="nav-badge soon">Em breve</span>`
-          : `<span class="nav-badge">${philWorks.length} obras</span>`;
+  const sortedPhilosophers = sortPhilosophersBySurname(state.catalog.philosophers);
+  const currentView = VALID_SIDEBAR_VIEWS.includes(state.sidebarFilter?.view)
+    ? state.sidebarFilter.view
+    : "author";
+  let selectedVal = typeof state.sidebarFilter?.value === "string" ? state.sidebarFilter.value : "";
 
-      const plannedItems =
-        Array.isArray(p.plannedWorks) && p.plannedWorks.length > 0
-          ? p.plannedWorks
-              .map(
-                (pw) => `
-                  <li>
-                    <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link planned" title="No pipeline — ver no perfil de ${escapeHtml(p.name)}">
-                      <span class="nav-link-inner">
-                        <span class="nav-dot"></span>
-                        <span>${escapeHtml(pw.title)}</span>
-                      </span>
-                      <span class="nav-badge soon">Em breve</span>
-                    </a>
-                  </li>
-                `
-              )
-              .join("")
-          : "";
+  let chipsHtml = "";
+  let philosophersBodyHtml = "";
 
-      let childrenHtml = "";
-      if (philWorks.length > 0) {
-        const worksItems = philWorks
-          .map((w) => {
-            const isWorkOpen = Boolean(state.expanded.works[w.slug]);
-            const isWorkActive = route.name === "work" && route.slug === w.slug;
-            const subId = `nav-sub-${w.slug}`;
-            const activeTab = isWorkActive ? route.tab : null;
-            const prog = getBestWorkProgress(w.slug);
-            const progBadge =
-              prog && prog.percent > 0
-                ? `<span class="nav-progress-badge${prog.percent >= 100 ? " done" : ""}" data-nav-prog="${escapeHtml(w.slug)}">${prog.percent >= 100 ? "✓" : `${prog.percent}%`}</span>`
-                : `<span class="nav-progress-badge" data-nav-prog="${escapeHtml(w.slug)}" hidden></span>`;
-
-            return `
-              <li class="nav-tree-item">
-                <div class="nav-tree-row">
-                  <button
-                    type="button"
-                    class="nav-chevron-btn"
-                    data-toggle-work="${escapeHtml(w.slug)}"
-                    aria-expanded="${isWorkOpen}"
-                    aria-controls="${subId}"
-                    aria-label="Expandir seções de ${escapeHtml(w.title)}"
-                  >${CHEVRON_SVG}</button>
-                  <a href="#/obra/${escapeHtml(w.slug)}" class="nav-link${isWorkActive ? " active" : ""}">
-                    <span class="nav-link-inner">
-                      <span class="nav-dot" style="background:${escapeHtml(w.accent)}"></span>
-                      <span>${escapeHtml(w.title)}</span>
-                    </span>
-                    ${progBadge}
-                  </a>
-                </div>
-                <ul class="nav-subchildren" id="${escapeHtml(subId)}"${isWorkOpen ? "" : " hidden"}>
-                  <li>
-                    <a href="#/obra/${escapeHtml(w.slug)}" class="nav-sublink${activeTab === "estudo" ? " active" : ""}">Estudo &amp; Análise</a>
-                  </li>
-                  <li>
-                    <a href="#/obra/${escapeHtml(w.slug)}/leitura" class="nav-sublink${activeTab === "leitura" ? " active" : ""}">Passagens Bilíngues</a>
-                  </li>
-                  ${
-                    w.isExcerptOnly
-                      ? ""
-                      : `<li>
-                          <a href="#/obra/${escapeHtml(w.slug)}/integral" class="nav-sublink${activeTab === "integral" ? " active" : ""}">${w.hasFullTranslation ? "Texto Integral ★" : "Texto Integral"}</a>
-                        </li>`
-                  }
-                </ul>
-              </li>
-            `;
-          })
-          .join("");
-
-        childrenHtml = `
-          <ul class="nav-children" id="${escapeHtml(childrenId)}"${isPhilOpen ? "" : " hidden"}>
-            <li>
-              <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
-                <span class="nav-link-inner">Visão Geral</span>
-              </a>
-            </li>
-            ${worksItems}
-            ${plannedItems}
-          </ul>
-        `;
-      } else if (plannedItems) {
-        childrenHtml = `
-          <ul class="nav-children" id="${escapeHtml(childrenId)}"${isPhilOpen ? "" : " hidden"}>
-            <li>
-              <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
-                <span class="nav-link-inner">Visão Geral &amp; @klughub</span>
-              </a>
-            </li>
-            ${plannedItems}
-          </ul>
-        `;
+  if (currentView === "author") {
+    philosophersBodyHtml = `<ul class="nav-list">${sortedPhilosophers
+      .map((p) => renderPhilosopherTreeItem(p, route))
+      .join("")}</ul>`;
+  } else {
+    const groupMap = new Map();
+    if (currentView === "nationality") {
+      for (const p of sortedPhilosophers) {
+        const key = p.nationality || "Outras";
+        if (!groupMap.has(key)) groupMap.set(key, []);
+        groupMap.get(key).push(p);
       }
+    } else {
+      for (const p of sortedPhilosophers) {
+        const themes = Array.isArray(p.themes) && p.themes.length > 0 ? p.themes : ["Geral"];
+        for (const t of themes) {
+          if (!groupMap.has(t)) groupMap.set(t, []);
+          groupMap.get(t).push(p);
+        }
+      }
+    }
 
-      return `
-        <li class="nav-tree-item">
-          <div class="nav-tree-row">
-            <button
-              type="button"
-              class="nav-chevron-btn"
-              data-toggle-phil="${escapeHtml(p.slug)}"
-              aria-expanded="${isPhilOpen}"
-              aria-controls="${escapeHtml(childrenId)}"
-              aria-label="Expandir obras de ${escapeHtml(p.name)}"
-            >${CHEVRON_SVG}</button>
-            <a href="#/filosofo/${escapeHtml(p.slug)}" class="nav-link${isPhilActive ? " active" : ""}">
-              <span class="nav-link-inner">
-                <span class="nav-dot" style="background:${escapeHtml(p.accent)}"></span>
-                <span>${escapeHtml(p.name)}</span>
-              </span>
-              ${badge}
-            </a>
-          </div>
-          ${childrenHtml}
-        </li>
-      `;
-    })
-    .join("");
+    const keys = [...groupMap.keys()].sort(comparePt);
+    if (selectedVal && !groupMap.has(selectedVal)) {
+      selectedVal = "";
+      state.sidebarFilter.value = "";
+      saveSidebarFilter();
+    }
+
+    const allLabel = currentView === "nationality" ? "Todas" : "Todos";
+    const chipLabel = currentView === "nationality" ? "Filtrar por origem" : "Filtrar por tema";
+    chipsHtml = `
+      <div class="sidebar-filter-chips" role="group" aria-label="${chipLabel}">
+        <button type="button" class="sidebar-chip" data-sidebar-filter="" aria-pressed="${selectedVal === ""}">
+          <span>${allLabel}</span><span class="sidebar-chip-count">${sortedPhilosophers.length}</span>
+        </button>
+        ${keys
+          .map(
+            (k) => `
+              <button type="button" class="sidebar-chip" data-sidebar-filter="${escapeHtml(k)}" aria-pressed="${selectedVal === k}">
+                <span>${escapeHtml(k)}</span><span class="sidebar-chip-count">${groupMap.get(k).length}</span>
+              </button>
+            `
+          )
+          .join("")}
+      </div>
+    `;
+
+    if (selectedVal) {
+      philosophersBodyHtml = `<ul class="nav-list">${groupMap
+        .get(selectedVal)
+        .map((p) => renderPhilosopherTreeItem(p, route))
+        .join("")}</ul>`;
+    } else {
+      philosophersBodyHtml = keys
+        .map((k, gi) => {
+          const list = groupMap.get(k);
+          const prefix = currentView === "theme" ? `t${gi}-` : `n${gi}-`;
+          return `
+            <div class="nav-subgroup">
+              <div class="nav-subgroup-label">
+                <span>${escapeHtml(k)}</span>
+                <span class="nav-subgroup-count">${list.length}</span>
+              </div>
+              <ul class="nav-list">${list.map((p) => renderPhilosopherTreeItem(p, route, prefix)).join("")}</ul>
+            </div>
+          `;
+        })
+        .join("");
+    }
+  }
 
   sidebar.innerHTML = `
     <button
@@ -463,7 +579,13 @@ function renderSidebar(route) {
 
     <div>
       <div class="nav-group-label">Filósofos &amp; Obras</div>
-      <ul class="nav-list">${philosophersTreeHtml}</ul>
+      <div class="sidebar-view-switch" role="group" aria-label="Visualizar autores por">
+        <button type="button" class="sidebar-view-btn" data-sidebar-view="author" aria-pressed="${currentView === "author"}">Autor</button>
+        <button type="button" class="sidebar-view-btn" data-sidebar-view="nationality" aria-pressed="${currentView === "nationality"}">Origem</button>
+        <button type="button" class="sidebar-view-btn" data-sidebar-view="theme" aria-pressed="${currentView === "theme"}">Tema</button>
+      </div>
+      ${chipsHtml}
+      ${philosophersBodyHtml}
     </div>
 
     <div class="sidebar-footer">
@@ -474,6 +596,29 @@ function renderSidebar(route) {
       </div>
     </div>
   `;
+
+  sidebar.querySelectorAll("[data-sidebar-view]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const nextView = btn.dataset.sidebarView;
+      if (!VALID_SIDEBAR_VIEWS.includes(nextView) || nextView === state.sidebarFilter.view) return;
+      const prevScroll = sidebar.scrollTop;
+      state.sidebarFilter = { view: nextView, value: "" };
+      saveSidebarFilter();
+      renderSidebar(route);
+      sidebar.scrollTop = prevScroll;
+    });
+  });
+
+  sidebar.querySelectorAll("[data-sidebar-filter]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const val = btn.dataset.sidebarFilter || "";
+      const prevScroll = sidebar.scrollTop;
+      state.sidebarFilter.value = state.sidebarFilter.value === val ? "" : val;
+      saveSidebarFilter();
+      renderSidebar(route);
+      sidebar.scrollTop = prevScroll;
+    });
+  });
 
   sidebar.querySelector("#pwa-install-btn")?.addEventListener("click", async () => {
     if (state.isAppInstalled) return;
@@ -1270,18 +1415,20 @@ async function boot() {
   window.addEventListener("codex:progress-changed", (e) => {
     const slug = e.detail?.slug;
     if (!slug) return;
-    const badge = document.querySelector(`[data-nav-prog="${CSS.escape(slug)}"]`);
-    if (!badge) return;
+    const badges = document.querySelectorAll(`[data-nav-prog="${CSS.escape(slug)}"]`);
+    if (!badges.length) return;
     const prog = getBestWorkProgress(slug);
-    if (prog && prog.percent > 0) {
-      badge.hidden = false;
-      badge.textContent = prog.percent >= 100 ? "✓" : `${prog.percent}%`;
-      badge.classList.toggle("done", prog.percent >= 100);
-    } else {
-      badge.hidden = true;
-      badge.textContent = "";
-      badge.classList.remove("done");
-    }
+    badges.forEach((badge) => {
+      if (prog && prog.percent > 0) {
+        badge.hidden = false;
+        badge.textContent = prog.percent >= 100 ? "✓" : `${prog.percent}%`;
+        badge.classList.toggle("done", prog.percent >= 100);
+      } else {
+        badge.hidden = true;
+        badge.textContent = "";
+        badge.classList.remove("done");
+      }
+    });
   });
 
   if (

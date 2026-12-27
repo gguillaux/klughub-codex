@@ -27,7 +27,16 @@
       "quoteSource": "A República (síntese didática)",
       "languageLabel": "Grego Antigo",
       "languageCode": "grc",
-      "homeSummary": "Quatro diálogos fundamentais com original politônico (Burnet / Perseus) e tradução comentada em PT-BR."
+      "homeSummary": "Quatro diálogos fundamentais com original politônico (Burnet / Perseus) e tradução comentada em PT-BR.",
+      "sortName": "Platão",
+      "nationality": "Grega",
+      "themes": [
+        "Ciência & Epistemologia",
+        "Estética & Arte",
+        "Ética & Sabedoria",
+        "Metafísica & Mente",
+        "Política & Estado"
+      ]
     },
     {
       "slug": "nietzsche",
@@ -45,7 +54,14 @@
       "quoteSource": "A Gaia Ciência, §125",
       "languageLabel": "Alemão",
       "languageCode": "de",
-      "homeSummary": "Seis obras essenciais com originais em alemão, tradução comentada e textos integrais bilíngues."
+      "homeSummary": "Seis obras essenciais com originais em alemão, tradução comentada e textos integrais bilíngues.",
+      "sortName": "Nietzsche",
+      "nationality": "Alemã",
+      "themes": [
+        "Estética & Arte",
+        "Ética & Sabedoria",
+        "Existencialismo & Vida"
+      ]
     },
     {
       "slug": "bergson",
@@ -63,7 +79,14 @@
       "quoteSource": "A Evolução Criadora (1907)",
       "languageLabel": "Francês",
       "languageCode": "fr",
-      "homeSummary": "Três obras centrais da filosofia do tempo, da memória e do cômico com originais em francês (Wikisource FR)."
+      "homeSummary": "Três obras centrais da filosofia do tempo, da memória e do cômico com originais em francês (Wikisource FR).",
+      "sortName": "Bergson",
+      "nationality": "Francesa",
+      "themes": [
+        "Estética & Arte",
+        "Existencialismo & Vida",
+        "Metafísica & Mente"
+      ]
     },
     {
       "slug": "schleiermacher",
@@ -81,7 +104,12 @@
       "quoteSource": "Hermenêutica e Crítica (1838)",
       "languageLabel": "Alemão",
       "languageCode": "de",
-      "homeSummary": "Fundador da hermenêutica moderna e da teoria da tradução: círculo hermenêutico, religião e liberdade interior."
+      "homeSummary": "Fundador da hermenêutica moderna e da teoria da tradução: círculo hermenêutico, religião e liberdade interior.",
+      "sortName": "Schleiermacher",
+      "nationality": "Alemã",
+      "themes": [
+        "Hermenêutica"
+      ]
     },
     {
       "slug": "dilthey",
@@ -99,7 +127,13 @@
       "quoteSource": "Ideias sobre uma Psicologia Descritiva e Analítica (1894)",
       "languageLabel": "Alemão",
       "languageCode": "de",
-      "homeSummary": "As Ciências do Espírito (Geisteswissenschaften), a distinção Erklären × Verstehen e a razão histórica."
+      "homeSummary": "As Ciências do Espírito (Geisteswissenschaften), a distinção Erklären × Verstehen e a razão histórica.",
+      "sortName": "Dilthey",
+      "nationality": "Alemã",
+      "themes": [
+        "Ciência & Epistemologia",
+        "Hermenêutica"
+      ]
     },
     {
       "slug": "aristoteles",
@@ -117,7 +151,14 @@
       "contentPath": "./content/filosofos/aristoteles.md",
       "accent": "#7a5c2e",
       "quote": "Todos os seres humanos desejam por natureza conhecer.",
-      "quoteSource": "Metafísica, Livro I, 980a"
+      "quoteSource": "Metafísica, Livro I, 980a",
+      "sortName": "Aristóteles",
+      "nationality": "Grega",
+      "themes": [
+        "Ética & Sabedoria",
+        "Metafísica & Mente",
+        "Política & Estado"
+      ]
     },
     {
       "slug": "spinoza",
@@ -135,7 +176,15 @@
       "contentPath": "./content/filosofos/spinoza.md",
       "accent": "#2e6b62",
       "quote": "O verdadeiro fim do Estado é, na verdade, a liberdade.",
-      "quoteSource": "Tratado Teológico-Político, Cap. XX (1670)"
+      "quoteSource": "Tratado Teológico-Político, Cap. XX (1670)",
+      "sortName": "Spinoza",
+      "nationality": "Holandesa",
+      "themes": [
+        "Ética & Sabedoria",
+        "Hermenêutica",
+        "Metafísica & Mente",
+        "Política & Estado"
+      ]
     },
     {
       "slug": "schopenhauer",
@@ -153,7 +202,15 @@
       "contentPath": "./content/filosofos/schopenhauer.md",
       "accent": "#4a4e69",
       "quote": "A vida oscila, como um pêndulo, para cá e para lá, entre a dor e o tédio.",
-      "quoteSource": "O Mundo como Vontade e Representação, Vol. I, §57 (1819)"
+      "quoteSource": "O Mundo como Vontade e Representação, Vol. I, §57 (1819)",
+      "sortName": "Schopenhauer",
+      "nationality": "Alemã",
+      "themes": [
+        "Estética & Arte",
+        "Ética & Sabedoria",
+        "Existencialismo & Vida",
+        "Metafísica & Mente"
+      ]
     },
     {
       "slug": "montaigne",
@@ -171,7 +228,14 @@
       "contentPath": "./content/filosofos/montaigne.md",
       "accent": "#8b5a2b",
       "quote": "Que sais-je? (Que sei eu?)",
-      "quoteSource": "Ensaios, Livro II, cap. XII (1580)"
+      "quoteSource": "Ensaios, Livro II, cap. XII (1580)",
+      "sortName": "Montaigne",
+      "nationality": "Francesa",
+      "themes": [
+        "Ceticismo & Crítica",
+        "Ética & Sabedoria",
+        "Existencialismo & Vida"
+      ]
     },
     {
       "slug": "descartes",
@@ -189,7 +253,14 @@
       "contentPath": "./content/filosofos/descartes.md",
       "accent": "#2c5d63",
       "quote": "Je pense, donc je suis. (Penso, logo existo.)",
-      "quoteSource": "Discurso do Método, Parte IV (1637)"
+      "quoteSource": "Discurso do Método, Parte IV (1637)",
+      "sortName": "Descartes",
+      "nationality": "Francesa",
+      "themes": [
+        "Ciência & Epistemologia",
+        "Ética & Sabedoria",
+        "Metafísica & Mente"
+      ]
     },
     {
       "slug": "hobbes",
@@ -207,7 +278,12 @@
       "contentPath": "./content/filosofos/hobbes.md",
       "accent": "#5c4742",
       "quote": "O homem é o lobo do homem.",
-      "quoteSource": "De Cive, Epístola Dedicatória (1642)"
+      "quoteSource": "De Cive, Epístola Dedicatória (1642)",
+      "sortName": "Hobbes",
+      "nationality": "Britânica",
+      "themes": [
+        "Política & Estado"
+      ]
     },
     {
       "slug": "locke",
@@ -225,7 +301,13 @@
       "contentPath": "./content/filosofos/locke.md",
       "accent": "#2e6b8a",
       "quote": "Onde não há lei, não há liberdade.",
-      "quoteSource": "Segundo Tratado sobre o Governo Civil, §57 (1689)"
+      "quoteSource": "Segundo Tratado sobre o Governo Civil, §57 (1689)",
+      "sortName": "Locke",
+      "nationality": "Britânica",
+      "themes": [
+        "Ciência & Epistemologia",
+        "Política & Estado"
+      ]
     },
     {
       "slug": "hume",
@@ -243,7 +325,14 @@
       "contentPath": "./content/filosofos/hume.md",
       "accent": "#7d4e57",
       "quote": "A razão é, e só deve ser, escrava das paixões.",
-      "quoteSource": "Tratado da Natureza Humana, Livro II, III, 3 (1739)"
+      "quoteSource": "Tratado da Natureza Humana, Livro II, III, 3 (1739)",
+      "sortName": "Hume",
+      "nationality": "Britânica",
+      "themes": [
+        "Ceticismo & Crítica",
+        "Ciência & Epistemologia",
+        "Ética & Sabedoria"
+      ]
     },
     {
       "slug": "maquiavel",
@@ -261,7 +350,12 @@
       "contentPath": "./content/filosofos/maquiavel.md",
       "accent": "#8f2d2d",
       "quote": "É mais seguro ser temido do que amado, quando se tem de faltar a uma das duas coisas.",
-      "quoteSource": "O Príncipe, Cap. XVII (1513)"
+      "quoteSource": "O Príncipe, Cap. XVII (1513)",
+      "sortName": "Maquiavel",
+      "nationality": "Italiana",
+      "themes": [
+        "Política & Estado"
+      ]
     },
     {
       "slug": "galileu",
@@ -290,7 +384,12 @@
       "contentPath": "./content/filosofos/galileu.md",
       "accent": "#2a5c8a",
       "quote": "O livro da natureza está escrito em linguagem matemática.",
-      "quoteSource": "O Ensaiador (1623)"
+      "quoteSource": "O Ensaiador (1623)",
+      "sortName": "Galilei",
+      "nationality": "Italiana",
+      "themes": [
+        "Ciência & Epistemologia"
+      ]
     }
   ],
   "works": [
