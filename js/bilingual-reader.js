@@ -186,9 +186,14 @@ export async function renderBilingualReader(container, work, initialSectionId = 
       <div class="bilingual-section-head">
         <div class="section-head-row">
           <span class="work-card-steph">${escapeHtml(refPrefix + sec.stephanus)}</span>
-          <button type="button" class="copy-link-btn" data-copy-link title="Copiar link direto para esta passagem">
-            Copiar link
-          </button>
+          <div style="display:inline-flex; gap:0.4rem; flex-wrap:wrap;">
+            <button type="button" class="copy-link-btn" data-copy-link title="Copiar link direto para esta passagem">
+              Copiar link
+            </button>
+            <button type="button" class="print-btn" data-print-bilingual title="Imprimir ou salvar esta passagem em PDF">
+              Imprimir / PDF
+            </button>
+          </div>
         </div>
         <h2>${escapeHtml(sec.title)}</h2>
         <p>${escapeHtml(sec.summary)}</p>
@@ -286,6 +291,10 @@ export async function renderBilingualReader(container, work, initialSectionId = 
         <button type="button" class="btn btn-primary" data-nav="next" ${activeSectionIdx >= data.sections.length - 1 ? "disabled" : ""}>Próxima passagem →</button>
       </div>
     `;
+
+    stage.querySelector("[data-print-bilingual]")?.addEventListener("click", () => {
+      window.print();
+    });
 
     stage.querySelector("[data-copy-link]")?.addEventListener("click", async (e) => {
       const btn = e.currentTarget;

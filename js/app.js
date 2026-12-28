@@ -741,6 +741,7 @@ function appendFooter(view) {
       <a href="${escapeHtml(state.catalog.site.channelUrl)}" target="_blank" rel="noopener noreferrer">YouTube @klughub</a>
       <a href="${escapeHtml(state.catalog.site.repoUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a>
       <a href="#/sobre">Fontes &amp; IA</a>
+      <a href="#/trilhas">Trilhas</a>
       <a href="#/estatisticas">Estatísticas</a>
       <a href="#/glossario">Glossário</a>
     </div>
@@ -936,7 +937,8 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
       if (seq !== state.renderSeq) return;
       const parsed = parseMarkdown(md);
       const cleanHtml = parsed.html.replace(/^\s*<h1[^>]*>.*?<\/h1>\s*/i, "");
-      panel.innerHTML = `<article class="prose">${cleanHtml}</article><div id="work-quiz-mount"></div>${buildKlughubVideosHtml(work)}${buildSeqNavHtml(work)}`;
+      panel.innerHTML = `<div class="study-actions"><button type="button" class="print-btn" data-print-study title="Imprimir ou salvar este artigo em PDF">Imprimir / PDF</button></div><article class="prose">${cleanHtml}</article><div id="work-quiz-mount"></div>${buildKlughubVideosHtml(work)}${buildSeqNavHtml(work)}`;
+      panel.querySelector("[data-print-study]")?.addEventListener("click", () => window.print());
       mountAllDiagramSlots(panel);
       attachDiagramTracking(panel, { dwellMs: 800, threshold: 0.35 });
       renderWorkQuiz(panel.querySelector("#work-quiz-mount"), work.slug, state.quizzes);
@@ -1257,7 +1259,7 @@ async function boot() {
     state.quizzes = quizzes;
     state.trails = trails;
 
-    initSearch({ catalog, glossary });
+    initSearch({ catalog, glossary, trails });
     trackSiteVisit();
     initSelectionShare(() => {
       const base = state.activeShareContext || {};

@@ -425,14 +425,35 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 5`, "5 trilhas");
     assert(true, "Rota #/trilhas renderiza as 5 trilhas guiadas de estudo", failures);
 
-    // 8b. Regressão dos 6 diálogos de Platão (ex.: Parmênides Estudo + Diagrama + Leitura Bilíngue)
+    // 8a. Todos os 28 diagramas em #/diagramas exibem SVG no estado inicial
+    await cdp.eval(`location.hash = '#/diagramas'`);
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 28`, "28 diagramas");
+    const diagStats = await cdp.eval(`({
+      cards: document.querySelectorAll('.diagram-card').length,
+      svgs: document.querySelectorAll('.diagram-card svg').length
+    })`);
+    assert(diagStats.cards === 28 && diagStats.svgs === 28, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+
+    // 8b. Regressão dos 6 diálogos de Platão (ex.: Parmênides Estudo + Quiz + Print + Diagrama + Leitura Bilíngue)
     await cdp.eval(`location.hash = '#/obra/parmenides'`);
-    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="plato-parmenides"] .diagram-card')`, "Parmênides Estudo");
-    assert(true, "Parmênides (Platão) carrega artigo .prose e diagrama plato-parmenides sem erro", failures);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="plato-parmenides"] .diagram-card') && document.querySelector('[data-print-study]')`, "Parmênides Estudo");
+    assert(true, "Parmênides (Platão) carrega artigo .prose, botão Imprimir / PDF e diagrama plato-parmenides", failures);
+
+    // Testa clique real na alternativa correta da pergunta 1 do quiz de Parmênides
+    const quizzesJson = JSON.parse(fs.readFileSync(path.join(ROOT, "data/quizzes.json"), "utf8"));
+    const parmCorrect = quizzesJson.works.parmenides[0].correctIndex;
+    await cdp.eval(`document.querySelector('.quiz-option[data-qi="0"][data-oi="${parmCorrect}"]').click()`);
+    await waitFor(cdp, `document.querySelector('.quiz-option.correct') && document.querySelector('.quiz-score').innerText.includes('1 / 3')`, "Quiz Parmênides acerto");
+    assert(true, "Quiz de Parmênides contabiliza acerto corretamente (1 / 3)", failures);
 
     await cdp.eval(`location.hash = '#/obra/parmenides/leitura'`);
-    await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .pair-row').length > 0`, "Parmênides Bilíngue");
-    assert(true, "Parmênides (Platão) renderiza pares bilíngues (.pair-row) em grego + PT-BR", failures);
+    await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .pair-row').length > 0 && document.querySelector('[data-print-bilingual]')`, "Parmênides Bilíngue");
+    const parmBi = await cdp.eval(`({
+      hasGreekLabel: document.querySelector('.bilingual-banner').innerText.includes('Grego Antigo + PT-BR'),
+      hasPerseus: Boolean(document.querySelector('.bilingual-banner a[href*="perseus"]')),
+      hasPrint: Boolean(document.querySelector('[data-print-bilingual]'))
+    })`);
+    assert(parmBi.hasGreekLabel && parmBi.hasPerseus && parmBi.hasPrint, "Parmênides (Platão) bilíngue exibe Grego Antigo + PT-BR, link Perseus e Imprimir / PDF", failures);
 
     await cdp.eval(`location.hash = '#/obra/parmenides/integral'`);
     await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .source-para-bilingual').length > 0 && document.querySelector('#work-tab-panel [data-lang="both"]')`, "Parmênides Integral Bilíngue");
@@ -448,6 +469,14 @@ async function main() {
     })()`);
     await waitFor(cdp, `document.querySelector('#search-results').innerText.includes('O Ensaiador')`, "Resultado busca Ensaiador");
     assert(true, "Busca global encontra 'O Ensaiador'", failures);
+
+    await cdp.eval(`(() => {
+      const inp = document.querySelector('#search-modal-input');
+      inp.value = 'trilha';
+      inp.dispatchEvent(new Event('input', { bubbles: true }));
+    })()`);
+    await waitFor(cdp, `document.querySelector('#search-results').textContent.includes('Comece por Aqui') && document.querySelector('#search-results .search-result-kind').textContent.trim() === 'Trilha'`, "Resultado busca trilha");
+    assert(true, "Busca global indexa e encontra as Trilhas de Estudo", failures);
 
     // 10. Erros de runtime / HTTP local
     assert(runtimeErrors.length === 0, `Zero exceções/erros JS de console (${runtimeErrors.length})`, failures);

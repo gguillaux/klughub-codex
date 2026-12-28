@@ -1525,7 +1525,7 @@
           "Medicina e carpintaria.",
           "Riqueza e coragem militar."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "Diferente das artes técnicas especializadas, [[aidos-dike|aidós e díke]] precisam pertencer a todos os cidadãos para que a pólis seja viável."
       },
       {
@@ -1536,7 +1536,7 @@
           "Porque Sócrates quer ensinar o jovem gratuitamente.",
           "Porque Hipócrates não sabia ler grego."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "Ao contrário da comida do corpo, os ensinamentos da [[sofistica|sofística]] não podem ser examinados fora da alma antes de serem absorvidos."
       },
       {
@@ -1547,7 +1547,7 @@
           "Ensinar a arte da guerra.",
           "Decorar poemas de Simônides."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "A ciência da medição dissolve a aparência enganosa e conduz à serenidade da alma."
       }
     ],
@@ -1560,7 +1560,7 @@
           "Corpo vs. alma.",
           "Poesia épica vs. tragédia."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "O debate [[physis-nomos|phýsis × nómos]] opõe o convencionalismo radical de Hermógenes ao naturalismo mimético de Crátilo."
       },
       {
@@ -1571,7 +1571,7 @@
           "Todos os nomes vêm do egípcio.",
           "Não existe diferença entre nome e objeto."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "Toda representação ([[mimesis|mímesis]]) requer alguma distância ou convenção em relação ao referente."
       },
       {
@@ -1582,7 +1582,7 @@
           "Porque Homero proibiu falar do devir.",
           "Porque as letras gregas não representam sons líquidos."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "A estabilidade das [[eidos|Formas]] é condição para que haja ciência verdadeira e linguagem com sentido."
       }
     ],
@@ -1595,7 +1595,7 @@
           "Que Zenão não sabia matemática.",
           "Que o espaço é feito de triângulos."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "O [[terceiro-homem|Terceiro Homem]] expõe o risco de auto-predicação e exige repensar o modo de existência das Formas."
       },
       {
@@ -1606,7 +1606,7 @@
           "Para provar que o céu é finito.",
           "Para explicar o eclipse solar."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "A metáfora da vela expõe os paradoxos de conceber a [[methexis|participação]] como presença espacial."
       },
       {
@@ -1617,7 +1617,7 @@
           "O primeiro dia da criação cósmica.",
           "Um sinônimo de doxa."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "O instante situa-se entre estados opostos sem pertencer a nenhum intervalo temporal."
       }
     ],
@@ -1630,7 +1630,7 @@
           "Conhecimento é opinião verdadeira com lógos.",
           "Nenhuma: todas são refutadas e o diálogo fecha em aporia."
         ],
-        "answer": 3,
+        "correctIndex": 3,
         "explanation": "O *Teeteto* encerra em [[aporia|aporia]] fecunda, deixando o problema aberto para investigações posteriores."
       },
       {
@@ -1641,7 +1641,7 @@
           "Recorrendo à autoridade dos poetas.",
           "Defendendo que todos pensam igual."
         ],
-        "answer": 0,
+        "correctIndex": 0,
         "explanation": "A refutação da tese [[homo-mensura|homo mensura]] é um clássico argumento de autorrefutação pragmática."
       },
       {
@@ -1652,7 +1652,7 @@
           "A alma imortal das estrelas.",
           "A moeda ateniense."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "O bloco de cera de Mnemósine inaugura a analogia clássica da memória humana como superfície impressa."
       }
     ],
@@ -1665,7 +1665,7 @@
           "O movimento aleatório da matéria sem causa.",
           "O intervalo entre dois relâmpagos."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "O [[demiurgo|Demiurgo]] cria o tempo junto com o céu como imagem numérica da eternidade indivisível."
       },
       {
@@ -1676,7 +1676,7 @@
           "Definir o nome verdadeiro dos deuses.",
           "Medir os ciclos eleitorais de Atenas."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "A [[chora|Chóra]] media a passagem do modelo inteligível à manifestação física."
       },
       {
@@ -1687,7 +1687,7 @@
           "Terra e Ar.",
           "Ar e Cosmos."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "Entre os [[solidos-platonicos|Sólidos Platônicos]], o tetraedro é o fogo (agudo e móvel) e o cubo é a terra (mais estável)."
       }
     ],
@@ -1700,7 +1700,7 @@
           "Provar que a Terra é plana.",
           "Descrever a vida após a morte."
         ],
-        "answer": 1,
+        "correctIndex": 1,
         "explanation": "A oposição entre Atenas (moderação e justiça) e Atlântida (riqueza e hýbris) dramatiza os temas de *A República*."
       },
       {
@@ -1711,7 +1711,7 @@
           "Posídon.",
           "Prometeu."
         ],
-        "answer": 2,
+        "correctIndex": 2,
         "explanation": "Posídon esculpiu a cidadela concêntrica da Atlântida para proteger Clito (113d–e)."
       },
       {
@@ -1722,7 +1722,7 @@
           "De forma interrompida, no exato instante em que Zeus reúne os deuses e começa a falar.",
           "Com uma oração a Pã."
         ],
-        "answer": 2,
+        "correctIndex": 2,
         "explanation": "O diálogo para subitamente em 'e, tendo-os reunido, falou—', tornando-se um dos cortes mais célebres da Antiguidade."
       }
     ],

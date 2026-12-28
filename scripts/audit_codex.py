@@ -262,10 +262,61 @@ def main() -> int:
                 if st.get("slug") not in work_slugs:
                     q_issues.append(f"Trilha '{tr.get('id')}': slug inválido '{st.get('slug')}'")
 
+    # Quizzes schema check
+    qz_path = ROOT / "data" / "quizzes.json"
+    if not qz_path.exists():
+        q_issues.append("data/quizzes.json ausente")
+    else:
+        qz_data = json.loads(qz_path.read_text(encoding="utf-8"))
+        for q_slug, q_list in qz_data.get("works", {}).items():
+            for qi, q_item in enumerate(q_list):
+                if "answer" in q_item:
+                    q_issues.append(f"Quiz {q_slug}[{qi}]: usa chave obsoleta 'answer' em vez de 'correctIndex'")
+                opts = q_item.get("options")
+                ci = q_item.get("correctIndex")
+                if not (q_item.get("question") or "").strip():
+                    q_issues.append(f"Quiz {q_slug}[{qi}]: question vazia")
+                if not isinstance(opts, list) or len(opts) < 2:
+                    q_issues.append(f"Quiz {q_slug}[{qi}]: options inválida")
+                elif not isinstance(ci, int) or not (0 <= ci < len(opts)):
+                    q_issues.append(f"Quiz {q_slug}[{qi}]: correctIndex inválido ({ci!r})")
+                if not (q_item.get("explanation") or "").strip():
+                    q_issues.append(f"Quiz {q_slug}[{qi}]: explanation vazia")
+
+    # Bilingual metadata check
+    req_bi_keys = ("originalLang", "originalLangName", "originalSourceLabel", "originalSourceUrl", "originalLicense")
+    for w in cat["works"]:
+        bp = ROOT / w["bilingualPath"]
+        if bp.exists():
+            bd = json.loads(bp.read_text(encoding="utf-8"))
+            miss = [k for k in req_bi_keys if not (bd.get(k) or "").strip()]
+            if miss:
+                q_issues.append(f"Bilíngue {w['slug']}: metadados ausentes {miss}")
+
+    # Raw HTML tags check in sources and translations
+    html_tag_re = re.compile(r"</?(?:i|b|em|strong|sup|sub|p|br|span|div)(?:\s*/?>|\s+[a-z][a-z0-9-]*=)", re.I)
+    for folder in ("sources", "translations"):
+        for fp in sorted((ROOT / "data" / folder).glob("*.json")):
+            fd = json.loads(fp.read_text(encoding="utf-8"))
+            for sec in fd.get("sections", []):
+                for pi, para in enumerate(sec.get("paragraphs", [])):
+                    m = html_tag_re.search(para)
+                    if m:
+                        q_issues.append(f"HTML cru '{m.group(0)}' em data/{folder}/{fp.name} ({sec['id']}[{pi}])")
+
+    # SVG url(#id) integrity check in js/visuals/*.js
+    for vp in sorted((ROOT / "js" / "visuals").glob("*.js")):
+        vtxt = vp.read_text(encoding="utf-8")
+        refs = set(re.findall(r"url\(#([A-Za-z0-9_-]+)\)", vtxt))
+        defs = set(re.findall(r'id=["\']([A-Za-z0-9_-]+)["\']', vtxt))
+        missing_defs = sorted(refs - defs)
+        if missing_defs:
+            q_issues.append(f"SVG url(#id) sem definição em {vp.relative_to(ROOT)}: {missing_defs}")
+
     if q_issues:
         errors.append(f"Qualidade [8/8] ({len(q_issues)} problema(s)):\n  " + "\n  ".join(q_issues[:40]))
     else:
-        print(f"✓ [8/8] Zero links de glossário quebrados, zero defeitos por parágrafo e {trails_count} trilhas válidas")
+        print(f"✓ [8/8] Zero links de glossário quebrados, zero defeitos por parágrafo, {trails_count} trilhas, quizzes/bilíngues/HTML/SVG 100% íntegros")
 
     if warnings:
         print("\nAvisos:")

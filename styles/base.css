@@ -163,6 +163,12 @@ mark {
   transition: width 80ms linear;
 }
 
+.study-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.75rem;
+}
+
 /* Modo Impressão / Salvar em PDF */
 @media print {
   @page {
@@ -193,6 +199,7 @@ mark {
   .share-inline-btn,
   .suggest-fix-btn,
   .print-btn,
+  .study-actions,
   .btn-bookmark,
   .work-seq-nav,
   .site-footer,

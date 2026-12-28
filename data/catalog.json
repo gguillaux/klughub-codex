@@ -468,7 +468,8 @@
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Apologia de Sócrates",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "structureLabel": "3 Discursos"
     },
     {
       "slug": "o-banquete",
@@ -544,7 +545,8 @@
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão O Banquete",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "structureLabel": "7 Discursos"
     },
     {
       "slug": "fedro",
@@ -621,7 +623,8 @@
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Fedro",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "structureLabel": "3 Discursos + Dialética"
     },
     {
       "slug": "a-republica",
@@ -723,7 +726,8 @@
       "originalTextLabel": "Texto grego (GitHub)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão A República",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "structureLabel": "10 Livros"
     },
     {
       "slug": "protagoras",
@@ -1188,7 +1192,7 @@
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/7206",
       "originalTextUrl": "https://www.gutenberg.org/ebooks/7206",
       "originalTextLabel": "Original em Alemão (#7206)",
-      "wordCountEn": 41998,
+      "wordCountEn": 41991,
       "accent": "#9e3b2e",
       "youtubeVideos": [
         {
@@ -1584,7 +1588,7 @@
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/7202",
       "originalTextUrl": "https://www.gutenberg.org/ebooks/7202",
       "originalTextLabel": "Original em Alemão (#7202)",
-      "wordCountEn": 30106,
+      "wordCountEn": 30085,
       "accent": "#9c6615",
       "youtubeVideos": [],
       "channelSearchQuery": "Nietzsche Ecce Homo",
@@ -2189,7 +2193,7 @@
       "sourceBadge": "Zeno.org (DE)",
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Dilthey,+Wilhelm/Der+Aufbau+der+geschichtlichen+Welt+in+den+Geisteswissenschaften",
       "originalTextLabel": "Original em Alemão (Zeno.org)",
-      "wordCountEn": 20630,
+      "wordCountEn": 20626,
       "accent": "#667048",
       "youtubeVideos": [],
       "channelSearchQuery": "Dilthey Mundo Histórico",
@@ -2261,7 +2265,8 @@
       "originalTextLabel": "Texto grego (Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Aristóteles Ética a Nicômaco",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "structureLabel": "10 Livros"
     },
     {
       "slug": "politica-aristoteles",
@@ -2329,7 +2334,8 @@
       "originalTextLabel": "Texto grego (Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Aristóteles Política",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "structureLabel": "8 Livros"
     },
     {
       "slug": "etica-spinoza",
@@ -2612,7 +2618,7 @@
       "gutenbergId": 47406,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/47406",
       "sourceBadge": "Gutenberg #47406 (DE)",
-      "wordCountEn": 66921,
+      "wordCountEn": 66920,
       "accent": "#5f6482",
       "authorName": "Arthur Schopenhauer",
       "originalTextUrl": "https://www.gutenberg.org/ebooks/47406",

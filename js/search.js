@@ -32,7 +32,7 @@ function extractCenteredSnippet(rawText, query) {
   return `${start > 0 ? "…" : ""}${clean.slice(start, end)}${end < clean.length ? "…" : ""}`;
 }
 
-export function initSearch({ catalog, glossary }) {
+export function initSearch({ catalog, glossary, trails }) {
   const dialog = document.getElementById("search-dialog");
   const openBtn = document.getElementById("search-open-btn");
   const input = document.getElementById("search-modal-input");
@@ -86,6 +86,20 @@ export function initSearch({ catalog, glossary }) {
         },
       }))
     ),
+    ...((trails?.trails || []).map((tr) => ({
+      kind: "Trilha",
+      title: tr.title,
+      snippet: tr.subtitle || tr.description || "",
+      tokens: normalize(`trilha roteiro guia estudo ${tr.title} ${tr.subtitle || ""} ${tr.description || ""} ${tr.level || ""}`),
+      action: () => navigate("#/trilhas"),
+    }))),
+    {
+      kind: "Página",
+      title: "Estatísticas do Codex",
+      snippet: "Acessos, obras, autores e diagramas mais estudados.",
+      tokens: normalize("estatisticas acessos metricas ranking obras populares autores diagramas"),
+      action: () => navigate("#/estatisticas"),
+    },
     ...DIAGRAM_CATALOG.map((d) => ({
       kind: "Diagrama",
       title: d.title,
