@@ -38,6 +38,36 @@
           "note": "Em direta oposição ao absolutismo hobbesiano, a lei é condição do [[consentimento-politico|governo limitado]]."
         }
       ]
+    },
+    {
+      "id": "definicao-de-poder-politico",
+      "title": "Definição de Poder Político e Bem Público",
+      "stephanus": "Cap. I, §3",
+      "summary": "Locke define o poder político como faculdade reguladora voltada exclusivamente à preservação do bem comum.",
+      "pairs": [
+        {
+          "stephanus": "Cap. I, §3",
+          "speaker": "John Locke",
+          "original": "POLITICAL POWER, then, I take to be a RIGHT of making laws with penalties of death, and consequently all less penalties, for the regulating and preserving of property",
+          "pt": "Por poder político, portanto, entendo o direito de fazer leis com penas de morte — e, consequentemente, todas as penas menores — para regular e preservar a propriedade.",
+          "note": "No vocabulário lockeano, *property* abrange o conjunto dos [[direitos-naturais|direitos naturais]]: vida, liberdade e bens."
+        }
+      ]
+    },
+    {
+      "id": "consentimento-e-sociedade-civil",
+      "title": "Consentimento Individual como Origem da Sociedade Política",
+      "stephanus": "Cap. II, §15",
+      "summary": "Ninguém é súdito de uma comunidade política sem seu próprio consentimento.",
+      "pairs": [
+        {
+          "stephanus": "Cap. II, §15",
+          "speaker": "John Locke",
+          "original": "But I moreover affirm, that all men are naturally in that state, and remain so, till by their own consents they make themselves members of some politic society",
+          "pt": "Afirmo, além disso, que todos os homens estão naturalmente nesse estado, e nele permanecem até que, por seus próprios consentimentos, se tornem membros de alguma sociedade política.",
+          "note": "Formulação clássica do [[consentimento-politico|consentimento político]] como única fonte legítima do governo."
+        }
+      ]
     }
   ]
 }

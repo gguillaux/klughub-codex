@@ -23,6 +23,51 @@
           "note": "Início do célebre experimento da [[relatividade-galilaica|relatividade galilaica]] no debate contra o [[argumento-de-autoridade|argumento de autoridade]]."
         }
       ]
+    },
+    {
+      "id": "critica-ipse-dixit",
+      "title": "A Crítica ao Puro Ipse Dixit Aristotélico",
+      "stephanus": "Giornata seconda",
+      "summary": "Sagredo ironiza o adversário que opõe apenas citações à experiência direta.",
+      "pairs": [
+        {
+          "stephanus": "Jornada II",
+          "speaker": "Sagredo",
+          "original": "il quale contro a così sensata esperienza non produsse altre esperienze o ragioni d’Aristotile, ma la sola autorità ed il puro Ipse dixit.",
+          "pt": "o qual, contra uma experiência tão sensata, não produziu outras experiências ou razões de Aristóteles, mas apenas a autoridade e o puro Ipse dixit.",
+          "note": "A sátira direta ao [[argumento-de-autoridade|argumento de autoridade]] escolástico em favor da prova empírica."
+        }
+      ]
+    },
+    {
+      "id": "dominio-dos-dois-sistemas",
+      "title": "Conhecer Ambos os Sistemas Antes de Julgar",
+      "stephanus": "Giornata seconda",
+      "summary": "Galileu exige simetria intelectual entre copernicanos e peripatéticos.",
+      "pairs": [
+        {
+          "stephanus": "Jornada II",
+          "speaker": "Sagredo",
+          "original": "parv’egli che ’l signor Salviati possegga e sappia esplicare le ragioni tolemaiche e aristoteliche? credete voi che nissuno peripatetico sia altrettanto posseditore delle dimostrazioni copernicane?",
+          "pt": "parece-vos que o senhor Salviati possui e sabe explicar as razões ptolomaicas e aristotélicas? Credes vós que algum peripatético seja igualmente senhor das demonstrações copernicanas?",
+          "note": "Defesa do rigor dialógico no confronto pelo [[heliocentrismo|heliocentrismo]]."
+        }
+      ]
+    },
+    {
+      "id": "exame-do-movimento-terrestre",
+      "title": "Geometria e Objeções Contra o Movimento Anual",
+      "stephanus": "Giornata seconda",
+      "summary": "Simplício levanta a objeção da roda de carro contra a órbita e a rotação da Terra.",
+      "pairs": [
+        {
+          "stephanus": "Jornada II",
+          "speaker": "Simplício",
+          "original": "facendo che la Terra si muova del moto annuo e del diurno in quella guisa che la ruota del carro si muove sopra il cerchio della Terra ed in se stessa",
+          "pt": "fazendo com que a Terra se mova com o movimento anual e o diurno da mesma maneira que a roda do carro se move sobre o círculo da Terra e em torno de si mesma",
+          "note": "Ilustra como o *Diálogo* discute objeções geométricas concretas dentro do [[metodo-experimental|método experimental]]."
+        }
+      ]
     }
   ]
 }

@@ -338,6 +338,13 @@ async function main() {
     assert(homeInfo.text.includes(String(totalWorks)) && homeInfo.text.includes(String(activePhils)), `Home exibe ${activePhils} filósofos e ${totalWorks} obras`, failures);
     assert(homeInfo.views === 3, "Sidebar possui os 3 botões de filtro (Autor/Origem/Tema)", failures);
 
+    // 1b. Filtro Home Integral Bilíngue
+    await cdp.eval(`document.querySelector('[data-home-filter="full"]').click()`);
+    await waitFor(cdp, `document.querySelector('[data-home-filter="full"]').getAttribute('aria-pressed') === 'true'`, "Filtro Home full");
+    const fullCardsCount = await cdp.eval(`document.querySelectorAll('#home-catalog-mount .work-card').length`);
+    assert(fullCardsCount === catalog.works.filter((w) => w.hasFullTranslation).length, `Filtro Home Integral Bilíngue exibe exatamente ${fullCardsCount} obras`, failures);
+    await cdp.eval(`document.querySelector('[data-home-filter="all"]').click()`);
+
     // 2. Sidebar 3-view filter
     await cdp.eval(`document.querySelector('#sidebar [data-sidebar-view="nationality"]').click()`);
     await waitFor(cdp, `document.querySelector('#sidebar').innerText.includes('Britânica')`, "Sidebar Origem");
@@ -358,17 +365,17 @@ async function main() {
     const galText = await cdp.eval(`document.querySelector('#app-view').innerText`);
     assert(galText.includes("O Mensageiro das Estrelas") && galText.includes("Diálogo sobre os Dois Máximos Sistemas") && galText.includes("O Ensaiador"), "Perfil de Galileu lista as 3 obras ativas", failures);
 
-    // 4. Obra O Ensaiador (Estudo + Diagrama + Quiz + YouTube @klughub)
+    // 4. Obra O Ensaiador (Estudo + Diagrama SVG + Quiz + YouTube @klughub)
     await cdp.eval(`location.hash = '#/obra/o-ensaiador'`);
-    await waitFor(cdp, `document.querySelector('.klughub-watch-card') && document.querySelector('#work-quiz-mount') && document.querySelector('.diagram-slot[data-diagram="galileo-method"] .diagram-card')`, "Obra O Ensaiador");
+    await waitFor(cdp, `document.querySelector('.klughub-watch-card') && document.querySelector('#work-quiz-mount') && document.querySelector('.diagram-slot[data-diagram="galileo-method"] .diagram-card svg')`, "Obra O Ensaiador");
     const ensInfo = await cdp.eval(`({
       hasYt: Boolean(document.querySelector('.klughub-watch-card a[href*="S8ZeO-DaNiw"]')),
       hasQuiz: document.querySelector('#work-quiz-mount').innerText.length > 30,
-      hasDiag: Boolean(document.querySelector('.diagram-slot[data-diagram="galileo-method"] .diagram-card'))
+      hasDiag: Boolean(document.querySelector('.diagram-slot[data-diagram="galileo-method"] .diagram-card svg'))
     })`);
     assert(ensInfo.hasYt, "O Ensaiador exibe card @klughub com vídeo real S8ZeO-DaNiw", failures);
     assert(ensInfo.hasQuiz, "O Ensaiador monta o quiz interativo", failures);
-    assert(ensInfo.hasDiag, "O Ensaiador renderiza o diagrama galileo-method", failures);
+    assert(ensInfo.hasDiag, "O Ensaiador renderiza o diagrama SVG interativo galileo-method", failures);
 
     // 5. O Ensaiador Leitura Bilíngue + Corrigir ↗
     await cdp.eval(`location.hash = '#/obra/o-ensaiador/leitura'`);
@@ -385,6 +392,15 @@ async function main() {
     const l2Opts = await cdp.eval(`document.querySelectorAll('#app-view select option').length`);
     const hasHud = await cdp.eval(`Boolean(document.querySelector('[data-role="reading-hud"]'))`);
     assert(l2Opts >= l2Count && hasHud, `Ensaios Livro II exibe ${l2Opts} capítulos no seletor e barra de progresso`, failures);
+
+    // 6b. Paginação incremental na Apologia de Raymond Sebond (437p)
+    await cdp.eval(`location.hash = '#/obra/ensaios-livro-2/integral/cap-12'`);
+    await waitFor(cdp, `document.querySelector('[data-load-more]')`, "Paginação Apologia");
+    const beforeP = await cdp.eval(`document.querySelectorAll('[data-role="source-para-list"] [data-item-idx]').length`);
+    await cdp.eval(`document.querySelector('[data-load-more]').click()`);
+    await waitFor(cdp, `document.querySelectorAll('[data-role="source-para-list"] [data-item-idx]').length > ${beforeP}`, "Expandir mais parágrafos");
+    const afterP = await cdp.eval(`document.querySelectorAll('[data-role="source-para-list"] [data-item-idx]').length`);
+    assert(beforeP === 100 && afterP === 200, `Paginação incremental expande Apologia de ${beforeP} → ${afterP} parágrafos`, failures);
 
     // 7. Assim Falou Zaratustra vídeos @klughub
     await cdp.eval(`location.hash = '#/obra/assim-falou-zaratustra'`);

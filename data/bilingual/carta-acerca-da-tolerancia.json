@@ -23,6 +23,51 @@
           "note": "Base da [[tolerancia-civil|tolerância civil]] moderna — em sintonia direta com o *TTP* de Spinoza."
         }
       ]
+    },
+    {
+      "id": "limites-do-magistrado",
+      "title": "Os Limites da Jurisdição do Magistrado Civil",
+      "stephanus": "Parte I",
+      "summary": "O poder civil cuida apenas de bens terrenos, nunca da salvação das almas.",
+      "pairs": [
+        {
+          "stephanus": "Parte I",
+          "speaker": "John Locke",
+          "original": "Now that the whole jurisdiction of the magistrate reaches only to these civil concernments, and that all civil power, right and dominion, is bounded and confined to the only care of promoting these things; and that it neither can nor ought in any manner to be extended to the salvation of souls",
+          "pt": "Ora, toda a jurisdição do magistrado alcança apenas esses interesses civis, e todo poder, direito e domínio civil está limitado e confinado ao cuidado exclusivo de promovê-los; e não pode nem deve, de modo algum, estender-se à salvação das almas.",
+          "note": "Pedra angular da [[tolerancia-civil|tolerância civil]]: separar o domínio do Estado da consciência religiosa protege ambos."
+        }
+      ]
+    },
+    {
+      "id": "ninguem-e-salvo-a-forca",
+      "title": "Ninguém Pode Ser Forçado a Salvar-se",
+      "stephanus": "Parte II",
+      "summary": "A coerção externa só produz hipocrisia, jamais crença genuína.",
+      "pairs": [
+        {
+          "stephanus": "Parte II",
+          "speaker": "John Locke",
+          "original": "men cannot be forced to be saved whether they will or no. And therefore, when all is done, they must be left to their own consciences.",
+          "pt": "os homens não podem ser forçados a se salvar, queiram ou não. E, portanto, no fim das contas, devem ser deixados às suas próprias consciências.",
+          "note": "A fé depende de persuasão interior; o uso da espada é conceitualmente incompatível com a conversão verdadeira."
+        }
+      ]
+    },
+    {
+      "id": "extensao-da-tolerancia",
+      "title": "Até Onde Se Estende o Dever de Tolerância",
+      "stephanus": "Parte II",
+      "summary": "A pergunta normativa que estrutura toda a segunda metade da Carta.",
+      "pairs": [
+        {
+          "stephanus": "Parte II",
+          "speaker": "John Locke",
+          "original": "These things being thus determined, let us inquire, in the next place: How far the duty of toleration extends, and what is required from everyone by it?",
+          "pt": "Determinadas assim essas coisas, investiguemos em seguida: até onde se estende o dever de tolerância e o que dele se exige de cada um?",
+          "note": "Prepara o debate sobre a convivência pluralista e o [[consentimento-politico|consentimento político]] em sociedades diversas."
+        }
+      ]
     }
   ]
 }

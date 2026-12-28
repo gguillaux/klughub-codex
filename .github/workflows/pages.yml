@@ -24,6 +24,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Audit Codex integrity
+        run: python3 -B scripts/audit_codex.py
+
       - name: Prepare static site artifact
         run: |
           rm -rf _site

@@ -23,6 +23,51 @@
           "note": "Maquiavel abre o diálogo desfazendo essa separação rígida em defesa das [[conflito-republicano|milícias próprias]]."
         }
       ]
+    },
+    {
+      "id": "disciplina-e-virtu-civica",
+      "title": "Honrar a Virtù e Subordinar o Privado ao Público",
+      "stephanus": "Livro I",
+      "summary": "Fabrizio Colonna sintetiza o ideal cívico-militar da antiga Roma diante da decadência italiana.",
+      "pairs": [
+        {
+          "stephanus": "Livro I",
+          "speaker": "Fabrizio Colonna",
+          "original": "Onorare e premiare le virtù, non dispregiare la povertà, stimare i modi e gli ordini della disciplina militare, costringere i cittadini ad amare l’uno l’altro, a vivere senza sette, a stimare meno il privato che il pubblico",
+          "pt": "Honrar e premiar a virtù, não desprezar a pobreza, estimar os modos e as ordens da disciplina militar, constranger os cidadãos a amar uns aos outros, a viver sem facções e a estimar menos o interesse privado do que o bem público.",
+          "note": "Conecta a [[virtu-maquiavel|virtù cívica]] com o ideal republicano: a defesa militar eficaz nasce da virtude cidadã, não do dinheiro."
+        }
+      ]
+    },
+    {
+      "id": "milicia-e-fidelidade",
+      "title": "Por que a Milícia Exige Amor à Paz",
+      "stephanus": "Proêmio",
+      "summary": "Quem promete morrer pela pátria é quem mais deve prezar a paz e a fidelidade civil.",
+      "pairs": [
+        {
+          "stephanus": "Proêmio",
+          "speaker": "Nicolau Maquiavel",
+          "original": "perchè in quale uomo debbe ricercare la patria maggiore fede, che in colui che le ha a promettere di morire per lei? In quale debbe essere più amore di pace, che in quello che solo dalla guerra puote essere offeso?",
+          "pt": "pois em que homem deve a pátria buscar maior fidelidade do que naquele que lhe promete morrer por ela? Em qual deve haver maior amor à paz do que naquele que apenas pela guerra pode ser ferido?",
+          "note": "Argumento central contra mercenários profissionais, que lucram com a prolongação dos conflitos."
+        }
+      ]
+    },
+    {
+      "id": "instabilidade-da-fortuna",
+      "title": "Não Tentar Demais a Fortuna Após a Vitória",
+      "stephanus": "Livro IV",
+      "summary": "Mesmo em vantagem tática, a prudência reconhece a mutabilidade imprevisível dos tempos.",
+      "pairs": [
+        {
+          "stephanus": "Livro IV",
+          "speaker": "Fabrizio Colonna",
+          "original": "io penso che sia bene che io non tenti più la fortuna, sapendo quanto quella è varia e instabile.",
+          "pt": "penso que seja bom não tentar mais a fortuna, sabendo quão vária e instável ela é.",
+          "note": "A [[fortuna-maquiavel|fortuna]] nunca é definitivamente domesticada: mesmo após vencer uma batalha, a disciplina exige contenção estratégica."
+        }
+      ]
     }
   ]
 }

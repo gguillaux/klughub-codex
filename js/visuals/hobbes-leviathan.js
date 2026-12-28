@@ -50,6 +50,46 @@ const COMPARE = [
   { who: "Locke (1689)", color: "#2e6b8a", note: "Governo limitado por consentimento, divisão de poderes e direitos naturais (vida, liberdade, propriedade)." },
 ];
 
+function renderSvg(active) {
+  const nodes = [
+    [95, 72], [205, 64], [140, 134], [82, 168], [218, 160],
+  ];
+  const centerX = 485;
+  const centerY = 114;
+  return `
+    <svg viewBox="0 0 640 210" role="img" aria-label="Transição do Estado de Natureza para o Leviatã" style="width:100%;height:auto;display:block;border-radius:var(--radius-sm);background:var(--bg-subtle);border:1px solid var(--border);margin-bottom:0.9rem;">
+      <text x="150" y="24" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" fill="${active === "nature" ? "#9e3b2e" : "var(--text-muted)"}">ESTADO DE NATUREZA</text>
+      <text x="485" y="24" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" fill="${active === "leviathan" ? "#5c4742" : "var(--text-muted)"}">LEVIATÃ (CORPO POLÍTICO)</text>
+
+      <!-- Estado de natureza: conflito cruzado -->
+      <rect x="34" y="38" width="232" height="154" rx="10" fill="var(--bg-elevated)" stroke="${active === "nature" ? "#9e3b2e" : "var(--border)"}" stroke-width="${active === "nature" ? 2.2 : 1.2}" />
+      ${nodes.map(([x, y], i) => {
+        const [x2, y2] = nodes[(i + 2) % nodes.length];
+        return `<line x1="${x}" y1="${y}" x2="${x2}" y2="${y2}" stroke="#9e3b2e" stroke-width="1.3" stroke-dasharray="3 3" opacity="${active === "nature" ? 0.85 : 0.35}" />`;
+      }).join("")}
+      ${nodes.map(([x, y]) => `<circle cx="${x}" cy="${y}" r="11" fill="#9e3b2e" opacity="${active === "nature" ? 0.9 : 0.45}" />`).join("")}
+
+      <!-- Seta do Pacto Social -->
+      <g>
+        <line x1="274" y1="114" x2="358" y2="114" stroke="#9a6d28" stroke-width="${active === "pact" ? 3 : 2}" />
+        <polygon points="356,108 368,114 356,120" fill="#9a6d28" />
+        <text x="320" y="102" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#9a6d28">PACTO</text>
+        <text x="320" y="132" text-anchor="middle" font-family="var(--font-sans)" font-size="9" fill="var(--text-secondary)">Leis naturais</text>
+      </g>
+
+      <!-- Leviatã: convergência -->
+      <rect x="374" y="38" width="232" height="154" rx="10" fill="var(--bg-elevated)" stroke="${active === "leviathan" ? "#5c4742" : "var(--border)"}" stroke-width="${active === "leviathan" ? 2.2 : 1.2}" />
+      ${[[418, 72], [552, 72], [418, 156], [552, 156], [485, 174]].map(([x, y]) => `
+        <line x1="${x}" y1="${y}" x2="${centerX}" y2="${centerY}" stroke="#5c4742" stroke-width="1.3" opacity="${active === "leviathan" ? 0.85 : 0.4}" />
+        <circle cx="${x}" cy="${y}" r="8" fill="#5c4742" opacity="${active === "leviathan" ? 0.85 : 0.4}" />
+      `).join("")}
+      <circle cx="${centerX}" cy="${centerY}" r="28" fill="#5c4742" opacity="${active === "nature" ? 0.45 : 0.95}" />
+      <text x="${centerX}" y="${centerY - 2}" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#fff">LEVIATÃ</text>
+      <text x="${centerX}" y="${centerY + 11}" text-anchor="middle" font-family="var(--font-sans)" font-size="8.5" fill="#fff">Lei + Espada</text>
+    </svg>
+  `;
+}
+
 export function mountHobbesLeviathanDiagram(container) {
   let active = "nature";
 
@@ -69,6 +109,7 @@ export function mountHobbesLeviathanDiagram(container) {
           </div>
         </div>
         <div class="diagram-body">
+          ${renderSvg(active)}
           <div style="padding:1rem 1.2rem; border-radius:var(--radius-sm); background:color-mix(in srgb, ${s.color} 9%, var(--bg-subtle)); border-left:3px solid ${s.color}; margin-bottom:1rem;">
             <h4 style="margin:0 0 0.25rem; font-family:var(--font-serif); font-size:1.12rem; color:${s.color};">${escapeHtml(s.title)}</h4>
             <p style="margin:0 0 0.45rem; font-style:italic; font-size:0.86rem; color:var(--text);">${escapeHtml(s.quote)}</p>

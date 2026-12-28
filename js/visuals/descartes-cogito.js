@@ -5,6 +5,7 @@ import { escapeHtml } from "../markdown.js";
 const STEPS = [
   {
     n: "1",
+    short: "Sentidos",
     title: "Os Sentidos Enganam",
     color: "#9e3b2e",
     desc: "Uma torre quadrada parece redonda de longe; os sentidos já nos enganaram algumas vezes — não é prudente confiar inteiramente no que já falhou.",
@@ -12,6 +13,7 @@ const STEPS = [
   },
   {
     n: "2",
+    short: "Sonho",
     title: "Argumento do Sonho",
     color: "#9c6615",
     desc: "Como distinguir com certeza absoluta se estou acordado lendo este texto ou apenas sonhando que o faço?",
@@ -19,6 +21,7 @@ const STEPS = [
   },
   {
     n: "3",
+    short: "Gênio Maligno",
     title: "Gênio Maligno (Dúvida Hiperbólica)",
     color: "#6c4f7d",
     desc: "E se um ser todo-poderoso e enganador me levasse ao erro até em 2 + 3 = 5? A dúvida atinge seu ponto máximo.",
@@ -26,6 +29,7 @@ const STEPS = [
   },
   {
     n: "4",
+    short: "Cogito",
     title: "O Ponto Arquimediano: Cogito",
     color: "#2c5d63",
     desc: "Mesmo que o gênio maligno me engane sempre, para ser enganado eu preciso existir pensando: “Je pense, donc je suis” (Eu sou, eu existo).",
@@ -33,6 +37,7 @@ const STEPS = [
   },
   {
     n: "5",
+    short: "Ciência",
     title: "Deus Veraz & Mundo Externo",
     color: "#2b4f7c",
     desc: "Encontrando em si a ideia do infinito perfeito, Descartes argumenta que Deus existe e não é enganador — garantindo a validade das ideias claras e distintas e da res extensa.",
@@ -49,8 +54,53 @@ const PASSIONS = [
   { name: "Tristeza", note: "Desconforto diante de um mal que a alma sente como seu." },
 ];
 
+function renderDoubtSvg(stepIdx) {
+  const xs = [30, 148, 266, 384, 502];
+  const ys = [146, 122, 98, 72, 48];
+  return `
+    <svg viewBox="0 0 640 220" role="img" aria-label="Escada da dúvida hiperbólica até o Cogito" style="width:100%;height:auto;display:block;border-radius:var(--radius-sm);background:var(--bg-subtle);border:1px solid var(--border);margin-bottom:0.9rem;">
+      <text x="20" y="24" font-family="var(--font-mono)" font-size="11" fill="var(--text-muted)">ESCADA DA DÚVIDA METÓDICA → PONTO ARQUIMEDIANO</text>
+      <path d="M 30 198 L 610 198" stroke="var(--border-strong)" stroke-width="1.2" />
+      ${STEPS.map((st, i) => {
+        const active = i === stepIdx;
+        const h = 198 - ys[i];
+        return `
+          <g data-sidx="${i}" style="cursor:pointer;">
+            <rect x="${xs[i]}" y="${ys[i]}" width="108" height="${h}" rx="7" fill="${active ? st.color : "var(--bg-elevated)"}" stroke="${st.color}" stroke-width="${active ? 2.4 : 1.4}" opacity="${active ? 1 : 0.9}" />
+            <text x="${xs[i] + 54}" y="${ys[i] + 22}" text-anchor="middle" font-family="var(--font-mono)" font-size="10" font-weight="700" fill="${active ? "#fff" : st.color}">DEGRAU ${st.n}</text>
+            <text x="${xs[i] + 54}" y="${ys[i] + 40}" text-anchor="middle" font-family="var(--font-sans)" font-size="11" font-weight="700" fill="${active ? "#fff" : "var(--text)"}">${escapeHtml(st.short)}</text>
+            ${i === 3 ? `<text x="${xs[i] + 54}" y="${ys[i] + 58}" text-anchor="middle" font-family="var(--font-serif)" font-size="9.5" font-style="italic" fill="${active ? "#fff" : "var(--text-secondary)"}">Penso, logo sou</text>` : ""}
+          </g>
+        `;
+      }).join("")}
+    </svg>
+  `;
+}
+
+function renderPassionsSvg() {
+  return `
+    <svg viewBox="0 0 640 160" role="img" aria-label="Dualismo mente e corpo em Descartes" style="width:100%;height:auto;display:block;border-radius:var(--radius-sm);background:var(--bg-subtle);border:1px solid var(--border);margin-bottom:0.9rem;">
+      <rect x="28" y="34" width="210" height="92" rx="10" fill="var(--bg-elevated)" stroke="#2c5d63" stroke-width="1.8" />
+      <text x="133" y="62" text-anchor="middle" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="#2c5d63">RES COGITANS</text>
+      <text x="133" y="84" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text)">Mente · Pensamento</text>
+      <text x="133" y="103" text-anchor="middle" font-family="var(--font-sans)" font-size="9.5" fill="var(--text-secondary)">Indivisível · Livre · Não espacial</text>
+
+      <circle cx="320" cy="80" r="30" fill="#9c6615" opacity="0.18" stroke="#9c6615" stroke-width="1.6" />
+      <text x="320" y="76" text-anchor="middle" font-family="var(--font-mono)" font-size="8.5" font-weight="700" fill="#9c6615">GLÂNDULA</text>
+      <text x="320" y="90" text-anchor="middle" font-family="var(--font-sans)" font-size="9.5" font-weight="700" fill="#9c6615">PINEAL</text>
+      <line x1="238" y1="80" x2="290" y2="80" stroke="#9c6615" stroke-width="1.6" stroke-dasharray="4 2" />
+      <line x1="350" y1="80" x2="402" y2="80" stroke="#9c6615" stroke-width="1.6" stroke-dasharray="4 2" />
+
+      <rect x="402" y="34" width="210" height="92" rx="10" fill="var(--bg-elevated)" stroke="#2b4f7c" stroke-width="1.8" />
+      <text x="507" y="62" text-anchor="middle" font-family="var(--font-mono)" font-size="11" font-weight="700" fill="#2b4f7c">RES EXTENSA</text>
+      <text x="507" y="84" text-anchor="middle" font-family="var(--font-sans)" font-size="11" fill="var(--text)">Corpo · Matéria</text>
+      <text x="507" y="103" text-anchor="middle" font-family="var(--font-sans)" font-size="9.5" fill="var(--text-secondary)">Extensão · Movimento · Mecânica</text>
+    </svg>
+  `;
+}
+
 export function mountDescartesCogitoDiagram(container) {
-  let mode = "doubt"; // "doubt" | "passions"
+  let mode = "doubt";
   let stepIdx = 3;
 
   function render() {
@@ -72,9 +122,10 @@ export function mountDescartesCogitoDiagram(container) {
           ${
             mode === "doubt"
               ? `
-                <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:1rem;">
+                ${renderDoubtSvg(stepIdx)}
+                <div style="display:flex; flex-wrap:wrap; gap:0.45rem; margin-bottom:0.85rem;">
                   ${STEPS.map(
-                    (item, idx) => `<button type="button" class="btn btn-sm ${idx === stepIdx ? "btn-primary" : "btn-secondary"}" data-sidx="${idx}">${escapeHtml(item.n)}. ${escapeHtml(item.title.split(":")[0])}</button>`
+                    (item, idx) => `<button type="button" class="btn btn-sm ${idx === stepIdx ? "btn-primary" : "btn-secondary"}" data-sidx="${idx}">${escapeHtml(item.n)}. ${escapeHtml(item.short)}</button>`
                   ).join("")}
                 </div>
                 <div style="padding:1.05rem 1.2rem; border-radius:var(--radius-sm); background:var(--bg-subtle); border-left:3px solid ${s.color};">
@@ -86,16 +137,7 @@ export function mountDescartesCogitoDiagram(container) {
                 </div>
               `
               : `
-                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:0.65rem; margin-bottom:0.9rem;">
-                  <div style="padding:0.85rem 1rem; border-radius:var(--radius-sm); background:color-mix(in srgb, #2c5d63 10%, var(--bg-subtle)); border-left:3px solid #2c5d63;">
-                    <strong style="font-family:var(--font-mono); font-size:0.72rem; color:#2c5d63;">RES COGITANS (Mente)</strong>
-                    <p style="margin:0.3rem 0 0; font-size:0.84rem; color:var(--text-secondary);">Substância pensante, indivisível, não espacial: dúvida, razão, vontade e livre-arbítrio.</p>
-                  </div>
-                  <div style="padding:0.85rem 1rem; border-radius:var(--radius-sm); background:color-mix(in srgb, #2b4f7c 10%, var(--bg-subtle)); border-left:3px solid #2b4f7c;">
-                    <strong style="font-family:var(--font-mono); font-size:0.72rem; color:#2b4f7c;">RES EXTENSA (Corpo / Matéria)</strong>
-                    <p style="margin:0.3rem 0 0; font-size:0.84rem; color:var(--text-secondary);">Substância extensa e geométrica, regida por leis mecânicas de movimento e choque.</p>
-                  </div>
-                </div>
+                ${renderPassionsSvg()}
                 <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(165px, 1fr)); gap:0.5rem;">
                   ${PASSIONS.map(
                     (pa) => `

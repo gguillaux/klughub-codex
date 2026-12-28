@@ -1207,6 +1207,48 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     const showResume = !pendingShareTarget && !resumeShown && resumeItemHint && activeSectionIdx === initialProg?.sectionIdx && resumeItemHint.itemIdx < sec.paragraphs.length;
     if (showResume) resumeShown = true;
 
+    const totalParas = useBoth ? sec.paragraphs.length : paragraphs.length;
+    const PAGINATE_THRESHOLD = 120;
+    const PAGE_STEP = 100;
+    let visibleLimit = totalParas > PAGINATE_THRESHOLD ? PAGE_STEP : totalParas;
+    if (pendingShareTarget && Number.isInteger(pendingShareTarget.itemIdx)) {
+      visibleLimit = Math.min(totalParas, Math.max(visibleLimit, pendingShareTarget.itemIdx + 40));
+    }
+
+    function renderParaChunk(fromIdx, toIdx) {
+      if (useBoth) {
+        return sec.paragraphs
+          .slice(fromIdx, toIdx)
+          .map((origP, offset) => {
+            const idx = fromIdx + offset;
+            return `
+              <div class="source-para-bilingual" data-item-idx="${idx}">
+                <div class="source-bilingual-pt" lang="pt-BR">
+                  <span class="source-para-num">${idx + 1}</span>
+                  <div>${escapeHtml(ptSec.paragraphs[idx] || "")}</div>
+                </div>
+                <div class="source-bilingual-orig" lang="${escapeHtml(srcLang)}">
+                  <div>${escapeHtml(origP)}</div>
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+      }
+      return paragraphs
+        .slice(fromIdx, toIdx)
+        .map((p, offset) => {
+          const idx = fromIdx + offset;
+          return `
+            <div class="source-para" data-item-idx="${idx}">
+              <span class="source-para-num">${idx + 1}</span>
+              <div>${escapeHtml(p)}</div>
+            </div>
+          `;
+        })
+        .join("");
+    }
+
     stage.innerHTML = `
       ${
         showResume
@@ -1258,32 +1300,21 @@ export async function renderFullTextReader(container, work, initialSectionId = n
             ? `<div class="source-bilingual-head">
                 <span>Português (Tradução Integral por IA · Klughub Codex)</span>
                 <span>${escapeHtml(defaultSubtitleLang)}</span>
-              </div>` +
-              sec.paragraphs
-                .map(
-                  (origP, idx) => `
-                    <div class="source-para-bilingual" data-item-idx="${idx}">
-                      <div class="source-bilingual-pt" lang="pt-BR">
-                        <span class="source-para-num">${idx + 1}</span>
-                        <div>${escapeHtml(ptSec.paragraphs[idx] || "")}</div>
-                      </div>
-                      <div class="source-bilingual-orig" lang="${escapeHtml(srcLang)}">
-                        <div>${escapeHtml(origP)}</div>
-                      </div>
-                    </div>
-                  `
-                )
-                .join("")
-            : paragraphs
-                .map(
-                  (p, idx) => `
-                    <div class="source-para" data-item-idx="${idx}">
-                      <span class="source-para-num">${idx + 1}</span>
-                      <div>${escapeHtml(p)}</div>
-                    </div>
-                  `
-                )
-                .join("")
+              </div>`
+            : ""
+        }
+        <div data-role="source-para-list">${renderParaChunk(0, visibleLimit)}</div>
+        ${
+          visibleLimit < totalParas
+            ? `<div class="load-more-bar" data-role="load-more-bar" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:0.6rem;padding:1.2rem 0 0.4rem;">
+                <button type="button" class="btn btn-primary btn-sm" data-load-more>
+                  Carregar mais parágrafos (mostrando ${visibleLimit} de ${totalParas})
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" data-load-all>
+                  Mostrar capítulo inteiro (${totalParas} §)
+                </button>
+              </div>`
+            : ""
         }
       </article>
 
@@ -1337,12 +1368,58 @@ export async function renderFullTextReader(container, work, initialSectionId = n
       }
     });
 
+    const paraListEl = stage.querySelector('[data-role="source-para-list"]');
+    const loadMoreBar = stage.querySelector('[data-role="load-more-bar"]');
+    function expandVisibleTo(nextLimit) {
+      const clamped = Math.min(totalParas, Math.max(visibleLimit, nextLimit));
+      if (clamped <= visibleLimit || !paraListEl) return;
+      paraListEl.insertAdjacentHTML("beforeend", renderParaChunk(visibleLimit, clamped));
+      visibleLimit = clamped;
+      if (loadMoreBar) {
+        if (visibleLimit >= totalParas) {
+          loadMoreBar.remove();
+        } else {
+          const btnMore = loadMoreBar.querySelector("[data-load-more]");
+          if (btnMore) btnMore.textContent = `Carregar mais parágrafos (mostrando ${visibleLimit} de ${totalParas})`;
+        }
+      }
+      tracker.bindSection(
+        activeSectionIdx,
+        totalParas,
+        useBoth ? ".source-para-bilingual" : ".source-para",
+        0
+      );
+    }
+
+    loadMoreBar?.querySelector("[data-load-more]")?.addEventListener("click", () => {
+      expandVisibleTo(visibleLimit + PAGE_STEP);
+    });
+    loadMoreBar?.querySelector("[data-load-all]")?.addEventListener("click", () => {
+      expandVisibleTo(totalParas);
+    });
+
     tracker.bindSection(
       activeSectionIdx,
-      useBoth ? sec.paragraphs.length : paragraphs.length,
+      totalParas,
       useBoth ? ".source-para-bilingual" : ".source-para",
       0
     );
+
+    if (showResume && resumeItemHint && resumeItemHint.itemIdx >= visibleLimit) {
+      stage.querySelector("[data-resume-jump]")?.addEventListener(
+        "click",
+        () => {
+          expandVisibleTo(resumeItemHint.itemIdx + 40);
+          const el = stage.querySelector(`${useBoth ? ".source-para-bilingual" : ".source-para"}[data-item-idx="${resumeItemHint.itemIdx}"]`);
+          if (el) {
+            el.scrollIntoView({ behavior: "smooth", block: "center" });
+            el.classList.add("resume-highlight");
+            setTimeout(() => el.classList.remove("resume-highlight"), 2200);
+          }
+        },
+        { capture: true }
+      );
+    }
     if (pendingShareTarget) {
       const target = pendingShareTarget;
       pendingShareTarget = null;

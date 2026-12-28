@@ -23,6 +23,51 @@
           "note": "Eco direto de Galileu e Descartes na distinção das [[qualidades-primarias-secundarias|qualidades primárias e secundárias]] e na [[tabula-rasa|tábula rasa]]."
         }
       ]
+    },
+    {
+      "id": "critica-ideias-inatas",
+      "title": "A Criança e a Refutação das Ideias Inatas",
+      "stephanus": "Livro I, Cap. II",
+      "summary": "Locke apela à observação direta da infância contra princípios supostamente gravados desde o berço.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, Cap. II",
+          "speaker": "John Locke",
+          "original": "The child certainly knows, that the nurse that feeds it is neither the cat it plays with, nor the blackmoor it is afraid of: that the wormseed or mustard it refuses, is not the apple or sugar it cries for",
+          "pt": "A criança certamente sabe que a ama que a alimenta não é o gato com o qual brinca, nem o mouro negro de quem tem medo; que o absinto ou a mostarda que recusa não é a maçã ou o açúcar pelo qual chora.",
+          "note": "Base empírica da [[tabula-rasa|tábula rasa]]: discernimentos concretos vêm muito antes de axiomas abstratos da lógica."
+        }
+      ]
+    },
+    {
+      "id": "sensacao-e-reflexao",
+      "title": "O Teste da Memória Contra Ideias Anteriores à Experiência",
+      "stephanus": "Livro I, Cap. IV",
+      "summary": "Se houvesse ideias inatas, seriam anteriores a toda impressão sensível ou reflexão.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, Cap. IV",
+          "speaker": "John Locke",
+          "original": "By this it may be tried whether there be any innate ideas in the mind before impression from sensation or reflection.",
+          "pt": "Por isso se pode testar se existem quaisquer ideias inatas na mente antes da impressão vinda da sensação ou da reflexão.",
+          "note": "Estabelece as duas únicas fontes da experiência em Locke: sensação (externa) e reflexão (interna)."
+        }
+      ]
+    },
+    {
+      "id": "identidade-pessoal-consciencia",
+      "title": "Consciência e Identidade Pessoal",
+      "stephanus": "Livro II, Cap. I",
+      "summary": "Locke prepara a tese revolucionária de que a pessoa é definida pela continuidade da consciência.",
+      "pairs": [
+        {
+          "stephanus": "Livro II, Cap. I",
+          "speaker": "John Locke",
+          "original": "For, if we take wholly away all consciousness of our actions and sensations, especially of pleasure and pain, and the concernment that accompanies it, it will be hard to know wherein to place personal identity.",
+          "pt": "Pois, se retirarmos inteiramente toda consciência de nossas ações e sensações, especialmente do prazer e da dor e do interesse que os acompanha, será difícil saber onde situar a identidade pessoal.",
+          "note": "Formula o conceito de [[identidade-pessoal-locke|identidade pessoal]] independente da substância material ou imaterial."
+        }
+      ]
     }
   ]
 }

@@ -2732,7 +2732,7 @@
         }
       ],
       "sourceBadge": "Wikisource (FR)",
-      "wordCountEn": 162530,
+      "wordCountEn": 162424,
       "accent": "#9c6a3a",
       "authorName": "Michel de Montaigne",
       "originalTextUrl": "https://fr.wikisource.org/wiki/Essais/Livre_II",
@@ -3021,7 +3021,7 @@
       "englishTitle": "Leviathan",
       "period": "Contratualismo Moderno",
       "date": "1651",
-      "structureLabel": "Introdução + 4 Partes",
+      "structureLabel": "Introdução + 47 Capítulos + Conclusão",
       "readTimeMinutes": 120,
       "difficulty": "Intermediário",
       "summary": "A obra-prima política de Hobbes: estado de natureza, leis naturais, contrato social e o soberano mortal que garante a paz civil.",
@@ -3045,7 +3045,7 @@
       "bilingualPath": "./data/bilingual/leviata.json",
       "sourcePath": "./data/sources/leviata.json",
       "translationPath": "./data/translations/leviata.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Estado de Natureza",
@@ -3106,7 +3106,7 @@
       "bilingualPath": "./data/bilingual/do-cidadao.json",
       "sourcePath": "./data/sources/do-cidadao.json",
       "translationPath": "./data/translations/do-cidadao.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Prefácio",
@@ -3165,7 +3165,7 @@
       "bilingualPath": "./data/bilingual/segundo-tratado-sobre-o-governo.json",
       "sourcePath": "./data/sources/segundo-tratado-sobre-o-governo.json",
       "translationPath": "./data/translations/segundo-tratado-sobre-o-governo.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Propriedade e Trabalho",
@@ -3203,7 +3203,7 @@
       "englishTitle": "Essay Concerning Human Understanding",
       "period": "Empirismo Moderno",
       "date": "1689",
-      "structureLabel": "4 Livros",
+      "structureLabel": "4 Livros (16 Seções)",
       "readTimeMinutes": 130,
       "difficulty": "Avançado",
       "summary": "A grande investigação empirista sobre a mente como tábula rasa, sensação e reflexão, qualidades primárias/secundárias e identidade pessoal.",
@@ -3331,7 +3331,7 @@
       "bilingualPath": "./data/bilingual/investigacao-entendimento-humano.json",
       "sourcePath": "./data/sources/investigacao-entendimento-humano.json",
       "translationPath": "./data/translations/investigacao-entendimento-humano.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Impressões e Ideias",
@@ -3376,7 +3376,7 @@
       "englishTitle": "A Treatise of Human Nature",
       "period": "Iluminismo Escocês",
       "date": "1739–1740",
-      "structureLabel": "Introdução + 3 Livros + Apêndice",
+      "structureLabel": "Introdução + 3 Livros (10 Partes) + Apêndice",
       "readTimeMinutes": 140,
       "difficulty": "Avançado",
       "summary": "A monumental ciência da natureza humana de Hume: eu como feixe de percepções, razão escrava das paixões e guilhotina ser/dever-ser.",
@@ -3588,7 +3588,7 @@
       "bilingualPath": "./data/bilingual/a-arte-da-guerra.json",
       "sourcePath": "./data/sources/a-arte-da-guerra.json",
       "translationPath": "./data/translations/a-arte-da-guerra.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Proêmio",
@@ -3676,7 +3676,7 @@
       "englishTitle": "Dialogue Concerning the Two Chief World Systems",
       "period": "Revolução Científica",
       "date": "1632",
-      "structureLabel": "Prefácio + 4 Jornadas",
+      "structureLabel": "Prefácio + 4 Jornadas (11 Seções)",
       "readTimeMinutes": 115,
       "difficulty": "Avançado",
       "summary": "O célebre confronto entre Ptolomeu e Copérnico: física terrestre e celeste, experimento do navio e crítica ao argumento de autoridade.",
@@ -3700,7 +3700,7 @@
       "bilingualPath": "./data/bilingual/dialogo-dois-sistemas.json",
       "sourcePath": "./data/sources/dialogo-dois-sistemas.json",
       "translationPath": "./data/translations/dialogo-dois-sistemas.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Experimento do Navio",
@@ -3752,7 +3752,7 @@
       "bilingualPath": "./data/bilingual/o-ensaiador.json",
       "sourcePath": "./data/sources/o-ensaiador.json",
       "translationPath": "./data/translations/o-ensaiador.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Livro da Natureza",

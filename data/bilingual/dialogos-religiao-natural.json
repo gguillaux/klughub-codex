@@ -23,6 +23,51 @@
           "note": "Momento culminante do [[ceticismo-mitigado|ceticismo mitigado]] nos *Diálogos* sobre teologia natural."
         }
       ]
+    },
+    {
+      "id": "universo-como-maquina",
+      "title": "O Argumento do Desígnio: o Mundo como Grande Máquina",
+      "stephanus": "Parte II",
+      "summary": "Cleantes formula a célebre analogia teleológica entre o cosmos e um artefato mecânico.",
+      "pairs": [
+        {
+          "stephanus": "Parte II",
+          "speaker": "Cleantes",
+          "original": "Look round the world: contemplate the whole and every part of it: You will find it to be nothing but one great machine, subdivided into an infinite number of lesser machines",
+          "pt": "Olhai ao redor do mundo: contemplai o todo e cada uma de suas partes; vereis que não passa de uma grande máquina, subdividida em um número infinito de máquinas menores.",
+          "note": "A base da teologia natural clássica que Filão desmonta usando o [[ceticismo-mitigado|ceticismo mitigado]] e a [[forquilha-de-hume|Forquilha de Hume]]."
+        }
+      ]
+    },
+    {
+      "id": "limites-da-analogia",
+      "title": "Por que a Razão Animal Não Explica a Origem do Todo?",
+      "stephanus": "Parte II",
+      "summary": "Filão questiona o salto indutivo de uma parte finita do universo para sua causa total.",
+      "pairs": [
+        {
+          "stephanus": "Parte II",
+          "speaker": "Filão",
+          "original": "yet why select so minute, so weak, so bounded a principle, as the reason and design of animals is found to be upon this planet?",
+          "pt": "ainda assim, por que escolher um princípio tão diminuto, tão fraco e tão limitado quanto a razão e o desígnio dos animais encontrados neste planeta?",
+          "note": "Aplicação radical do [[problema-da-inducao|problema da indução]]: não temos outros universos para comparar empiricamente."
+        }
+      ]
+    },
+    {
+      "id": "antropomorfismo-divino",
+      "title": "O Perigo do Antropomorfismo",
+      "stephanus": "Parte V",
+      "summary": "Se o universo é como uma máquina humana, por que não imaginar deuses com corpo humano?",
+      "pairs": [
+        {
+          "stephanus": "Parte V",
+          "speaker": "Filão",
+          "original": "And why not become a perfect Anthropomorphite? Why not assert the deity or deities to be corporeal, and to have eyes, a nose, mouth, ears, &c.?",
+          "pt": "E por que não se tornar um perfeito antropomorfista? Por que não afirmar que a divindade ou as divindades são corpóreas e têm olhos, nariz, boca, ouvidos etc.?",
+          "note": "Redução ao absurdo da analogia entre inteligência humana e causa primeira do cosmos."
+        }
+      ]
     }
   ]
 }

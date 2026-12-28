@@ -352,10 +352,16 @@ def translate_section(
     batch_size: int,
     max_batch_words: int,
     delay_sec: float,
+    initial_paras: list[str] | None = None,
+    on_batch_done=None,
 ) -> tuple[str, list[str]]:
     paras = sec["paragraphs"]
-    out: list[str] = []
-    for batch in chunk_paragraphs(paras, max_paras=batch_size, max_words=max_batch_words):
+    out: list[str] = list(initial_paras or [])
+    start_idx = len(out)
+    if start_idx >= len(paras):
+        return sec["id"], out[: len(paras)]
+    remaining = paras[start_idx:]
+    for batch in chunk_paragraphs(remaining, max_paras=batch_size, max_words=max_batch_words):
         translated = translate_batch(
             api_key=api_key,
             model=model,
@@ -367,10 +373,17 @@ def translate_section(
             delay_sec=delay_sec,
         )
         out.extend(translated)
+        if on_batch_done is not None:
+            on_batch_done(sec["id"], list(out))
     return sec["id"], out
 
 
-def build_result_doc(source: dict, model: str, translated_map: dict[str, list[str]]) -> dict:
+def build_result_doc(
+    source: dict,
+    model: str,
+    translated_map: dict[str, list[str]],
+    in_progress: dict[str, list[str]] | None = None,
+) -> dict:
     ordered_sections = []
     for sec in source["sections"]:
         sid = sec["id"]
@@ -383,7 +396,7 @@ def build_result_doc(source: dict, model: str, translated_map: dict[str, list[st
                     "paragraphs": translated_map[sid],
                 }
             )
-    return {
+    doc = {
         "slug": source["slug"],
         "titlePt": source["titlePt"],
         "language": "pt-BR",
@@ -396,6 +409,9 @@ def build_result_doc(source: dict, model: str, translated_map: dict[str, list[st
         "paragraphCount": sum(len(s["paragraphs"]) for s in ordered_sections),
         "sections": ordered_sections,
     }
+    if in_progress:
+        doc["inProgress"] = in_progress
+    return doc
 
 
 def save_json_atomic(path: Path, data: dict) -> None:
@@ -417,6 +433,24 @@ def load_existing_sections(path: Path, valid_lens: dict[str, int]) -> dict[str, 
         sid = sec.get("id")
         paras = sec.get("paragraphs")
         if sid in valid_lens and isinstance(paras, list) and len(paras) == valid_lens[sid]:
+            if all(isinstance(p, str) for p in paras):
+                found[sid] = paras
+    return found
+
+
+def load_in_progress(path: Path, valid_lens: dict[str, int]) -> dict[str, list[str]]:
+    found: dict[str, list[str]] = {}
+    if not path.exists():
+        return found
+    try:
+        prev = json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return found
+    raw = prev.get("inProgress")
+    if not isinstance(raw, dict):
+        return found
+    for sid, paras in raw.items():
+        if sid in valid_lens and isinstance(paras, list) and 0 < len(paras) < valid_lens[sid]:
             if all(isinstance(p, str) for p in paras):
                 found[sid] = paras
     return found
@@ -458,6 +492,21 @@ def main() -> None:
     for sid, paras in load_existing_sections(partial_path, valid_lens).items():
         if sid not in translated_map:
             translated_map[sid] = paras
+    in_progress_map: dict[str, list[str]] = {
+        sid: paras
+        for sid, paras in load_in_progress(partial_path, valid_lens).items()
+        if sid not in translated_map
+    }
+
+    def save_batch_progress(sid: str, paras_so_far: list[str]) -> None:
+        with _SAVE_LOCK:
+            if sid in translated_map:
+                return
+            in_progress_map[sid] = paras_so_far
+            save_json_atomic(
+                partial_path,
+                build_result_doc(source, args.model, translated_map, in_progress_map),
+            )
 
     targets = source["sections"]
     if args.max_sections > 0:
@@ -465,12 +514,19 @@ def main() -> None:
 
     pending = [s for s in targets if s["id"] not in translated_map]
     est_reqs = sum(
-        len(chunk_paragraphs(s["paragraphs"], max_paras=args.batch_size, max_words=args.max_batch_words))
+        len(
+            chunk_paragraphs(
+                s["paragraphs"][len(in_progress_map.get(s["id"], [])) :],
+                max_paras=args.batch_size,
+                max_words=args.max_batch_words,
+            )
+        )
         for s in pending
     )
+    resume_note = f" | {len(in_progress_map)} em andamento" if in_progress_map else ""
     print(
         f"→ {args.slug}: {len(targets)} seções alvo | "
-        f"{len(translated_map)} já prontas | {len(pending)} pendentes (~{est_reqs} reqs) "
+        f"{len(translated_map)} já prontas{resume_note} | {len(pending)} pendentes (~{est_reqs} reqs) "
         f"(model={args.model}, batch={args.batch_size}/{args.max_batch_words}w, workers={args.workers}, delay={args.delay}s)",
         flush=True,
     )
@@ -492,6 +548,8 @@ def main() -> None:
                     args.batch_size,
                     args.max_batch_words,
                     args.delay,
+                    in_progress_map.get(sec["id"]),
+                    save_batch_progress,
                 ): sec
                 for sec in pending
             }
@@ -504,8 +562,12 @@ def main() -> None:
                     continue
                 with _SAVE_LOCK:
                     translated_map[sid] = pt_paras
+                    in_progress_map.pop(sid, None)
                     done_count += 1
-                    save_json_atomic(partial_path, build_result_doc(source, args.model, translated_map))
+                    save_json_atomic(
+                        partial_path,
+                        build_result_doc(source, args.model, translated_map, in_progress_map),
+                    )
                     elapsed = time.time() - t0
                     print(
                         f"  [{done_count:3d}/{len(targets)}] ✓ {sec['title']} "
@@ -515,8 +577,10 @@ def main() -> None:
 
     if daily_hit is not None:
         done_now = len([s for s in source["sections"] if s["id"] in translated_map])
+        partial_p_cnt = sum(len(v) for v in in_progress_map.values())
+        extra = f" (+{partial_p_cnt}p parciais em lote)" if partial_p_cnt else ""
         print(
-            f"⏸ Cota diária atingida em {args.slug}: {done_now}/{len(source['sections'])} seções "
+            f"⏸ Cota diária atingida em {args.slug}: {done_now}/{len(source['sections'])} seções{extra} "
             f"salvas com segurança em {partial_path.relative_to(ROOT)}.\n  Detalhe: {daily_hit}",
             flush=True,
         )

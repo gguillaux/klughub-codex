@@ -38,6 +38,36 @@
           "note": "Fundamento do [[leviata|Leviatã]] e da [[soberania-hobbes|soberania indivisível]] nascida do [[contrato-social|contrato social]]."
         }
       ]
+    },
+    {
+      "id": "autorizacao-do-soberano",
+      "title": "A Constituição do Poder Comum e da Pessoa Soberana",
+      "stephanus": "Cap. XVII",
+      "summary": "Hobbes explica como uma multidão dispersa se converte em um único corpo político.",
+      "pairs": [
+        {
+          "stephanus": "Cap. XVII",
+          "speaker": "Thomas Hobbes",
+          "original": "to conferre all their power and strength upon one Man, or upon one Assembly of men, that may reduce all their Wills, by plurality of voices, unto one Will",
+          "pt": "conferir todo o seu poder e força a um homem ou a uma assembleia de homens, que possa reduzir todas as suas vontades, pela pluralidade de vozes, a uma única vontade.",
+          "note": "O momento constitutivo do [[leviata|Leviatã]] e da [[soberania-hobbes|soberania]]."
+        }
+      ]
+    },
+    {
+      "id": "liberdade-no-silencio-da-lei",
+      "title": "A Liberdade dos Súditos no Silêncio da Lei",
+      "stephanus": "Cap. XXI",
+      "summary": "Nenhuma república regulamenta todas as ações; onde a lei silencia, o súdito age segundo a própria razão.",
+      "pairs": [
+        {
+          "stephanus": "Cap. XXI",
+          "speaker": "Thomas Hobbes",
+          "original": "in all kinds of actions, by the laws praetermitted, men have the Liberty, of doing what their own reasons shall suggest, for the most profitable to themselves.",
+          "pt": "em todos os gêneros de ações omitidos pelas leis, os homens têm a liberdade de fazer aquilo que sua própria razão sugerir como mais proveitoso para si mesmos.",
+          "note": "Mostra a definição negativa de liberdade civil em Hobbes — em contraste com a liberdade como direito natural em Locke."
+        }
+      ]
     }
   ]
 }

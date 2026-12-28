@@ -40,19 +40,19 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **René Descartes (3 obras · Original em Francês — Wikisource FR):**
   - **Discurso do Método** (1637), **Meditações Metafísicas** (1641/1647) e **As Paixões da Alma** (1649)
 - **Thomas Hobbes (2 obras · Original em Inglês):**
-  - **Leviatã** (1651) e **Do Cidadão** (1642/1651)
+  - **Leviatã** (1651, 49 capítulos ★) e **Do Cidadão** (1642/1651 ★)
 - **John Locke (3 obras · Original em Inglês):**
-  - **Segundo Tratado sobre o Governo Civil** (1689), **Ensaio acerca do Entendimento Humano** (1689) e **Carta acerca da Tolerância** (1689)
+  - **Segundo Tratado sobre o Governo Civil** (1689 ★), **Ensaio acerca do Entendimento Humano** (1689, 4 livros) e **Carta acerca da Tolerância** (1689 ★)
 - **David Hume (3 obras · Original em Inglês):**
-  - **Investigação sobre o Entendimento Humano** (1748), **Tratado da Natureza Humana** (1739–1740) e **Diálogos sobre a Religião Natural** (1779)
+  - **Investigação sobre o Entendimento Humano** (1748 ★), **Tratado da Natureza Humana** (1739–1740, 12 partes) e **Diálogos sobre a Religião Natural** (1779 ★)
 - **Nicolau Maquiavel (2 obras · Original em Italiano — Wikisource IT):**
-  - **O Príncipe** (1513/1532) e **A Arte da Guerra** (1521)
+  - **O Príncipe** (1513/1532 ★) e **A Arte da Guerra** (1521 ★)
 - **Galileu Galilei (3 obras · Original em Latim / Italiano — Wikisource LA/IT):**
-  - **O Mensageiro das Estrelas** (1610 ★), **Diálogo sobre os Dois Máximos Sistemas do Mundo** (1632) e **O Ensaiador** (*Il Saggiatore*, 1623 · Edizione Nazionale Favaro)
+  - **O Mensageiro das Estrelas** (1610 ★), **Diálogo sobre os Dois Máximos Sistemas do Mundo** (1632 ★) e **O Ensaiador** (*Il Saggiatore*, 1623 · Edizione Nazionale Favaro ★)
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
-  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas 39 obras com tradução integral em `data/translations/`).
+  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas **46 obras** com tradução integral em `data/translations/`).
 - **28 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
   - Aristóteles: Balança da Justa Medida (*Mesótes*) & Matriz dos 6 Regimes Políticos.

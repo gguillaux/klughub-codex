@@ -38,6 +38,36 @@
           "note": "Os [[planetas-mediceus|Planetas Mediceus]] mostraram empiricamente que nem tudo orbita a Terra."
         }
       ]
+    },
+    {
+      "id": "relevo-lunar-observacao",
+      "title": "A Lua Não É Lisa nem Perfeita",
+      "stephanus": "Parte I",
+      "summary": "A ampliação telescópica desfaz o dogma aristotélico da perfeição imutável dos corpos celestes.",
+      "pairs": [
+        {
+          "stephanus": "Parte I",
+          "speaker": "Galileu Galilei",
+          "original": "ex quo deinde sensata certitudine quispiam intelligat, Lunam superficie leni et perpolita nequaquam esse indutam, sed aspera et inaequali",
+          "pt": "pelo que qualquer pessoa pode compreender, com certeza sensível, que a Lua não é de modo algum revestida de uma superfície lisa e polida, mas áspera e desigual.",
+          "note": "Evidência observacional decisiva que aproxima o mundo celeste do terrestre e favorece o [[heliocentrismo|heliocentrismo]]."
+        }
+      ]
+    },
+    {
+      "id": "via-lactea-e-nebulosas",
+      "title": "A Natureza da Via Láctea e das Nebulosas",
+      "stephanus": "Parte I",
+      "summary": "O telescópio resolve a faixa leitosa do céu em inúmeras estrelas invisíveis a olho nu.",
+      "pairs": [
+        {
+          "stephanus": "Parte I",
+          "speaker": "Galileu Galilei",
+          "original": "Altercationes insuper de Galaxia, seu de Lacteo circulo, substulisse, eiusque essentiam sensui, nedum intellectui, manifestasse, parvi momenti existimandum minime videtur",
+          "pt": "Além disso, não deve parecer de pouca importância ter posto fim às disputas sobre a Galáxia, ou círculo lácteo, e ter manifestado sua essência aos sentidos, não menos que ao intelecto.",
+          "note": "O [[metodo-experimental|método experimental]] com instrumentos ópticos encerra séculos de disputa puramente verbal."
+        }
+      ]
     }
   ]
 }
