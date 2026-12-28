@@ -139,8 +139,8 @@ export function parseMarkdown(md) {
       continue;
     }
 
-    // Slot de diagrama interativo: :::diagram id:::
-    const diagMatch = trimmed.match(/^:::diagram\s+([a-z0-9-]+)\s*:::$/i);
+    // Slot de diagrama interativo: :::diagram id::: (aceita também sem ::: final)
+    const diagMatch = trimmed.match(/^:::diagram\s+([a-z0-9-]+)(?:\s*:::\s*)?$/i);
     if (diagMatch) {
       const id = diagMatch[1];
       diagrams.push(id);
@@ -248,6 +248,10 @@ export function parseMarkdown(md) {
       !/^[-*]\s+/.test(lines[i].trim()) &&
       !/^\d+\.\s+/.test(lines[i].trim())
     ) {
+      paraLines.push(lines[i].trim());
+      i++;
+    }
+    if (paraLines.length === 0) {
       paraLines.push(lines[i].trim());
       i++;
     }

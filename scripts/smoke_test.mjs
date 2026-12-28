@@ -425,6 +425,15 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 5`, "5 trilhas");
     assert(true, "Rota #/trilhas renderiza as 5 trilhas guiadas de estudo", failures);
 
+    // 8b. Regressão dos 6 diálogos de Platão (ex.: Parmênides Estudo + Diagrama + Leitura Bilíngue)
+    await cdp.eval(`location.hash = '#/obra/parmenides'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="plato-parmenides"] .diagram-card')`, "Parmênides Estudo");
+    assert(true, "Parmênides (Platão) carrega artigo .prose e diagrama plato-parmenides sem erro", failures);
+
+    await cdp.eval(`location.hash = '#/obra/parmenides/leitura'`);
+    await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .pair-row').length > 0`, "Parmênides Bilíngue");
+    assert(true, "Parmênides (Platão) renderiza pares bilíngues (.pair-row) em grego + PT-BR", failures);
+
     // 9. Busca global
     await cdp.eval(`document.querySelector('#search-open-btn').click()`);
     await waitFor(cdp, `document.querySelector('#search-dialog').open`, "Modal busca");

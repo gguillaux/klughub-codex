@@ -21,7 +21,6 @@ Obra cosmológica de maior influência de toda a Antiguidade até o Renascimento
 | **Icosaedro** | 20 triângulos equiláteros | Água |
 | **Dodecaedro** | 12 pentágonos regulares | A esfera do todo (Cosmos) |
 
-:::diagram plato-cosmos
-
+:::diagram plato-cosmos:::
 ## Ponte com Galileu e a Revolução Científica
 Antes de Kepler e Galileu proclamarem que *"o livro da natureza está escrito em linguagem matemática"*, foi o **Timeu** que ensinou o Ocidente a procurar proporções geométricas por trás da matéria sensível.

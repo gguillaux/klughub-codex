@@ -25,7 +25,6 @@ Para justificar a [[sofistica|sofística]], Protágoras narra que os animais rec
 ### 2. A Ciência da Medição (*Téchne Metretiké*)
 Contra a ideia popular de que alguém "sabe o bem mas é vencido pelo prazer" (*akrasía*), Sócrates sugere que cedemos ao prazer imediato por uma **ilusão de perspectiva**: aquilo que está perto parece maior do que um bem futuro distante. A arte de medir pesos e distâncias dissipa a aparência enganosa e devolve serenidade à alma.
 
-:::diagram plato-epistemology
-
+:::diagram plato-epistemology:::
 ## Por que ler hoje?
 O *Protágoras* coloca frente a frente dois modelos de educação que ainda disputam a cultura contemporânea: a formação orientada ao **sucesso retórico e social** (*Protágoras*) e a educação voltada ao **exame crítico da própria alma e da medida do bem** (*Sócrates*).

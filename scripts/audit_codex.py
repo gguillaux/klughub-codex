@@ -232,6 +232,16 @@ def main() -> int:
                     q_issues.append(f"Tradução ECHO: {slug}/{s['id']}[{i}] ({len(orig)}c)")
                     tr_defects += 1
 
+    for f in (ROOT / "content").rglob("*.md"):
+        for ln, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            t = line.strip()
+            if t.startswith(":::diagram"):
+                dm = re.match(r"^:::diagram\s+([a-z0-9-]+)\s*:::$", t, re.I)
+                if not dm:
+                    q_issues.append(f"Diretiva :::diagram malformada em {f.relative_to(ROOT)}:{ln}: {t}")
+                elif dm.group(1) not in diag_ids:
+                    q_issues.append(f"Diagrama desconhecido '{dm.group(1)}' em {f.relative_to(ROOT)}:{ln}")
+
     trails_path = ROOT / "data" / "trails.json"
     work_slugs = {w["slug"] for w in cat["works"]}
     trails_count = 0

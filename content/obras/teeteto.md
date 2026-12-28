@@ -18,7 +18,6 @@ Diálogo fundador da **epistemologia ocidental** (`142a–210d`), o **Teeteto** 
 - **A Digressão do Filósofo (`172c–177c`):** a célebre anedota de **Tales de Mileto** caindo num poço enquanto observava as estrelas sob o riso da serva trácia ilustra a distância entre a liberdade do filósofo e a pressa dos tribunais.
 - **O Bloco de Cera (`191c–e`):** imagem clássica da memória humana como tábua gravada por sinetes — ancestral direto da *tábula rasa* de Locke.
 
-:::diagram plato-epistemology
-
+:::diagram plato-epistemology:::
 ## Por que ler hoje?
 Toda a teoria moderna do conhecimento — da crítica ao relativismo até o problema contemporâneo da *"crença verdadeira justificada"* (Gettier) — nasce diretamente das páginas do *Teeteto*.

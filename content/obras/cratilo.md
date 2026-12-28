@@ -20,7 +20,6 @@ Em `388b–c`, Sócrates compara o nome à lançadeira do tecelão: assim como e
 ### 2. O Risco do Fluxo Heraclítico
 Nas longas e bem-humoradas etimologias centrais (`391a–421e`), Sócrates mostra que muitos antigos fundadores de palavras pareciam acreditar no devir contínuo (*pánta choreî*). No desfecho (`439c–440e`), porém, ele alerta: se o **Belo em si** e o **Bom em si** fluíssem a cada instante, nenhuma palavra poderia designá-los e **nada poderia ser conhecido**.
 
-:::diagram plato-epistemology
-
+:::diagram plato-epistemology:::
 ## Por que ler hoje?
 O *Crátilo* antecipa o debate entre **realismo semântico**, **convencionalismo** (Saussure) e **filosofia da linguagem ordinária** — lembrando que as palavras apontam para a realidade, mas não substituem a investigação direta das coisas.

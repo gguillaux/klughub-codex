@@ -13,7 +13,6 @@ Considerado o diálogo mais exigente e especulativo de Platão (`126a–166c`), 
 
 Em `156d–e`, tentando conciliar o repouso e o movimento do Uno, Parmênides descreve uma natureza estranha (*átopos*) situada **fora do tempo**: o **instante súbito**. A mudança nunca ocorre enquanto o objeto ainda está em repouso nem enquanto já se move — mas nesse corte atemporal entre os dois estados.
 
-:::diagram plato-parmenides
-
+:::diagram plato-parmenides:::
 ## Legado Filosófico
 Do **[[terceiro-homem|Terceiro Homem]]** retomado por Aristóteles na *Metafísica* até a **teologia negativa** de Plotino, Proclo e Nicolau de Cusa, o *Parmênides* moldou dois mil anos de metafísica, lógica modal e filosofia do tempo.

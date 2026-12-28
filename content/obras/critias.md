@@ -22,7 +22,6 @@ Para Platão, a Atlântida não é uma curiosidade de ficção científica, mas 
 3. **A Atlântida (`113a–117e`):** união de Posídon e Clito, partilha entre dez reis gêmeos e engenharia dos canais concêntricos.
 4. **Declínio por *Hýbris* (`118a–121c`):** riqueza excessiva, dissolução da parte divina na natureza humana e o abrupto corte final diante do tribunal de Zeus.
 
-:::diagram plato-cosmos
-
+:::diagram plato-cosmos:::
 ## Por que ler hoje?
 O *Crítias* é um estudo atemporal sobre **ascensão e decadência de impérios**: quando uma sociedade passa a honrar mais a opulência material (*pleonexía*) do que a amizade cívica e a medida, sua ruína já começou por dentro.
