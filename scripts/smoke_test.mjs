@@ -391,7 +391,8 @@ async function main() {
     await waitFor(cdp, `document.querySelector('#app-view select option') && document.querySelectorAll('#app-view select option').length >= ${l2Count}`, "Montaigne II Integral");
     const l2Opts = await cdp.eval(`document.querySelectorAll('#app-view select option').length`);
     const hasHud = await cdp.eval(`Boolean(document.querySelector('[data-role="reading-hud"]'))`);
-    assert(l2Opts >= l2Count && hasHud, `Ensaios Livro II exibe ${l2Opts} capítulos no seletor e barra de progresso`, failures);
+    const hasPrintBtn = await cdp.eval(`Boolean(document.querySelector('[data-print-chapter]'))`);
+    assert(l2Opts >= l2Count && hasHud && hasPrintBtn, `Ensaios Livro II exibe ${l2Opts} capítulos, HUD e botão Imprimir / PDF`, failures);
 
     // 6b. Paginação incremental na Apologia de Raymond Sebond (437p)
     await cdp.eval(`location.hash = '#/obra/ensaios-livro-2/integral/cap-12'`);
@@ -410,6 +411,7 @@ async function main() {
 
     // 8. Rotas auxiliares
     for (const [route, needle] of [
+      ["#/trilhas", "Trilhas de Estudo"],
       ["#/diagramas", "Diagramas"],
       ["#/glossario", "Glossário"],
       ["#/estatisticas", "Estatísticas"],
@@ -419,6 +421,9 @@ async function main() {
       await waitFor(cdp, `document.querySelector('#app-view').innerText.length > 40`, route);
       assert(true, `Rota ${route} renderiza sem erros (${needle})`, failures);
     }
+    await cdp.eval(`location.hash = '#/trilhas'`);
+    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 5`, "5 trilhas");
+    assert(true, "Rota #/trilhas renderiza as 5 trilhas guiadas de estudo", failures);
 
     // 9. Busca global
     await cdp.eval(`document.querySelector('#search-open-btn').click()`);

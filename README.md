@@ -42,9 +42,9 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **Thomas Hobbes (2 obras · Original em Inglês):**
   - **Leviatã** (1651, 49 capítulos ★) e **Do Cidadão** (1642/1651 ★)
 - **John Locke (3 obras · Original em Inglês):**
-  - **Segundo Tratado sobre o Governo Civil** (1689 ★), **Ensaio acerca do Entendimento Humano** (1689, 4 livros) e **Carta acerca da Tolerância** (1689 ★)
+  - **Segundo Tratado sobre o Governo Civil** (1689 ★), **Ensaio acerca do Entendimento Humano** (1689, 4 livros ★) e **Carta acerca da Tolerância** (1689 ★)
 - **David Hume (3 obras · Original em Inglês):**
-  - **Investigação sobre o Entendimento Humano** (1748 ★), **Tratado da Natureza Humana** (1739–1740, 12 partes) e **Diálogos sobre a Religião Natural** (1779 ★)
+  - **Investigação sobre o Entendimento Humano** (1748 ★), **Tratado da Natureza Humana** (1739–1740, 12 partes ★) e **Diálogos sobre a Religião Natural** (1779 ★)
 - **Nicolau Maquiavel (2 obras · Original em Italiano — Wikisource IT):**
   - **O Príncipe** (1513/1532 ★) e **A Arte da Guerra** (1521 ★)
 - **Galileu Galilei (3 obras · Original em Latim / Italiano — Wikisource LA/IT):**
@@ -52,7 +52,7 @@ Hospedada como aplicação estática **zero-build** no **GitHub Pages**, sem nec
 - **3 modos de estudo por obra**:
   1. **Estudo & Análise:** artigo didático em Markdown com tipografia editorial (*Source Serif 4*, *Literata*, *Inter* e *Gentium Plus* para grego politônico).
   2. **Passagens Bilíngues (IA + Original):** trechos canônicos alinhados parágrafo a parágrafo entre o **idioma original** (**Grego Antigo**, **Alemão** ou **Francês**) e tradução integral por IA em PT-BR, com notas analíticas.
-  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático nas **46 obras** com tradução integral em `data/translations/`).
+  3. **Texto Integral:** obras completas com seletor de capítulos reais e busca interna (e modo Lado a Lado automático em **100% dos 48 livros integrais** em `data/translations/`).
 - **28 ilustrações / simuladores interativos em JS/SVG**:
   - Platão: Julgamento de Sócrates & *Elenchus*, Biga Alada & *Phármakon*, Escada de Eros, Alma Tripartite × Pólis, Alegoria da Caverna.
   - Aristóteles: Balança da Justa Medida (*Mesótes*) & Matriz dos 6 Regimes Políticos.
@@ -101,7 +101,9 @@ klughub-codex/
     ├── build_bilingual.py       # Constrói bilíngues de Platão (Grego Antigo Perseus OCT)
     ├── build_bilingual_nietzsche.py # Constrói bilíngues de Nietzsche (Alemão Original)
     ├── build_articles_bundle.py # Atualiza data/articles.json após editar content/**/*.md
-    ├── audit_codex.py           # Auditoria automatizada de integridade, parágrafos 1:1 e metadados
+    ├── audit_codex.py           # Auditoria automatizada (8/8): integridade, parágrafos, glossário e trilhas
+    ├── repair_translations.py   # Reparo cirúrgico de parágrafos corrompidos/truncados/ecos em PT-BR
+    ├── build_seo.py             # Gera robots.txt e sitemap.xml para o GitHub Pages
     ├── smoke_test.mjs           # Smoke test automatizado de UI em Headless Chrome (CDP)
     └── translate_gemini.py      # Pipeline de tradução integral via Gemini (GRC/DE/FR/EN/IT/LA → PT-BR)
 ```
@@ -124,9 +126,15 @@ Depois acesse `http://localhost:8000`.
 # Atualizar bundle de artigos após editar content/**/*.md
 python3 -B scripts/build_articles_bundle.py
 
-# Auditoria de integridade e smoke test de UI (Headless Chrome)
+# Auditoria de integridade (8/8 checks) e smoke test de UI (Headless Chrome)
 python3 -B scripts/audit_codex.py
 node scripts/smoke_test.mjs
+
+# Atualizar arquivos de SEO estático (robots.txt e sitemap.xml)
+python3 -B scripts/build_seo.py
+
+# Reparar cirurgicamente parágrafos defeituosos em data/translations/
+python3 -B scripts/repair_translations.py --dry-run
 
 # Traduzir uma obra inteira para PT-BR com Gemini (opcional; suporta GRC/LA/DE/FR/EN/IT)
 export GEMINI_API_KEY="sua-chave"

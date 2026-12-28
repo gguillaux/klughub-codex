@@ -39,6 +39,9 @@ export function parseRoute(hash = window.location.hash) {
   if (parts[0] === "salvos") {
     return { name: "bookmarks", raw: "#/salvos" };
   }
+  if (parts[0] === "trilhas") {
+    return { name: "trails", raw: "#/trilhas" };
+  }
   if (parts[0] === "estatisticas") {
     return { name: "stats", raw: "#/estatisticas" };
   }

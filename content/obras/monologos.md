@@ -8,7 +8,7 @@ Publicado anonimamente em Berlim em **1800** — apenas um ano depois dos *Discu
 
 Schleiermacher escreve em diálogo crítico com o imperativo categórico de Kant e o idealismo de Fichte. Embora reconheça o valor da liberdade racional, ele recusa a ideia de que a perfeição humana consista em tornar todos os indivíduos exemplares idênticos de uma regra abstrata.
 
-Para o jovem filósofo romântico, **cada ser humano deve representar a humanidade de uma maneira única e insubstituível** — articulando [[intuicao-e-sentimento|intuição e sentimento]] com a liberdade interior frente ao destino e às convenções sociais.
+Para o jovem filósofo romântico, **cada ser humano deve representar a humanidade de uma maneira única e insubstituível** — articulando [[erlebnis|vivência]], intuição e sentimento com a liberdade interior frente ao destino e às convenções sociais.
 
 :::diagram intuition-feeling:::
 
@@ -24,7 +24,7 @@ Para o jovem filósofo romântico, **cada ser humano deve representar a humanida
 
 ## Papel no arco da hermenêutica
 
-- **Ponte com a [[hermeneutica-psicologica|hermenêutica psicológica]]:** se cada indivíduo é uma síntese única do humano, compreender um texto ou discurso jamais pode limitar-se a aplicar regras gramaticais frias — exige também reconstruir a singularidade criadora do autor.
+- **Ponte com a [[hermeneutica|hermenêutica]] psicológica:** se cada indivíduo é uma síntese única do humano, compreender um texto ou discurso jamais pode limitar-se a aplicar regras gramaticais frias — exige também reconstruir a singularidade criadora do autor.
 - **Conexão com Dilthey e Nietzsche:** a valorização da vida interior singular prepara o conceito diltheyano de **vivência (*Erlebnis*)** e ressoa, à sua maneira, o apelo nietzschiano de *"tornar-se quem se é"*.
 
 > [!NOTA] Como ler os *Monólogos*

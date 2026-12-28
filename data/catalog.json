@@ -3225,7 +3225,7 @@
       "bilingualPath": "./data/bilingual/ensaio-entendimento-humano.json",
       "sourcePath": "./data/sources/ensaio-entendimento-humano.json",
       "translationPath": "./data/translations/ensaio-entendimento-humano.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Qualidades Primárias",
@@ -3398,7 +3398,7 @@
       "bilingualPath": "./data/bilingual/tratado-natureza-humana.json",
       "sourcePath": "./data/sources/tratado-natureza-humana.json",
       "translationPath": "./data/translations/tratado-natureza-humana.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Feixe de Percepções",

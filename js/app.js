@@ -10,6 +10,7 @@ import { getBookmarks, renderBookmarksPage } from "./bookmarks.js";
 import { renderWorkQuiz } from "./quiz.js";
 import { getBestWorkProgress } from "./reading-progress.js";
 import { renderHomeView, renderWorkCardsGrid } from "./home-view.js";
+import { renderTrailsPage } from "./trails.js";
 import { initSelectionShare, applySharedQuoteHighlight } from "./share.js";
 import { trackSiteVisit, trackWorkView, trackPhilosopherView, trackDiagramView, observeDiagramAccess, renderStatsPage } from "./stats.js";
 
@@ -64,6 +65,7 @@ const state = {
   catalog: null,
   glossary: null,
   quizzes: { works: {} },
+  trails: { trails: [] },
   mdCache: new Map(),
   articlesBundlePromise: null,
   tocObserver: null,
@@ -571,6 +573,7 @@ function renderSidebar(route) {
       <div class="nav-group-label">Explorar</div>
       <ul class="nav-list">
         <li><a href="#/" class="nav-link${route.name === "home" ? " active" : ""}"><span class="nav-link-inner">Início</span></a></li>
+        <li><a href="#/trilhas" class="nav-link${route.name === "trails" ? " active" : ""}"><span class="nav-link-inner">Trilhas de Estudo</span><span class="nav-badge">${state.trails?.trails?.length || 5}</span></a></li>
         <li><a href="#/diagramas" class="nav-link${route.name === "diagrams" ? " active" : ""}"><span class="nav-link-inner">Laboratório de Diagramas</span><span class="nav-badge">${DIAGRAM_CATALOG.length}</span></a></li>
         <li><a href="#/glossario" class="nav-link${route.name === "glossary" ? " active" : ""}"><span class="nav-link-inner">Glossário Filosófico</span><span class="nav-badge">${state.glossary.terms.length}</span></a></li>
         <li><a href="#/salvos" class="nav-link${route.name === "bookmarks" ? " active" : ""}"><span class="nav-link-inner">Passagens Salvas</span><span class="nav-badge" id="bookmarks-nav-badge">${getBookmarks().length}</span></a></li>
@@ -1112,6 +1115,8 @@ async function renderCurrentRoute() {
     document.title = "Passagens Salvas — Klughub Codex";
     renderBookmarksPage(view, state.catalog);
     appendFooter(view);
+  } else if (route.name === "trails") {
+    renderTrailsPage(view, state.catalog, state.trails, { renderToc, appendFooter });
   } else if (route.name === "stats") {
     view.classList.add("wide");
     renderToc([]);
@@ -1241,14 +1246,16 @@ async function boot() {
   bindGlossaryButtons(view);
 
   try {
-    const [catalog, glossary, quizzes] = await Promise.all([
+    const [catalog, glossary, quizzes, trails] = await Promise.all([
       fetchJson("./data/catalog.json"),
       fetchJson("./data/glossary.json"),
       fetchJson("./data/quizzes.json").catch(() => ({ works: {} })),
+      fetchJson("./data/trails.json").catch(() => ({ trails: [] })),
     ]);
     state.catalog = catalog;
     state.glossary = glossary;
     state.quizzes = quizzes;
+    state.trails = trails;
 
     initSearch({ catalog, glossary });
     trackSiteVisit();

@@ -162,3 +162,69 @@ mark {
   background: linear-gradient(90deg, var(--accent), var(--gold));
   transition: width 80ms linear;
 }
+
+/* Modo Impressão / Salvar em PDF */
+@media print {
+  @page {
+    margin: 18mm 16mm;
+  }
+
+  body {
+    background: #fff !important;
+    color: #111 !important;
+    font-family: "Source Serif 4", Georgia, serif !important;
+    font-size: 11pt !important;
+    line-height: 1.55 !important;
+  }
+
+  .topbar,
+  .sidebar,
+  .sidebar-backdrop,
+  .toc,
+  .reading-progress,
+  .work-tabs,
+  .reader-toolbar,
+  .reading-hud,
+  .source-nav,
+  .load-more-bar,
+  .resume-pill-bar,
+  .klughub-watch-card,
+  .copy-link-btn,
+  .share-inline-btn,
+  .suggest-fix-btn,
+  .print-btn,
+  .btn-bookmark,
+  .work-seq-nav,
+  .site-footer,
+  .codex-footer,
+  #work-quiz-mount,
+  .skip-link,
+  dialog {
+    display: none !important;
+  }
+
+  .shell,
+  .main,
+  .main-inner,
+  .main-inner.wide {
+    display: block !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .bilingual-pair,
+  .source-para-bilingual,
+  .source-para {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    background: #fff !important;
+    border-color: #d8d4c8 !important;
+    box-shadow: none !important;
+  }
+
+  a {
+    color: #111 !important;
+    text-decoration: none !important;
+  }
+}

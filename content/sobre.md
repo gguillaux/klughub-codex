@@ -45,8 +45,8 @@ Cada obra do Codex combina **quatro camadas complementares** para tornar o estud
 | Michel de Montaigne | *Ensaios* — Livros I (57 cap.) ★, II (37 cap. · *Apologia de Raymond Sebond*) ★ e III (13 cap.) ★ (1580–1595) | Francês | Publicada |
 | René Descartes | *Discurso do Método* (1637) ★, *Meditações Metafísicas* (1641) ★, *As Paixões da Alma* (1649) ★ | Francês | Publicada |
 | Thomas Hobbes | *Leviatã* (1651 · 49 cap.) ★, *Do Cidadão* (1642/1651) ★ | Inglês | Publicada |
-| John Locke | *Segundo Tratado sobre o Governo Civil* (1689) ★, *Ensaio acerca do Entendimento Humano* (1689 · 4 livros), *Carta acerca da Tolerância* (1689) ★ | Inglês | Publicada |
-| David Hume | *Investigação sobre o Entendimento Humano* (1748) ★, *Tratado da Natureza Humana* (1739–1740 · 12 partes), *Diálogos sobre a Religião Natural* (1779) ★ | Inglês | Publicada |
+| John Locke | *Segundo Tratado sobre o Governo Civil* (1689) ★, *Ensaio acerca do Entendimento Humano* (1689 · 4 livros) ★, *Carta acerca da Tolerância* (1689) ★ | Inglês | Publicada |
+| David Hume | *Investigação sobre o Entendimento Humano* (1748) ★, *Tratado da Natureza Humana* (1739–1740 · 12 partes) ★, *Diálogos sobre a Religião Natural* (1779) ★ | Inglês | Publicada |
 | Nicolau Maquiavel | *O Príncipe* (1513/1532) ★, *A Arte da Guerra* (1521) ★ | Italiano | Publicada |
 | Galileu Galilei | *O Mensageiro das Estrelas* (1610) ★, *Diálogo sobre os Dois Máximos Sistemas do Mundo* (1632) ★, *O Ensaiador* (1623 · Favaro) ★ | Latim / Italiano | Publicada |
 | Sexto Empírico | Hipotiposes Pirrônicas | Grego Antigo | Em curadoria |

@@ -27,11 +27,20 @@ jobs:
       - name: Audit Codex integrity
         run: python3 -B scripts/audit_codex.py
 
+      - name: Run headless UI smoke test
+        run: |
+          if which google-chrome >/dev/null 2>&1 || which chromium >/dev/null 2>&1 || which chromium-browser >/dev/null 2>&1; then
+            node scripts/smoke_test.mjs
+          else
+            echo "Chrome não encontrado no runner; smoke test pulado."
+            exit 1
+          fi
+
       - name: Prepare static site artifact
         run: |
           rm -rf _site
           mkdir -p _site
-          cp index.html .nojekyll manifest.webmanifest sw.js _site/
+          cp index.html 404.html robots.txt sitemap.xml .nojekyll manifest.webmanifest sw.js _site/
           cp -r styles js data content assets _site/
 
       - name: Setup Pages

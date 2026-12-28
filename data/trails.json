@@ -1,0 +1,189 @@
+{
+  "trails": [
+    {
+      "id": "portas-de-entrada",
+      "title": "Comece por Aqui: 5 Portas de Entrada na Filosofia",
+      "subtitle": "Um percurso curto, acessível e envolvente para quem chegou pelo canal @klughub",
+      "level": "Introdutório",
+      "accent": "#2b4f7c",
+      "description": "Cinco obras curtas e marcantes que apresentam o método socrático, o amor filosófico, a dúvida moderna, o realismo político e a função social do humor — todas com tradução integral lado a lado.",
+      "steps": [
+        {
+          "slug": "apologia-de-socrates",
+          "suggestedTab": "integral",
+          "why": "A defesa de Sócrates no tribunal: por que uma vida sem exame não merece ser vivida."
+        },
+        {
+          "slug": "o-banquete",
+          "suggestedTab": "leitura",
+          "why": "Discursos memoráveis sobre o desejo e a Escada de Eros até a beleza inteligível."
+        },
+        {
+          "slug": "discurso-do-metodo",
+          "suggestedTab": "integral",
+          "why": "As quatro regras do método moderno e o nascimento do 'penso, logo existo'."
+        },
+        {
+          "slug": "o-principe",
+          "suggestedTab": "integral",
+          "why": "A política observada como realmente é: virtù, fortuna e razão de Estado."
+        },
+        {
+          "slug": "o-riso",
+          "suggestedTab": "integral",
+          "why": "Por que rimos? A tese brilhante de Bergson sobre o mecânico enxertado sobre o vivo."
+        }
+      ]
+    },
+    {
+      "id": "ceticismo-e-metodo",
+      "title": "Do Ceticismo ao Método Moderno",
+      "subtitle": "Como a dúvida passou de sabedoria humilde em Montaigne a fundamento da ciência e crítica da indução",
+      "level": "Intermediário",
+      "accent": "#6c4f7d",
+      "description": "Acompanhe três séculos de debate sobre o que podemos realmente saber — dos ensaios céticos de Montaigne ao Cogito cartesiano e ao empirismo radical de Locke e Hume.",
+      "steps": [
+        {
+          "slug": "ensaios-livro-1",
+          "suggestedTab": "leitura",
+          "why": "Costume, educação, amizade e o relativismo humanista diante do Novo Mundo."
+        },
+        {
+          "slug": "ensaios-livro-2",
+          "suggestedTab": "leitura",
+          "why": "A monumental Apologia de Raymond Sebond e a divisa 'Que sais-je?'."
+        },
+        {
+          "slug": "meditacoes-metafisicas",
+          "suggestedTab": "integral",
+          "why": "Descartes radicaliza a dúvida (gênio maligno) para buscar uma certeza inabalável."
+        },
+        {
+          "slug": "investigacao-entendimento-humano",
+          "suggestedTab": "integral",
+          "why": "Hume desmonta a causalidade necessária e formula a Forquilha e o problema da indução."
+        },
+        {
+          "slug": "ensaio-entendimento-humano",
+          "suggestedTab": "estudo",
+          "why": "A mente como tábula rasa, a linguagem (Livro III) e os limites do entendimento em Locke."
+        }
+      ]
+    },
+    {
+      "id": "poder-e-liberdade",
+      "title": "Poder, Contrato Social e Liberdade Política",
+      "subtitle": "Da pólis ideal antiga às bases da democracia constitucional moderna",
+      "level": "Intermediário",
+      "accent": "#28645d",
+      "description": "Seis grandes clássicos em diálogo direto: o que legitima o poder, por que obedecemos às leis e até onde vai a liberdade de pensar e resistir.",
+      "steps": [
+        {
+          "slug": "a-republica",
+          "suggestedTab": "leitura",
+          "why": "Justiça, alma tripartite e a Alegoria da Caverna no modelo clássico da pólis."
+        },
+        {
+          "slug": "politica-aristoteles",
+          "suggestedTab": "estudo",
+          "why": "O animal político e a comparação empírica dos regimes retos e corrompidos."
+        },
+        {
+          "slug": "o-principe",
+          "suggestedTab": "integral",
+          "why": "A autonomia da política frente à moralidade idealista."
+        },
+        {
+          "slug": "leviata",
+          "suggestedTab": "leitura",
+          "why": "O medo da guerra civil e a invenção da soberania indivisível pelo contrato social."
+        },
+        {
+          "slug": "tratado-teologico-politico",
+          "suggestedTab": "integral",
+          "why": "Spinoza demonstra que a liberdade de pensar é condição da própria paz civil."
+        },
+        {
+          "slug": "segundo-tratado-sobre-o-governo",
+          "suggestedTab": "integral",
+          "why": "Direitos naturais, consentimento, separação de poderes e direito de resistência."
+        }
+      ]
+    },
+    {
+      "id": "revolucao-cientifica",
+      "title": "A Revolução Científica e a Razão Moderna",
+      "subtitle": "Como o telescópio, a geometria e o experimento transformaram a imagem do cosmos",
+      "level": "Intermediário",
+      "accent": "#2a5c8a",
+      "description": "Siga o fio que une as observações noturnas de Galileu em 1610 ao manifesto matemático de O Ensaiador, ao método cartesiano e à geometria dos afetos de Spinoza.",
+      "steps": [
+        {
+          "slug": "o-mensageiro-das-estrelas",
+          "suggestedTab": "integral",
+          "why": "Crateras lunares, Via Láctea e as luas de Júpiter vistas pelo telescópio em 1610."
+        },
+        {
+          "slug": "o-ensaiador",
+          "suggestedTab": "integral",
+          "why": "O universo escrito em língua matemática e a distinção entre qualidades primárias e secundárias."
+        },
+        {
+          "slug": "dialogo-dois-sistemas",
+          "suggestedTab": "leitura",
+          "why": "O confronto Ptolomeu × Copérnico e o experimento mental do navio."
+        },
+        {
+          "slug": "discurso-do-metodo",
+          "suggestedTab": "integral",
+          "why": "O ideal de certeza clara e distinta aplicado à ciência e à filosofia."
+        },
+        {
+          "slug": "etica-spinoza",
+          "suggestedTab": "leitura",
+          "why": "A natureza inteira — incluindo Deus e as paixões — explicada em ordem geométrica."
+        }
+      ]
+    },
+    {
+      "id": "vida-vontade-sentido",
+      "title": "Vida, Vontade, Tempo e Interpretação",
+      "subtitle": "Do pessimismo metafísico à afirmação trágica, à duração viva e à hermenêutica histórica",
+      "level": "Avançado",
+      "accent": "#8f2d2d",
+      "description": "O arco do século XIX e início do XX que desloca o sujeito puramente racional para colocar a vontade, o corpo, o tempo vivido e a história no centro da filosofia.",
+      "steps": [
+        {
+          "slug": "o-mundo-como-vontade-e-representacao",
+          "suggestedTab": "leitura",
+          "why": "A Vontade cega sob a superfície das representações e o pêndulo entre dor e tédio."
+        },
+        {
+          "slug": "o-nascimento-da-tragedia",
+          "suggestedTab": "integral",
+          "why": "O diálogo de Nietzsche com Schopenhauer através de Apolo e Dioniso."
+        },
+        {
+          "slug": "assim-falou-zaratustra",
+          "suggestedTab": "leitura",
+          "why": "Três metamorfoses, Além-do-Homem, Eterno Retorno e criação de valores."
+        },
+        {
+          "slug": "a-evolucao-criadora",
+          "suggestedTab": "leitura",
+          "why": "Duração real (durée), élan vital e crítica ao tempo puramente espacial."
+        },
+        {
+          "slug": "introducao-as-ciencias-do-espirito",
+          "suggestedTab": "leitura",
+          "why": "Por que as humanidades exigem compreender o sentido (Verstehen), não só explicar causas."
+        },
+        {
+          "slug": "construcao-do-mundo-historico",
+          "suggestedTab": "integral",
+          "why": "A tríade vivência–expressão–compreensão aplicada à cultura e à história."
+        }
+      ]
+    }
+  ]
+}

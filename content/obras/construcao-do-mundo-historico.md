@@ -10,7 +10,7 @@ A grande inovação metodológica da obra está na articulação rigorosa de tr�
 
 1. **Vivência (*Erlebnis*):** a experiência vivida em sua unidade imediata de pensamento, sentimento e vontade — nunca uma soma fria de impressões isoladas.
 2. **Expressão (*Ausdruck*):** a objetivação da vida em formas públicas e duradouras — textos, obras de arte, códigos jurídicos, rituais e costumes.
-3. **Compreensão (*Verstehen*):** o movimento hermenêutico pelo qual reencontramos a vida humana por trás de suas expressões históricas, sempre em tensão produtiva com o **[[erklaren-verstehen|explicar (*Erklären*)]]** causal das ciências naturais.
+3. **Compreensão (*Verstehen*):** o movimento hermenêutico pelo qual reencontramos a vida humana por trás de suas expressões históricas, sempre em tensão produtiva com o **[[erklaren|explicar (*Erklären*)]]** causal das ciências naturais.
 
 :::diagram erklaren-verstehen:::
 

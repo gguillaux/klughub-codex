@@ -1,6 +1,9 @@
-// Service Worker leve para leitura offline do Klughub Codex (compatível com subpaths do GitHub Pages)
+// Service Worker leve com cache LRU para livros grandes (compatível com subpaths do GitHub Pages)
 
-const CACHE_NAME = "klughub-codex-v32";
+const CORE_CACHE = "klughub-codex-core-v33";
+const DATA_CACHE = "klughub-codex-data-v33";
+const MAX_DATA_ENTRIES = 16;
+
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -11,9 +14,13 @@ const CORE_ASSETS = [
   "./styles/components.css",
   "./js/app.js",
   "./js/home-view.js",
+  "./js/trails.js",
   "./js/router.js",
   "./js/markdown.js",
   "./js/reader.js",
+  "./js/reading-hud.js",
+  "./js/bilingual-reader.js",
+  "./js/integral-reader.js",
   "./js/reading-progress.js",
   "./js/share.js",
   "./js/stats.js",
@@ -25,29 +32,45 @@ const CORE_ASSETS = [
   "./data/catalog.json",
   "./data/glossary.json",
   "./data/quizzes.json",
+  "./data/trails.json",
   "./data/articles.json",
   "./assets/icon.svg",
   "./assets/icon-192.png",
 ];
 
+function isHeavyDataPath(pathname) {
+  return pathname.includes("/data/sources/") || pathname.includes("/data/translations/");
+}
+
+async function putDataWithLru(req, res) {
+  try {
+    const cache = await caches.open(DATA_CACHE);
+    // Remove e reinsere para atualizar a posição LRU
+    await cache.delete(req);
+    await cache.put(req, res);
+    const keys = await cache.keys();
+    while (keys.length > MAX_DATA_ENTRIES) {
+      const oldest = keys.shift();
+      if (oldest) await cache.delete(oldest);
+    }
+  } catch (_) {}
+}
+
 self.addEventListener("install", (event) => {
   event.waitUntil(
     caches
-      .open(CACHE_NAME)
+      .open(CORE_CACHE)
       .then((cache) => cache.addAll(CORE_ASSETS).catch(() => {}))
       .then(() => self.skipWaiting())
   );
 });
 
 self.addEventListener("activate", (event) => {
+  const valid = new Set([CORE_CACHE, DATA_CACHE]);
   event.waitUntil(
     caches
       .keys()
-      .then((keys) =>
-        Promise.all(
-          keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))
-        )
-      )
+      .then((keys) => Promise.all(keys.filter((k) => !valid.has(k)).map((k) => caches.delete(k))))
       .then(() => self.clients.claim())
   );
 });
@@ -59,12 +82,18 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
+  const heavy = isHeavyDataPath(url.pathname);
+
   event.respondWith(
     fetch(req, { cache: "no-cache" })
       .then((res) => {
         if (res && res.ok && res.type === "basic") {
           const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(req, clone)).catch(() => {});
+          if (heavy) {
+            putDataWithLru(req, clone);
+          } else {
+            caches.open(CORE_CACHE).then((cache) => cache.put(req, clone)).catch(() => {});
+          }
         }
         return res;
       })

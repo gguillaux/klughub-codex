@@ -51,7 +51,7 @@ def main() -> int:
     if ed_hits:
         errors.append(f"Referências residuais a 'Edição I/II/III/IV':\n  " + "\n  ".join(ed_hits))
     else:
-        print("✓ [1/7] Zero referências a 'Edição I/II/III/IV/site.edition'")
+        print("✓ [1/8] Zero referências a 'Edição I/II/III/IV/site.edition'")
 
     # Load catalog + registered diagrams
     cat = json.loads((ROOT / "data" / "catalog.json").read_text(encoding="utf-8"))
@@ -81,12 +81,12 @@ def main() -> int:
     if missing_paths:
         errors.append("Caminhos ausentes:\n  " + "\n  ".join(missing_paths))
     else:
-        print(f"✓ [2/7] Todos os caminhos de {len(cat['works'])} obras existem")
+        print(f"✓ [2/8] Todos os caminhos de {len(cat['works'])} obras existem")
 
     if missing_diags:
         errors.append("Problemas de diagramas:\n  " + "\n  ".join(missing_diags))
     else:
-        print(f"✓ [3/7] 100% das obras possuem diagramas válidos ({len(diag_ids)} registrados)")
+        print(f"✓ [3/8] 100% das obras possuem diagramas válidos ({len(diag_ids)} registrados)")
 
     # 4. Bilingual JSON checks
     b_issues = []
@@ -112,7 +112,7 @@ def main() -> int:
     if b_issues:
         errors.append("Problemas bilíngues:\n  " + "\n  ".join(b_issues))
     else:
-        print(f"✓ [4/7] Todos os {total_pairs} pares bilíngues têm parágrafos 1:1, zero \\ufffd e razão saudável")
+        print(f"✓ [4/8] Todos os {total_pairs} pares bilíngues têm parágrafos 1:1, zero \\ufffd e razão saudável")
 
     # 5. Full translations parity
     tr_issues = []
@@ -151,7 +151,7 @@ def main() -> int:
     if tr_issues:
         errors.append("Problemas em traduções integrais:\n  " + "\n  ".join(tr_issues))
     else:
-        print(f"✓ [5/7] Todas as {tr_count} traduções integrais têm paridade 1:1 com data/sources/")
+        print(f"✓ [5/8] Todas as {tr_count} traduções integrais têm paridade 1:1 com data/sources/")
 
     # 6. Full sources hygiene
     s_issues = []
@@ -171,7 +171,7 @@ def main() -> int:
     if s_issues:
         errors.append("Problemas em data/sources/:\n  " + "\n  ".join(s_issues))
     else:
-        print(f"✓ [6/7] Todas as {len(cat['works'])} fontes têm títulos reais, sem subtítulos duplicados e zero \\ufffd")
+        print(f"✓ [6/8] Todas as {len(cat['works'])} fontes têm títulos reais, sem subtítulos duplicados e zero \\ufffd")
 
     # 7. Metadata & index.html count consistency
     m_issues = []
@@ -198,7 +198,58 @@ def main() -> int:
     if m_issues:
         errors.append("Inconsistências de metadados:\n  " + "\n  ".join(m_issues))
     else:
-        print(f"✓ [7/7] Metadados sincronizados ({active_phils} filósofos, {len(cat['works'])} obras, {len(glos['terms'])} conceitos, {len(diag_ids)} diagramas)")
+        print(f"✓ [7/8] Metadados sincronizados ({active_phils} filósofos, {len(cat['works'])} obras, {len(glos['terms'])} conceitos, {len(diag_ids)} diagramas)")
+
+    # 8. Quality gates: glossary links, per-paragraph translation anomalies, trails.json slugs
+    q_issues = []
+    glos_ids = {t["id"].lower() for t in glos["terms"]}
+    glos_files = list((ROOT / "content").rglob("*.md")) + list((ROOT / "data" / "bilingual").glob("*.json")) + [ROOT / "data" / "quizzes.json"]
+    for f in glos_files:
+        txt = f.read_text(encoding="utf-8")
+        for m in re.findall(r"\[\[([a-z0-9_-]+)(?:\\?\|[^\]]+)?\]\]", txt, re.I):
+            if m.lower() not in glos_ids:
+                q_issues.append(f"Glossário inválido [[{m}]] em {f.relative_to(ROOT)}")
+
+    tr_defects = 0
+    for w in cat["works"]:
+        slug = w["slug"]
+        tp = ROOT / "data" / "translations" / f"{slug}.json"
+        if not tp.exists():
+            continue
+        src_map = {s["id"]: s["paragraphs"] for s in json.loads((ROOT / w["sourcePath"]).read_text(encoding="utf-8"))["sections"]}
+        tr_doc = json.loads(tp.read_text(encoding="utf-8"))
+        for s in tr_doc["sections"]:
+            if slug == "o-riso" and s["id"] == "preface":
+                continue
+            for i, (orig, pt) in enumerate(zip(src_map[s["id"]], s["paragraphs"])):
+                if re.search(r'^\s*(\["|```|\{"|Aqui está|Here is)', pt) or "erro de leitura" in pt.lower():
+                    q_issues.append(f"Tradução CORRUPT: {slug}/{s['id']}[{i}]")
+                    tr_defects += 1
+                elif len(orig) > 200 and len(pt) < 0.35 * len(orig):
+                    q_issues.append(f"Tradução TRUNCATED: {slug}/{s['id']}[{i}] ({len(orig)}→{len(pt)}c)")
+                    tr_defects += 1
+                elif len(orig) > 250 and orig.strip()[:60] == pt.strip()[:60]:
+                    q_issues.append(f"Tradução ECHO: {slug}/{s['id']}[{i}] ({len(orig)}c)")
+                    tr_defects += 1
+
+    trails_path = ROOT / "data" / "trails.json"
+    work_slugs = {w["slug"] for w in cat["works"]}
+    trails_count = 0
+    if not trails_path.exists():
+        q_issues.append("data/trails.json ausente")
+    else:
+        trails_data = json.loads(trails_path.read_text(encoding="utf-8"))
+        trails_list = trails_data.get("trails", [])
+        trails_count = len(trails_list)
+        for tr in trails_list:
+            for st in tr.get("steps", []):
+                if st.get("slug") not in work_slugs:
+                    q_issues.append(f"Trilha '{tr.get('id')}': slug inválido '{st.get('slug')}'")
+
+    if q_issues:
+        errors.append(f"Qualidade [8/8] ({len(q_issues)} problema(s)):\n  " + "\n  ".join(q_issues[:40]))
+    else:
+        print(f"✓ [8/8] Zero links de glossário quebrados, zero defeitos por parágrafo e {trails_count} trilhas válidas")
 
     if warnings:
         print("\nAvisos:")

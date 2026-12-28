@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gguillaux.github.io/klughub-codex/sitemap.xml
