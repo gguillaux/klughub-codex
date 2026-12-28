@@ -434,6 +434,10 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .pair-row').length > 0`, "Parmênides Bilíngue");
     assert(true, "Parmênides (Platão) renderiza pares bilíngues (.pair-row) em grego + PT-BR", failures);
 
+    await cdp.eval(`location.hash = '#/obra/parmenides/integral'`);
+    await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .source-para-bilingual').length > 0 && document.querySelector('#work-tab-panel [data-lang="both"]')`, "Parmênides Integral Bilíngue");
+    assert(true, "Parmênides (Platão) carrega tradução integral lado a lado (PT-BR + Grego)", failures);
+
     // 9. Busca global
     await cdp.eval(`document.querySelector('#search-open-btn').click()`);
     await waitFor(cdp, `document.querySelector('#search-dialog').open`, "Modal busca");

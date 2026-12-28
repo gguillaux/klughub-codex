@@ -74,6 +74,12 @@ def main() -> int:
             if d not in diag_ids:
                 missing_diags.append(f"{slug}: diagrama desconhecido '{d}'")
         if w.get("hasFullTranslation"):
+            expected_tp = f"./data/translations/{slug}.json"
+            rel_tp = (w.get("translationPath") or "").lstrip("./")
+            if not rel_tp:
+                missing_paths.append(f"{slug}: hasFullTranslation=true mas translationPath ausente em catalog.json")
+            elif not (ROOT / rel_tp).exists():
+                missing_paths.append(f"{slug}.translationPath -> {rel_tp} ausente")
             tpath = ROOT / "data" / "translations" / f"{slug}.json"
             if not tpath.exists():
                 missing_paths.append(f"{slug}: hasFullTranslation=true mas {tpath.name} ausente")

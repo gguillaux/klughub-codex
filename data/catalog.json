@@ -790,7 +790,8 @@
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Protágoras",
       "wordCountEn": 17741,
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/protagoras.json"
     },
     {
       "slug": "cratilo",
@@ -856,7 +857,8 @@
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Crátilo",
       "wordCountEn": 19286,
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/cratilo.json"
     },
     {
       "slug": "parmenides",
@@ -922,7 +924,8 @@
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Parmênides",
       "wordCountEn": 15450,
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/parmenides.json"
     },
     {
       "slug": "teeteto",
@@ -988,7 +991,8 @@
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Teeteto",
       "wordCountEn": 23870,
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/teeteto.json"
     },
     {
       "slug": "timeu",
@@ -1054,7 +1058,8 @@
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Timeu",
       "wordCountEn": 24121,
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/timeu.json"
     },
     {
       "slug": "critias",
@@ -1119,7 +1124,8 @@
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Crítias Atlântida",
       "wordCountEn": 5039,
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/critias.json"
     },
     {
       "slug": "o-nascimento-da-tragedia",

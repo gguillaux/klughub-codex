@@ -90,9 +90,14 @@ def mark_catalog_translated(slug: str) -> None:
     catalog = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
     changed = False
     for work in catalog.get("works", []):
-        if work.get("slug") == slug and not work.get("hasFullTranslation"):
-            work["hasFullTranslation"] = True
-            changed = True
+        if work.get("slug") == slug:
+            expected_tp = f"./data/translations/{slug}.json"
+            if not work.get("hasFullTranslation"):
+                work["hasFullTranslation"] = True
+                changed = True
+            if work.get("translationPath") != expected_tp:
+                work["translationPath"] = expected_tp
+                changed = True
     if changed:
         CATALOG_PATH.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"  ✓ Atualizado hasFullTranslation=true para {slug} em data/catalog.json", flush=True)

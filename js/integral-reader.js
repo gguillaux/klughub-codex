@@ -37,7 +37,8 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     if (work.hasFullTranslation === true) {
       if (!translationCache.has(work.slug)) {
         try {
-          translationCache.set(work.slug, await fetchJson(work.translationPath));
+          const tp = work.translationPath || `./data/translations/${work.slug}.json`;
+          translationCache.set(work.slug, await fetchJson(tp));
         } catch (_) {
           translationCache.set(work.slug, null);
         }
