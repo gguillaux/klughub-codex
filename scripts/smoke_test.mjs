@@ -426,17 +426,22 @@ async function main() {
       assert(true, `Rota ${route} renderiza sem erros (${needle})`, failures);
     }
     await cdp.eval(`location.hash = '#/trilhas'`);
-    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 6`, "6 trilhas");
-    assert(true, "Rota #/trilhas renderiza as 6 trilhas guiadas de estudo", failures);
+    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 7`, "7 trilhas");
+    assert(true, "Rota #/trilhas renderiza as 7 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 31 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 33 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 31`, "31 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 33`, "33 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 31 && diagStats.svgs === 31, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 33 && diagStats.svgs === 33, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+
+    // 8a1. Regressão Estoicos (Marco Aurélio)
+    await cdp.eval(`location.hash = '#/obra/meditacoes'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="stoic-dichotomy"] svg')`, "Marco Aurélio Meditações");
+    assert(true, "Marco Aurélio (Meditações) renderiza artigo .prose e diagrama SVG stoic-dichotomy", failures);
 
     // 8a2. Regressão Kant & Hegel
     await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento'`);

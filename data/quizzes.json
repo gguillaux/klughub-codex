@@ -1935,6 +1935,146 @@
         "correctIndex": 1,
         "explanation": "O [[saber-absoluto|saber absoluto]] é o saber que concebe a si mesmo após percorrer todas as figuras do [[espirito-geist|Espírito]]."
       }
+    ],
+    "meditacoes": [
+      {
+        "question": "Em que idioma Marco Aurélio escreveu originalmente as Meditações?",
+        "options": [
+          "Latim vulgar",
+          "Grego antigo",
+          "Aramaico",
+          "Alemão"
+        ],
+        "correctIndex": 1,
+        "explanation": "Mesmo sendo imperador romano, Marco Aurélio redigiu seu diário filosófico em grego antigo (*Ta eis heauton*)."
+      },
+      {
+        "question": "O que significa a 'cidadela interior' em Marco Aurélio?",
+        "options": [
+          "Um castelo construído em Roma",
+          "O refúgio inviolável da mente racional (*hēgemonikón*)",
+          "Um tratado de engenharia militar",
+          "O isolamento absoluto da sociedade"
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[cidadela-interior|cidadela interior]] está sempre acessível dentro da própria razão."
+      },
+      {
+        "question": "Qual o objetivo do exercício matinal em Meditações II.1?",
+        "options": [
+          "Vingar-se de inimigos políticos",
+          "Preparar-se para lidar com pessoas difíceis sem perder a serenidade nem o senso de cooperação",
+          "Fugir do governo do império",
+          "Aumentar o tesouro imperial"
+        ],
+        "correctIndex": 1,
+        "explanation": "Antecipar o erro alheio ajuda a responder com compreensão e firmeza."
+      }
+    ],
+    "enquiridio": [
+      {
+        "question": "Qual princípio abre o §1 do Enquirídio de Epicteto?",
+        "options": [
+          "A negação da lógica",
+          "A dicotomia entre o que depende de nós e o que não depende de nós",
+          "A busca pela fama eterna",
+          "O desprezo pela ética"
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[dicotomia-do-controle|dicotomia do controle]] é o eixo de todo o manual."
+      },
+      {
+        "question": "Para Epicteto, o que realmente perturba o ser humano?",
+        "options": [
+          "Apenas o clima",
+          "Os acontecimentos externos em si mesmos",
+          "Os juízos e interpretações que formamos sobre os acontecimentos",
+          "A falta de luxo"
+        ],
+        "correctIndex": 2,
+        "explanation": "Governar os juízos e a [[prohairesis|prohairesis]] é o caminho da liberdade interior."
+      },
+      {
+        "question": "Quem é evocado no fechamento (§53) como modelo de integridade moral?",
+        "options": [
+          "Alexandre Magno",
+          "Sócrates",
+          "Nero",
+          "Maquiavel"
+        ],
+        "correctIndex": 1,
+        "explanation": "Epicteto cita a célebre frase: 'Ânito e Meleto podem matar-me, mas não podem fazer-me mal.'"
+      }
+    ],
+    "sobre-a-brevidade-da-vida": [
+      {
+        "question": "Qual é a tese central de Sêneca em Sobre a Brevidade da Vida?",
+        "options": [
+          "A natureza nos deu uma vida injustamente curta",
+          "A vida é suficientemente longa se soubermos usá-la bem em vez de desperdiçá-la",
+          "Só os reis têm tempo suficiente",
+          "Devemos evitar toda leitura"
+        ],
+        "correctIndex": 1,
+        "explanation": "Não recebemos uma vida curta — nós é que a tornamos curta com distrações e vaidades."
+      },
+      {
+        "question": "Quem são os 'occupati' criticados por Sêneca?",
+        "options": [
+          "Os filósofos contemplativos",
+          "Os que enchem o tempo com negócios vazios e aprovação alheia, nunca vivendo para si",
+          "Os cientistas naturais",
+          "Os poetas gregos"
+        ],
+        "correctIndex": 1,
+        "explanation": "Em contraste com os ocupados, o [[otium-seneca|ótio filosófico]] resgata a posse real do tempo."
+      },
+      {
+        "question": "Qual dimensão do tempo Sêneca considera inteiramente segura contra a fortuna?",
+        "options": [
+          "O futuro",
+          "O passado bem vivido e recordado",
+          "Apenas a velhice",
+          "Nenhuma"
+        ],
+        "correctIndex": 1,
+        "explanation": "O passado já não pode ser alterado nem tomado por reveses externos."
+      }
+    ],
+    "cartas-a-lucilio": [
+      {
+        "question": "O que Sêneca exorta Lucílio a fazer logo na primeira frase da Carta 1?",
+        "options": [
+          "Acumular terras",
+          "Reivindicar a si mesmo e preservar o próprio tempo ('vindica te tibi')",
+          "Abandonar todos os amigos",
+          "Fazer viagens contínuas"
+        ],
+        "correctIndex": 1,
+        "explanation": "Recolher e preservar o próprio tempo é o primeiro passo da sabedoria prática."
+      },
+      {
+        "question": "O que revela a agitação constante por novos lugares e livros segundo a Carta 2?",
+        "options": [
+          "Um ânimo inquieto e doente",
+          "O auge da serenidade",
+          "Superioridade política",
+          "Perfeição estética"
+        ],
+        "correctIndex": 0,
+        "explanation": "Sêneca recomenda foco e constância para alcançar a [[ataraxia|ataraxia]]."
+      },
+      {
+        "question": "O que afirma a célebre sentença da Carta 13?",
+        "options": [
+          "Devemos temer tudo o que é novo",
+          "Sofremos com mais frequência pela imaginação do que pela realidade",
+          "A fortuna sempre favorece os ousados",
+          "O medo é impossível de educar"
+        ],
+        "correctIndex": 1,
+        "explanation": "Antecipar tragédias incertas multiplica sofrimentos desnecessários."
+      }
     ]
   }
 }

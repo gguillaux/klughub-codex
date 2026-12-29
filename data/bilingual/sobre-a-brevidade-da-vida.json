@@ -1,0 +1,58 @@
+{
+  "slug": "sobre-a-brevidade-da-vida",
+  "titlePt": "Sobre a Brevidade da Vida",
+  "subtitle": "Edição Bilíngue Comentada — Latim + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://la.wikisource.org/wiki/De_brevitate_vitae",
+  "originalSourceLabel": "Latim (Wikisource LA)",
+  "originalLicense": "Domínio Público · Wikisource LA",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "queixa-mortalidade",
+      "title": "A Falsa Queixa sobre a Natureza",
+      "stephanus": "Cap. I",
+      "summary": "A vida é suficientemente longa quando sabemos empregá-la bem.",
+      "pairs": [
+        {
+          "stephanus": "I, 3",
+          "speaker": "Sêneca",
+          "original": "Quid de rerum natura querimur? Illa se benigne gessit; vita, si uti scias, longa est.",
+          "pt": "Por que nos queixamos da natureza das coisas? Ela se comportou com generosidade; a vida, se souberes usá-la, é longa.",
+          "note": "Sêneca desloca o problema do tamanho biológico da vida para a qualidade de nossa atenção — tema central do [[otium-seneca|ótio filosófico]]."
+        }
+      ]
+    },
+    {
+      "id": "ninguem-e-de-si",
+      "title": "Ninguém Pertence a Si Mesmo",
+      "stephanus": "Cap. II",
+      "summary": "O retrato dos que vivem sempre em função de patronos, negócios e opiniões alheias.",
+      "pairs": [
+        {
+          "stephanus": "II, 4",
+          "speaker": "Sêneca",
+          "original": "ille illius cultor est, hic illius; suus nemo est.",
+          "pt": "Aquele é bajulador daquele outro, este de um terceiro; ninguém pertence a si mesmo.",
+          "note": "Diagnóstico cortante da alienação cotidiana que antecipa Montaigne e Schopenhauer."
+        }
+      ]
+    },
+    {
+      "id": "presente-fuga",
+      "title": "O Valor de Guardar o Próprio Tempo",
+      "stephanus": "Cap. III",
+      "summary": "Guardamos propriedades com zelo extremo, mas distribuímos nossas horas sem hesitar.",
+      "pairs": [
+        {
+          "stephanus": "III, 1",
+          "speaker": "Sêneca",
+          "original": "Omnia licet, quae umquam ingenia fulserunt, in hoc unum consentiant, numquam satis hanc humanarum mentium caliginem mirabuntur.",
+          "pt": "Ainda que todos os gênios que já brilharam concordassem em um só ponto, jamais se admirariam o bastante desta cegueira da mente humana.",
+          "note": "A ironia de Sêneca: somos avarentos com bens substituíveis e pródigos justamente com o único bem irrepetível — o tempo."
+        }
+      ]
+    }
+  ]
+}

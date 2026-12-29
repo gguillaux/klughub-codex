@@ -1,4 +1,4 @@
-// Registro unificado das 31 ilustrações interativas em JavaScript/SVG
+// Registro unificado das 33 ilustrações interativas em JavaScript/SVG
 // (Platão, Aristóteles, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel & Galileu)
 
 import { mountTrialDiagram } from "./trial.js";
@@ -32,6 +32,8 @@ import { mountPlatoCosmosDiagram } from "./plato-cosmos.js";
 import { mountKantCritiqueDiagram } from "./kant-critique.js";
 import { mountKantEthicsPeaceDiagram } from "./kant-ethics-peace.js";
 import { mountHegelPhenomenologyDiagram } from "./hegel-phenomenology.js";
+import { mountStoicDichotomyDiagram } from "./stoic-dichotomy.js";
+import { mountSenecaTimeDiagram } from "./seneca-time.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -65,6 +67,8 @@ export const DIAGRAM_MOUNTERS = {
   "kant-critique": mountKantCritiqueDiagram,
   "kant-ethics-peace": mountKantEthicsPeaceDiagram,
   "hegel-phenomenology": mountHegelPhenomenologyDiagram,
+  "stoic-dichotomy": mountStoicDichotomyDiagram,
+  "seneca-time": mountSenecaTimeDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -284,6 +288,20 @@ export const DIAGRAM_CATALOG = [
     workSlug: "fenomenologia-do-espirito",
     workTitle: "Hegel · Fenomenologia do Espírito",
     description: "Espiral interativa das 6 grandes figuras da Fenomenologia (Aufhebung) e passo a passo da dialética do Senhor e do Escravo.",
+  },
+  {
+    id: "stoic-dichotomy",
+    title: "Dicotomia do Controle & Cidadela Interior",
+    workSlug: "enquiridio",
+    workTitle: "Estoicos · Epicteto & Marco Aurélio",
+    description: "Separação interativa entre o que depende de nós e o que foge do controle, além das 3 disciplinas da cidadela interior.",
+  },
+  {
+    id: "seneca-time",
+    title: "O Uso do Tempo & As 3 Dimensões em Sêneca",
+    workSlug: "sobre-a-brevidade-da-vida",
+    workTitle: "Sêneca · Brevidade da Vida & Cartas",
+    description: "Simulador visual do tempo vivido × desperdiçado em distrações e análise do passado, presente e futuro.",
   },
 ];
 

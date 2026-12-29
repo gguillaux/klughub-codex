@@ -1954,6 +1954,114 @@
       "works": [
         "fenomenologia-do-espirito"
       ]
+    },
+    {
+      "id": "dicotomia-do-controle",
+      "term": "Dicotomia do Controle",
+      "greek": "ἐφ' ἡμῖν / οὐκ ἐφ' ἡμῖν",
+      "translit": "eph' hēmin / ouk eph' hēmin",
+      "tradition": "Estoicismo",
+      "category": "Ética",
+      "short": "Separação radical entre o que depende de nós (juízos, escolhas) e o que foge do nosso poder (corpo, fama, fortuna).",
+      "definition": "Regra fundadora do Enquirídio de Epicteto: concentrar energia moral apenas no domínio interior assegura liberdade e serenidade.",
+      "works": [
+        "enquiridio",
+        "meditacoes"
+      ]
+    },
+    {
+      "id": "ataraxia",
+      "term": "Ataraxia",
+      "greek": "ἀταραξία",
+      "translit": "ataraxía",
+      "tradition": "Estoicismo",
+      "category": "Ética",
+      "short": "Imperturbabilidade e serenidade da alma diante das oscilações da fortuna.",
+      "definition": "Estado de equilíbrio interior alcançado quando deixamos de lutar contra o que não controlamos e governamos nossos juízos.",
+      "works": [
+        "enquiridio",
+        "cartas-a-lucilio"
+      ]
+    },
+    {
+      "id": "prohairesis",
+      "term": "Prohairesis (Arbítrio Moral)",
+      "greek": "προαίρεσις",
+      "translit": "prohaíresis",
+      "tradition": "Estoicismo",
+      "category": "Ética",
+      "short": "A faculdade de escolha deliberada e assentimento racional que nenhum tirano pode forçar.",
+      "definition": "Em Epicteto, o verdadeiro núcleo da pessoa: podemos perder bens e até a vida, mas não a integridade de nossas escolhas conscientes.",
+      "works": [
+        "enquiridio"
+      ]
+    },
+    {
+      "id": "oikeiosis",
+      "term": "Oikeiosis",
+      "greek": "οἰκείωσις",
+      "translit": "oikeíōsis",
+      "tradition": "Estoicismo",
+      "category": "Ética",
+      "short": "Processo natural de apropriação pelo qual ampliamos o cuidado de si até abraçar toda a humanidade.",
+      "definition": "Conceito estoico que une autopreservação racional e cosmopolitismo: reconhecer todos os seres humanos como concidadãos da mesma pólis cósmica.",
+      "works": [
+        "meditacoes"
+      ]
+    },
+    {
+      "id": "logos-estoico",
+      "term": "Lógos Estoico",
+      "greek": "λόγος",
+      "translit": "lógos",
+      "tradition": "Estoicismo",
+      "category": "Cosmologia",
+      "short": "A ordem racional imanente que governa e interliga o cosmos inteiro.",
+      "definition": "Para os estoicos, viver segundo a natureza significa alinhar a razão humana individual à inteligência universal do todo.",
+      "works": [
+        "meditacoes"
+      ]
+    },
+    {
+      "id": "cidadela-interior",
+      "term": "Cidadela Interior",
+      "greek": "τὸ ἡγεμονικόν",
+      "translit": "tò hēgemonikón",
+      "tradition": "Estoicismo",
+      "category": "Ética Prática",
+      "short": "A fortaleza inviolável da mente racional para a qual sempre podemos nos retirar.",
+      "definition": "Metáfora central de Marco Aurélio (Meditações, VIII): quando retiramos a mente das perturbações externas, encontramos paz imediata em nosso próprio centro diretor.",
+      "works": [
+        "meditacoes"
+      ]
+    },
+    {
+      "id": "otium-seneca",
+      "term": "Ótio Filosófico (Otium)",
+      "greek": "otium cum dignitate",
+      "translit": "tempo consagrado à sabedoria",
+      "tradition": "Estoicismo",
+      "category": "Ética Prática",
+      "short": "O uso deliberado do tempo livre para o estudo, a reflexão e o cuidado da alma.",
+      "definition": "Em Sêneca, o ócio não é preguiça, mas o oposto da dispersão vazia: o verdadeiro trabalho de viver para si mesmo e dialogar com os clássicos.",
+      "works": [
+        "sobre-a-brevidade-da-vida",
+        "cartas-a-lucilio"
+      ]
+    },
+    {
+      "id": "memento-mori",
+      "term": "Memento Mori",
+      "greek": "memento mori",
+      "translit": "lembra-te da mortalidade",
+      "tradition": "Estoicismo",
+      "category": "Ética Prática",
+      "short": "Lembrete lúcido da finitude humana usado para dar urgência, humildade e clareza ao presente.",
+      "definition": "Em Sêneca e Marco Aurélio, pensar na morte não produz desespero, mas liberta de ambições fúteis e ensina a valorizar cada instante.",
+      "works": [
+        "meditacoes",
+        "cartas-a-lucilio"
+      ]
     }
   ]
 }

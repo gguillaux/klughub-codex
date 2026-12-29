@@ -494,6 +494,86 @@
       "historicalPeriod": "Filosofia Contemporânea",
       "periodOrder": 4,
       "birthYear": 1770
+    },
+    {
+      "slug": "marco-aurelio",
+      "name": "Marco Aurélio",
+      "greekName": "Μᾶρκος Αὐρήλιος",
+      "dates": "121–180 d.C.",
+      "origin": "Roma, Império Romano",
+      "status": "active",
+      "era": "Filosofia Antiga · Estoicismo",
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": 121,
+      "languageLabel": "Grego Antigo",
+      "languageCode": "grc",
+      "nationality": "Romana",
+      "sortName": "Marco Aurélio",
+      "summary": "Imperador-filósofo romano que registrou em grego antigo as Meditações — guia íntimo de serenidade, dever cívico e cidadela interior.",
+      "homeSummary": "Os 12 livros das Meditações em grego antigo original com tradução integral PT-BR.",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/marco-aurelio.md",
+      "accent": "#6b5038",
+      "quote": "A felicidade de tua vida depende da qualidade de teus pensamentos.",
+      "quoteSource": "Meditações, IV",
+      "themes": [
+        "Ética & Sabedoria",
+        "Existencialismo & Vida"
+      ]
+    },
+    {
+      "slug": "epicteto",
+      "name": "Epicteto",
+      "greekName": "Ἐπίκτητος",
+      "dates": "c. 50–135 d.C.",
+      "origin": "Hierápolis / Roma / Nicópolis",
+      "status": "active",
+      "era": "Filosofia Antiga · Estoicismo",
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": 50,
+      "languageLabel": "Grego Antigo",
+      "languageCode": "grc",
+      "nationality": "Grega",
+      "sortName": "Epicteto",
+      "summary": "Ex-escravo e mestre estoico que fundou a dicotomia do controle: nossa liberdade reside apenas em nossos juízos e escolhas morais.",
+      "homeSummary": "Os 53 capítulos do Enquirídio em grego antigo original com tradução integral PT-BR.",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/epicteto.md",
+      "accent": "#4b6b52",
+      "quote": "Não são as coisas que perturbam os seres humanos, mas os juízos que fazem sobre as coisas.",
+      "quoteSource": "Enquirídio, §5",
+      "themes": [
+        "Ética & Sabedoria"
+      ]
+    },
+    {
+      "slug": "seneca",
+      "name": "Lúcio Aneu Sêneca",
+      "greekName": "Lucius Annaeus Seneca",
+      "dates": "c. 4 a.C.–65 d.C.",
+      "origin": "Córdova / Roma, Império Romano",
+      "status": "active",
+      "era": "Filosofia Antiga · Estoicismo",
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": -4,
+      "languageLabel": "Latim",
+      "languageCode": "la",
+      "nationality": "Romana",
+      "sortName": "Sêneca",
+      "summary": "Estadista e prosador latino que levou o estoicismo para a arte de usar o tempo, enfrentar a ansiedade e cultivar a amizade.",
+      "homeSummary": "Sobre a Brevidade da Vida e Cartas a Lucílio (Livros I–III) em latim original.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/seneca.md",
+      "accent": "#7a3e3e",
+      "quote": "Não recebemos uma vida curta, mas a tornamos curta.",
+      "quoteSource": "De brevitate vitae, I",
+      "themes": [
+        "Ética & Sabedoria",
+        "Existencialismo & Vida"
+      ]
     }
   ],
   "works": [
@@ -4244,6 +4324,225 @@
           "url": "https://www.youtube.com/watch?v=669b11y1KTg"
         }
       ]
+    },
+    {
+      "slug": "meditacoes",
+      "philosopher": "marco-aurelio",
+      "order": 1,
+      "title": "Meditações",
+      "greekTitle": "Τὰ εἰς ἑαυτόν",
+      "englishTitle": "Meditations",
+      "period": "Estoicismo Imperial",
+      "date": "c. 170–180 d.C.",
+      "structureLabel": "12 Livros (Perseus GRC)",
+      "readTimeMinutes": 65,
+      "difficulty": "Introdutório",
+      "summary": "O diário filosófico íntimo de Marco Aurélio sobre dever, finitude, razão cósmica e serenidade na cidadela interior.",
+      "themes": [
+        "Estoicismo",
+        "Ética",
+        "Autodomínio",
+        "Finitude"
+      ],
+      "keyConcepts": [
+        "cidadela-interior",
+        "logos-estoico",
+        "memento-mori",
+        "oikeiosis"
+      ],
+      "diagrams": [
+        "stoic-dichotomy"
+      ],
+      "contentPath": "./content/obras/meditacoes.md",
+      "bilingualPath": "./data/bilingual/meditacoes.json",
+      "sourcePath": "./data/sources/meditacoes.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Preparação Matinal",
+          "stephanus": "II.1",
+          "tab": "leitura",
+          "snippet": "Como enfrentar a ingratidão sem perder a serenidade.",
+          "sectionId": "encontro-matinal"
+        },
+        {
+          "title": "Partida Serena",
+          "stephanus": "XII.36",
+          "tab": "leitura",
+          "snippet": "O adeus estoico sem amargura.",
+          "sectionId": "partida-serena"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 29721,
+      "accent": "#6b5038",
+      "authorName": "Marco Aurélio",
+      "originalTextUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0562/tlg001/tlg0562.tlg001.perseus-grc2.xml",
+      "originalTextLabel": "Original em grego (Perseus)",
+      "channelSearchQuery": "Marco Aurélio Meditações",
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/meditacoes.json"
+    },
+    {
+      "slug": "enquiridio",
+      "philosopher": "epicteto",
+      "order": 1,
+      "title": "Enquirídio (Manual)",
+      "greekTitle": "Ἐγχειρίδιον",
+      "englishTitle": "Enchiridion",
+      "period": "Estoicismo Romano",
+      "date": "c. 125 d.C.",
+      "structureLabel": "53 Capítulos (5 Partes)",
+      "readTimeMinutes": 25,
+      "difficulty": "Introdutório",
+      "summary": "O manual prático de Epicteto sobre a dicotomia do controle, juízos racionais e liberdade interior inviolável.",
+      "themes": [
+        "Estoicismo",
+        "Liberdade",
+        "Ética Prática"
+      ],
+      "keyConcepts": [
+        "dicotomia-do-controle",
+        "prohairesis",
+        "ataraxia"
+      ],
+      "diagrams": [
+        "stoic-dichotomy"
+      ],
+      "contentPath": "./content/obras/enquiridio.md",
+      "bilingualPath": "./data/bilingual/enquiridio.json",
+      "sourcePath": "./data/sources/enquiridio.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Dicotomia do Controle",
+          "stephanus": "§1",
+          "tab": "leitura",
+          "snippet": "O que depende de nós e o que não depende.",
+          "sectionId": "dicotomia-controle"
+        },
+        {
+          "title": "Eco de Sócrates",
+          "stephanus": "§53",
+          "tab": "leitura",
+          "snippet": "Podem matar-me, mas não fazer-me mal.",
+          "sectionId": "eco-socrates"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 4921,
+      "accent": "#4b6b52",
+      "authorName": "Epicteto",
+      "originalTextUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0557/tlg002/tlg0557.tlg002.perseus-grc2.xml",
+      "originalTextLabel": "Original em grego (Perseus)",
+      "channelSearchQuery": "Epicteto Enquirídio Manual",
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/enquiridio.json"
+    },
+    {
+      "slug": "sobre-a-brevidade-da-vida",
+      "philosopher": "seneca",
+      "order": 1,
+      "title": "Sobre a Brevidade da Vida",
+      "greekTitle": "De brevitate vitae",
+      "englishTitle": "On the Shortness of Life",
+      "period": "Estoicismo Romano",
+      "date": "c. 49 d.C.",
+      "structureLabel": "20 Capítulos (4 Partes)",
+      "readTimeMinutes": 30,
+      "difficulty": "Introdutório",
+      "summary": "Por que a vida não é curta — nós é que a desperdiçamos em ocupações vazias em vez de reivindicar o presente.",
+      "themes": [
+        "Tempo",
+        "Estoicismo",
+        "Sabedoria Prática"
+      ],
+      "keyConcepts": [
+        "otium-seneca",
+        "memento-mori"
+      ],
+      "diagrams": [
+        "seneca-time"
+      ],
+      "contentPath": "./content/obras/sobre-a-brevidade-da-vida.md",
+      "bilingualPath": "./data/bilingual/sobre-a-brevidade-da-vida.json",
+      "sourcePath": "./data/sources/sobre-a-brevidade-da-vida.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "A Falsa Queixa",
+          "stephanus": "I, 3",
+          "tab": "leitura",
+          "snippet": "A vida é longa se souberes usá-la.",
+          "sectionId": "queixa-mortalidade"
+        }
+      ],
+      "sourceBadge": "Wikisource (LA)",
+      "wordCountEn": 6150,
+      "accent": "#7a3e3e",
+      "authorName": "Lúcio Aneu Sêneca",
+      "originalTextUrl": "https://la.wikisource.org/wiki/De_brevitate_vitae",
+      "originalTextLabel": "Original em latim (Wikisource LA)",
+      "channelSearchQuery": "Sêneca Brevidade da Vida",
+      "sourceLanguage": "la",
+      "translationPath": "./data/translations/sobre-a-brevidade-da-vida.json"
+    },
+    {
+      "slug": "cartas-a-lucilio",
+      "philosopher": "seneca",
+      "order": 2,
+      "title": "Cartas a Lucílio (Livros I–III)",
+      "greekTitle": "Epistulae morales ad Lucilium",
+      "englishTitle": "Letters from a Stoic (Books I–III)",
+      "period": "Estoicismo Romano",
+      "date": "c. 62–65 d.C.",
+      "structureLabel": "3 Livros · Cartas 1–29",
+      "readTimeMinutes": 55,
+      "difficulty": "Introdutório",
+      "summary": "As 29 primeiras cartas morais de Sêneca: posse do tempo, estabilidade do ânimo, medo imaginário e amizade filosófica.",
+      "themes": [
+        "Estoicismo",
+        "Tempo",
+        "Amizade",
+        "Serenidade"
+      ],
+      "keyConcepts": [
+        "otium-seneca",
+        "ataraxia",
+        "memento-mori"
+      ],
+      "diagrams": [
+        "seneca-time"
+      ],
+      "contentPath": "./content/obras/cartas-a-lucilio.md",
+      "bilingualPath": "./data/bilingual/cartas-a-lucilio.json",
+      "sourcePath": "./data/sources/cartas-a-lucilio.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Vindica te tibi",
+          "stephanus": "Ep. 1, 1",
+          "tab": "leitura",
+          "snippet": "Reivindica a ti mesmo e preserva o tempo.",
+          "sectionId": "vindica-te-tibi"
+        },
+        {
+          "title": "Medo e Imaginação",
+          "stephanus": "Ep. 13, 4",
+          "tab": "leitura",
+          "snippet": "Sofremos mais na imaginação do que na realidade.",
+          "sectionId": "medo-imaginacao"
+        }
+      ],
+      "sourceBadge": "Wikisource (LA)",
+      "wordCountEn": 19288,
+      "accent": "#9a5042",
+      "authorName": "Lúcio Aneu Sêneca",
+      "originalTextUrl": "https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium",
+      "originalTextLabel": "Original em latim (Wikisource LA)",
+      "channelSearchQuery": "Sêneca Cartas a Lucílio",
+      "sourceLanguage": "la",
+      "translationPath": "./data/translations/cartas-a-lucilio.json"
     }
   ]
 }

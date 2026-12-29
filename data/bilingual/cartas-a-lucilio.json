@@ -1,0 +1,58 @@
+{
+  "slug": "cartas-a-lucilio",
+  "titlePt": "Cartas a Lucílio (Livros I–III)",
+  "subtitle": "Edição Bilíngue Comentada — Latim + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://la.wikisource.org/wiki/Epistulae_morales_ad_Lucilium",
+  "originalSourceLabel": "Latim (Wikisource LA)",
+  "originalLicense": "Domínio Público · Wikisource LA",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "vindica-te-tibi",
+      "title": "Carta 1 — Reivindica a Ti Mesmo",
+      "stephanus": "Carta I, 1",
+      "summary": "O exórdio célebre sobre retomar a posse do próprio tempo.",
+      "pairs": [
+        {
+          "stephanus": "Ep. 1, 1",
+          "speaker": "Sêneca",
+          "original": "Ita fac, mi Lucili: vindica te tibi, et tempus quod adhuc aut auferebatur aut subripiebatur aut excidebat collige et serva.",
+          "pt": "Faze assim, meu Lucílio: reivindica a ti mesmo para ti mesmo, e o tempo que até agora te era roubado, surrupiado ou escapava por descuido, recolhe e preserva.",
+          "note": "A primeira frase das *Cartas* resume toda a ética prática estoica: atenção deliberada sobre cada hora da existência ([[otium-seneca|ótio]])."
+        }
+      ]
+    },
+    {
+      "id": "estabilidade-animo",
+      "title": "Carta 2 — Permanecer em Si Mesmo",
+      "stephanus": "Carta II, 1",
+      "summary": "A agitação constante de lugar e de leituras revela um espírito inquieto.",
+      "pairs": [
+        {
+          "stephanus": "Ep. 2, 1",
+          "speaker": "Sêneca",
+          "original": "non discurris nec locorum mutationibus inquietaris. Aegri animi ista iactatio est:",
+          "pt": "Não andas vagando de um lado para outro nem te agitas com mudanças de lugar. Essa inquietação pertence a um ânimo doente.",
+          "note": "Sêneca recomenda demorar-se em poucos autores sólidos em vez de consumir novidades dispersivas."
+        }
+      ]
+    },
+    {
+      "id": "medo-imaginacao",
+      "title": "Carta 13 — Sofremos Mais na Imaginação",
+      "stephanus": "Carta XIII, 4",
+      "summary": "A fórmula clássica sobre distinguir ameaças reais de ansiedades antecipadas.",
+      "pairs": [
+        {
+          "stephanus": "Ep. 13, 4",
+          "speaker": "Sêneca",
+          "original": "Plura sunt, Lucili, quae nos terrent quam quae premunt, et saepius opinione quam re laboramus.",
+          "pt": "Mais coisas, Lucílio, nos assustam do que nos oprimem, e sofremos mais pela imaginação que pela realidade.",
+          "note": "Ponte direta com a [[ataraxia|ataraxia]] e com a crítica epictetiana aos juízos precipitados."
+        }
+      ]
+    }
+  ]
+}

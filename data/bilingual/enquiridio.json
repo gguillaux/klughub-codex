@@ -1,0 +1,58 @@
+{
+  "slug": "enquiridio",
+  "titlePt": "Enquirídio (Manual)",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0557/tlg002/tlg0557.tlg002.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (Perseus Digital Library)",
+  "originalLicense": "CC BY-SA 4.0 · Perseus Digital Library",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Grego Antigo.",
+  "sections": [
+    {
+      "id": "dicotomia-controle",
+      "title": "A Dicotomia do Controle",
+      "stephanus": "Cap. 1",
+      "summary": "A regra de ouro que abre o Manual de Epicteto.",
+      "pairs": [
+        {
+          "stephanus": "§1",
+          "speaker": "Epicteto",
+          "original": "τῶν ὄντων τὰ μέν ἐστιν ἐφʼ ἡμῖν, τὰ δὲ οὐκ ἐφʼ ἡμῖν. ἐφʼ ἡμῖν μὲν ὑπόληψις, ὁρμή, ὄρεξις, ἔκκλισις καὶ ἑνὶ λόγῳ ὅσα ἡμέτερα ἔργα·",
+          "pt": "Das coisas que existem, umas dependem de nós e outras não dependem de nós. Dependem de nós o juízo, o impulso, o desejo, a aversão e, em suma, tudo o que são nossos próprios atos.",
+          "note": "A [[dicotomia-do-controle|dicotomia do controle]] traça a fronteira entre a liberdade inviolável ([[prohairesis|prohairesis]]) e a ansiedade causada pelo apego ao externo."
+        }
+      ]
+    },
+    {
+      "id": "natureza-livre",
+      "title": "O Que é Livre por Natureza",
+      "stephanus": "Cap. 2",
+      "summary": "Por que só as coisas internas são livres e desimpedidas.",
+      "pairs": [
+        {
+          "stephanus": "§2",
+          "speaker": "Epicteto",
+          "original": "καὶ τὰ μὲν ἐφʼ ἡμῖν ἐστι φύσει ἐλεύθερα, ἀκώλυτα, ἀπαραπόδιστα, τὰ δὲ οὐκ ἐφʼ ἡμῖν ἀσθενῆ, δοῦλα, κωλυτά, ἀλλότρια.",
+          "pt": "E aquilo que depende de nós é por natureza livre, sem impedimentos e sem obstáculos; o que não depende de nós é frágil, servil, passível de obstáculo e alheio.",
+          "note": "Confundir o que é alheio com o que é nosso gera lamentação, frustração e perda da [[ataraxia|ataraxia]]."
+        }
+      ]
+    },
+    {
+      "id": "eco-socrates",
+      "title": "Fecho — O Exemplo de Sócrates",
+      "stephanus": "Cap. 53",
+      "summary": "O Manual encerra evocando a invulnerabilidade moral de Sócrates perante seus acusadores.",
+      "pairs": [
+        {
+          "stephanus": "§53",
+          "speaker": "Epicteto",
+          "original": "ἐμὲ δὲ Ἄνυτος καὶ Μέλιτος ἀποκτεῖναι μὲν δύνανται, βλάψαι δὲ οὔ.",
+          "pt": "Ânito e Meleto podem matar-me, mas não podem fazer-me mal.",
+          "note": "Eco direto da *Apologia de Sócrates*: a violência externa pode atingir o corpo, nunca corromper a integridade moral de quem não consente no mal."
+        }
+      ]
+    }
+  ]
+}

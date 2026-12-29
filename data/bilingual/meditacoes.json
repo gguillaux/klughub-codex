@@ -1,0 +1,73 @@
+{
+  "slug": "meditacoes",
+  "titlePt": "Meditações",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/PerseusDL/canonical-greekLit/blob/master/data/tlg0562/tlg001/tlg0562.tlg001.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (Perseus Digital Library)",
+  "originalLicense": "CC BY-SA 4.0 · Perseus Digital Library",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Grego Antigo.",
+  "sections": [
+    {
+      "id": "encontro-matinal",
+      "title": "Preparação Matinal Diante da Ingratidão",
+      "stephanus": "Livro II, 1",
+      "summary": "O exercício diário de Marco Aurélio para não se espantar com a ignorância moral alheia e agir em cooperação.",
+      "pairs": [
+        {
+          "stephanus": "II.1",
+          "speaker": "Marco Aurélio",
+          "original": "Ἕωθεν προλέγειν ἑαυτῷ· συντεύξομαι περιέργῳ, ἀχαρίστῳ, ὑβριστῇ, δολερῷ, βασκάνῳ, ἀκοινωνήτῳ·",
+          "pt": "Logo pela manhã, dize a ti mesmo: encontrarei o intrometido, o ingrato, o insolente, o traidor, o invejoso, o insociável.",
+          "note": "Antes de assumir seus deveres no império, Marco Aurélio se prepara para responder ao mal com serenidade e [[logos-estoico|razão cósmica]]."
+        }
+      ]
+    },
+    {
+      "id": "tres-partes",
+      "title": "Carne, Sopro e o Princípio Diretor",
+      "stephanus": "Livro II, 2",
+      "summary": "A distinção radical entre o corpo perecível e o intelecto soberano que comanda os juízos.",
+      "pairs": [
+        {
+          "stephanus": "II.2",
+          "speaker": "Marco Aurélio",
+          "original": "Ὅ τί ποτε τοῦτό εἰμι, σαρκία ἐστὶ καὶ πνευμάτιον καὶ τὸ ἡγεμονικόν.",
+          "pt": "Tudo o que quer que eu seja consiste em um pouco de carne, um sopro de vida e o princípio diretor.",
+          "note": "O *hēgemonikón* (princípio diretor) é o núcleo da [[cidadela-interior|cidadela interior]] que permanece inviolável diante da fortuna."
+        }
+      ]
+    },
+    {
+      "id": "heranca-avo",
+      "title": "Gratidão Moral — O Exemplo de Vero",
+      "stephanus": "Livro I, 1",
+      "summary": "As primeiras palavras do livro homenageiam o avô por sua índole serena e livre de cólera.",
+      "pairs": [
+        {
+          "stephanus": "I.1",
+          "speaker": "Marco Aurélio",
+          "original": "Παρὰ τοῦ πάππου Οὐήρου τὸ καλόηθες καὶ ἀόργητον.",
+          "pt": "De meu avô Vero: o bom caráter e o domínio sobre a cólera.",
+          "note": "Todo o Livro I funciona como um inventário de virtudes concretas herdadas de pessoas reais — antídoto contra o orgulho."
+        }
+      ]
+    },
+    {
+      "id": "partida-serena",
+      "title": "Fecho — Partir com Serenidade",
+      "stephanus": "Livro XII, 36",
+      "summary": "A despedida serena da vida no encerramento das Meditações.",
+      "pairs": [
+        {
+          "stephanus": "XII.36",
+          "speaker": "Marco Aurélio",
+          "original": "ἄπιθι οὖν ἵλεως· καὶ γὰρ ὁ ἀπολύων ἵλεως.",
+          "pt": "Parte, portanto, com serenidade; pois também aquele que te dispensa é sereno.",
+          "note": "Síntese final do [[memento-mori|memento mori]] estoico: aceitar o fim da cena com gratidão, sem amargura."
+        }
+      ]
+    }
+  ]
+}

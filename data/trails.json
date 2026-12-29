@@ -229,6 +229,41 @@
           "why": "Como Schopenhauer herda o númeno kantiano e reage ao sistema de Hegel."
         }
       ]
+    },
+    {
+      "id": "caminho-estoico",
+      "title": "O Caminho Estoico: Serenidade, Tempo e Dever",
+      "subtitle": "Da escravidão ao trono imperial: exercícios práticos para governar a própria mente",
+      "level": "Introdutório",
+      "accent": "#4b6b52",
+      "description": "Um percurso direto pelos três gigantes do estoicismo romano — de Epicteto e Sêneca até o diário íntimo de Marco Aurélio — culminando no diálogo com Montaigne.",
+      "steps": [
+        {
+          "slug": "enquiridio",
+          "suggestedTab": "integral",
+          "why": "53 capítulos diretos sobre a dicotomia do controle e liberdade interior."
+        },
+        {
+          "slug": "sobre-a-brevidade-da-vida",
+          "suggestedTab": "integral",
+          "why": "O manifesto clássico de Sêneca sobre parar de desperdiçar o próprio tempo."
+        },
+        {
+          "slug": "cartas-a-lucilio",
+          "suggestedTab": "leitura",
+          "why": "Conselhos de amizade, calma e foco nas 29 primeiras cartas (Livros I–III)."
+        },
+        {
+          "slug": "meditacoes",
+          "suggestedTab": "integral",
+          "why": "O diário íntimo de Marco Aurélio sobre dever, finitude e cidadela interior."
+        },
+        {
+          "slug": "ensaios-livro-1",
+          "suggestedTab": "leitura",
+          "why": "Como Montaigne assimila e humaniza a tradição estoica no Renascimento."
+        }
+      ]
     }
   ]
 }
