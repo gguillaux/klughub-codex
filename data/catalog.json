@@ -36,7 +36,10 @@
         "Ética & Sabedoria",
         "Metafísica & Mente",
         "Política & Estado"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": -428
     },
     {
       "slug": "nietzsche",
@@ -61,7 +64,10 @@
         "Estética & Arte",
         "Ética & Sabedoria",
         "Existencialismo & Vida"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 4,
+      "birthYear": 1844
     },
     {
       "slug": "bergson",
@@ -86,7 +92,10 @@
         "Estética & Arte",
         "Existencialismo & Vida",
         "Metafísica & Mente"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 4,
+      "birthYear": 1859
     },
     {
       "slug": "schleiermacher",
@@ -109,7 +118,10 @@
       "nationality": "Alemã",
       "themes": [
         "Hermenêutica"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 4,
+      "birthYear": 1768
     },
     {
       "slug": "dilthey",
@@ -133,7 +145,10 @@
       "themes": [
         "Ciência & Epistemologia",
         "Hermenêutica"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 4,
+      "birthYear": 1833
     },
     {
       "slug": "aristoteles",
@@ -158,7 +173,10 @@
         "Ética & Sabedoria",
         "Metafísica & Mente",
         "Política & Estado"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": -384
     },
     {
       "slug": "spinoza",
@@ -184,7 +202,10 @@
         "Hermenêutica",
         "Metafísica & Mente",
         "Política & Estado"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 3,
+      "birthYear": 1632
     },
     {
       "slug": "schopenhauer",
@@ -210,7 +231,10 @@
         "Ética & Sabedoria",
         "Existencialismo & Vida",
         "Metafísica & Mente"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 4,
+      "birthYear": 1788
     },
     {
       "slug": "montaigne",
@@ -235,7 +259,10 @@
         "Ceticismo & Crítica",
         "Ética & Sabedoria",
         "Existencialismo & Vida"
-      ]
+      ],
+      "historicalPeriod": "Renascimento",
+      "periodOrder": 2,
+      "birthYear": 1533
     },
     {
       "slug": "descartes",
@@ -260,7 +287,10 @@
         "Ciência & Epistemologia",
         "Ética & Sabedoria",
         "Metafísica & Mente"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 3,
+      "birthYear": 1596
     },
     {
       "slug": "hobbes",
@@ -283,7 +313,10 @@
       "nationality": "Britânica",
       "themes": [
         "Política & Estado"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 3,
+      "birthYear": 1588
     },
     {
       "slug": "locke",
@@ -307,7 +340,10 @@
       "themes": [
         "Ciência & Epistemologia",
         "Política & Estado"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 3,
+      "birthYear": 1632
     },
     {
       "slug": "hume",
@@ -332,7 +368,10 @@
         "Ceticismo & Crítica",
         "Ciência & Epistemologia",
         "Ética & Sabedoria"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 3,
+      "birthYear": 1711
     },
     {
       "slug": "maquiavel",
@@ -355,7 +394,10 @@
       "nationality": "Italiana",
       "themes": [
         "Política & Estado"
-      ]
+      ],
+      "historicalPeriod": "Renascimento",
+      "periodOrder": 2,
+      "birthYear": 1469
     },
     {
       "slug": "galileu",
@@ -389,7 +431,10 @@
       "nationality": "Italiana",
       "themes": [
         "Ciência & Epistemologia"
-      ]
+      ],
+      "historicalPeriod": "Renascimento",
+      "periodOrder": 2,
+      "birthYear": 1564
     },
     {
       "slug": "kant",
@@ -416,7 +461,10 @@
         "Ética & Sabedoria",
         "Metafísica & Mente",
         "Política & Estado"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 3,
+      "birthYear": 1724
     },
     {
       "slug": "hegel",
@@ -442,7 +490,10 @@
         "Ética & Sabedoria",
         "Metafísica & Mente",
         "Política & Estado"
-      ]
+      ],
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 4,
+      "birthYear": 1770
     }
   ],
   "works": [
@@ -4110,7 +4161,13 @@
       "originalTextLabel": "Original em alemão (Gutenberg #6343 · Ed. B, 1787)",
       "channelSearchQuery": "Kant Crítica da Razão Pura 1781",
       "sourceLanguage": "de",
-      "translationPath": "./data/translations/critica-da-razao-pura.json"
+      "translationPath": "./data/translations/critica-da-razao-pura.json",
+      "youtubeVideos": [
+        {
+          "title": "Kant - Crítica da Razão Pura (1781)",
+          "url": "https://www.youtube.com/watch?v=l6KvId3I20s"
+        }
+      ]
     },
     {
       "slug": "fenomenologia-do-espirito",
@@ -4176,7 +4233,17 @@
       "originalTextLabel": "Original em alemão (Gutenberg #6698 · 1807)",
       "channelSearchQuery": "Hegel Fenomenologia do Espírito 1807",
       "sourceLanguage": "de",
-      "translationPath": "./data/translations/fenomenologia-do-espirito.json"
+      "translationPath": "./data/translations/fenomenologia-do-espirito.json",
+      "youtubeVideos": [
+        {
+          "title": "Hegel - A Fenomenologia do Espírito (1807)",
+          "url": "https://www.youtube.com/watch?v=4j8q70pccWk"
+        },
+        {
+          "title": "Hegel - A Jornada do Saber Absoluto Revelada",
+          "url": "https://www.youtube.com/watch?v=669b11y1KTg"
+        }
+      ]
     }
   ]
 }

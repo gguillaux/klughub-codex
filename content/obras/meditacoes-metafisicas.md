@@ -1,17 +1,18 @@
 # Meditações Metafísicas
 
-Publicadas em latim em 1641 e traduzidas para o francês em **1647** com supervisão do próprio **René Descartes**, as ***Méditations métaphysiques*** encenam em seis "dias" a mais célebre jornada da epistemologia moderna.
+Publicadas em latim em **1641** (e traduzidas para o francês em **1647** com revisão e aprovação do próprio **René Descartes**), as ***Méditations métaphysiques*** transformam a investigação filosófica em um drama em primeira pessoa. Ao longo de seis "dias" de recolhimento silencioso, o leitor é convidado a refazer por conta própria o percurso da dúvida radical até a reconstrução do conhecimento científico.
 
 ## As Seis Meditações
 
-1. **Meditação I:** os sentidos enganam, não há critério rígido contra o sonho e nasce a hipótese do **[[genio-maligno|gênio maligno]]**.
-2. **Meditação II:** emerge o ponto arquimediano — o **[[cogito|Cogito]]** (*eu sou, eu existo*) — e o célebre experimento mental do **pedaço de cera**.
-3. **Meditação III:** da ideia do infinito perfeito, Descartes argumenta a favor da existência de Deus.
-4. **Meditação IV:** o erro humano nasce quando a vontade afirma além do que o intelecto vê claramente.
-5. **Meditação V:** a essência geométrica da matéria e o argumento ontológico.
-6. **Meditação VI:** a distinção real entre **[[res-cogitans|res cogitans]]** (mente) e **[[res-extensa|res extensa]]** (corpo).
+1. **Meditação I — Do que pode ser posto em dúvida:** os sentidos às vezes enganam; não há sinal infalível que separe a vigília do sonho; e a hipótese hiperbólica do **[[genio-maligno|gênio maligno]]** leva o ceticismo até o limite para testar se resta alguma certeza invencível.
+2. **Meditação II — A natureza do espírito humano:** mesmo que um enganador absoluto me iluda sobre o mundo inteiro, não pode fazer com que eu não seja enquanto penso. Emerge o **[[cogito|Cogito]]** (*"eu sou, eu existo"*), acompanhado do célebre experimento do **pedaço de cera**, que revela que o entendimento conhece melhor a matéria do que a simples sensação.
+3. **Meditação III — Da existência de Deus:** partindo da ideia do infinito perfeito presente em uma mente finita, Descartes desenvolve a prova causal de um Deus não enganador — única garantia contra o solipsismo.
+4. **Meditação IV — Do verdadeiro e do falso:** o erro não vem de uma falha divina, mas do descompasso entre nosso intelecto finito e nossa vontade ilimitada quando julgamos precipitadamente.
+5. **Meditação V — Essência das coisas materiais:** retoma a compreensão geométrica do mundo físico e formula o argumento ontológico da existência de Deus.
+6. **Meditação VI — Existência das coisas materiais e dualismo:** estabelece a distinção real entre **[[res-cogitans|res cogitans]]** (substância pensante, inextensa) e **[[res-extensa|res extensa]]** (substância corporal, espacial), legitimando a física matemática.
 
-:::diagram descartes-cogito:::
+:::diagram descartes-cogito :::
 
-> [!NOTA] O Legado Polêmico do Dualismo
-> As *Meditações* provocaram respostas imediatas — das *Objeções* de Hobbes e Gassendi à demolição do dualismo pela substância única de **Spinoza**.
+## Objeções e Legado
+
+Descartes fez circular o manuscrito antes da publicação, colhendo objeções de Hobbes, Gassendi e Arnauld. Logo depois, **Spinoza** demolirá o dualismo mente–corpo propondo uma substância única, enquanto **Hume** e **Kant** questionarão a validade das provas metafísicas da alma e de Deus.

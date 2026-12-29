@@ -10,7 +10,7 @@ const LOCAL_STATS_KEY = "klughub-codex-stats-local-v1";
 const SESSION_SEEN_KEY = "klughub-codex-stats-session-v1";
 const SNAPSHOT_CACHE_KEY = "klughub-codex-stats-snapshot-v2";
 const PERSISTED_SNAPSHOT_KEY = "klughub-codex-stats-persisted-v2";
-const SNAPSHOT_TTL_MS = 60_000;
+const SNAPSHOT_TTL_MS = 300_000;
 
 function getPersistedSnapshot() {
   const saved = readJsonStorage(localStorage, PERSISTED_SNAPSHOT_KEY, null);
@@ -327,12 +327,19 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
   const workList = catalog.works || [];
   const worksBySlug = new Map(workList.map((w) => [w.slug, w]));
 
-  // Fase 1 (~17 reqs, abaixo do limite 30/10s do Abacus)
-  const [uniqueRes, sessionsRes, ...philRes] = await Promise.all([
-    getRemoteCount("site-unique-visitors"),
-    getRemoteCount("site-total-views"),
-    ...philList.map((p) => getRemoteCount(`p-${p.slug}`)),
-  ]);
+  // Fase 1 com concorrência controlada (lotes de 6) para evitar HTTP 429
+  const phase1Keys = [
+    "site-unique-visitors",
+    "site-total-views",
+    ...philList.map((p) => `p-${p.slug}`),
+  ];
+  const phase1Results = [];
+  for (let i = 0; i < phase1Keys.length; i += 6) {
+    if (i > 0) await sleep(450);
+    const chunk = phase1Keys.slice(i, i + 6);
+    phase1Results.push(...(await Promise.all(chunk.map((k) => getRemoteCount(k)))));
+  }
+  const [uniqueRes, sessionsRes, ...philRes] = phase1Results;
 
   const anyOnline =
     typeof uniqueRes === "number" ||
@@ -394,7 +401,7 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
     .sort((a, b) => (philosophers[b.philosopher] || 0) - (philosophers[a.philosopher] || 0));
 
   let keepFetching = true;
-  const WORK_BATCH = 8;
+  const WORK_BATCH = 6;
   for (let i = 0; i < candidateWorks.length; i += WORK_BATCH) {
     if (i > 0) await sleep(1500);
     const batch = candidateWorks.slice(i, i + WORK_BATCH);

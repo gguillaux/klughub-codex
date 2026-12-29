@@ -1,7 +1,7 @@
 // Módulo de renderização da Home e grade de obras do Klughub Codex
 
 import { escapeHtml } from "./markdown.js";
-import { getBestWorkProgress } from "./reading-progress.js";
+import { getBestWorkProgress, getAllReadingProgress } from "./reading-progress.js";
 import { DIAGRAM_CATALOG } from "./visuals/index.js";
 
 export function formatCompactWords(totalWords) {
@@ -77,6 +77,10 @@ export function getFilteredWorksForHome(catalog, filterKey) {
     if (filterKey === "all") return true;
     if (filterKey === "full") return Boolean(w.hasFullTranslation);
     if (filterKey === "pending") return !w.hasFullTranslation && !w.isExcerptOnly;
+    if (filterKey.startsWith("period:")) {
+      const target = filterKey.slice(7);
+      return philMap.get(w.philosopher)?.historicalPeriod === target;
+    }
     if (filterKey.startsWith("lang:")) {
       const code = filterKey.slice(5);
       const lang = w.sourceLanguage || philMap.get(w.philosopher)?.languageCode;
@@ -89,19 +93,61 @@ export function getFilteredWorksForHome(catalog, filterKey) {
   });
 }
 
+function buildContinueReadingHtml(catalog) {
+  const inProgress = getAllReadingProgress()
+    .filter((p) => p.percent > 0 && p.percent < 100)
+    .slice(0, 4);
+  if (inProgress.length === 0) return "";
+  const workMap = new Map(catalog.works.map((w) => [w.slug, w]));
+  const cards = inProgress
+    .map((prog) => {
+      const w = workMap.get(prog.slug);
+      if (!w) return "";
+      const modeSeg = prog.mode === "integral" ? "integral" : "leitura";
+      const secSeg = prog.sectionId ? `/${encodeURIComponent(prog.sectionId)}` : "";
+      const href = `#/obra/${escapeHtml(w.slug)}/${modeSeg}${secSeg}`;
+      return `
+        <a href="${href}" class="continue-reading-card">
+          <div class="continue-reading-top">
+            <span class="continue-reading-author">${escapeHtml(w.authorName || "")}</span>
+            <span class="continue-reading-pct">${prog.percent}%</span>
+          </div>
+          <strong class="continue-reading-title">${escapeHtml(w.title)}</strong>
+          ${prog.sectionTitle ? `<span class="continue-reading-chap">${escapeHtml(prog.sectionTitle)}</span>` : ""}
+          <div class="work-card-progress-bar"><span style="width:${prog.percent}%"></span></div>
+        </a>
+      `;
+    })
+    .filter(Boolean)
+    .join("");
+  if (!cards) return "";
+  return `
+    <section class="continue-reading-section" aria-label="Continuar de onde parou">
+      <div class="continue-reading-head">
+        <h2>Continuar de onde parou</h2>
+        <span class="continue-reading-sub">Seu progresso salvo neste navegador</span>
+      </div>
+      <div class="continue-reading-grid">${cards}</div>
+    </section>
+  `;
+}
+
 export function buildHomeCatalogHtml(catalog, filterKey) {
-  const activePhils = catalog.philosophers.filter((p) => p.status === "active");
+  const activePhils = [...catalog.philosophers]
+    .filter((p) => p.status === "active")
+    .sort((a, b) => (a.birthYear ?? 9999) - (b.birthYear ?? 9999));
   const filteredWorks = getFilteredWorksForHome(catalog, filterKey);
   const sections = activePhils
     .map((phil) => {
       const works = filteredWorks.filter((w) => w.philosopher === phil.slug);
       if (works.length === 0) return "";
       const langLabel = phil.languageLabel ? ` · ${phil.languageLabel}` : "";
+      const datesLabel = phil.dates ? ` · ${phil.dates}` : "";
       const desc = phil.homeSummary || phil.summary || "";
       return `
         <section class="home-phil-section">
           <div class="section-head">
-            <h2><a href="#/filosofo/${escapeHtml(phil.slug)}" style="color:inherit;text-decoration:none;">${escapeHtml(phil.name)}${escapeHtml(langLabel)}</a></h2>
+            <h2><a href="#/filosofo/${escapeHtml(phil.slug)}" style="color:inherit;text-decoration:none;">${escapeHtml(phil.name)}${escapeHtml(langLabel)}${escapeHtml(datesLabel)}</a></h2>
             <p>${escapeHtml(desc)}</p>
           </div>
           ${renderWorkCardsGrid(works)}
@@ -117,7 +163,7 @@ export function buildHomeCatalogHtml(catalog, filterKey) {
   return sections;
 }
 
-export function renderHomeView(view, { state, renderToc, appendFooter, sortPhilosophersBySurname, getPhilosopherSortKey }) {
+export function renderHomeView(view, { state, renderToc, appendFooter }) {
   view.classList.add("wide");
   renderToc([]);
   document.title = "Klughub Codex — Wiki Moderna e Didática de Filosofia";
@@ -133,21 +179,29 @@ export function renderHomeView(view, { state, renderToc, appendFooter, sortPhilo
       .filter(Boolean)
   ).size;
 
+  const periodPills = [
+    { key: "period:Filosofia Antiga", label: "Antiga" },
+    { key: "period:Renascimento", label: "Renascimento" },
+    { key: "period:Filosofia Moderna", label: "Moderna" },
+    { key: "period:Filosofia Contemporânea", label: "Contemporânea" },
+  ];
+
   const filterPills = [
     { key: "all", label: `Todos (${state.catalog.works.length})` },
     { key: "full", label: `Integral Bilíngue (${fullTranslatedCount})` },
     ...(pendingCount > 0 ? [{ key: "pending", label: `Somente Original (${pendingCount})` }] : []),
+    ...periodPills,
     { key: "lang:grc", label: "Grego Antigo" },
     { key: "lang:la", label: "Latim" },
     { key: "lang:de", label: "Alemão" },
     { key: "lang:fr", label: "Francês" },
     { key: "lang:en", label: "Inglês" },
     { key: "lang:it", label: "Italiano" },
-    ...sortPhilosophersBySurname(activePhils).map((p) => ({
-      key: `phil:${p.slug}`,
-      label: getPhilosopherSortKey(p),
-    })),
   ];
+
+  if (state.homeFilter && state.homeFilter.startsWith("phil:")) {
+    state.homeFilter = "all";
+  }
 
   view.innerHTML = `
     <section class="hero">
@@ -183,7 +237,9 @@ export function renderHomeView(view, { state, renderToc, appendFooter, sortPhilo
       </div>
     </section>
 
-    <div class="home-filters" role="group" aria-label="Filtrar obras por filósofo ou idioma">
+    ${buildContinueReadingHtml(state.catalog)}
+
+    <div class="home-filters" role="group" aria-label="Filtrar obras por período histórico ou idioma">
       ${filterPills
         .map(
           (fp) => `<button type="button" class="filter-pill" data-home-filter="${escapeHtml(fp.key)}" aria-pressed="${state.homeFilter === fp.key}">${escapeHtml(fp.label)}</button>`

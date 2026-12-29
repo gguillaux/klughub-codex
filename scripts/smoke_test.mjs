@@ -336,23 +336,27 @@ async function main() {
       views: document.querySelectorAll('#sidebar [data-sidebar-view]').length
     })`);
     assert(homeInfo.text.includes(String(totalWorks)) && homeInfo.text.includes(String(activePhils)), `Home exibe ${activePhils} filósofos e ${totalWorks} obras`, failures);
-    assert(homeInfo.views === 3, "Sidebar possui os 3 botões de filtro (Autor/Origem/Tema)", failures);
+    assert(homeInfo.views === 3, "Sidebar possui os 3 botões de filtro (Autor/Origem/Período)", failures);
 
-    // 1b. Filtro Home Integral Bilíngue
+    // 1b. Filtro Home Integral Bilíngue + Período
     await cdp.eval(`document.querySelector('[data-home-filter="full"]').click()`);
     await waitFor(cdp, `document.querySelector('[data-home-filter="full"]').getAttribute('aria-pressed') === 'true'`, "Filtro Home full");
     const fullCardsCount = await cdp.eval(`document.querySelectorAll('#home-catalog-mount .work-card').length`);
     assert(fullCardsCount === catalog.works.filter((w) => w.hasFullTranslation).length, `Filtro Home Integral Bilíngue exibe exatamente ${fullCardsCount} obras`, failures);
+    await cdp.eval(`document.querySelector('[data-home-filter="period:Filosofia Moderna"]').click()`);
+    await waitFor(cdp, `document.querySelector('[data-home-filter="period:Filosofia Moderna"]').getAttribute('aria-pressed') === 'true'`, "Filtro Home Moderna");
+    const modText = await cdp.eval(`document.querySelector('#home-catalog-mount').innerText`);
+    assert(modText.includes("Immanuel Kant") && modText.includes("René Descartes") && !modText.includes("Aristóteles"), "Filtro Home Período Moderna exibe Kant e Descartes sem Antiga", failures);
     await cdp.eval(`document.querySelector('[data-home-filter="all"]').click()`);
 
-    // 2. Sidebar 3-view filter
+    // 2. Sidebar 3-view filter (Autor / Origem / Período)
     await cdp.eval(`document.querySelector('#sidebar [data-sidebar-view="nationality"]').click()`);
     await waitFor(cdp, `document.querySelector('#sidebar').innerText.includes('Britânica')`, "Sidebar Origem");
     assert(true, "Filtro lateral Origem renderiza agrupamento Britânica", failures);
 
-    await cdp.eval(`document.querySelector('#sidebar [data-sidebar-view="theme"]').click()`);
-    await waitFor(cdp, `document.querySelector('#sidebar').innerText.includes('Ciência & Epistemologia')`, "Sidebar Tema");
-    assert(true, "Filtro lateral Tema renderiza agrupamentos temáticos", failures);
+    await cdp.eval(`document.querySelector('#sidebar [data-sidebar-view="period"]').click()`);
+    await waitFor(cdp, `document.querySelector('#sidebar').textContent.includes('Filosofia Antiga') && document.querySelector('#sidebar').textContent.includes('Filosofia Moderna')`, "Sidebar Período");
+    assert(true, "Filtro lateral Período renderiza agrupamentos cronológicos sem duplicação", failures);
 
     await cdp.eval(`document.querySelector('#sidebar [data-sidebar-view="author"]').click()`);
     await waitFor(cdp, `document.querySelector('#sidebar [data-sidebar-view="author"]').getAttribute('aria-pressed') === 'true'`, "Sidebar Autor");
@@ -443,9 +447,13 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .source-para-bilingual').length > 0`, "Kant Esclarecimento Integral");
     assert(true, "Kant (O Que é Esclarecimento?) carrega tradução integral lado a lado (PT-BR + DE)", failures);
 
+    await cdp.eval(`location.hash = '#/obra/critica-da-razao-pura'`);
+    await waitFor(cdp, `document.querySelector('.klughub-watch-card a[href*="l6KvId3I20s"]')`, "Kant KrV YouTube");
+    assert(true, "Kant (Crítica da Razão Pura) exibe link @klughub verificado l6KvId3I20s", failures);
+
     await cdp.eval(`location.hash = '#/obra/fenomenologia-do-espirito'`);
-    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="hegel-phenomenology"] svg')`, "Hegel Fenomenologia");
-    assert(true, "Hegel (Fenomenologia do Espírito) renderiza artigo .prose e diagrama SVG hegel-phenomenology", failures);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="hegel-phenomenology"] svg') && document.querySelector('.klughub-watch-card a[href*="4j8q70pccWk"]') && document.querySelector('.klughub-watch-card a[href*="669b11y1KTg"]')`, "Hegel Fenomenologia");
+    assert(true, "Hegel (Fenomenologia do Espírito) renderiza artigo .prose, diagrama SVG e os 2 vídeos @klughub", failures);
 
     await cdp.eval(`location.hash = '#/obra/fenomenologia-do-espirito/leitura'`);
     await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .pair-row').length > 0 && document.querySelector('.bilingual-banner').innerText.includes('Alemão + PT-BR')`, "Hegel Bilíngue");
