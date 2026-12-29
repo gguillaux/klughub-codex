@@ -4078,7 +4078,7 @@
       "contentPath": "./content/obras/critica-da-razao-pura.md",
       "bilingualPath": "./data/bilingual/critica-da-razao-pura.json",
       "sourcePath": "./data/sources/critica-da-razao-pura.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Revolução Copernicana",
@@ -4109,7 +4109,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/6343",
       "originalTextLabel": "Original em alemão (Gutenberg #6343 · Ed. B, 1787)",
       "channelSearchQuery": "Kant Crítica da Razão Pura 1781",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/critica-da-razao-pura.json"
     },
     {
       "slug": "fenomenologia-do-espirito",
