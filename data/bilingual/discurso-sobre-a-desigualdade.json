@@ -1,0 +1,58 @@
+{
+  "slug": "discurso-sobre-a-desigualdade",
+  "titlePt": "Discurso sobre a Desigualdade",
+  "subtitle": "Edição Bilíngue Comentada — Francês + PT-BR",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Discours_sur_l’origine_et_les_fondements_de_l’inégalité_parmi_les_hommes",
+  "originalSourceLabel": "Francês (Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "delphos-conhecimento-homem",
+      "title": "O Preceito de Delfos e o Conhecimento Humano",
+      "stephanus": "Prefácio",
+      "summary": "Por que conhecer a si mesmo é o saber mais útil e menos avançado.",
+      "pairs": [
+        {
+          "stephanus": "Préface",
+          "speaker": "Rousseau",
+          "original": "La plus utile et la moins avancée de toutes les connaissances humaines me paraît être celle de l’homme b ; et j’ose dire que la seule inscription du temple de Delphes contenait un précepte plus important et plus difficile que tous les gros livres des moralistes.",
+          "pt": "O mais útil e o menos avançado de todos os conhecimentos humanos parece-me ser o do homem; e ouso dizer que a única inscrição do templo de Delfos continha um preceito mais importante e mais difícil do que todos os grossos livros dos moralistas.",
+          "note": "Rousseau retoma o mandato socrático para investigar o que há de natural e o que há de convencional na [[desigualdade-moral|desigualdade moral]]."
+        }
+      ]
+    },
+    {
+      "id": "contra-hobbes-selvagem",
+      "title": "Crítica a Hobbes no Estado de Natureza",
+      "stephanus": "Primeira Parte",
+      "summary": "O ser humano natural não é mau porque ainda não conhece a comparação vaidosa.",
+      "pairs": [
+        {
+          "stephanus": "1re partie",
+          "speaker": "Rousseau",
+          "original": "les sauvages ne sont pas méchants précisément, parce qu’ils ne savent pas ce que c’est qu’être bons ;",
+          "pt": "os selvagens não são maus precisamente porque não sabem o que significa ser bom ou virtuoso;",
+          "note": "No retrato do [[bom-selvagem|bom selvagem]], a piedade espontânea e a calma das paixões contêm a agressividade antes das leis civis."
+        }
+      ]
+    },
+    {
+      "id": "cercar-um-terreno",
+      "title": "A Origem da Propriedade Privada",
+      "stephanus": "Segunda Parte",
+      "summary": "O ato inaugural que transforma a terra comum em propriedade privada e desigualdade.",
+      "pairs": [
+        {
+          "stephanus": "2e partie",
+          "speaker": "Rousseau",
+          "original": "Le premier qui, ayant enclos un terrain, s’avisa de dire : Ceci est à moi , et trouva des gens assez simples pour le croire, fut le vrai fondateur de la société civile.",
+          "pt": "O primeiro que, tendo cercado um terreno, lembrou-se de dizer: “Isto é meu”, e encontrou pessoas suficientemente simples para acreditar nele, foi o verdadeiro fundador da sociedade civil.",
+          "note": "Para Rousseau, a instituição da propriedade consolida a [[desigualdade-moral|desigualdade moral]] e exige, mais tarde, o corretivo democrático de *Do Contrato Social*."
+        }
+      ]
+    }
+  ]
+}

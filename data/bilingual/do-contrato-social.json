@@ -1,0 +1,58 @@
+{
+  "slug": "do-contrato-social",
+  "titlePt": "Do Contrato Social",
+  "subtitle": "Edição Bilíngue Comentada — Francês + PT-BR",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Du_contrat_social/Édition_1762",
+  "originalSourceLabel": "Francês (Wikisource FR · Ed. 1762)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "homem-nasce-livre",
+      "title": "O Homem Nasce Livre",
+      "stephanus": "Livro I, Cap. 1",
+      "summary": "A célebre frase de abertura e o problema da legitimidade política.",
+      "pairs": [
+        {
+          "stephanus": "I, 1",
+          "speaker": "Rousseau",
+          "original": "L’homme est né libre, & par-tout il est dans les fers. Tel se croit le maître des autres, qui ne laisse pas d’être plus esclave qu’eux. Comment ce changement s’est-il fait ? Je l’ignore. Qu’est-ce qui peut le rendre légitime ? Je crois pouvoir résoudre cette question.",
+          "pt": "O homem nasce livre, e por toda parte encontra-se a ferros. Tal se crê o senhor dos outros, que não deixa de ser mais escravo do que eles. Como se fez essa mudança? Eu o ignoro. O que pode torná-la legítima? Creio poder resolver esta questão.",
+          "note": "Diferente de Hobbes, Rousseau não aceita que a mera submissão pela força funde direito: a [[soberania-popular|soberania popular]] exige consentimento moral."
+        }
+      ]
+    },
+    {
+      "id": "problema-do-pacto",
+      "title": "O Problema Fundamental do Pacto",
+      "stephanus": "Livro I, Cap. 6",
+      "summary": "Como unir-se a todos e ainda assim obedecer apenas a si mesmo.",
+      "pairs": [
+        {
+          "stephanus": "I, 6",
+          "speaker": "Rousseau",
+          "original": "Trouver une forme d’association qui défende & protege de toute la force commune la personne & les biens de chaque associé, & par laquelle chacun s’unissant à tous n’obéisse pourtant qu’à lui-même & reste aussi libre qu’auparavant ? » Tel est le problême fondamental dont le contract social donne la solution.",
+          "pt": "“Encontrar uma forma de associação que defenda e proteja de toda a força comum a pessoa e os bens de cada associado, e pela qual cada um, unindo-se a todos, obedeça apenas a si mesmo e permaneça tão livre quanto antes?” Tal é o problema fundamental do qual o contrato social dá a solução.",
+          "note": "Essa fórmula de autolegislação inspira diretamente a autonomia moral de Immanuel Kant."
+        }
+      ]
+    },
+    {
+      "id": "vontade-geral-vs-todos",
+      "title": "Vontade Geral × Vontade de Todos",
+      "stephanus": "Livro II, Cap. 3",
+      "summary": "A distinção entre o bem comum e a mera soma aritmética de interesses privados.",
+      "pairs": [
+        {
+          "stephanus": "II, 3",
+          "speaker": "Rousseau",
+          "original": "Il y a souvent bien de la différence entre la volonté de tous & la volonté générale ; celle-ci ne regarde qu’à l’intérêt commun, l’autre regarde à l’intérêt privé, & n’est qu’une somme de volontés particulieres ; mais ôtez de ces mêmes volontés les plus & les moins qui s’entredétruisent, reste pour somme des différences la volonté générale.",
+          "pt": "Há frequentemente grande diferença entre a vontade de todos e a vontade geral: esta visa apenas ao interesse comum; a outra visa ao interesse privado e não passa de uma soma de vontades particulares. Mas retirai dessas mesmas vontades o mais e o menos que se destroem mutuamente, e resta como soma das diferenças a vontade geral.",
+          "note": "A [[vontade-geral|vontade geral]] não é simples unanimidade nem capricho de facção: é o ponto de vista cívico do bem comum sob leis iguais."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "o-ente-e-a-essencia",
+  "titlePt": "O Ente e a Essência",
+  "subtitle": "Edição Bilíngue Comentada — Latim + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://la.wikisource.org/wiki/De_ente_et_essentia",
+  "originalSourceLabel": "Latim (Wikisource LA)",
+  "originalLicense": "Domínio Público · Wikisource LA",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "prologo-pequeno-erro",
+      "title": "Um Pequeno Erro no Princípio",
+      "stephanus": "Prólogo",
+      "summary": "A advertência que justifica a precisão rigorosa dos conceitos de ente e essência.",
+      "pairs": [
+        {
+          "stephanus": "Prooemium",
+          "speaker": "Tomás de Aquino",
+          "original": "Quia parvus error in principio magnus est in fine, secundum philosophum in I caeli et mundi, ens autem et essentia sunt quae primo intellectu concipiuntur, ut dicit Avicenna in principio suae metaphysicae,",
+          "pt": "Porque um pequeno erro no princípio é grande no fim, segundo o Filósofo no primeiro livro de Sobre o Céu e o Mundo, e ente e essência são o que primeiro o intelecto concebe, como diz Avicena no início de sua Metafísica...",
+          "note": "Tomás une a autoridade de Aristóteles (*o Filósofo*) ao filósofo persa Avicena, preparando a distinção entre [[essencia-e-existencia|essência e existência]]."
+        }
+      ]
+    },
+    {
+      "id": "essencia-e-existencia",
+      "title": "A Distinção Real entre Essência e Existência",
+      "stephanus": "Cap. IV–V",
+      "summary": "Como o que algo é se distingue do fato efetivo de que existe.",
+      "pairs": [
+        {
+          "stephanus": "Cap. IV",
+          "speaker": "Tomás de Aquino",
+          "original": "Quicquid enim non est de intellectu essentiae vel quiditatis, hoc est adveniens extra et faciens compositionem cum essentia, quia nulla essentia sine his, quae sunt partes essentiae, intelligi potest.",
+          "pt": "Tudo aquilo que não pertence à inteligibilidade da essência ou quididade advém de fora e forma composição com a essência, porque nenhuma essência pode ser compreendida sem aquilo que constitui suas partes.",
+          "note": "Nessa tese central do tomismo, os seres finitos compõem-se de essência ([[ato-e-potencia-tomista|potência]]) e ato de existir (*esse*); só em Deus coincidem ([[analogia-do-ente|analogia do ente]])."
+        }
+      ]
+    }
+  ]
+}

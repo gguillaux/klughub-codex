@@ -1,0 +1,58 @@
+{
+  "slug": "sobre-a-liberdade",
+  "titlePt": "Sobre a Liberdade",
+  "subtitle": "Edição Bilíngue Comentada — Inglês + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/34901",
+  "originalSourceLabel": "Inglês (Project Gutenberg #34901)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "principio-do-dano-sec",
+      "title": "O Princípio do Dano",
+      "stephanus": "Cap. I",
+      "summary": "A fronteira entre a soberania individual e a coerção estatal legítima.",
+      "pairs": [
+        {
+          "stephanus": "Ch. I",
+          "speaker": "Mill",
+          "original": "That the only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others. His own good, either physical or moral, is not a sufficient warrant.",
+          "pt": "Que o único propósito para o qual o poder pode ser legitimamente exercido sobre qualquer membro de uma comunidade civilizada, contra a sua vontade, é impedir o dano a terceiros. O seu próprio bem, físico ou moral, não é justificativa suficiente.",
+          "note": "O [[principio-do-dano|princípio do dano]] é o eixo de *Sobre a Liberdade*: protege a autonomia adulta contra o paternalismo estatal e a [[tirania-da-maioria|tirania da maioria]]."
+        }
+      ]
+    },
+    {
+      "id": "humanidade-menos-um",
+      "title": "A Defesa Radical da Liberdade de Expressão",
+      "stephanus": "Cap. II",
+      "summary": "Nenhuma maioria tem legitimidade para silenciar uma única opinião divergente.",
+      "pairs": [
+        {
+          "stephanus": "Ch. II",
+          "speaker": "Mill",
+          "original": "If all mankind minus one, were of one opinion, and only one person were of the contrary opinion, mankind would be no more justified in silencing that one person, than he, if he had the power, would be justified in silencing mankind.",
+          "pt": "Se toda a humanidade menos uma pessoa tivesse uma opinião, e apenas uma pessoa tivesse a opinião contrária, a humanidade não teria mais justificativa para silenciar essa única pessoa do que ela, se tivesse o poder, teria para silenciar a humanidade.",
+          "note": "A [[liberdade-de-expressao-mill|liberdade de expressão]] em Mill protege tanto a descoberta de verdades novas quanto a vitalidade crítica das verdades já aceitas."
+        }
+      ]
+    },
+    {
+      "id": "individualidade-conformismo",
+      "title": "Conformismo e Individualidade",
+      "stephanus": "Cap. III",
+      "summary": "Como o hábito e a pressão social dobram a mente ao jugo da padronização.",
+      "pairs": [
+        {
+          "stephanus": "Ch. III",
+          "speaker": "Mill",
+          "original": "Thus the mind itself is bowed to the yoke: even in what people do for pleasure, conformity is the first thing thought of; they live in crowds; they exercise choice only among things commonly done:",
+          "pt": "Assim, a própria mente se curva ao jugo: mesmo no que as pessoas fazem por prazer, a conformidade é a primeira coisa em que pensam; elas vivem em multidões; exercem a escolha apenas entre as coisas comumente feitas:",
+          "note": "Contra a passividade social, Mill valoriza a originalidade e os experimentos autênticos de vida."
+        }
+      ]
+    }
+  ]
+}

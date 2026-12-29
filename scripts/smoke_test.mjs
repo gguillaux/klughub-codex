@@ -429,19 +429,31 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 7`, "7 trilhas");
     assert(true, "Rota #/trilhas renderiza as 7 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 33 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 36 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 33`, "33 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 36`, "36 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 33 && diagStats.svgs === 33, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 36 && diagStats.svgs === 36, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
-    // 8a1. Regressão Estoicos (Marco Aurélio)
+    // 8a1. Regressão Estoicos (Marco Aurélio) + Medieval (Agostinho) + Rousseau & Mill
     await cdp.eval(`location.hash = '#/obra/meditacoes'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="stoic-dichotomy"] svg')`, "Marco Aurélio Meditações");
     assert(true, "Marco Aurélio (Meditações) renderiza artigo .prose e diagrama SVG stoic-dichotomy", failures);
+
+    await cdp.eval(`location.hash = '#/obra/confissoes'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="medieval-synthesis"] svg')`, "Agostinho Confissões");
+    assert(true, "Santo Agostinho (Confissões) renderiza artigo .prose e diagrama SVG medieval-synthesis", failures);
+
+    await cdp.eval(`location.hash = '#/obra/do-contrato-social'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="rousseau-contract"] svg')`, "Rousseau Contrato Social");
+    assert(true, "Rousseau (Do Contrato Social) renderiza artigo .prose e diagrama SVG rousseau-contract", failures);
+
+    await cdp.eval(`location.hash = '#/obra/sobre-a-liberdade'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="mill-liberty"] svg')`, "Mill Sobre a Liberdade");
+    assert(true, "J. S. Mill (Sobre a Liberdade) renderiza artigo .prose e diagrama SVG mill-liberty", failures);
 
     // 8a2. Regressão Kant & Hegel
     await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento'`);

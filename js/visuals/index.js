@@ -1,5 +1,5 @@
-// Registro unificado das 33 ilustrações interativas em JavaScript/SVG
-// (Platão, Aristóteles, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel & Galileu)
+// Registro unificado das 36 ilustrações interativas em JavaScript/SVG
+// (Platão, Aristóteles, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel, Galileu, Estoicos, Medievais, Rousseau & Mill)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -34,6 +34,9 @@ import { mountKantEthicsPeaceDiagram } from "./kant-ethics-peace.js";
 import { mountHegelPhenomenologyDiagram } from "./hegel-phenomenology.js";
 import { mountStoicDichotomyDiagram } from "./stoic-dichotomy.js";
 import { mountSenecaTimeDiagram } from "./seneca-time.js";
+import { mountMedievalSynthesisDiagram } from "./medieval-synthesis.js";
+import { mountRousseauContractDiagram } from "./rousseau-contract.js";
+import { mountMillLibertyDiagram } from "./mill-liberty.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -69,6 +72,9 @@ export const DIAGRAM_MOUNTERS = {
   "hegel-phenomenology": mountHegelPhenomenologyDiagram,
   "stoic-dichotomy": mountStoicDichotomyDiagram,
   "seneca-time": mountSenecaTimeDiagram,
+  "medieval-synthesis": mountMedievalSynthesisDiagram,
+  "rousseau-contract": mountRousseauContractDiagram,
+  "mill-liberty": mountMillLibertyDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -302,6 +308,27 @@ export const DIAGRAM_CATALOG = [
     workSlug: "sobre-a-brevidade-da-vida",
     workTitle: "Sêneca · Brevidade da Vida & Cartas",
     description: "Simulador visual do tempo vivido × desperdiçado em distrações e análise do passado, presente e futuro.",
+  },
+  {
+    id: "medieval-synthesis",
+    title: "O Tempo em Agostinho & Essência/Existência em Tomás",
+    workSlug: "confissoes",
+    workTitle: "Medieval · Agostinho & Tomás de Aquino",
+    description: "Três dimensões da memória e atenção nas Confissões (Livro XI) e composição essência + existência em De ente et essentia.",
+  },
+  {
+    id: "rousseau-contract",
+    title: "Vontade Geral × Vontade de Todos & Pacto Social",
+    workSlug: "do-contrato-social",
+    workTitle: "Rousseau · Do Contrato Social & Desigualdade",
+    description: "Comparação entre interesse particular e bem comum e trajetória clicável do estado de natureza ao contrato legítimo.",
+  },
+  {
+    id: "mill-liberty",
+    title: "Princípio do Dano & Prazeres Superiores",
+    workSlug: "sobre-a-liberdade",
+    workTitle: "J. S. Mill · Sobre a Liberdade & Utilitarismo",
+    description: "Fronteira interativa entre esfera privada protegida e dano a terceiros, mais a hierarquia qualitativa dos prazeres.",
   },
 ];
 

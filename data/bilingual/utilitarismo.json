@@ -1,0 +1,43 @@
+{
+  "slug": "utilitarismo",
+  "titlePt": "Utilitarismo",
+  "subtitle": "Edição Bilíngue Comentada — Inglês + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/11224",
+  "originalSourceLabel": "Inglês (Project Gutenberg #11224)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "principio-maior-felicidade",
+      "title": "O Princípio da Maior Felicidade",
+      "stephanus": "Cap. II",
+      "summary": "A definição clássica do critério moral utilitarista.",
+      "pairs": [
+        {
+          "stephanus": "Ch. II",
+          "speaker": "Mill",
+          "original": "The creed which accepts as the foundation of morals, Utility, or the Greatest Happiness Principle, holds that actions are right in proportion as they tend to promote happiness, wrong as they tend to produce the reverse of happiness. By happiness is intended pleasure, and the absence of pain; by unhappiness, pain, and the privation of pleasure.",
+          "pt": "O credo que aceita como fundamento da moral a Utilidade, ou o Princípio da Maior Felicidade, sustenta que as ações são certas na proporção em que tendem a promover a felicidade, e erradas na proporção em que tendem a produzir o contrário da felicidade. Por felicidade entende-se prazer e ausência de dor; por infelicidade, dor e privação de prazer.",
+          "note": "Mill parte do cálculo de Bentham, mas logo acrescenta uma diferença qualitativa decisiva no mesmo capítulo."
+        }
+      ]
+    },
+    {
+      "id": "socrates-insatisfeito",
+      "title": "Sócrates Insatisfeito",
+      "stephanus": "Cap. II",
+      "summary": "A célebre formulação do utilitarismo qualitativo e da dignidade humana.",
+      "pairs": [
+        {
+          "stephanus": "Ch. II",
+          "speaker": "Mill",
+          "original": "It is better to be a human being dissatisfied than a pig satisfied; better to be Socrates dissatisfied than a fool satisfied.",
+          "pt": "É melhor ser um ser humano insatisfeito do que um porco satisfeito; melhor ser Sócrates insatisfeito do que um tolo satisfeito.",
+          "note": "Essa sentença sintetiza o [[utilitarismo-qualitativo|utilitarismo qualitativo]]: faculdades intelectuais, éticas e estéticas conferem valor superior ao prazer."
+        }
+      ]
+    }
+  ]
+}

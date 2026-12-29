@@ -66,7 +66,7 @@
         "Existencialismo & Vida"
       ],
       "historicalPeriod": "Filosofia Contemporânea",
-      "periodOrder": 4,
+      "periodOrder": 5,
       "birthYear": 1844
     },
     {
@@ -94,7 +94,7 @@
         "Metafísica & Mente"
       ],
       "historicalPeriod": "Filosofia Contemporânea",
-      "periodOrder": 4,
+      "periodOrder": 5,
       "birthYear": 1859
     },
     {
@@ -120,7 +120,7 @@
         "Hermenêutica"
       ],
       "historicalPeriod": "Filosofia Contemporânea",
-      "periodOrder": 4,
+      "periodOrder": 5,
       "birthYear": 1768
     },
     {
@@ -147,7 +147,7 @@
         "Hermenêutica"
       ],
       "historicalPeriod": "Filosofia Contemporânea",
-      "periodOrder": 4,
+      "periodOrder": 5,
       "birthYear": 1833
     },
     {
@@ -204,7 +204,7 @@
         "Política & Estado"
       ],
       "historicalPeriod": "Filosofia Moderna",
-      "periodOrder": 3,
+      "periodOrder": 4,
       "birthYear": 1632
     },
     {
@@ -233,7 +233,7 @@
         "Metafísica & Mente"
       ],
       "historicalPeriod": "Filosofia Contemporânea",
-      "periodOrder": 4,
+      "periodOrder": 5,
       "birthYear": 1788
     },
     {
@@ -261,7 +261,7 @@
         "Existencialismo & Vida"
       ],
       "historicalPeriod": "Renascimento",
-      "periodOrder": 2,
+      "periodOrder": 3,
       "birthYear": 1533
     },
     {
@@ -289,7 +289,7 @@
         "Metafísica & Mente"
       ],
       "historicalPeriod": "Filosofia Moderna",
-      "periodOrder": 3,
+      "periodOrder": 4,
       "birthYear": 1596
     },
     {
@@ -315,7 +315,7 @@
         "Política & Estado"
       ],
       "historicalPeriod": "Filosofia Moderna",
-      "periodOrder": 3,
+      "periodOrder": 4,
       "birthYear": 1588
     },
     {
@@ -342,7 +342,7 @@
         "Política & Estado"
       ],
       "historicalPeriod": "Filosofia Moderna",
-      "periodOrder": 3,
+      "periodOrder": 4,
       "birthYear": 1632
     },
     {
@@ -370,7 +370,7 @@
         "Ética & Sabedoria"
       ],
       "historicalPeriod": "Filosofia Moderna",
-      "periodOrder": 3,
+      "periodOrder": 4,
       "birthYear": 1711
     },
     {
@@ -396,7 +396,7 @@
         "Política & Estado"
       ],
       "historicalPeriod": "Renascimento",
-      "periodOrder": 2,
+      "periodOrder": 3,
       "birthYear": 1469
     },
     {
@@ -433,7 +433,7 @@
         "Ciência & Epistemologia"
       ],
       "historicalPeriod": "Renascimento",
-      "periodOrder": 2,
+      "periodOrder": 3,
       "birthYear": 1564
     },
     {
@@ -463,7 +463,7 @@
         "Política & Estado"
       ],
       "historicalPeriod": "Filosofia Moderna",
-      "periodOrder": 3,
+      "periodOrder": 4,
       "birthYear": 1724
     },
     {
@@ -492,7 +492,7 @@
         "Política & Estado"
       ],
       "historicalPeriod": "Filosofia Contemporânea",
-      "periodOrder": 4,
+      "periodOrder": 5,
       "birthYear": 1770
     },
     {
@@ -573,6 +573,114 @@
       "themes": [
         "Ética & Sabedoria",
         "Existencialismo & Vida"
+      ]
+    },
+    {
+      "slug": "agostinho",
+      "name": "Santo Agostinho",
+      "greekName": "Aurelius Augustinus",
+      "dates": "354–430 d.C.",
+      "origin": "Tagaste / Hipona (Norte da África Romana)",
+      "status": "active",
+      "era": "Filosofia Medieval · Patrística",
+      "historicalPeriod": "Filosofia Medieval",
+      "periodOrder": 2,
+      "birthYear": 354,
+      "languageLabel": "Latim",
+      "languageCode": "la",
+      "nationality": "Romana",
+      "sortName": "Agostinho",
+      "summary": "Grande ponte entre Platão e a filosofia medieval. Nas Confissões inaugurou a autobiografia filosófica e investigou memória, liberdade e o enigma do tempo.",
+      "homeSummary": "Os 13 livros completos das Confissões em latim original com tradução integral PT-BR.",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/agostinho.md",
+      "accent": "#6e4b2a",
+      "quote": "Que é, pois, o tempo? Se ninguém me pergunta, eu sei; mas se quero explicar a quem pergunta, não sei.",
+      "quoteSource": "Confissões, XI",
+      "themes": [
+        "Metafísica & Mente",
+        "Ética & Sabedoria"
+      ]
+    },
+    {
+      "slug": "tomas-de-aquino",
+      "name": "Tomás de Aquino",
+      "greekName": "Thomas Aquinas",
+      "dates": "1225–1274",
+      "origin": "Roccasecca / Nápoles / Paris, Itália",
+      "status": "active",
+      "era": "Filosofia Medieval · Escolástica",
+      "historicalPeriod": "Filosofia Medieval",
+      "periodOrder": 2,
+      "birthYear": 1225,
+      "languageLabel": "Latim",
+      "languageCode": "la",
+      "nationality": "Italiana",
+      "sortName": "Aquino",
+      "summary": "Ápice da escolástica medieval. Articulou Aristóteles e teologia cristã com a distinção real entre essência e existência.",
+      "homeSummary": "O Ente e a Essência em latim original com tradução integral bilíngue PT-BR.",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/tomas-de-aquino.md",
+      "accent": "#3b4f75",
+      "quote": "Um pequeno erro no princípio torna-se grande no fim.",
+      "quoteSource": "O Ente e a Essência, Prólogo",
+      "themes": [
+        "Metafísica & Mente",
+        "Ciência & Epistemologia"
+      ]
+    },
+    {
+      "slug": "rousseau",
+      "name": "Jean-Jacques Rousseau",
+      "greekName": "Jean-Jacques Rousseau",
+      "dates": "1712–1778",
+      "origin": "Genebra, Suíça / Paris, França",
+      "status": "active",
+      "era": "Filosofia Moderna · Iluminismo & Contratualismo",
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 4,
+      "birthYear": 1712,
+      "languageLabel": "Francês",
+      "languageCode": "fr",
+      "nationality": "Francesa",
+      "sortName": "Rousseau",
+      "summary": "Crítico da desigualdade civil e formulador da vontade geral e da soberania popular.",
+      "homeSummary": "Do Contrato Social e Discurso sobre a Desigualdade em francês original.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/rousseau.md",
+      "accent": "#3b6e52",
+      "quote": "O homem nasce livre, e por toda parte encontra-se a ferros.",
+      "quoteSource": "Do Contrato Social, Livro I, Cap. 1",
+      "themes": [
+        "Política & Sociedade",
+        "Ética & Liberdade"
+      ]
+    },
+    {
+      "slug": "mill",
+      "name": "John Stuart Mill",
+      "greekName": "John Stuart Mill",
+      "dates": "1806–1873",
+      "origin": "Londres, Reino Unido",
+      "status": "active",
+      "era": "Filosofia Contemporânea · Liberalismo & Utilitarismo",
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 5,
+      "birthYear": 1806,
+      "languageLabel": "Inglês",
+      "languageCode": "en",
+      "nationality": "Britânica",
+      "sortName": "Mill",
+      "summary": "Defensor clássico da liberdade individual, da liberdade de expressão e do utilitarismo qualitativo.",
+      "homeSummary": "Sobre a Liberdade e Utilitarismo em inglês original.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/mill.md",
+      "accent": "#5e466e",
+      "quote": "É melhor ser Sócrates insatisfeito do que um tolo satisfeito.",
+      "quoteSource": "Utilitarismo, Cap. II",
+      "themes": [
+        "Ética & Liberdade",
+        "Política & Sociedade"
       ]
     }
   ],
@@ -4543,6 +4651,339 @@
       "channelSearchQuery": "Sêneca Cartas a Lucílio",
       "sourceLanguage": "la",
       "translationPath": "./data/translations/cartas-a-lucilio.json"
+    },
+    {
+      "slug": "confissoes",
+      "philosopher": "agostinho",
+      "order": 1,
+      "title": "Confissões",
+      "greekTitle": "Confessiones",
+      "englishTitle": "Confessions",
+      "period": "Patrística",
+      "date": "c. 397–400 d.C.",
+      "structureLabel": "13 Livros (Wikisource LA)",
+      "readTimeMinutes": 110,
+      "difficulty": "Intermediário",
+      "summary": "Autobiografia filosófica e exame radical da interioridade, memória (Livro X), tempo vivido (Livro XI) e liberdade moral.",
+      "themes": [
+        "Interioridade",
+        "Tempo",
+        "Memória",
+        "Liberdade"
+      ],
+      "keyConcepts": [
+        "distentio-animi",
+        "interioridade-agostiniana",
+        "livre-arbitrio-agostinho"
+      ],
+      "diagrams": [
+        "medieval-synthesis"
+      ],
+      "contentPath": "./content/obras/confissoes.md",
+      "bilingualPath": "./data/bilingual/confissoes.json",
+      "sourcePath": "./data/sources/confissoes.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Coração Inquieto",
+          "stephanus": "I, 1",
+          "tab": "leitura",
+          "snippet": "Fizeste-nos para ti e inquieto está o coração.",
+          "sectionId": "coracao-inquieto"
+        },
+        {
+          "title": "Enigma do Tempo",
+          "stephanus": "XI, 14",
+          "tab": "leitura",
+          "snippet": "Se ninguém me pergunta, eu sei.",
+          "sectionId": "enigma-tempo"
+        }
+      ],
+      "sourceBadge": "Wikisource (LA)",
+      "wordCountEn": 78795,
+      "accent": "#6e4b2a",
+      "authorName": "Santo Agostinho",
+      "originalTextUrl": "https://la.wikisource.org/wiki/Confessiones",
+      "originalTextLabel": "Original em latim (Wikisource LA)",
+      "channelSearchQuery": "Santo Agostinho Confissões",
+      "sourceLanguage": "la",
+      "translationPath": "./data/translations/confissoes.json"
+    },
+    {
+      "slug": "o-ente-e-a-essencia",
+      "philosopher": "tomas-de-aquino",
+      "order": 1,
+      "title": "O Ente e a Essência",
+      "greekTitle": "De ente et essentia",
+      "englishTitle": "On Being and Essence",
+      "period": "Escolástica",
+      "date": "c. 1252–1256",
+      "structureLabel": "Prólogo + 6 Capítulos",
+      "readTimeMinutes": 35,
+      "difficulty": "Avançado",
+      "summary": "Introdução clássica à metafísica escolástica: essência, substância, ato e potência e distinção real entre essência e existir (esse).",
+      "themes": [
+        "Metafísica",
+        "Ontologia",
+        "Escolástica"
+      ],
+      "keyConcepts": [
+        "essencia-e-existencia",
+        "ato-e-potencia-tomista",
+        "analogia-do-ente"
+      ],
+      "diagrams": [
+        "medieval-synthesis"
+      ],
+      "contentPath": "./content/obras/o-ente-e-a-essencia.md",
+      "bilingualPath": "./data/bilingual/o-ente-e-a-essencia.json",
+      "sourcePath": "./data/sources/o-ente-e-a-essencia.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Pequeno Erro",
+          "stephanus": "Prólogo",
+          "tab": "leitura",
+          "snippet": "Um pequeno erro no princípio é grande no fim.",
+          "sectionId": "prologo-pequeno-erro"
+        },
+        {
+          "title": "Essência × Existência",
+          "stephanus": "Cap. IV",
+          "tab": "leitura",
+          "snippet": "Composição real nos seres finitos.",
+          "sectionId": "essencia-e-existencia"
+        }
+      ],
+      "sourceBadge": "Wikisource (LA)",
+      "wordCountEn": 7318,
+      "accent": "#3b4f75",
+      "authorName": "Tomás de Aquino",
+      "originalTextUrl": "https://la.wikisource.org/wiki/De_ente_et_essentia",
+      "originalTextLabel": "Original em latim (Wikisource LA)",
+      "channelSearchQuery": "Tomás de Aquino Ente Essência",
+      "sourceLanguage": "la",
+      "translationPath": "./data/translations/o-ente-e-a-essencia.json"
+    },
+    {
+      "slug": "do-contrato-social",
+      "philosopher": "rousseau",
+      "order": 1,
+      "title": "Do Contrato Social",
+      "greekTitle": "Du contrat social",
+      "englishTitle": "The Social Contract",
+      "period": "Iluminismo",
+      "date": "1762",
+      "structureLabel": "4 Livros",
+      "readTimeMinutes": 60,
+      "difficulty": "Intermediário",
+      "summary": "Manifesto da soberania popular e da vontade geral: como obedecer à lei que se prescreve a si mesmo e permanecer livre.",
+      "themes": [
+        "Política",
+        "Contratualismo",
+        "Democracia"
+      ],
+      "keyConcepts": [
+        "vontade-geral",
+        "soberania-popular"
+      ],
+      "diagrams": [
+        "rousseau-contract"
+      ],
+      "contentPath": "./content/obras/do-contrato-social.md",
+      "bilingualPath": "./data/bilingual/do-contrato-social.json",
+      "sourcePath": "./data/sources/do-contrato-social.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Nasce Livre",
+          "stephanus": "I, 1",
+          "tab": "leitura",
+          "snippet": "O homem nasce livre, e por toda parte encontra-se a ferros.",
+          "sectionId": "homem-nasce-livre"
+        },
+        {
+          "title": "Vontade Geral",
+          "stephanus": "II, 3",
+          "tab": "leitura",
+          "snippet": "Bem comum × soma de interesses privados.",
+          "sectionId": "vontade-geral-vs-todos"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 40162,
+      "accent": "#3b6e52",
+      "authorName": "Jean-Jacques Rousseau",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Du_contrat_social/Édition_1762",
+      "originalTextLabel": "Original em francês (Wikisource FR · Ed. 1762)",
+      "channelSearchQuery": "Rousseau Contrato Social",
+      "sourceLanguage": "fr",
+      "translationPath": "./data/translations/do-contrato-social.json"
+    },
+    {
+      "slug": "discurso-sobre-a-desigualdade",
+      "philosopher": "rousseau",
+      "order": 2,
+      "title": "Discurso sobre a Desigualdade",
+      "greekTitle": "Discours sur l’inégalité",
+      "englishTitle": "Discourse on Inequality",
+      "period": "Iluminismo",
+      "date": "1755",
+      "structureLabel": "Prefácio + 2 Partes",
+      "readTimeMinutes": 50,
+      "difficulty": "Intermediário",
+      "summary": "Crítica clássica da propriedade privada e da desigualdade moral, contraposta ao estado de natureza e à piedade espontânea.",
+      "themes": [
+        "Política",
+        "Antropologia",
+        "Crítica Social"
+      ],
+      "keyConcepts": [
+        "bom-selvagem",
+        "desigualdade-moral"
+      ],
+      "diagrams": [
+        "rousseau-contract"
+      ],
+      "contentPath": "./content/obras/discurso-sobre-a-desigualdade.md",
+      "bilingualPath": "./data/bilingual/discurso-sobre-a-desigualdade.json",
+      "sourcePath": "./data/sources/discurso-sobre-a-desigualdade.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Delfos",
+          "stephanus": "Prefácio",
+          "tab": "leitura",
+          "snippet": "O conhecimento mais útil é o do próprio homem.",
+          "sectionId": "delphos-conhecimento-homem"
+        },
+        {
+          "title": "Propriedade",
+          "stephanus": "2ª Parte",
+          "tab": "leitura",
+          "snippet": "O primeiro que cercou um terreno e disse: Isto é meu.",
+          "sectionId": "cercar-um-terreno"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 26223,
+      "accent": "#3b6e52",
+      "authorName": "Jean-Jacques Rousseau",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Discours_sur_l’origine_et_les_fondements_de_l’inégalité_parmi_les_hommes",
+      "originalTextLabel": "Original em francês (Wikisource FR)",
+      "channelSearchQuery": "Rousseau Discurso Desigualdade",
+      "sourceLanguage": "fr",
+      "translationPath": "./data/translations/discurso-sobre-a-desigualdade.json"
+    },
+    {
+      "slug": "sobre-a-liberdade",
+      "philosopher": "mill",
+      "order": 1,
+      "title": "Sobre a Liberdade",
+      "greekTitle": "On Liberty",
+      "englishTitle": "On Liberty",
+      "period": "Liberalismo Clássico",
+      "date": "1859",
+      "structureLabel": "5 Capítulos",
+      "readTimeMinutes": 65,
+      "difficulty": "Intermediário",
+      "summary": "A defesa clássica do princípio do dano, da liberdade de expressão e da individualidade contra a tirania da maioria.",
+      "themes": [
+        "Política",
+        "Ética",
+        "Liberdade"
+      ],
+      "keyConcepts": [
+        "principio-do-dano",
+        "tirania-da-maioria",
+        "liberdade-de-expressao-mill"
+      ],
+      "diagrams": [
+        "mill-liberty"
+      ],
+      "contentPath": "./content/obras/sobre-a-liberdade.md",
+      "bilingualPath": "./data/bilingual/sobre-a-liberdade.json",
+      "sourcePath": "./data/sources/sobre-a-liberdade.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Princípio do Dano",
+          "stephanus": "Cap. I",
+          "tab": "leitura",
+          "snippet": "A única justificativa da coerção é evitar dano a terceiros.",
+          "sectionId": "principio-do-dano-sec"
+        },
+        {
+          "title": "Expressão",
+          "stephanus": "Cap. II",
+          "tab": "leitura",
+          "snippet": "Mesmo toda a humanidade menos um não deve silenciar uma voz.",
+          "sectionId": "humanidade-menos-um"
+        }
+      ],
+      "sourceBadge": "Gutenberg #34901",
+      "wordCountEn": 47756,
+      "accent": "#5e466e",
+      "authorName": "John Stuart Mill",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/34901",
+      "originalTextLabel": "Original em inglês (Project Gutenberg #34901)",
+      "channelSearchQuery": "John Stuart Mill Sobre a Liberdade",
+      "sourceLanguage": "en",
+      "translationPath": "./data/translations/sobre-a-liberdade.json"
+    },
+    {
+      "slug": "utilitarismo",
+      "philosopher": "mill",
+      "order": 2,
+      "title": "Utilitarismo",
+      "greekTitle": "Utilitarianism",
+      "englishTitle": "Utilitarianism",
+      "period": "Ética Contemporânea",
+      "date": "1861",
+      "structureLabel": "5 Capítulos",
+      "readTimeMinutes": 50,
+      "difficulty": "Intermediário",
+      "summary": "A defesa mais madura da ética consequencialista, distinguindo prazeres intelectuais superiores de satisfações puramente corporais.",
+      "themes": [
+        "Ética",
+        "Consequencialismo",
+        "Justiça"
+      ],
+      "keyConcepts": [
+        "utilitarismo-qualitativo"
+      ],
+      "diagrams": [
+        "mill-liberty"
+      ],
+      "contentPath": "./content/obras/utilitarismo.md",
+      "bilingualPath": "./data/bilingual/utilitarismo.json",
+      "sourcePath": "./data/sources/utilitarismo.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Maior Felicidade",
+          "stephanus": "Cap. II",
+          "tab": "leitura",
+          "snippet": "Prazer e ausência de dor como critério moral.",
+          "sectionId": "principio-maior-felicidade"
+        },
+        {
+          "title": "Sócrates Insatisfeito",
+          "stephanus": "Cap. II",
+          "tab": "leitura",
+          "snippet": "Hierarquia qualitativa dos prazeres.",
+          "sectionId": "socrates-insatisfeito"
+        }
+      ],
+      "sourceBadge": "Gutenberg #11224",
+      "wordCountEn": 27529,
+      "accent": "#5e466e",
+      "authorName": "John Stuart Mill",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/11224",
+      "originalTextLabel": "Original em inglês (Project Gutenberg #11224)",
+      "channelSearchQuery": "John Stuart Mill Utilitarismo",
+      "sourceLanguage": "en",
+      "translationPath": "./data/translations/utilitarismo.json"
     }
   ]
 }

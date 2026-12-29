@@ -2062,6 +2062,188 @@
         "meditacoes",
         "cartas-a-lucilio"
       ]
+    },
+    {
+      "id": "distentio-animi",
+      "term": "Distentio Animi",
+      "greek": "distentio animi",
+      "translit": "distensão da alma",
+      "tradition": "Agostinho",
+      "category": "Metafísica",
+      "short": "A concepção agostiniana do tempo vivido como distensão da alma entre memória, atenção e expectativa.",
+      "definition": "No Livro XI das Confissões, Agostinho mostra que passado e futuro existem na consciência presente: como lembrança do passado e espera do futuro.",
+      "works": [
+        "confissoes"
+      ]
+    },
+    {
+      "id": "interioridade-agostiniana",
+      "term": "Interioridade Agostiniana",
+      "greek": "noli foras ire",
+      "translit": "não saias para fora",
+      "tradition": "Agostinho",
+      "category": "Epistemologia",
+      "short": "A volta reflexiva da mente para dentro de si mesma como caminho para a verdade e o autoconhecimento.",
+      "definition": "Marca fundadora das Confissões que antecipa diretamente o Cogito de Descartes e a autobiografia filosófica moderna.",
+      "works": [
+        "confissoes"
+      ]
+    },
+    {
+      "id": "livre-arbitrio-agostinho",
+      "term": "Livre-Arbítrio",
+      "greek": "liberum arbitrium",
+      "translit": "vontade livre",
+      "tradition": "Agostinho",
+      "category": "Ética",
+      "short": "Capacidade da vontade humana de escolher o bem ou afastar-se dele — resposta agostiniana ao problema do mal.",
+      "definition": "Em vez de atribuir o mal a um deus maligno (maniqueísmo), Agostinho concebe o mal moral como escolha livre e privação do bem.",
+      "works": [
+        "confissoes"
+      ]
+    },
+    {
+      "id": "essencia-e-existencia",
+      "term": "Essência e Existência",
+      "greek": "essentia et esse",
+      "translit": "o que é / que existe",
+      "tradition": "Tomás de Aquino",
+      "category": "Metafísica",
+      "short": "Distinção real entre a definição inteligível de uma coisa (essência) e seu ato efetivo de existir (esse).",
+      "definition": "Em De ente et essentia, Tomás demonstra que nos seres finitos a essência não garante a existência; apenas em Deus essência e existir são idênticos.",
+      "works": [
+        "o-ente-e-a-essencia"
+      ]
+    },
+    {
+      "id": "ato-e-potencia-tomista",
+      "term": "Ato e Potência",
+      "greek": "actus et potentia",
+      "translit": "enérgeia / dýnamis",
+      "tradition": "Tomás de Aquino",
+      "category": "Metafísica",
+      "short": "Par conceitual herdado de Aristóteles que explica o devir: capacidade real (potência) e realização efetiva (ato).",
+      "definition": "Na metafísica tomista, a essência comporta-se como potência em relação ao ato de existir (esse).",
+      "works": [
+        "o-ente-e-a-essencia"
+      ]
+    },
+    {
+      "id": "analogia-do-ente",
+      "term": "Analogia do Ente",
+      "greek": "analogia entis",
+      "translit": "ser dito de muitos modos",
+      "tradition": "Tomás de Aquino",
+      "category": "Metafísica",
+      "short": "O termo 'ser' não se aplica de modo totalmente igual nem totalmente diverso a Deus, às substâncias e aos acidentes.",
+      "definition": "Retomando Aristóteles, a analogia evita tanto o panteísmo unívoco quanto o agnosticismo radical sobre o primeiro princípio.",
+      "works": [
+        "o-ente-e-a-essencia"
+      ]
+    },
+    {
+      "id": "vontade-geral",
+      "term": "Vontade Geral",
+      "greek": "volonté générale",
+      "translit": "orientação ao bem comum",
+      "tradition": "Rousseau",
+      "category": "Política",
+      "short": "A vontade coletiva orientada exclusivamente ao interesse comum sob leis iguais, distinta da mera soma de interesses privados.",
+      "definition": "Em Do Contrato Social, a vontade geral não se confunde com a vontade de todos (soma aritmética de interesses particulares). É ela que confere legitimidade à lei e à soberania popular.",
+      "works": [
+        "do-contrato-social"
+      ]
+    },
+    {
+      "id": "soberania-popular",
+      "term": "Soberania Popular",
+      "greek": "souveraineté du peuple",
+      "translit": "poder legislativo inalienável",
+      "tradition": "Rousseau",
+      "category": "Política",
+      "short": "A tese de que o poder legislativo supremo pertence de modo inalienável e indivisível ao corpo dos cidadãos.",
+      "definition": "Contra Hobbes, Rousseau sustenta que o povo não pode transferir sua soberania a um rei absoluto; o governo é apenas o executor subordinado às leis que o povo soberano institui.",
+      "works": [
+        "do-contrato-social"
+      ]
+    },
+    {
+      "id": "bom-selvagem",
+      "term": "Bom Selvagem",
+      "greek": "homme naturel",
+      "translit": "ser humano no estado de natureza",
+      "tradition": "Rousseau",
+      "category": "Antropologia",
+      "short": "Hipótese filosófica do ser humano antes da propriedade e da vaidade social, movido pelo amor de si e pela piedade espontânea.",
+      "definition": "No Discurso sobre a Desigualdade, Rousseau contrapõe a imagem hobbesiana de guerra permanente à calma das paixões e à piedade natural (pitié) anteriores às convenções civis.",
+      "works": [
+        "discurso-sobre-a-desigualdade"
+      ]
+    },
+    {
+      "id": "desigualdade-moral",
+      "term": "Desigualdade Moral ou Política",
+      "greek": "inégalité morale",
+      "translit": "desigualdade instituída por convenção",
+      "tradition": "Rousseau",
+      "category": "Política",
+      "short": "Desigualdade de riqueza, honra e poder criada por convenções humanas e consolidada pela propriedade privada.",
+      "definition": "Distinta da desigualdade física natural (idade, saúde, força), a desigualdade moral depende do consentimento social, das leis e das instituições que privilegiam uns em detrimento de outros.",
+      "works": [
+        "discurso-sobre-a-desigualdade"
+      ]
+    },
+    {
+      "id": "principio-do-dano",
+      "term": "Princípio do Dano",
+      "greek": "harm principle",
+      "translit": "limite da coerção legítima",
+      "tradition": "John Stuart Mill",
+      "category": "Ética",
+      "short": "A única razão legítima para a sociedade limitar a liberdade de um indivíduo é impedir dano efetivo a terceiros.",
+      "definition": "Formulado no Capítulo I de Sobre a Liberdade, protege a esfera privada contra o paternalismo estatal e a imposição moral da maioria.",
+      "works": [
+        "sobre-a-liberdade"
+      ]
+    },
+    {
+      "id": "tirania-da-maioria",
+      "term": "Tirania da Maioria",
+      "greek": "tyranny of the majority",
+      "translit": "opressão social pelo conformismo",
+      "tradition": "John Stuart Mill",
+      "category": "Política",
+      "short": "Forma de opressão própria das democracias, em que a opinião dominante sufoca divergências pela lei ou pela pressão social.",
+      "definition": "Mill alerta que o despotismo não emana apenas de reis absolutos: o peso do costume e da reprovação pública pode dobrar a mente humana ao conformismo tanto quanto a censura estatal.",
+      "works": [
+        "sobre-a-liberdade"
+      ]
+    },
+    {
+      "id": "liberdade-de-expressao-mill",
+      "term": "Liberdade de Expressão (Mill)",
+      "greek": "liberty of thought and discussion",
+      "translit": "falibilidade e choque vivo de ideias",
+      "tradition": "John Stuart Mill",
+      "category": "Epistemologia",
+      "short": "Defesa de que nenhuma maioria tem direito de silenciar uma opinião divergente, mesmo quando acredita possuir a verdade.",
+      "definition": "No Capítulo II de Sobre a Liberdade, Mill mostra que censurar uma ideia pode ocultar uma verdade, impedir a correção de verdades parciais ou reduzir verdades corretas a dogmas mortos.",
+      "works": [
+        "sobre-a-liberdade"
+      ]
+    },
+    {
+      "id": "utilitarismo-qualitativo",
+      "term": "Utilitarismo Qualitativo",
+      "greek": "higher & lower pleasures",
+      "translit": "hierarquia qualitativa dos prazeres",
+      "tradition": "John Stuart Mill",
+      "category": "Ética",
+      "short": "Reformulação do utilitarismo segundo a qual prazeres intelectuais, morais e estéticos têm qualidade intrinsecamente superior aos puramente corporais.",
+      "definition": "Respondendo aos críticos de Bentham, Mill afirma que juízes competentes que conhecem ambos os tipos de prazer preferem a dignidade e as faculdades superiores — melhor ser Sócrates insatisfeito do que um tolo satisfeito.",
+      "works": [
+        "utilitarismo"
+      ]
     }
   ]
 }

@@ -1,0 +1,58 @@
+{
+  "slug": "confissoes",
+  "titlePt": "Confissões",
+  "subtitle": "Edição Bilíngue Comentada — Latim + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://la.wikisource.org/wiki/Confessiones",
+  "originalSourceLabel": "Latim (Wikisource LA)",
+  "originalLicense": "Domínio Público · Wikisource LA",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "coracao-inquieto",
+      "title": "A Inquietação do Coração",
+      "stephanus": "Livro I, 1",
+      "summary": "A abertura célebre das Confissões sobre a inquietação existencial do ser humano.",
+      "pairs": [
+        {
+          "stephanus": "I, 1",
+          "speaker": "Agostinho",
+          "original": "fecisti nos ad te et inquietum est cor nostrum donec requiescat in te.",
+          "pt": "Fizeste-nos para ti, e inquieto está o nosso coração enquanto não repousa em ti.",
+          "note": "Esta abertura inaugura a tradição da [[interioridade-agostiniana|interioridade]] ocidental: o autoconhecimento passa pelo exame dos afetos e do desejo."
+        }
+      ]
+    },
+    {
+      "id": "palacios-memoria",
+      "title": "Os Campos e Palácios da Memória",
+      "stephanus": "Livro X, 8",
+      "summary": "A memória descrita como vasto arquivo interior onde habita a própria identidade.",
+      "pairs": [
+        {
+          "stephanus": "X, 8",
+          "speaker": "Agostinho",
+          "original": "et venio in campos et lata praetoria memoriae, ubi sunt thesauri innumerabilium imaginum de cuiuscemodi rebus sensis invectarum.",
+          "pt": "E chego aos campos e amplos palácios da memória, onde se encontram tesouros de inumeráveis imagens trazidas de toda sorte de coisas percebidas pelos sentidos.",
+          "note": "O Livro X antecipa a fenomenologia moderna da consciência e dialoga diretamente com a memória-cone de Henri Bergson."
+        }
+      ]
+    },
+    {
+      "id": "enigma-tempo",
+      "title": "Que é, pois, o Tempo?",
+      "stephanus": "Livro XI, 14",
+      "summary": "O paradoxo célebre sobre nossa intimidade cotidiana com o tempo e a dificuldade de defini-lo.",
+      "pairs": [
+        {
+          "stephanus": "XI, 14",
+          "speaker": "Agostinho",
+          "original": "quid est ergo tempus? si nemo ex me quaerat, scio; si quaerenti explicare velim, nescio.",
+          "pt": "Que é, pois, o tempo? Se ninguém me pergunta, eu sei; mas se quero explicar a quem pergunta, não sei.",
+          "note": "Daí nasce a teoria da [[distentio-animi|distentio animi]]: passado, presente e futuro medem-se na alma como memória, atenção e expectativa."
+        }
+      ]
+    }
+  ]
+}

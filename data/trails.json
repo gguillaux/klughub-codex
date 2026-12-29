@@ -107,6 +107,16 @@
           "slug": "segundo-tratado-sobre-o-governo",
           "suggestedTab": "integral",
           "why": "Direitos naturais, consentimento, separação de poderes e direito de resistência."
+        },
+        {
+          "slug": "do-contrato-social",
+          "suggestedTab": "leitura",
+          "why": "Soberania popular, vontade geral e liberdade civil sob a lei comum."
+        },
+        {
+          "slug": "sobre-a-liberdade",
+          "suggestedTab": "leitura",
+          "why": "Princípio do dano, liberdade de expressão e proteção contra a tirania da maioria."
         }
       ]
     },

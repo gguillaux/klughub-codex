@@ -2075,6 +2075,216 @@
         "correctIndex": 1,
         "explanation": "Antecipar tragédias incertas multiplica sofrimentos desnecessários."
       }
+    ],
+    "confissoes": [
+      {
+        "question": "Em que livro das Confissões Agostinho analisa o enigma do tempo?",
+        "options": [
+          "Livro I",
+          "Livro V",
+          "Livro XI",
+          "Livro XIII"
+        ],
+        "correctIndex": 2,
+        "explanation": "O Livro XI formula a célebre teoria da [[distentio-animi|distentio animi]]."
+      },
+      {
+        "question": "Segundo Agostinho, como passado, presente e futuro existem para nós?",
+        "options": [
+          "Como objetos físicos fora da mente",
+          "Na alma, respectivamente como memória, atenção e expectativa",
+          "Apenas em calendários astronômicos",
+          "Não existem nem na mente"
+        ],
+        "correctIndex": 1,
+        "explanation": "Os três tempos são modos presentes da consciência."
+      },
+      {
+        "question": "Qual o famoso episódio que simboliza a conversão de Agostinho no Livro VIII?",
+        "options": [
+          "A alegoria da caverna",
+          "A voz 'Tolle, lege!' (Toma e lê!) no jardim de Milão",
+          "O incêndio da biblioteca",
+          "O naufrágio em Creta"
+        ],
+        "correctIndex": 1,
+        "explanation": "A cena do jardim de Milão encerra anos de conflito interior e marca o giro para o cristianismo filosófico."
+      }
+    ],
+    "o-ente-e-a-essencia": [
+      {
+        "question": "Qual advertência abre o prólogo de O Ente e a Essência?",
+        "options": [
+          "Só sei que nada sei",
+          "Um pequeno erro no princípio torna-se grande no fim",
+          "O verdadeiro é o todo",
+          "Penso, logo existo"
+        ],
+        "correctIndex": 1,
+        "explanation": "Tomás cita Aristóteles para destacar o rigor necessário ao definir ente e essência."
+      },
+      {
+        "question": "Qual é a distinção metafísica central do tratado de Tomás de Aquino?",
+        "options": [
+          "Corpo e alma sem relação",
+          "Essência (o que a coisa é) e existência/esse (o ato de existir)",
+          "Apolíneo e dionisíaco",
+          "Uso público e uso privado da razão"
+        ],
+        "correctIndex": 1,
+        "explanation": "Nos seres finitos, [[essencia-e-existencia|essência e existência]] são realmente distintas."
+      },
+      {
+        "question": "Onde, segundo Tomás, a essência é idêntica ao próprio ato de existir?",
+        "options": [
+          "Nas pedras",
+          "Em todos os animais",
+          "Apenas em Deus (Ato Puro)",
+          "Nas ideias humanas"
+        ],
+        "correctIndex": 2,
+        "explanation": "Deus é o *ipsum esse subsistens* — causa do existir de todas as essências finitas."
+      }
+    ],
+    "do-contrato-social": [
+      {
+        "question": "Qual frase célebre abre o primeiro capítulo de Do Contrato Social?",
+        "options": [
+          "Penso, logo existo.",
+          "O homem nasce livre, e por toda parte encontra-se a ferros.",
+          "A vida do homem é solitária, pobre, sórdida e curta.",
+          "Conhece-te a ti mesmo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Abertura do Livro I, Cap. 1: Rousseau não busca explicar apenas a origem da servidão, mas o que pode tornar a ordem política legítima sob a [[soberania-popular|soberania popular]]."
+      },
+      {
+        "question": "Como Rousseau distingue a vontade geral da vontade de todos?",
+        "options": [
+          "A vontade geral é apenas a decisão do rei absoluto.",
+          "A vontade geral visa ao bem comum sob leis iguais; a vontade de todos é a soma de interesses particulares.",
+          "A vontade de todos só existe em tempos de guerra.",
+          "Não há diferença entre os dois conceitos."
+        ],
+        "correctIndex": 1,
+        "explanation": "No Livro II, a [[vontade-geral|vontade geral]] expressa a orientação cívica ao interesse público, ao passo que a vontade de todos apenas soma desejos privados."
+      },
+      {
+        "question": "Qual é a relação entre o Soberano e o Governo em Rousseau?",
+        "options": [
+          "São idênticos e encarnados em um monarca hereditário.",
+          "O Soberano é o povo legislador; o Governo é apenas o executor subordinado às leis.",
+          "O Governo pode abolir as leis sempre que julgar conveniente.",
+          "Apenas o clero pode exercer a soberania."
+        ],
+        "correctIndex": 1,
+        "explanation": "No Livro III, a [[soberania-popular|soberania]] permanece inalienável no povo, enquanto o governo atua como ministro encarregado de executar as leis."
+      }
+    ],
+    "discurso-sobre-a-desigualdade": [
+      {
+        "question": "Que distinção estrutural Rousseau estabelece entre os dois tipos de desigualdade?",
+        "options": [
+          "Entre desigualdade urbana e rural.",
+          "Entre desigualdade natural ou física e desigualdade moral ou política.",
+          "Entre desigualdade biológica e climática.",
+          "Entre desigualdade linguística e musical."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[desigualdade-moral|desigualdade moral ou política]] nasce das convenções, da propriedade privada e das instituições humanas, não da natureza."
+      },
+      {
+        "question": "Que sentimento natural, anterior à razão, modera o egoísmo no estado de natureza segundo Rousseau?",
+        "options": [
+          "A ambição por riqueza.",
+          "A piedade natural (repugnância em ver outro ser sensível sofrer).",
+          "O ressentimento moral.",
+          "O medo do tribunal."
+        ],
+        "correctIndex": 1,
+        "explanation": "No retrato do [[bom-selvagem|bom selvagem]], o amor de si e a piedade espontânea freiam a violência antes da comparação vaidosa (*amour-propre*)."
+      },
+      {
+        "question": "Qual evento inaugura dramaticamente a Segunda Parte do Discurso?",
+        "options": [
+          "A invenção da imprensa.",
+          "O primeiro ser humano que cercou um terreno e declarou: “Isto é meu”.",
+          "A queda do Império Romano.",
+          "A criação das primeiras universidades."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Rousseau, a instituição da propriedade privada funda a sociedade civil desigual e abre caminho às guerras e leis que fixam privilégios."
+      }
+    ],
+    "sobre-a-liberdade": [
+      {
+        "question": "De acordo com o Princípio do Dano de Mill, quando a sociedade pode restringir a liberdade de alguém?",
+        "options": [
+          "Sempre que a maioria achar sua opinião excêntrica.",
+          "Apenas para impedir dano efetivo a terceiros.",
+          "Para proteger o indivíduo de suas próprias escolhas privadas.",
+          "Para preservar o conformismo tradicional."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[principio-do-dano|princípio do dano]] afirma que o próprio bem físico ou moral do indivíduo não justifica coerção contra sua vontade."
+      },
+      {
+        "question": "Por que Mill diz que silenciar uma única opinião contrária é um roubo à própria humanidade?",
+        "options": [
+          "Porque toda opinião é sempre verdadeira.",
+          "Porque se for verdadeira perdemos a chance de trocar o erro pela verdade; se for falsa, perdemos a percepção viva da verdade.",
+          "Porque impede o governo de cobrar impostos.",
+          "Porque elimina a necessidade de livros."
+        ],
+        "correctIndex": 1,
+        "explanation": "No Capítulo II, a [[liberdade-de-expressao-mill|liberdade de expressão]] impede que até mesmo verdades corretas se degenerem em dogmas mortos."
+      },
+      {
+        "question": "Que nova forma de opressão democrática Mill denuncia em Sobre a Liberdade?",
+        "options": [
+          "A tirania da maioria, exercida também pelo costume e pela pressão social.",
+          "A falta total de opiniões públicas.",
+          "A excessiva diversidade de estilos de vida.",
+          "O fim completo do comércio."
+        ],
+        "correctIndex": 0,
+        "explanation": "A [[tirania-da-maioria|tirania da maioria]] ameaça a autonomia e a originalidade individual mesmo sem prisões ou censura legal formal."
+      }
+    ],
+    "utilitarismo": [
+      {
+        "question": "Como Mill responde aos críticos que chamam o utilitarismo de “doutrina digna de porcos”?",
+        "options": [
+          "Negando que a felicidade tenha qualquer papel na ética.",
+          "Introduzindo uma hierarquia qualitativa entre prazeres superiores e inferiores.",
+          "Recomendando apenas a dor como virtude suprema.",
+          "Substituindo o prazer pela riqueza material."
+        ],
+        "correctIndex": 1,
+        "explanation": "No [[utilitarismo-qualitativo|utilitarismo qualitativo]], prazeres intelectuais, éticos e estéticos superam em valor satisfações meramente corporais."
+      },
+      {
+        "question": "Qual comparação famosa resume a hierarquia qualitativa de Mill no Capítulo II?",
+        "options": [
+          "Melhor um rei temido do que amado.",
+          "Melhor ser Sócrates insatisfeito do que um tolo satisfeito.",
+          "Melhor ter sorte do que virtude.",
+          "Melhor viver isolado do que na cidade."
+        ],
+        "correctIndex": 1,
+        "explanation": "A dignidade e o exercício das faculdades superiores conferem valor superior mesmo quando acompanhados de insatisfação."
+      },
+      {
+        "question": "Como Mill define felicidade no Princípio da Maior Felicidade?",
+        "options": [
+          "O acúmulo indefinido de poder político.",
+          "O prazer e a ausência de dor.",
+          "O cumprimento rígido do dever sem considerar consequências.",
+          "A obediência cega aos costumes antigos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Mill parte da definição de prazer e ausência de dor, mas a refina qualitativamente e a vincula à dignidade e à justiça no Capítulo V."
+      }
     ]
   }
 }

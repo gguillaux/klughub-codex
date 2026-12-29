@@ -181,6 +181,7 @@ export function renderHomeView(view, { state, renderToc, appendFooter }) {
 
   const periodPills = [
     { key: "period:Filosofia Antiga", label: "Antiga" },
+    { key: "period:Filosofia Medieval", label: "Medieval" },
     { key: "period:Renascimento", label: "Renascimento" },
     { key: "period:Filosofia Moderna", label: "Moderna" },
     { key: "period:Filosofia Contemporânea", label: "Contemporânea" },
