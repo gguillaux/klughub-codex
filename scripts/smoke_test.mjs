@@ -422,17 +422,34 @@ async function main() {
       assert(true, `Rota ${route} renderiza sem erros (${needle})`, failures);
     }
     await cdp.eval(`location.hash = '#/trilhas'`);
-    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 5`, "5 trilhas");
-    assert(true, "Rota #/trilhas renderiza as 5 trilhas guiadas de estudo", failures);
+    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 6`, "6 trilhas");
+    assert(true, "Rota #/trilhas renderiza as 6 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 28 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 31 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 28`, "28 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 31`, "31 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 28 && diagStats.svgs === 28, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 31 && diagStats.svgs === 31, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+
+    // 8a2. Regressão Kant & Hegel
+    await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="kant-ethics-peace"] svg')`, "Kant Esclarecimento");
+    assert(true, "Kant (O Que é Esclarecimento?) renderiza artigo .prose e diagrama SVG kant-ethics-peace", failures);
+
+    await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento/integral'`);
+    await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .source-para-bilingual').length > 0`, "Kant Esclarecimento Integral");
+    assert(true, "Kant (O Que é Esclarecimento?) carrega tradução integral lado a lado (PT-BR + DE)", failures);
+
+    await cdp.eval(`location.hash = '#/obra/fenomenologia-do-espirito'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="hegel-phenomenology"] svg')`, "Hegel Fenomenologia");
+    assert(true, "Hegel (Fenomenologia do Espírito) renderiza artigo .prose e diagrama SVG hegel-phenomenology", failures);
+
+    await cdp.eval(`location.hash = '#/obra/fenomenologia-do-espirito/leitura'`);
+    await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .pair-row').length > 0 && document.querySelector('.bilingual-banner').innerText.includes('Alemão + PT-BR')`, "Hegel Bilíngue");
+    assert(true, "Hegel (Fenomenologia do Espírito) bilíngue exibe Alemão + PT-BR", failures);
 
     // 8b. Regressão dos 6 diálogos de Platão (ex.: Parmênides Estudo + Quiz + Print + Diagrama + Leitura Bilíngue)
     await cdp.eval(`location.hash = '#/obra/parmenides'`);

@@ -1769,6 +1769,191 @@
       "works": [
         "timeu"
       ]
+    },
+    {
+      "id": "juizo-sintetico-a-priori",
+      "term": "Juízo Sintético a Priori",
+      "greek": "Synthetisches Urteil a priori",
+      "translit": "juízo ampliativo necessário",
+      "tradition": "Kant",
+      "category": "Epistemologia",
+      "short": "Juízo que amplia nosso conhecimento e vale de modo universal e necessário antes da experiência empírica.",
+      "definition": "Ao contrário dos juízos analíticos (que apenas desdobram o conceito) e dos sintéticos a posteriori (contingentes), os juízos sintéticos a priori fundamentam a matemática e a física pura.",
+      "works": [
+        "critica-da-razao-pura"
+      ]
+    },
+    {
+      "id": "revolucao-copernicana",
+      "term": "Revolução Copernicana",
+      "greek": "Kopernikanische Wende",
+      "translit": "giro copernicano",
+      "tradition": "Kant",
+      "category": "Epistemologia",
+      "short": "Hipótese de que os objetos da experiência se conformam às estruturas cognitivas a priori do sujeito.",
+      "definition": "Assim como Copérnico inverteu o centro do cosmos, Kant inverte a teoria do conhecimento no Prefácio B da Crítica da Razão Pura: a mente não apenas copia passivamente os objetos, mas fornece a forma da experiência possível.",
+      "works": [
+        "critica-da-razao-pura"
+      ]
+    },
+    {
+      "id": "fenomeno-e-numeno",
+      "term": "Fenômeno e Númeno",
+      "greek": "Erscheinung und Ding an sich",
+      "translit": "Phainómenon / Noúmenon",
+      "tradition": "Kant",
+      "category": "Metafísica",
+      "short": "Distinção entre a realidade tal como nos aparece estruturada pelo sujeito (fenômeno) e a coisa em si (númeno).",
+      "definition": "O conhecimento científico só alcança fenômenos organizados por espaço, tempo e categorias. O númeno atua como conceito-limite pensável sem contradição, mas inacessível à intuição sensível.",
+      "works": [
+        "critica-da-razao-pura",
+        "critica-da-razao-pratica"
+      ]
+    },
+    {
+      "id": "estetica-transcendental",
+      "term": "Estética Transcendental",
+      "greek": "Transzendentale Ästhetik",
+      "translit": "teoria da sensibilidade pura",
+      "tradition": "Kant",
+      "category": "Epistemologia",
+      "short": "Estudo das formas puras a priori da sensibilidade humana: espaço e tempo.",
+      "definition": "Primeira parte da Elementarlehre na Crítica da Razão Pura. Demonstra que espaço (sentido externo) e tempo (sentido interno e externo) são condições subjetivas de toda percepção sensível.",
+      "works": [
+        "critica-da-razao-pura"
+      ]
+    },
+    {
+      "id": "categorias-do-entendimento",
+      "term": "Categorias do Entendimento",
+      "greek": "Kategorien des Verstandes",
+      "translit": "conceitos puros a priori",
+      "tradition": "Kant",
+      "category": "Epistemologia",
+      "short": "Os doze conceitos puros (unidade, causalidade, substância, etc.) com que o entendimento organiza os fenômenos.",
+      "definition": "Distribuídas em quatro grupos (Quantidade, Qualidade, Relação e Modalidade), as categorias tornam compreensíveis as intuições sensíveis — pois 'intuições sem conceitos são cegas'.",
+      "works": [
+        "critica-da-razao-pura"
+      ]
+    },
+    {
+      "id": "imperativo-categorico",
+      "term": "Imperativo Categórico",
+      "greek": "Kategorischer Imperativ",
+      "translit": "lei moral incondicional",
+      "tradition": "Kant",
+      "category": "Ética",
+      "short": "Mandamento moral universal e incondicional: age apenas segundo máximas que possam valer como lei universal.",
+      "definition": "Ao contrário dos imperativos hipotéticos ('se queres X, faze Y'), o imperativo categórico ordena o dever por si mesmo e exige tratar toda pessoa sempre como fim em si, nunca apenas como meio.",
+      "works": [
+        "critica-da-razao-pratica"
+      ]
+    },
+    {
+      "id": "autonomia-moral",
+      "term": "Autonomia Moral",
+      "greek": "Autonomie des Willens",
+      "translit": "autolegislação racional",
+      "tradition": "Kant",
+      "category": "Ética",
+      "short": "Capacidade da vontade racional de dar a si mesma sua própria lei moral, sem submissão a desejos ou autoridades externas.",
+      "definition": "A autonomia opõe-se à heteronomia (agir movido por medo, recompensa ou inclinação sensível) e constitui o fundamento da dignidade humana na Crítica da Razão Prática.",
+      "works": [
+        "critica-da-razao-pratica",
+        "o-que-e-esclarecimento"
+      ]
+    },
+    {
+      "id": "aufklarung",
+      "term": "Esclarecimento (Aufklärung)",
+      "greek": "Aufklärung · Sapere aude!",
+      "translit": "saída da menoridade",
+      "tradition": "Kant",
+      "category": "Política",
+      "short": "Saída do ser humano da menoridade autoimposta: ter coragem de usar o próprio entendimento sem direção alheia.",
+      "definition": "Definido por Kant em 1784 como um processo histórico contínuo apoiado na liberdade de fazer uso público da razão diante da comunidade de leitores.",
+      "works": [
+        "o-que-e-esclarecimento",
+        "a-paz-perpetua"
+      ]
+    },
+    {
+      "id": "paz-perpetua",
+      "term": "Paz Perpétua",
+      "greek": "Zum ewigen Frieden",
+      "translit": "ordem jurídica cosmopolita",
+      "tradition": "Kant",
+      "category": "Política",
+      "short": "Projeto jurídico de paz duradoura baseado em repúblicas, federação de Estados livres e hospitalidade cosmopolita.",
+      "definition": "Para Kant, a paz não é um dom da natureza, mas uma construção institucional que exige superar o estado de guerra entre nações através do direito constitucional, internacional e cosmopolita.",
+      "works": [
+        "a-paz-perpetua"
+      ]
+    },
+    {
+      "id": "aufhebung",
+      "term": "Aufhebung (Suprassunção)",
+      "greek": "Aufhebung",
+      "translit": "negar · conservar · elevar",
+      "tradition": "Hegel",
+      "category": "Método",
+      "short": "Movimento dialético que simultaneamente nega a limitação de uma etapa, conserva seu núcleo verdadeiro e a eleva.",
+      "definition": "Termo-chave da dialética hegeliana: nada é simplesmente descartado na experiência da consciência, mas integrado em uma síntese conceitual superior.",
+      "works": [
+        "fenomenologia-do-espirito"
+      ]
+    },
+    {
+      "id": "dialetica-senhor-escravo",
+      "term": "Senhor e Escravo",
+      "greek": "Herrschaft und Knechtschaft",
+      "translit": "luta por reconhecimento",
+      "tradition": "Hegel",
+      "category": "Metafísica",
+      "short": "Célebre figura da Fenomenologia em que a luta por reconhecimento se inverte pelo trabalho e pela disciplina.",
+      "definition": "Ao submeter o outro para obter reconhecimento, o senhor torna-se dependente da servidão; já o escravo, ao transformar a matéria com seu trabalho, descobre sua própria autonomia objetivada no mundo.",
+      "works": [
+        "fenomenologia-do-espirito"
+      ]
+    },
+    {
+      "id": "consciencia-infeliz",
+      "term": "Consciência Infeliz",
+      "greek": "Unglückliches Bewußtsein",
+      "translit": "cisão interior do espírito",
+      "tradition": "Hegel",
+      "category": "Metafísica",
+      "short": "Experiência da consciência dividida entre sua finitude mutável e um absoluto imutável projetado fora de si.",
+      "definition": "Momento decisivo do capítulo IV da Fenomenologia, que sucede ao estoicismo e ao ceticismo e retrata o dilaceramento espiritual antes da síntese racional.",
+      "works": [
+        "fenomenologia-do-espirito"
+      ]
+    },
+    {
+      "id": "espirito-geist",
+      "term": "Espírito (Geist)",
+      "greek": "Geist",
+      "translit": "razão histórica coletiva",
+      "tradition": "Hegel",
+      "category": "Metafísica",
+      "short": "A razão encarnada na cultura, nas leis, na arte, na religião e nas instituições de uma comunidade histórica.",
+      "definition": "Mais do que mente individual, o Geist hegeliano é o 'Eu que é Nós e o Nós que é Eu' — a vida coletiva autoconsciente que se transforma através da história.",
+      "works": [
+        "fenomenologia-do-espirito"
+      ]
+    },
+    {
+      "id": "saber-absoluto",
+      "term": "Saber Absoluto",
+      "greek": "Das absolute Wissen",
+      "translit": "reconciliação sujeito–objeto",
+      "tradition": "Hegel",
+      "category": "Epistemologia",
+      "short": "Ponto de chegada da Fenomenologia onde o Espírito reconhece a realidade histórica como sua própria expressão.",
+      "definition": "Não designa onisciência sobre todos os fatos empíricos, mas a superação conceitual da oposição rígida entre consciência e objeto que marcava a epistemologia anterior.",
+      "works": [
+        "fenomenologia-do-espirito"
+      ]
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "slug": "o-que-e-esclarecimento",
+  "titlePt": "O Que é Esclarecimento?",
+  "subtitle": "Edição Bilíngue Comentada — Alemão (Gutenberg #30821) + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/30821",
+  "originalSourceLabel": "Alemão (Project Gutenberg #30821 · 1784)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do texto original em Alemão.",
+  "sections": [
+    {
+      "id": "sapere-aude",
+      "title": "Sapere aude! — A Saída da Menoridade",
+      "stephanus": "A 481",
+      "summary": "A definição célebre de Esclarecimento como coragem de servir-se do próprio entendimento sem a direção alheia.",
+      "pairs": [
+        {
+          "stephanus": "§1",
+          "speaker": "Kant",
+          "original": "Aufklärung ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit. Unmündigkeit ist das Unvermögen, sich seines Verstandes ohne Leitung eines anderen zu bedienen. Selbstverschuldet ist diese Unmündigkeit, wenn die Ursache derselben nicht am Mangel des Verstandes, sondern der Entschließung und des Mutes liegt, sich seiner ohne Leitung eines andern zu bedienen. Sapere aude! Habe Mut, dich deines eigenen Verstandes zu bedienen!",
+          "pt": "Esclarecimento é a saída do ser humano de sua menoridade, da qual ele próprio é culpado. A menoridade é a incapacidade de fazer uso do próprio entendimento sem a direção de outro indivíduo. O ser humano é o próprio culpado dessa menoridade se a causa dela não reside na falta de entendimento, mas na falta de decisão e coragem de servir-se de si mesmo sem a direção de outrem. Sapere aude! Tem coragem de fazer uso de teu próprio entendimento!",
+          "note": "Esta é a formulação programática da [[aufklarung|Aufklärung]]: a emancipação não exige mais inteligência, mas coragem intelectual e [[autonomia-moral|autonomia]]."
+        }
+      ]
+    },
+    {
+      "id": "preguica-e-covardia",
+      "title": "Preguiça e Covardia como Tutores Voluntários",
+      "stephanus": "A 481–482",
+      "summary": "Por que tantos permanecem confortavelmente na menoridade e aceitam tutores que pensam por eles.",
+      "pairs": [
+        {
+          "stephanus": "§2",
+          "speaker": "Kant",
+          "original": "Faulheit und Feigheit sind die Ursachen, warum ein so großer Teil der Menschen, nachdem sie die Natur längst von fremder Leitung freigesprochen (naturaliter maiorennes), dennoch gerne zeitlebens unmündig bleiben; und warum es anderen so leicht wird, sich zu deren Vormündern aufzuwerfen. Es ist so bequem, unmündig zu sein.",
+          "pt": "Preguiça e covardia são as causas pelas quais tão grande parte dos seres humanos, depois que a natureza há muito os libertou da direção alheia, continua de bom grado a permanecer menor durante toda a vida, e pelas quais se torna tão fácil a outros erigirem-se em seus tutores. É tão cômodo ser menor!",
+          "note": "Kant diagnostica a servidão voluntária antes mesmo da censura estatal: o livro que substitui o entendimento e o diretor espiritual que substitui a consciência tornam a obediência confortável."
+        }
+      ]
+    },
+    {
+      "id": "uso-publico-privado",
+      "title": "Uso Público × Uso Privado da Razão",
+      "stephanus": "A 484",
+      "summary": "A distinção decisiva entre falar como cidadão-estudioso diante do público leitor e exercer um cargo institucional.",
+      "pairs": [
+        {
+          "stephanus": "§5",
+          "speaker": "Kant",
+          "original": "Ich verstehe aber unter dem öffentlichen Gebrauche seiner eigenen Vernunft denjenigen, den jemand als Gelehrter von ihr vor dem ganzen Publikum der Leserwelt macht. Den Privatgebrauch nenne ich denjenigen, den er in einem gewissen ihm anvertrauten bürgerlichen Posten oder Amte von seiner Vernunft machen darf.",
+          "pt": "Entendo, porém, por uso público de sua própria razão aquele que qualquer pessoa, enquanto estudioso, faz dela diante do público inteiro do mundo leitor. Denomino uso privado aquele que é permitido fazer de sua razão em determinado posto civil ou cargo que lhe foi confiado.",
+          "note": "A inversão surpreende o leitor moderno: no cargo (oficial, sacerdote, funcionário) o uso é *privado* e limitado; diante da esfera pública dos leitores, o uso é *público* e deve ser irrestritamente livre."
+        }
+      ]
+    },
+    {
+      "id": "epoca-de-esclarecimento",
+      "title": "Época de Esclarecimento, não Época Esclarecida",
+      "stephanus": "A 491",
+      "summary": "O esclarecimento é um processo histórico aberto, nunca uma conquista concluída de uma vez por todas.",
+      "pairs": [
+        {
+          "stephanus": "§10",
+          "speaker": "Kant",
+          "original": "Wenn denn nun gefragt wird: leben wir jetzt in einem aufgeklärten Zeitalter? so ist die Antwort: Nein, aber wohl in einem Zeitalter der Aufklärung. Daß die Menschen, wie die Sachen jetzt stehen, im ganzen genommen, schon imstande wären oder darin auch nur gesetzt werden könnten, in Religionsdingen sich ihres eigenen Verstandes ohne Leitung eines andern sicher und gut zu bedienen, daran fehlt noch sehr viel.",
+          "pt": "Se agora for perguntado: vivemos atualmente numa época esclarecida? A resposta é: não, mas certamente numa época de esclarecimento. Ainda falta muito para que os seres humanos, tal como as coisas estão, sejam capazes ou ao menos possam ser colocados em condições de servir-se com segurança e bem de seu próprio entendimento em matéria religiosa sem direção alheia.",
+          "note": "Kant antecipa a compreensão crítica da modernidade como tarefa inacabada — um diálogo direto com o ceticismo de Montaigne e com o projeto republicano de [[paz-perpetua|À Paz Perpétua]]."
+        }
+      ]
+    }
+  ]
+}

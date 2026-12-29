@@ -184,6 +184,51 @@
           "why": "A tríade vivência–expressão–compreensão aplicada à cultura e à história."
         }
       ]
+    },
+    {
+      "id": "idealismo-alemao",
+      "title": "Do Esclarecimento ao Idealismo Alemão (Kant & Hegel)",
+      "subtitle": "Da crítica dos limites da razão em Königsberg à odisséia dialética do Espírito em Jena",
+      "level": "Avançado",
+      "accent": "#2c4a6e",
+      "description": "Acompanhe o fio que parte do ceticismo de Hume, atravessa as três grandes frentes de Kant (esclarecimento, conhecimento, moral e paz) e desemboca na dialética histórica de Hegel e na resposta de Schopenhauer.",
+      "steps": [
+        {
+          "slug": "investigacao-entendimento-humano",
+          "suggestedTab": "leitura",
+          "why": "O ceticismo causal de Hume que despertou Kant de seu 'sono dogmático'."
+        },
+        {
+          "slug": "o-que-e-esclarecimento",
+          "suggestedTab": "integral",
+          "why": "O manifesto curto de Kant: Sapere aude! e uso público da razão."
+        },
+        {
+          "slug": "critica-da-razao-pura",
+          "suggestedTab": "estudo",
+          "why": "Revolução Copernicana, juízos sintéticos a priori e a fronteira fenômeno × númeno."
+        },
+        {
+          "slug": "critica-da-razao-pratica",
+          "suggestedTab": "leitura",
+          "why": "Imperativo categórico, autonomia moral e postulados da razão prática."
+        },
+        {
+          "slug": "a-paz-perpetua",
+          "suggestedTab": "integral",
+          "why": "República, federação de Estados livres e hospitalidade cosmopolita."
+        },
+        {
+          "slug": "fenomenologia-do-espirito",
+          "suggestedTab": "estudo",
+          "why": "A jornada da consciência, Senhor e Escravo, Aufhebung e Saber Absoluto."
+        },
+        {
+          "slug": "o-mundo-como-vontade-e-representacao",
+          "suggestedTab": "leitura",
+          "why": "Como Schopenhauer herda o númeno kantiano e reage ao sistema de Hegel."
+        }
+      ]
     }
   ]
 }

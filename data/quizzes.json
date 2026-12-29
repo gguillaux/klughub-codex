@@ -1760,6 +1760,181 @@
         "correctIndex": 1,
         "explanation": "Trata-se da distinção moderna entre [[qualidades-primarias-secundarias|qualidades primárias e secundárias]], retomada por Descartes e sistematizada por John Locke."
       }
+    ],
+    "o-que-e-esclarecimento": [
+      {
+        "question": "Como Kant define o 'esclarecimento' (Aufklärung) na abertura do ensaio de 1784?",
+        "options": [
+          "O acúmulo máximo de erudição científica e técnica.",
+          "A saída do ser humano de sua menoridade autoimposta, usando o próprio entendimento sem direção alheia.",
+          "A abolição imediata de todas as leis civis e governos.",
+          "A substituição da razão prática pelo sentimento moral."
+        ],
+        "correctIndex": 1,
+        "explanation": "Em [[aufklarung|Aufklärung]], a emancipação depende da coragem (*Sapere aude!*) de pensar por si mesmo, não de falta de inteligência."
+      },
+      {
+        "question": "Qual é, segundo Kant, a diferença entre uso público e uso privado da razão?",
+        "options": [
+          "Uso público é falar sozinho em casa; uso privado é publicar livros.",
+          "Uso público é o do estudioso diante da comunidade leitora (deve ser livre); uso privado é o exercido dentro de um cargo ou função institucional.",
+          "Ambos devem ser igualmente proibidos pelo Estado em tempos de crise.",
+          "Uso privado refere-se apenas ao comércio e às finanças."
+        ],
+        "correctIndex": 1,
+        "explanation": "A esfera pública dos leitores exige liberdade irrestrita de crítica; já o cumprimento de um cargo oficial pode requerer obediência funcional."
+      },
+      {
+        "question": "Kant afirma que sua própria época (1784) é:",
+        "options": [
+          "Uma época plenamente esclarecida e concluída.",
+          "Uma época de trevas irreversíveis.",
+          "Não uma época esclarecida, mas uma época de esclarecimento em curso.",
+          "Idêntica à Atenas de Platão."
+        ],
+        "correctIndex": 2,
+        "explanation": "O esclarecimento é uma tarefa histórica aberta e progressiva, ainda longe de estar plenamente realizada."
+      }
+    ],
+    "a-paz-perpetua": [
+      {
+        "question": "Qual é a exigência do Primeiro Artigo Definitivo de À Paz Perpétua?",
+        "options": [
+          "A abolição total das fronteiras entre países.",
+          "A constituição civil de cada Estado deve ser republicana.",
+          "A criação de uma monarquia universal centralizada.",
+          "A proibição do comércio internacional."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Kant, em uma república os cidadãos que arcam com os custos da guerra participam da decisão, dificultando aventuras bélicas."
+      },
+      {
+        "question": "O que determina o Terceiro Artigo Definitivo (Direito Cosmopolita)?",
+        "options": [
+          "O direito de conquista colonial de territórios distantes.",
+          "A expulsão imediata de todo viajante estrangeiro.",
+          "A limitação do direito cosmopolita às condições da hospitalidade universal.",
+          "A língua comum obrigatória para todas as nações."
+        ],
+        "correctIndex": 2,
+        "explanation": "A [[paz-perpetua|hospitalidade universal]] é um direito jurídico de não ser tratado com hostilidade ao chegar ao solo de outro povo."
+      },
+      {
+        "question": "Qual é o critério do Apêndice II para testar a justiça de uma máxima política?",
+        "options": [
+          "Sua capacidade de gerar lucro imediato.",
+          "Sua aprovação por um oráculo religioso.",
+          "O princípio transcendental da publicidade: se precisar esconder-se do público para funcionar, é injusta.",
+          "Sua concordância exclusiva com a vontade do mais forte."
+        ],
+        "correctIndex": 2,
+        "explanation": "A publicidade impede tratados secretos e manobras incompatíveis com o direito público."
+      }
+    ],
+    "critica-da-razao-pratica": [
+      {
+        "question": "O que caracteriza o Imperativo Categórico na ética de Kant?",
+        "options": [
+          "É um conselho prudencial para alcançar prazer e sucesso.",
+          "Ordena agir apenas segundo máximas que possam valer simultaneamente como lei universal.",
+          "Depende exclusivamente dos costumes de cada cultura.",
+          "Recompensa ações feitas por medo de punição."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[imperativo-categorico|imperativo categórico]] é formal e incondicional: testa a coerência universal da máxima da vontade."
+      },
+      {
+        "question": "Para Kant, a autonomia da vontade significa:",
+        "options": [
+          "Fazer qualquer coisa movido por impulsos sensíveis.",
+          "Obedecer passivamente a uma autoridade externa.",
+          "A capacidade da vontade racional de dar a si mesma sua própria lei moral.",
+          "Rejeitar toda forma de responsabilidade perante os outros."
+        ],
+        "correctIndex": 2,
+        "explanation": "A [[autonomia-moral|autonomia moral]] é o único princípio das leis morais; toda heteronomia contradiz a verdadeira moralidade."
+      },
+      {
+        "question": "Como Kant trata liberdade, imortalidade da alma e Deus na Dialética da Razão Prática?",
+        "options": [
+          "Como dogmas demonstrados geometricamente pela física.",
+          "Como postulados práticos necessários para a coerência do Sumo Bem, sem ampliar o saber especulativo.",
+          "Como ilusões puramente patológicas sem nenhum valor.",
+          "Como fenômenos empíricos observáveis no espaço e no tempo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Os postulados não são dogmas teóricos, mas pressupostos racionais exigidos pelo ponto de vista prático da moralidade."
+      }
+    ],
+    "critica-da-razao-pura": [
+      {
+        "question": "Em que consiste a 'Revolução Copernicana' proposta por Kant no Prefácio B (1787)?",
+        "options": [
+          "Demonstrar que a Terra gira em torno da Lua.",
+          "Supor que os objetos da experiência se conformam às estruturas cognitivas a priori do sujeito.",
+          "Negar completamente a existência do mundo físico.",
+          "Reduzir toda a matemática a hábitos psicológicos empíricos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Com a [[revolucao-copernicana|Revolução Copernicana]], Kant explica como são possíveis os juízos sintéticos a priori."
+      },
+      {
+        "question": "Qual frase sintetiza a união entre sensibilidade e entendimento em B75?",
+        "options": [
+          "'O ser é e o não ser não é.'",
+          "'Pensamentos sem conteúdo são vazios; intuições sem conceitos são cegas.'",
+          "'Existo enquanto penso, mesmo sem nenhum corpo.'",
+          "'O homem é a medida de todas as coisas.'"
+        ],
+        "correctIndex": 1,
+        "explanation": "O conhecimento exige tanto dados sensíveis ([[estetica-transcendental|Estética Transcendental]]) quanto [[categorias-do-entendimento|categorias do entendimento]]."
+      },
+      {
+        "question": "Qual é o papel do conceito de 'númeno' (coisa em si) na Crítica da Razão Pura?",
+        "options": [
+          "Servir como objeto direto da ciência empírica cotidiana.",
+          "Atuar como conceito-limite pensável sem contradição, mas fora do alcance da intuição sensível.",
+          "Substituir o conceito matemático de espaço.",
+          "Provar que todas as antinomias são falsas por natureza."
+        ],
+        "correctIndex": 1,
+        "explanation": "A fronteira entre [[fenomeno-e-numeno|fenômeno e númeno]] limita o saber especulativo e preserva o espaço da liberdade moral."
+      }
+    ],
+    "fenomenologia-do-espirito": [
+      {
+        "question": "O que significa a célebre tese do Prefácio: 'O verdadeiro é o todo'?",
+        "options": [
+          "Que apenas uma frase curta resume toda a filosofia.",
+          "Que a verdade é resultado de todo um processo histórico e dialético de desenvolvimento.",
+          "Que os sentidos imediatos nunca erram.",
+          "Que o erro não desempenha nenhum papel no conhecimento."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Hegel, cada figura parcial é integrada pela [[aufhebung|Aufhebung]] (negar, conservar e elevar) até o todo desenvolvido."
+      },
+      {
+        "question": "Na Dialética do Senhor e do Escravo, o que produz a inversão entre dominação e autonomia?",
+        "options": [
+          "O acaso puro da sorte climática.",
+          "A fuga imediata do escravo para outro continente.",
+          "O trabalho transformador e a disciplina sobre o desejo exercidos pelo escravo.",
+          "A renúncia total à linguagem e à sociedade."
+        ],
+        "correctIndex": 2,
+        "explanation": "Na [[dialetica-senhor-escravo|dialética do Senhor e do Escravo]], o senhor torna-se dependente da servidão enquanto o escravo se reconhece no mundo que moldou."
+      },
+      {
+        "question": "O que Hegel denomina 'Saber Absoluto' no capítulo final da obra?",
+        "options": [
+          "Memorizar todos os fatos históricos do planeta.",
+          "A etapa em que o Espírito reconhece toda alteridade do mundo como expressão de si mesmo, superando a cisão sujeito–objeto.",
+          "Uma revelação mística fora da história humana.",
+          "O retorno à certeza sensível inicial sem conceitos."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[saber-absoluto|saber absoluto]] é o saber que concebe a si mesmo após percorrer todas as figuras do [[espirito-geist|Espírito]]."
+      }
     ]
   }
 }

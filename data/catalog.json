@@ -390,6 +390,59 @@
       "themes": [
         "Ciência & Epistemologia"
       ]
+    },
+    {
+      "slug": "kant",
+      "name": "Immanuel Kant",
+      "greekName": "Deutsch · Kritische Philosophie",
+      "dates": "1724–1804",
+      "origin": "Königsberg, Prússia (Alemanha)",
+      "status": "active",
+      "era": "Iluminismo & Filosofia Moderna",
+      "languageLabel": "Alemão",
+      "languageCode": "de",
+      "summary": "Autor das três Críticas e do manifesto do Esclarecimento. Promoveu a Revolução Copernicana na epistemologia, fundou a ética da autonomia e projetou o direito cosmopolita da paz perpétua.",
+      "homeSummary": "Razão Pura, Razão Prática, Paz Perpétua e Esclarecimento em alemão original.",
+      "worksCount": 4,
+      "contentPath": "./content/filosofos/kant.md",
+      "accent": "#2c4a6e",
+      "quote": "Duas coisas enchem o ânimo de admiração e veneração sempre novas: o céu estrelado acima de mim e a lei moral dentro de mim.",
+      "quoteSource": "Crítica da Razão Prática, Conclusão (1788)",
+      "sortName": "Kant",
+      "nationality": "Alemã",
+      "themes": [
+        "Ceticismo & Crítica",
+        "Ciência & Epistemologia",
+        "Ética & Sabedoria",
+        "Metafísica & Mente",
+        "Política & Estado"
+      ]
+    },
+    {
+      "slug": "hegel",
+      "name": "G. W. F. Hegel",
+      "greekName": "Deutsch · Phänomenologie des Geistes",
+      "dates": "1770–1831",
+      "origin": "Stuttgart / Jena / Berlim, Alemanha",
+      "status": "active",
+      "era": "Idealismo Alemão",
+      "languageLabel": "Alemão",
+      "languageCode": "de",
+      "summary": "Ápice do idealismo alemão. Na Fenomenologia do Espírito descreveu a jornada histórica e dialética da consciência humana da Certeza Sensível ao Saber Absoluto.",
+      "homeSummary": "Fenomenologia do Espírito, dialética do Senhor e do Escravo e Aufhebung em alemão original.",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/hegel.md",
+      "accent": "#6d3b47",
+      "quote": "O verdadeiro é o todo. O todo, porém, é apenas a essência que se consuma mediante o seu desenvolvimento.",
+      "quoteSource": "Fenomenologia do Espírito, Prefácio (1807)",
+      "sortName": "Hegel",
+      "nationality": "Alemã",
+      "themes": [
+        "Ciência & Epistemologia",
+        "Ética & Sabedoria",
+        "Metafísica & Mente",
+        "Política & Estado"
+      ]
     }
   ],
   "works": [
@@ -3802,6 +3855,325 @@
       ],
       "channelSearchQuery": "Galileu O Ensaiador Il Saggiatore",
       "sourceLanguage": "it"
+    },
+    {
+      "slug": "o-que-e-esclarecimento",
+      "philosopher": "kant",
+      "order": 1,
+      "title": "O Que é Esclarecimento?",
+      "greekTitle": "Beantwortung der Frage: Was ist Aufklärung?",
+      "englishTitle": "What Is Enlightenment?",
+      "period": "Iluminismo Alemão",
+      "date": "1784",
+      "structureLabel": "Ensaio em 3 Partes",
+      "readTimeMinutes": 20,
+      "difficulty": "Introdutório",
+      "summary": "O manifesto luminoso da maioridade intelectual: Sapere aude!, causas da menoridade voluntária e a distinção entre uso público e privado da razão.",
+      "themes": [
+        "Iluminismo",
+        "Política",
+        "Autonomia",
+        "Liberdade"
+      ],
+      "keyConcepts": [
+        "aufklarung",
+        "autonomia-moral"
+      ],
+      "diagrams": [
+        "kant-ethics-peace"
+      ],
+      "contentPath": "./content/obras/o-que-e-esclarecimento.md",
+      "bilingualPath": "./data/bilingual/o-que-e-esclarecimento.json",
+      "sourcePath": "./data/sources/o-que-e-esclarecimento.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Sapere aude!",
+          "stephanus": "A 481",
+          "tab": "leitura",
+          "snippet": "A saída da menoridade autoimposta.",
+          "sectionId": "sapere-aude"
+        },
+        {
+          "title": "Uso Público × Privado",
+          "stephanus": "A 484",
+          "tab": "leitura",
+          "snippet": "Liberdade irrestrita diante do público leitor.",
+          "sectionId": "uso-publico-privado"
+        },
+        {
+          "title": "Época de Esclarecimento",
+          "stephanus": "A 491",
+          "tab": "leitura",
+          "snippet": "Um processo histórico ainda em aberto.",
+          "sectionId": "epoca-de-esclarecimento"
+        }
+      ],
+      "sourceBadge": "Gutenberg #30821 (DE)",
+      "wordCountEn": 2564,
+      "accent": "#9a6b24",
+      "authorName": "Immanuel Kant",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/30821",
+      "originalTextLabel": "Original em alemão (Gutenberg #30821)",
+      "channelSearchQuery": "Kant Que é Esclarecimento Aufklärung",
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/o-que-e-esclarecimento.json"
+    },
+    {
+      "slug": "a-paz-perpetua",
+      "philosopher": "kant",
+      "order": 2,
+      "title": "À Paz Perpétua",
+      "greekTitle": "Zum ewigen Frieden: Ein philosophischer Entwurf",
+      "englishTitle": "Perpetual Peace",
+      "period": "Filosofia Política Crítica",
+      "date": "1795",
+      "structureLabel": "Prólogo + 2 Seções + Suplementos + 2 Apêndices",
+      "readTimeMinutes": 45,
+      "difficulty": "Intermediário",
+      "summary": "Projeto filosófico em forma de tratado diplomático: seis artigos preliminares, constituição republicana, federação de Estados livres e hospitalidade cosmopolita.",
+      "themes": [
+        "Política",
+        "Direito",
+        "Paz",
+        "Cosmopolitismo"
+      ],
+      "keyConcepts": [
+        "paz-perpetua",
+        "aufklarung"
+      ],
+      "diagrams": [
+        "kant-ethics-peace"
+      ],
+      "contentPath": "./content/obras/a-paz-perpetua.md",
+      "bilingualPath": "./data/bilingual/a-paz-perpetua.json",
+      "sourcePath": "./data/sources/a-paz-perpetua.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "1º Artigo Preliminar",
+          "stephanus": "Seção I, Art. 1",
+          "tab": "leitura",
+          "snippet": "Fim da paz como simples trégua armada.",
+          "sectionId": "artigos-preliminares"
+        },
+        {
+          "title": "Constituição Republicana",
+          "stephanus": "Art. Def. 1",
+          "tab": "leitura",
+          "snippet": "Liberdade, lei comum e igualdade cidadã.",
+          "sectionId": "artigo-definitivo-1"
+        },
+        {
+          "title": "Hospitalidade Universal",
+          "stephanus": "Art. Def. 3",
+          "tab": "leitura",
+          "snippet": "O direito cosmopolita de todo estrangeiro.",
+          "sectionId": "artigo-definitivo-3"
+        }
+      ],
+      "sourceBadge": "Gutenberg #46873 (DE)",
+      "wordCountEn": 16169,
+      "accent": "#2e7266",
+      "authorName": "Immanuel Kant",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/46873",
+      "originalTextLabel": "Original em alemão (Gutenberg #46873)",
+      "channelSearchQuery": "Kant Paz Perpétua Zum ewigen Frieden",
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/a-paz-perpetua.json"
+    },
+    {
+      "slug": "critica-da-razao-pratica",
+      "philosopher": "kant",
+      "order": 3,
+      "title": "Crítica da Razão Prática",
+      "greekTitle": "Kritik der praktischen Vernunft",
+      "englishTitle": "Critique of Practical Reason",
+      "period": "Filosofia Crítica",
+      "date": "1788",
+      "structureLabel": "Analítica + Dialética + Método (Ak. V)",
+      "readTimeMinutes": 80,
+      "difficulty": "Avançado",
+      "summary": "A grande obra ética madura de Kant: lei fundamental da razão prática, imperativo categórico, autonomia da vontade e os postulados de liberdade, imortalidade e Deus.",
+      "themes": [
+        "Ética",
+        "Liberdade",
+        "Dever",
+        "Autonomia"
+      ],
+      "keyConcepts": [
+        "imperativo-categorico",
+        "autonomia-moral",
+        "fenomeno-e-numeno"
+      ],
+      "diagrams": [
+        "kant-ethics-peace"
+      ],
+      "contentPath": "./content/obras/critica-da-razao-pratica.md",
+      "bilingualPath": "./data/bilingual/critica-da-razao-pratica.json",
+      "sourcePath": "./data/sources/critica-da-razao-pratica.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Lei Fundamental",
+          "stephanus": "Ak. V, 30 (§7)",
+          "tab": "leitura",
+          "snippet": "A fórmula universal do imperativo categórico.",
+          "sectionId": "lei-fundamental"
+        },
+        {
+          "title": "Autonomia × Heteronomia",
+          "stephanus": "Ak. V, 33 (§8)",
+          "tab": "leitura",
+          "snippet": "A autolegislação racional da vontade.",
+          "sectionId": "autonomia-heteronomia"
+        },
+        {
+          "title": "Céu Estrelado e Lei Moral",
+          "stephanus": "Ak. V, 161",
+          "tab": "leitura",
+          "snippet": "A conclusão célebre inscrita em Königsberg.",
+          "sectionId": "ceu-estrelado"
+        }
+      ],
+      "sourceBadge": "Gutenberg #49543 (DE)",
+      "wordCountEn": 56853,
+      "accent": "#3c6487",
+      "authorName": "Immanuel Kant",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/49543",
+      "originalTextLabel": "Original em alemão (Gutenberg #49543 · Ak. Bd. V)",
+      "channelSearchQuery": "Kant Crítica da Razão Prática",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "critica-da-razao-pura",
+      "philosopher": "kant",
+      "order": 4,
+      "title": "Crítica da Razão Pura",
+      "greekTitle": "Kritik der reinen Vernunft (Ed. B)",
+      "englishTitle": "Critique of Pure Reason",
+      "period": "Filosofia Crítica",
+      "date": "1787 (2ª ed.)",
+      "structureLabel": "18 Seções (Elementar + Método · Edição B)",
+      "readTimeMinutes": 180,
+      "difficulty": "Avançado",
+      "summary": "O divisor de águas da epistemologia moderna na edição acadêmica B (1787): Revolução Copernicana, Estética Transcendental, 12 categorias, antinomias e limite entre fenômeno e númeno.",
+      "themes": [
+        "Epistemologia",
+        "Metafísica",
+        "Conhecimento",
+        "Crítica"
+      ],
+      "keyConcepts": [
+        "revolucao-copernicana",
+        "juizo-sintetico-a-priori",
+        "estetica-transcendental",
+        "categorias-do-entendimento",
+        "fenomeno-e-numeno"
+      ],
+      "diagrams": [
+        "kant-critique"
+      ],
+      "contentPath": "./content/obras/critica-da-razao-pura.md",
+      "bilingualPath": "./data/bilingual/critica-da-razao-pura.json",
+      "sourcePath": "./data/sources/critica-da-razao-pura.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Revolução Copernicana",
+          "stephanus": "B XVI",
+          "tab": "leitura",
+          "snippet": "Os objetos se conformam ao sujeito cognoscente.",
+          "sectionId": "revolucao-copernicana"
+        },
+        {
+          "title": "Pensamentos Vazios (B75)",
+          "stephanus": "B 75",
+          "tab": "leitura",
+          "snippet": "Síntese entre sensibilidade e entendimento.",
+          "sectionId": "pensamentos-vazios"
+        },
+        {
+          "title": "Fenômeno × Númeno",
+          "stephanus": "B 307",
+          "tab": "leitura",
+          "snippet": "O conceito-limite de coisa em si.",
+          "sectionId": "fenomeno-numeno"
+        }
+      ],
+      "sourceBadge": "Gutenberg #6343 (DE · Ed. B)",
+      "wordCountEn": 183456,
+      "accent": "#2c4a6e",
+      "authorName": "Immanuel Kant",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/6343",
+      "originalTextLabel": "Original em alemão (Gutenberg #6343 · Ed. B, 1787)",
+      "channelSearchQuery": "Kant Crítica da Razão Pura 1781",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "fenomenologia-do-espirito",
+      "philosopher": "hegel",
+      "order": 1,
+      "title": "Fenomenologia do Espírito",
+      "greekTitle": "Phänomenologie des Geistes",
+      "englishTitle": "Phenomenology of Spirit",
+      "period": "Idealismo Alemão",
+      "date": "1807",
+      "structureLabel": "Prefácio + Introdução + 8 Capítulos",
+      "readTimeMinutes": 180,
+      "difficulty": "Avançado",
+      "summary": "A grande odisseia da consciência: da Certeza Sensível ao Saber Absoluto, atravessando a dialética do Senhor e do Escravo, a Consciência Infeliz, o Espírito histórico e a Religião.",
+      "themes": [
+        "Dialética",
+        "Consciência",
+        "História",
+        "Reconhecimento"
+      ],
+      "keyConcepts": [
+        "aufhebung",
+        "dialetica-senhor-escravo",
+        "consciencia-infeliz",
+        "espirito-geist",
+        "saber-absoluto"
+      ],
+      "diagrams": [
+        "hegel-phenomenology"
+      ],
+      "contentPath": "./content/obras/fenomenologia-do-espirito.md",
+      "bilingualPath": "./data/bilingual/fenomenologia-do-espirito.json",
+      "sourcePath": "./data/sources/fenomenologia-do-espirito.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O Verdadeiro é o Todo",
+          "stephanus": "Vorrede",
+          "tab": "leitura",
+          "snippet": "A verdade como processo e desenvolvimento.",
+          "sectionId": "verdadeiro-e-o-todo"
+        },
+        {
+          "title": "Senhor e Escravo",
+          "stephanus": "Cap. IV.A",
+          "tab": "leitura",
+          "snippet": "A autoconsciência existe como reconhecida.",
+          "sectionId": "senhor-e-escravo"
+        },
+        {
+          "title": "Saber Absoluto",
+          "stephanus": "Cap. VIII",
+          "tab": "leitura",
+          "snippet": "O Espírito que se sabe na figura do Espírito.",
+          "sectionId": "saber-absoluto"
+        }
+      ],
+      "sourceBadge": "Gutenberg #6698 (DE)",
+      "wordCountEn": 173024,
+      "accent": "#6d3b47",
+      "authorName": "G. W. F. Hegel",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/6698",
+      "originalTextLabel": "Original em alemão (Gutenberg #6698 · 1807)",
+      "channelSearchQuery": "Hegel Fenomenologia do Espírito 1807",
+      "sourceLanguage": "de"
     }
   ]
 }

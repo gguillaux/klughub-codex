@@ -1,0 +1,88 @@
+{
+  "slug": "fenomenologia-do-espirito",
+  "titlePt": "Fenomenologia do Espírito",
+  "subtitle": "Edição Bilíngue Comentada — Alemão (Gutenberg #6698) + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/6698",
+  "originalSourceLabel": "Alemão (Project Gutenberg #6698 · 1807)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do texto original em Alemão.",
+  "sections": [
+    {
+      "id": "verdadeiro-e-o-todo",
+      "title": "Prefácio — O Verdadeiro é o Todo",
+      "stephanus": "Vorrede, §20",
+      "summary": "A verdade não é um enunciado isolado nem uma moeda cunhada, mas o resultado vivo de todo um percurso histórico e conceitual.",
+      "pairs": [
+        {
+          "stephanus": "Vorrede",
+          "speaker": "Hegel",
+          "original": "Das Wahre ist das Ganze. Das Ganze aber ist nur das durch seine Entwicklung sich vollendende Wesen. Es ist von dem Absoluten zu sagen, daß es wesentlich Resultat, daß es erst am Ende das ist, was es in Wahrheit ist; und hierin eben besteht seine Natur, Wirkliches, Subjekt, oder Sich-selbst-werden, zu sein. So widersprechend es scheinen mag, daß das Absolute wesentlich als Resultat zu begreifen sei, so stellt doch eine geringe Überlegung diesen Schein von Widerspruch zurecht.",
+          "pt": "O verdadeiro é o todo. O todo, porém, é apenas a essência que se consuma mediante o seu desenvolvimento. Do Absoluto deve dizer-se que ele é essencialmente resultado, que somente no fim é aquilo que é em verdade; e justamente nisto consiste sua natureza: ser algo efetivo, sujeito ou vir-a-ser-de-si-mesmo. Por mais contraditório que possa parecer que o Absoluto deva ser concebido essencialmente como resultado, uma pequena reflexão dissipa essa aparência de contradição.",
+          "note": "Contra as verdades estáticas da tradição, Hegel pensa a verdade como processo e [[aufhebung|Aufhebung]] — a própria jornada das figuras do [[espirito-geist|Espírito]]."
+        }
+      ]
+    },
+    {
+      "id": "certeza-sensivel",
+      "title": "Certeza Sensível — A Dialética do Agora e da Noite",
+      "stephanus": "Cap. I",
+      "summary": "Ao tentar dizer o que é mais imediato ('agora é noite'), a consciência descobre que a linguagem já é universal.",
+      "pairs": [
+        {
+          "stephanus": "I. Certeza Sensível",
+          "speaker": "Hegel",
+          "original": "Auf die Frage: Was ist das Itzt? antworten wir also zum Beispiel: Das Itzt ist die Nacht.",
+          "pt": "À pergunta: que é o Agora? respondemos, por exemplo: o Agora é a noite.",
+          "note": "Hegel escreve o 'agora' no papel e volta a lê-lo ao meio-dia: a verdade imediata já se tornou falsa. O que sobrevive não é o instante particular, mas o *conceito universal* de Agora."
+        }
+      ]
+    },
+    {
+      "id": "senhor-e-escravo",
+      "title": "Reconhecimento e Dialética do Senhor e do Escravo",
+      "stephanus": "Cap. IV.A",
+      "summary": "A autoconsciência humana não nasce solitária: ela só existe plenamente quando é reconhecida por outra autoconsciência.",
+      "pairs": [
+        {
+          "stephanus": "IV.A · Herrschaft und Knechtschaft",
+          "speaker": "Hegel",
+          "original": "Das Selbstbewußtsein ist an und für sich, indem, und dadurch, daß es für ein Anderes an und für sich ist; d.h. es ist nur als ein Anerkanntes.",
+          "pt": "A autoconsciência é em si e para si quando e porque ela é em si e para si para uma outra; isto é, ela existe apenas como algo reconhecido.",
+          "note": "Este é o ponto de partida da [[dialetica-senhor-escravo|Dialética do Senhor e do Escravo]]: ao submeter o outro para obter reconhecimento, o senhor torna-se dependente do trabalho servil, enquanto o escravo transforma o mundo e conquista autonomia."
+        }
+      ]
+    },
+    {
+      "id": "consciencia-infeliz",
+      "title": "A Consciência Infeliz",
+      "stephanus": "Cap. IV.B",
+      "summary": "A experiência dolorosa de um espírito cindido entre o finito mutável e o infinito imutável que projeta fora de si.",
+      "pairs": [
+        {
+          "stephanus": "IV.B",
+          "speaker": "Hegel",
+          "original": "Dieses unglückliche, in sich entzweite Bewußtsein muß also, weil dieser Widerspruch seines Wesens sich ein Bewußtsein ist, in dem einen Bewußtsein immer auch das andere haben, und so aus jedem unmittelbar, indem es zum Siege und zur Ruhe der Einheit gekommen zu sein meint, wieder daraus ausgetrieben werden.",
+          "pt": "Essa consciência infeliz, cindida em si mesma, precisa portanto — já que essa contradição de sua essência é uma só consciência — ter sempre em uma consciência também a outra, e assim ser imediatamente expulsa de cada uma no exato instante em que julga ter alcançado a vitória e a quietude da unidade.",
+          "note": "A [[consciencia-infeliz|consciência infeliz]] expressa historicamente o dilaceramento entre o mundo terreno e o além transcendental — uma etapa necessária antes da reconciliação racional."
+        }
+      ]
+    },
+    {
+      "id": "saber-absoluto",
+      "title": "O Saber Absoluto",
+      "stephanus": "Cap. VIII",
+      "summary": "O ponto de chegada onde o Espírito reconhece toda a alteridade do mundo histórico como expressão de si mesmo.",
+      "pairs": [
+        {
+          "stephanus": "VIII. Saber Absoluto",
+          "speaker": "Hegel",
+          "original": "Diese letzte Gestalt des Geistes, der Geist, der seinem vollständigen und wahren Inhalte zugleich die Form des Selbsts gibt, und dadurch seinen Begriff ebenso realisiert, als er in dieser Realisierung in seinem Begriffe bleibt, ist das absolute Wissen; es ist der sich in Geistsgestalt wissende Geist oder das begreifende Wissen.",
+          "pt": "Essa última figura do Espírito — o Espírito que confere a seu conteúdo completo e verdadeiro ao mesmo tempo a forma do Si-mesmo, realizando assim seu conceito e permanecendo em seu conceito nessa realização — é o saber absoluto; é o Espírito que se sabe na figura do Espírito, ou o saber que concebe.",
+          "note": "O [[saber-absoluto|saber absoluto]] não significa onisciência enciclopédica, mas a superação da cisão radical entre sujeito e objeto que assombrava a filosofia desde Descartes e Kant."
+        }
+      ]
+    }
+  ]
+}

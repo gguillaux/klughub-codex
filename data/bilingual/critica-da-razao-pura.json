@@ -1,0 +1,88 @@
+{
+  "slug": "critica-da-razao-pura",
+  "titlePt": "Crítica da Razão Pura",
+  "subtitle": "Edição Bilíngue Comentada — Alemão (Gutenberg #6343) + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/6343",
+  "originalSourceLabel": "Alemão (Project Gutenberg #6343 · 1787 (B))",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do texto original em Alemão.",
+  "sections": [
+    {
+      "id": "revolucao-copernicana",
+      "title": "A Revolução Copernicana (Prefácio B)",
+      "stephanus": "B XVI",
+      "summary": "Em vez de o conhecimento apenas se conformar aos objetos, os objetos da experiência se conformam às estruturas do sujeito.",
+      "pairs": [
+        {
+          "stephanus": "Vorrede B, XVI",
+          "speaker": "Kant",
+          "original": "Bisher nahm man an, alle unsere Erkenntnis müsse sich nach den Gegenständen richten, aber alle Versuche über sie a priori etwas durch Begriffe auszumachen, wodurch unsere Erkenntnis erweitert würde, gingen unter dieser Voraussetzung zunichte.",
+          "pt": "Até agora supunha-se que todo o nosso conhecimento tivesse de regular-se pelos objetos; mas todas as tentativas de estabelecer algo sobre eles a priori por meio de conceitos, com que nosso conhecimento fosse ampliado, fracassaram sob essa pressuposição.",
+          "note": "Com essa [[revolucao-copernicana|Revolução Copernicana]], Kant responde ao ceticismo de Hume sobre a causalidade sem recair no dogmatismo racionalista anterior."
+        }
+      ]
+    },
+    {
+      "id": "juizos-sinteticos",
+      "title": "Como São Possíveis Juízos Sintéticos a Priori?",
+      "stephanus": "B 19",
+      "summary": "A pergunta central que organiza toda a crítica da razão teórica.",
+      "pairs": [
+        {
+          "stephanus": "Einleitung VI, B 19",
+          "speaker": "Kant",
+          "original": "Die eigentliche Aufgabe der reinen Vernunft ist nun in der Frage enthalten: Wie sind synthetische Urteile a priori möglich?",
+          "pt": "A tarefa propriamente dita da razão pura está agora contida na pergunta: como são possíveis juízos sintéticos a priori?",
+          "note": "Os [[juizo-sintetico-a-priori|juízos sintéticos a priori]] reúnem o melhor de dois mundos: ampliam nosso conhecimento (sintéticos) e valem de forma necessária e universal (a priori), como na matemática e nos princípios da física."
+        }
+      ]
+    },
+    {
+      "id": "estetica-espaco",
+      "title": "O Espaço como Forma Pura da Intuição",
+      "stephanus": "B 38",
+      "summary": "O espaço não é uma coisa entre as coisas, mas a condição subjetiva que torna possível toda experiência externa.",
+      "pairs": [
+        {
+          "stephanus": "Estética §2, B 38",
+          "speaker": "Kant",
+          "original": "Der Raum ist eine notwendige Vorstellung a priori, die allen äußeren Anschauungen zum Grunde liegt. Man kann sich niemals eine Vorstellung davon machen, daß kein Raum sei, ob man sich gleich ganz wohl denken kann, daß keine Gegenstände darin angetroffen werden. Er wird also als die Bedingung der Möglichkeit der Erscheinungen, und nicht als eine von ihnen abhängende Bestimmung angesehen, und ist eine Vorstellung a priori, die notwendigerweise äußeren Erscheinungen zum Grunde liegt.",
+          "pt": "O espaço é uma representação necessária a priori que serve de fundamento a todas as intuições externas. Nunca se pode formar a representação de que não haja espaço, embora seja perfeitamente pensável que nele não se encontre objeto algum. Ele é considerado, pois, como a condição de possibilidade dos fenômenos, e não como uma determinação dependente deles, sendo uma representação a priori que necessariamente fundamenta os fenômenos externos.",
+          "note": "Na [[estetica-transcendental|Estética Transcendental]], espaço e tempo são as duas lentes a priori da sensibilidade humana — não propriedades da coisa em si."
+        }
+      ]
+    },
+    {
+      "id": "pensamentos-vazios",
+      "title": "Pensamentos Vazios e Intuições Cegas",
+      "stephanus": "B 75",
+      "summary": "A síntese clássica entre empirismo (sensibilidade) e racionalismo (entendimento).",
+      "pairs": [
+        {
+          "stephanus": "Lógica, B 75",
+          "speaker": "Kant",
+          "original": "Gedanken ohne Inhalt sind leer, Anschauungen ohne Begriffe sind blind. Daher ist es ebenso notwendig, seine Begriffe sinnlich zu machen, (d.i. ihnen den Gegenstand in der Anschauung beizufügen,) als seine Anschauungen sich verständlich zu machen (d.i. sie unter Begriffe zu bringen). Beide Vermögen, oder Fähigkeiten, können auch ihre Funktionen nicht vertauschen. Der Verstand vermag nichts anzuschauen, und die Sinne nichts zu denken. Nur daraus, daß sie sich vereinigen, kann Erkenntnis entspringen.",
+          "pt": "Pensamentos sem conteúdo são vazios; intuições sem conceitos são cegas. Por isso é tão necessário tornar seus conceitos sensíveis (isto é, acrescentar-lhes o objeto na intuição) quanto tornar suas intuições compreensíveis (isto é, submetê-las a conceitos). Ambas as faculdades ou capacidades tampouco podem trocar suas funções. O entendimento nada pode intuir, e os sentidos nada podem pensar. Somente da sua união pode brotar o conhecimento.",
+          "note": "Essa fórmula reconcilia Locke/Hume e Descartes/Leibniz: os sentidos fornecem matéria, mas as [[categorias-do-entendimento|categorias do entendimento]] dão forma inteligível."
+        }
+      ]
+    },
+    {
+      "id": "fenomeno-numeno",
+      "title": "O Conceito Limite de Númeno (Coisa em Si)",
+      "stephanus": "B 307",
+      "summary": "Não podemos conhecer a coisa em si, mas podemos pensá-la sem contradição como limite da sensibilidade.",
+      "pairs": [
+        {
+          "stephanus": "Analítica, B 307",
+          "speaker": "Kant",
+          "original": "Der Begriff eines Noumenon, d.i. eines Dinges, welches gar nicht als Gegenstand der Sinne, sondern als ein Ding an sich selbst, (lediglich durch einen reinen Verstand) gedacht werden soll, ist gar nicht widersprechend; denn man kann von der Sinnlichkeit doch nicht behaupten, daß sie die einzige mögliche Art der Anschauung sei.",
+          "pt": "O conceito de um númeno, isto é, de uma coisa que não deve de modo algum ser pensada como objeto dos sentidos, mas como uma coisa em si mesma (meramente por meio de um entendimento puro), não é de modo algum contraditório; pois não se pode afirmar da sensibilidade que seja o único modo possível de intuição.",
+          "note": "A distinção entre [[fenomeno-e-numeno|fenômeno e númeno]] é a peça-chave que tanto limita o saber especulativo quanto abre espaço para a liberdade moral na *Crítica da Razão Prática* — e mais tarde será reinterpretada por Schopenhauer como Vontade e criticada por Hegel."
+        }
+      ]
+    }
+  ]
+}

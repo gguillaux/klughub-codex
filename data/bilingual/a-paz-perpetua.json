@@ -1,0 +1,73 @@
+{
+  "slug": "a-paz-perpetua",
+  "titlePt": "À Paz Perpétua",
+  "subtitle": "Edição Bilíngue Comentada — Alemão (Gutenberg #46873) + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/46873",
+  "originalSourceLabel": "Alemão (Project Gutenberg #46873 · 1795)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do texto original em Alemão.",
+  "sections": [
+    {
+      "id": "artigos-preliminares",
+      "title": "1º Artigo Preliminar — Fim da Paz como Trégua",
+      "stephanus": "Seção I, Art. 1",
+      "summary": "Nenhum tratado de paz merece esse nome se contiver reservas secretas para uma guerra futura.",
+      "pairs": [
+        {
+          "stephanus": "Art. Prel. 1",
+          "speaker": "Kant",
+          "original": "1. »Es soll kein Friedensschluß für einen solchen gelten, der mit dem geheimen Vorbehalt des Stoffs zu einem künftigen Kriege gemacht worden.«",
+          "pt": "1. «Não deve considerar-se válido nenhum tratado de paz que tenha sido feito com a reserva secreta de matéria para uma guerra futura.»",
+          "note": "Os seis artigos preliminares funcionam como condições negativas indispensáveis para sair do estado de natureza armado descrito por Hobbes no *Leviatã*."
+        }
+      ]
+    },
+    {
+      "id": "artigo-definitivo-1",
+      "title": "1º Artigo Definitivo — A Constituição Republicana",
+      "stephanus": "Seção II, Art. 1",
+      "summary": "Quando os cidadãos decidem se haverá guerra, pensam duas vezes antes de arcar com seus custos.",
+      "pairs": [
+        {
+          "stephanus": "Art. Def. 1",
+          "speaker": "Kant",
+          "original": "Die bürgerliche Verfassung in jedem Staat soll republikanisch seyn.",
+          "pt": "A constituição civil em cada Estado deve ser republicana.",
+          "note": "Para Kant, república não se opõe à monarquia constitucional, mas ao despotismo: funda-se na liberdade, na dependência de uma legislação comum e na igualdade jurídica dos cidadãos."
+        }
+      ]
+    },
+    {
+      "id": "artigo-definitivo-2",
+      "title": "2º Artigo Definitivo — Federação de Estados Livres",
+      "stephanus": "Seção II, Art. 2",
+      "summary": "O direito internacional exige uma aliança pacífica entre nações soberanas, não um superestado despótico.",
+      "pairs": [
+        {
+          "stephanus": "Art. Def. 2",
+          "speaker": "Kant",
+          "original": "Das Völkerrecht soll auf einen FÖDERALISM freyer Staaten gegründet seyn.",
+          "pt": "O direito das gentes deve fundar-se em um federalismo de Estados livres.",
+          "note": "A [[paz-perpetua|paz perpétua]] rejeita tanto a anarquia bélica permanente quanto a tirania de uma monarquia universal — antecipando organismos multilaterais modernos."
+        }
+      ]
+    },
+    {
+      "id": "artigo-definitivo-3",
+      "title": "3º Artigo Definitivo — Direito Cosmopolita e Hospitalidade",
+      "stephanus": "Seção II, Art. 3",
+      "summary": "Todo estrangeiro tem o direito de não ser tratado como inimigo ao chegar ao solo de outro povo.",
+      "pairs": [
+        {
+          "stephanus": "Art. Def. 3",
+          "speaker": "Kant",
+          "original": "»Das WELTBÜRGERRECHT soll auf Bedingungen der allgemeinen Hospitalität eingeschränkt seyn.«",
+          "pt": "«O direito cosmopolita deve limitar-se às condições da hospitalidade universal.»",
+          "note": "Kant sublinha que não se trata de mera filantropia, mas de direito jurídico: a superfície esférica da Terra obriga os povos a conviverem sob regras comuns, criticando o colonialismo predatório."
+        }
+      ]
+    }
+  ]
+}

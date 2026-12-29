@@ -1,5 +1,5 @@
-// Registro unificado das 28 ilustrações interativas em JavaScript/SVG
-// (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel & Galileu)
+// Registro unificado das 31 ilustrações interativas em JavaScript/SVG
+// (Platão, Aristóteles, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel & Galileu)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -29,6 +29,9 @@ import { mountGalileoMethodDiagram } from "./galileo-method.js";
 import { mountPlatoEpistemologyDiagram } from "./plato-epistemology.js";
 import { mountPlatoParmenidesDiagram } from "./plato-parmenides.js";
 import { mountPlatoCosmosDiagram } from "./plato-cosmos.js";
+import { mountKantCritiqueDiagram } from "./kant-critique.js";
+import { mountKantEthicsPeaceDiagram } from "./kant-ethics-peace.js";
+import { mountHegelPhenomenologyDiagram } from "./hegel-phenomenology.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -59,6 +62,9 @@ export const DIAGRAM_MOUNTERS = {
   "plato-epistemology": mountPlatoEpistemologyDiagram,
   "plato-parmenides": mountPlatoParmenidesDiagram,
   "plato-cosmos": mountPlatoCosmosDiagram,
+  "kant-critique": mountKantCritiqueDiagram,
+  "kant-ethics-peace": mountKantEthicsPeaceDiagram,
+  "hegel-phenomenology": mountHegelPhenomenologyDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -257,6 +263,27 @@ export const DIAGRAM_CATALOG = [
     workSlug: "timeu",
     workTitle: "Platão · Timeu & Crítias",
     description: "Geometria dos quatro elementos e do cosmos no Timeu, além dos anéis concêntricos da Atlântida comparados à Atenas primordial.",
+  },
+  {
+    id: "kant-critique",
+    title: "Arquitetura da Razão Pura & Matriz de Juízos",
+    workSlug: "critica-da-razao-pura",
+    workTitle: "Kant · Crítica da Razão Pura",
+    description: "Fluxo interativo da Sensibilidade ao Fenômeno, fronteira do Númeno e matriz 2×2 dos juízos analíticos e sintéticos a priori.",
+  },
+  {
+    id: "kant-ethics-peace",
+    title: "Imperativo Categórico, Esclarecimento & Paz Perpétua",
+    workSlug: "critica-da-razao-pratica",
+    workTitle: "Kant · Ética, Esclarecimento & Paz",
+    description: "Teste interativo de máximas pelos filtros morais de Kant, comparação Uso Público × Privado e triângulo dos 3 Artigos Definitivos.",
+  },
+  {
+    id: "hegel-phenomenology",
+    title: "Jornada da Consciência & Senhor e Escravo",
+    workSlug: "fenomenologia-do-espirito",
+    workTitle: "Hegel · Fenomenologia do Espírito",
+    description: "Espiral interativa das 6 grandes figuras da Fenomenologia (Aufhebung) e passo a passo da dialética do Senhor e do Escravo.",
   },
 ];
 

@@ -1,0 +1,73 @@
+{
+  "slug": "critica-da-razao-pratica",
+  "titlePt": "Crítica da Razão Prática",
+  "subtitle": "Edição Bilíngue Comentada — Alemão (Gutenberg #49543) + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/49543",
+  "originalSourceLabel": "Alemão (Project Gutenberg #49543 · 1788)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do texto original em Alemão.",
+  "sections": [
+    {
+      "id": "lei-fundamental",
+      "title": "A Lei Fundamental da Razão Prática Pura",
+      "stephanus": "Ak. V, 30 (§7)",
+      "summary": "A formulação do imperativo categórico como lei universal da vontade livre.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, §7",
+          "speaker": "Kant",
+          "original": "Handle so, daß die Maxime deines Willens jederzeit zugleich als Princip einer allgemeinen Gesetzgebung gelten könne.",
+          "pt": "Age de tal modo que a máxima de tua vontade possa sempre valer ao mesmo tempo como princípio de uma legislação universal.",
+          "note": "O [[imperativo-categorico|imperativo categórico]] não impõe um catálogo externo de regras; ele testa se a intenção subjetiva (*máxima*) sobrevive à universalização racional sem contradição."
+        }
+      ]
+    },
+    {
+      "id": "autonomia-heteronomia",
+      "title": "Autonomia × Heteronomia da Vontade",
+      "stephanus": "Ak. V, 33 (§8)",
+      "summary": "Somente a vontade que dá a si mesma sua própria lei é verdadeiramente moral e livre.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, §8",
+          "speaker": "Kant",
+          "original": "Die Autonomie des Willens ist das alleinige Princip aller moralischen Gesetze und der ihnen gemäßen Pflichten: alle Heteronomie der Willkür gründet dagegen nicht allein gar keine Verbindlichkeit, sondern ist vielmehr dem Princip derselben und der Sittlichkeit des Willens entgegen.",
+          "pt": "A autonomia da vontade é o único princípio de todas as leis morais e dos deveres conformes a elas: toda heteronomia do arbítrio, ao contrário, não apenas não funda obrigação alguma, mas antes se opõe ao princípio desta e à moralidade da vontade.",
+          "note": "A [[autonomia-moral|autonomia moral]] distingue o dever puro (agir *por* respeito à lei) de ações interessadas ou condicionadas por medo, prazer ou autoridade externa."
+        }
+      ]
+    },
+    {
+      "id": "postulados-praticos",
+      "title": "Os Postulados da Razão Prática",
+      "stephanus": "Ak. V, 132",
+      "summary": "Liberdade, imortalidade e Deus retornam não como dogmas teóricos, mas como exigências práticas da moralidade.",
+      "pairs": [
+        {
+          "stephanus": "Livro II, Cap. II",
+          "speaker": "Kant",
+          "original": "Diese Postulate sind nicht theoretische Dogmata, sondern Voraussetzungen in nothwendig praktischer Rücksicht, erweitern also zwar nicht das speculative Erkenntniß, geben aber den Ideen der speculativen Vernunft im Allgemeinen (vermittelst ihrer Beziehung aufs Praktische) objective Realität und berechtigen sie zu Begriffen, deren Möglichkeit auch nur zu behaupten sie sich sonst nicht anmaßen könnte.",
+          "pt": "Esses postulados não são dogmas teóricos, mas pressuposições sob um ponto de vista necessariamente prático; portanto, não ampliam o conhecimento especulativo, mas conferem às ideias da razão especulativa em geral (mediante sua relação com o prático) realidade objetiva e as legitimam para conceitos cuja possibilidade ela de outro modo não poderia sequer ousar afirmar.",
+          "note": "Depois de limitar a metafísica teórica na *Crítica da Razão Pura*, Kant mostra que o que não pode ser *demonstrado* cientificamente pode ser *postulado* racionalmente para pensar a coerência do Sumo Bem."
+        }
+      ]
+    },
+    {
+      "id": "ceu-estrelado",
+      "title": "Conclusão: O Céu Estrelado e a Lei Moral",
+      "stephanus": "Ak. V, 161",
+      "summary": "Uma das passagens mais célebres de toda a história da filosofia — inscrita no túmulo de Kant em Königsberg.",
+      "pairs": [
+        {
+          "stephanus": "Beschluß",
+          "speaker": "Kant",
+          "original": "Zwei Dinge erfüllen das Gemüth mit immer neuer und zunehmender Bewunderung und Ehrfurcht, je öfter und anhaltender sich das Nachdenken damit beschäftigt: der bestirnte Himmel über mir und das moralische Gesetz in mir. Beide darf ich nicht als in Dunkelheiten verhüllt, oder im Überschwenglichen, außer meinem Gesichtskreise suchen und blos vermuthen; ich sehe sie vor mir und verknüpfe sie unmittelbar mit dem Bewußtsein meiner Existenz.",
+          "pt": "Duas coisas enchem o ânimo de admiração e veneração sempre novas e crescentes, quanto mais frequentemente e com maior constância a reflexão delas se ocupa: o céu estrelado acima de mim e a lei moral dentro de mim. Não preciso procurar nenhuma delas como encobertas em trevas ou no transcendente, fora do meu horizonte, nem simplesmente supô-las; vejo-as diante de mim e as vinculo imediatamente à consciência de minha existência.",
+          "note": "Síntese poética das duas grandes Críticas: o céu estrelado representa o mundo físico dos [[fenomeno-e-numeno|fenômenos]] governado pelas leis da natureza; a lei moral revela nossa dignidade como seres livres."
+        }
+      ]
+    }
+  ]
+}
