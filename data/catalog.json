@@ -4144,7 +4144,7 @@
       "contentPath": "./content/obras/fenomenologia-do-espirito.md",
       "bilingualPath": "./data/bilingual/fenomenologia-do-espirito.json",
       "sourcePath": "./data/sources/fenomenologia-do-espirito.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O Verdadeiro é o Todo",
@@ -4175,7 +4175,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/6698",
       "originalTextLabel": "Original em alemão (Gutenberg #6698 · 1807)",
       "channelSearchQuery": "Hegel Fenomenologia do Espírito 1807",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/fenomenologia-do-espirito.json"
     }
   ]
 }
