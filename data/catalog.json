@@ -4012,7 +4012,7 @@
       "contentPath": "./content/obras/critica-da-razao-pratica.md",
       "bilingualPath": "./data/bilingual/critica-da-razao-pratica.json",
       "sourcePath": "./data/sources/critica-da-razao-pratica.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Lei Fundamental",
@@ -4043,7 +4043,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/49543",
       "originalTextLabel": "Original em alemão (Gutenberg #49543 · Ak. Bd. V)",
       "channelSearchQuery": "Kant Crítica da Razão Prática",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/critica-da-razao-pratica.json"
     },
     {
       "slug": "critica-da-razao-pura",
