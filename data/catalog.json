@@ -5179,7 +5179,7 @@
       "contentPath": "./content/obras/duas-novas-ciencias.md",
       "bilingualPath": "./data/bilingual/duas-novas-ciencias.json",
       "sourcePath": "./data/sources/duas-novas-ciencias.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Arsenal de Veneza",
@@ -5203,7 +5203,8 @@
       "originalTextUrl": "https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze_(Favaro)",
       "originalTextLabel": "Original em italiano (Edizione Nazionale Favaro · Wikisource IT)",
       "channelSearchQuery": "Galileu Duas Novas Ciências",
-      "sourceLanguage": "it"
+      "sourceLanguage": "it",
+      "translationPath": "./data/translations/duas-novas-ciencias.json"
     },
     {
       "slug": "metafisica",
@@ -5233,7 +5234,7 @@
       "contentPath": "./content/obras/metafisica.md",
       "bilingualPath": "./data/bilingual/metafisica.json",
       "sourcePath": "./data/sources/metafisica.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Desejo de Saber",
@@ -5257,7 +5258,8 @@
       "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml",
       "originalTextLabel": "Original em grego (W. D. Ross / Perseus)",
       "channelSearchQuery": "Aristóteles Metafísica",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/metafisica.json"
     },
     {
       "slug": "discursos-sobre-tito-livio",
@@ -5286,7 +5288,7 @@
       "contentPath": "./content/obras/discursos-sobre-tito-livio.md",
       "bilingualPath": "./data/bilingual/discursos-sobre-tito-livio.json",
       "sourcePath": "./data/sources/discursos-sobre-tito-livio.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Dois Humores",
@@ -5310,7 +5312,8 @@
       "originalTextUrl": "https://it.wikisource.org/wiki/Discorsi_sopra_la_prima_Deca_di_Tito_Livio",
       "originalTextLabel": "Original em italiano (Wikisource IT)",
       "channelSearchQuery": "Maquiavel Discursos Tito Lívio",
-      "sourceLanguage": "it"
+      "sourceLanguage": "it",
+      "translationPath": "./data/translations/discursos-sobre-tito-livio.json"
     },
     {
       "slug": "critica-da-faculdade-do-juizo",
@@ -5339,7 +5342,7 @@
       "contentPath": "./content/obras/critica-da-faculdade-do-juizo.md",
       "bilingualPath": "./data/bilingual/critica-da-faculdade-do-juizo.json",
       "sourcePath": "./data/sources/critica-da-faculdade-do-juizo.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Belo",
@@ -5363,7 +5366,8 @@
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Kant,+Immanuel/Kritik+der+Urteilskraft",
       "originalTextLabel": "Original em alemão (Zeno.org DE)",
       "channelSearchQuery": "Kant Crítica Faculdade Juízo",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/critica-da-faculdade-do-juizo.json"
     },
     {
       "slug": "sobre-a-natureza-das-coisas",
