@@ -1,0 +1,58 @@
+{
+  "slug": "ciencia-e-metodo",
+  "titlePt": "Ciência e Método",
+  "subtitle": "Edição Bilíngue Comentada — Francês + PT-BR",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Science_et_m%C3%A9thode",
+  "originalSourceLabel": "Francês (Wikisource FR / UQAC)",
+  "originalLicense": "Domínio Público · Wikisource FR / UQAC",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "escolha-fatos",
+      "title": "A Escolha dos Fatos",
+      "stephanus": "Livro I, § I",
+      "summary": "Como os fatos são praticamente infinitos, toda ciência exige seleção orientada.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, § I",
+          "speaker": "Henri Poincaré",
+          "original": "Nous ne pouvons connaître tous les faits, puisque leur nombre est pratiquement infini. Il faut choisir ;",
+          "pt": "Não podemos conhecer todos os fatos, visto que seu número é praticamente infinito. É preciso escolher;",
+          "note": "O método científico não é acumulação passiva, mas hierarquização guiada por simplicidade, recorrência e harmonia."
+        }
+      ]
+    },
+    {
+      "id": "onibus-coutances",
+      "title": "O Ônibus em Coutances",
+      "stephanus": "Livro I, § III",
+      "summary": "O célebre relato de incubação inconsciente e iluminação matemática súbita.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, § III",
+          "speaker": "Henri Poincaré",
+          "original": "au moment où je mettais le pied sur le marche-pied, l’idée me vint, sans que rien de mes pensées antérieures parut m’y avoir préparé, que les transformations dont j’avais fait usage pour définir les fonctions fuchsiennes sont identiques à celles de la Géométrie non-euclidienne.",
+          "pt": "no instante em que punha o pé no estribo, veio-me a ideia — sem que nada em meus pensamentos anteriores parecesse ter-me preparado para isso — de que as transformações que eu utilizara para definir as funções fuchsianas são idênticas às da Geometria não-euclidiana.",
+          "note": "Um clássico absoluto da psicologia da [[intuicao-matematica|invenção matemática]], ligando trabalho consciente, inconsciente e verificação rigorosa."
+        }
+      ]
+    },
+    {
+      "id": "acaso-causa-pequena",
+      "title": "Pequena Causa, Grande Efeito",
+      "stephanus": "Livro I, § IV",
+      "summary": "A formulação pioneira da sensibilidade às condições iniciais.",
+      "pairs": [
+        {
+          "stephanus": "Livro I, § IV",
+          "speaker": "Henri Poincaré",
+          "original": "Une cause très petite, qui nous échappe, détermine un effet considérable que nous ne pouvons pas ne pas voir, et alors nous disons que cet effet est dû au hasard.",
+          "pt": "Uma causa muito pequena, que nos escapa, determina um efeito considerável que não podemos deixar de ver — e então dizemos que esse efeito é devido ao acaso.",
+          "note": "Essa reflexão sobre [[determinismo-e-acaso|determinismo e acaso]] antecipa diretamente a teoria moderna do caos."
+        }
+      ]
+    }
+  ]
+}

@@ -739,6 +739,87 @@
         "Política & Sociedade"
       ],
       "portraitPath": "./assets/portraits/cicero.webp"
+    },
+    {
+      "slug": "adam-smith",
+      "name": "Adam Smith",
+      "greekName": "Adam Smith",
+      "dates": "1723–1790",
+      "origin": "Kirkcaldy / Edimburgo, Escócia",
+      "status": "active",
+      "era": "Iluminismo Escocês · Ética & Economia Política",
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 4,
+      "birthYear": 1723,
+      "languageLabel": "Inglês",
+      "languageCode": "en",
+      "nationality": "Britânica",
+      "sortName": "Smith",
+      "summary": "Da simpatia e do espectador imparcial à divisão do trabalho, ordem espontânea e papel das instituições.",
+      "homeSummary": "A Teoria dos Sentimentos Morais e A Riqueza das Nações em inglês original.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/adam-smith.md",
+      "accent": "#2d6a6a",
+      "quote": "Não é da benevolência do açougueiro, do cervejeiro ou do padeiro que esperamos o nosso jantar.",
+      "quoteSource": "A Riqueza das Nações, Livro I, cap. 2",
+      "themes": [
+        "Ética & Liberdade",
+        "Política & Sociedade"
+      ]
+    },
+    {
+      "slug": "poincare",
+      "name": "Henri Poincaré",
+      "greekName": "Henri Poincaré",
+      "dates": "1854–1912",
+      "origin": "Nancy / Paris, França",
+      "status": "active",
+      "era": "Filosofia da Ciência · Convencionalismo",
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 5,
+      "birthYear": 1854,
+      "languageLabel": "Francês",
+      "languageCode": "fr",
+      "nationality": "Francesa",
+      "sortName": "Poincaré",
+      "summary": "Convencionalismo geométrico, papel criativo da intuição matemática e determinismo e acaso.",
+      "homeSummary": "A Ciência e a Hipótese, O Valor da Ciência e Ciência e Método em francês original.",
+      "worksCount": 3,
+      "contentPath": "./content/filosofos/poincare.md",
+      "accent": "#483c6b",
+      "quote": "Uma geometria não pode ser mais verdadeira do que outra; ela pode apenas ser mais cômoda.",
+      "quoteSource": "A Ciência e a Hipótese, Cap. III",
+      "themes": [
+        "Conhecimento & Razão",
+        "Ciência & Linguagem"
+      ]
+    },
+    {
+      "slug": "max-weber",
+      "name": "Max Weber",
+      "greekName": "Max Weber",
+      "dates": "1864–1920",
+      "origin": "Erfurt / Heidelberg / Munique, Alemanha",
+      "status": "active",
+      "era": "Sociologia & Filosofia Política · Modernidade",
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 5,
+      "birthYear": 1864,
+      "languageLabel": "Alemão",
+      "languageCode": "de",
+      "nationality": "Alemã",
+      "sortName": "Weber",
+      "summary": "Desencantamento do mundo, tipos de dominação legítima e ética da convicção versus responsabilidade.",
+      "homeSummary": "A Ciência como Vocação, A Política como Vocação e A Ética Protestante em alemão original.",
+      "worksCount": 3,
+      "contentPath": "./content/filosofos/max-weber.md",
+      "accent": "#6d4c7d",
+      "quote": "A política significa um forte e lento perfurar de tábuas duras, com paixão e senso de proporção.",
+      "quoteSource": "A Política como Vocação (1919)",
+      "themes": [
+        "Política & Sociedade",
+        "História & Sentido"
+      ]
     }
   ],
   "works": [
@@ -5583,6 +5664,494 @@
       "channelSearchQuery": "Cícero Sobre a Velhice",
       "sourceLanguage": "la",
       "translationPath": "./data/translations/sobre-a-velhice.json"
+    },
+    {
+      "slug": "teoria-dos-sentimentos-morais",
+      "philosopher": "adam-smith",
+      "order": 1,
+      "title": "A Teoria dos Sentimentos Morais",
+      "greekTitle": "The Theory of Moral Sentiments",
+      "englishTitle": "The Theory of Moral Sentiments",
+      "period": "Iluminismo Escocês",
+      "date": "1759",
+      "structureLabel": "7 Partes (Integral EN)",
+      "readTimeMinutes": 65,
+      "difficulty": "Intermediário",
+      "summary": "Fundamentos psicológicos e morais da empatia, do juiz interior e da justiça na convivência humana.",
+      "themes": [
+        "Ética",
+        "Psicologia Moral",
+        "Justiça"
+      ],
+      "keyConcepts": [
+        "simpatia-smith",
+        "espectador-imparcial"
+      ],
+      "diagrams": [
+        "smith-sympathy-wealth"
+      ],
+      "contentPath": "./content/obras/teoria-dos-sentimentos-morais.md",
+      "bilingualPath": "./data/bilingual/teoria-dos-sentimentos-morais.json",
+      "sourcePath": "./data/sources/teoria-dos-sentimentos-morais.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Princípios da Simpatia",
+          "stephanus": "I.i.1",
+          "tab": "leitura",
+          "snippet": "Há princípios que nos interessam na fortuna dos outros.",
+          "sectionId": "simpatia-abertura"
+        },
+        {
+          "title": "O Espectador Imparcial",
+          "stephanus": "I.i.5",
+          "tab": "leitura",
+          "snippet": "A perspectiva equitativa que modera a paixão.",
+          "sectionId": "espectador-imparcial-trecho"
+        },
+        {
+          "title": "Justiça × Beneficência",
+          "stephanus": "II.ii.3",
+          "tab": "leitura",
+          "snippet": "Sem justiça, a sociedade se destrói por completo.",
+          "sectionId": "justica-beneficencia"
+        }
+      ],
+      "sourceBadge": "Gutenberg (EN)",
+      "wordCountEn": 117707,
+      "accent": "#1e5f74",
+      "authorName": "Adam Smith",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/67363",
+      "originalTextLabel": "Original em inglês (Project Gutenberg #67363)",
+      "channelSearchQuery": "Adam Smith Teoria dos Sentimentos Morais",
+      "sourceLanguage": "en"
+    },
+    {
+      "slug": "a-riqueza-das-nacoes",
+      "philosopher": "adam-smith",
+      "order": 2,
+      "title": "A Riqueza das Nações",
+      "greekTitle": "The Wealth of Nations",
+      "englishTitle": "The Wealth of Nations",
+      "period": "Iluminismo Escocês",
+      "date": "1776",
+      "structureLabel": "5 Livros · 16 Seções (EN)",
+      "readTimeMinutes": 110,
+      "difficulty": "Intermediário",
+      "summary": "A obra inaugural da economia política moderna: divisão do trabalho, troca, crítica ao mercantilismo e Estado.",
+      "themes": [
+        "Economia Política",
+        "Instituições",
+        "Liberdade"
+      ],
+      "keyConcepts": [
+        "divisao-do-trabalho",
+        "mao-invisivel",
+        "espectador-imparcial"
+      ],
+      "diagrams": [
+        "smith-sympathy-wealth"
+      ],
+      "contentPath": "./content/obras/a-riqueza-das-nacoes.md",
+      "bilingualPath": "./data/bilingual/a-riqueza-das-nacoes.json",
+      "sourcePath": "./data/sources/a-riqueza-das-nacoes.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A Fábrica de Alfinetes",
+          "stephanus": "I.1",
+          "tab": "leitura",
+          "snippet": "A divisão do trabalho multiplica a produtividade.",
+          "sectionId": "fabrica-alfinetes"
+        },
+        {
+          "title": "Açougueiro e Padeiro",
+          "stephanus": "I.2",
+          "tab": "leitura",
+          "snippet": "A cooperação pelas trocas voluntárias.",
+          "sectionId": "acougueiro-padeiro"
+        },
+        {
+          "title": "A Mão Invisível",
+          "stephanus": "IV.2",
+          "tab": "leitura",
+          "snippet": "Promover um fim que não fazia parte da intenção.",
+          "sectionId": "mao-invisivel-trecho"
+        }
+      ],
+      "sourceBadge": "Gutenberg (EN)",
+      "wordCountEn": 380450,
+      "accent": "#3a6b4c",
+      "authorName": "Adam Smith",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/3300",
+      "originalTextLabel": "Original em inglês (Project Gutenberg #3300)",
+      "channelSearchQuery": "Adam Smith A Riqueza das Nações",
+      "sourceLanguage": "en"
+    },
+    {
+      "slug": "a-ciencia-e-a-hipotese",
+      "philosopher": "poincare",
+      "order": 1,
+      "title": "A Ciência e a Hipótese",
+      "greekTitle": "La Science et l'Hypothèse",
+      "englishTitle": "Science and Hypothesis",
+      "period": "Filosofia da Ciência",
+      "date": "1902",
+      "structureLabel": "Intro + 14 Capítulos (FR)",
+      "readTimeMinutes": 55,
+      "difficulty": "Intermediário",
+      "summary": "Clássico do convencionalismo sobre geometrias não-euclidianas, hipóteses físicas e cálculo das probabilidades.",
+      "themes": [
+        "Epistemologia",
+        "Ciência",
+        "Matemática"
+      ],
+      "keyConcepts": [
+        "convencionalismo",
+        "geometria-nao-euclidiana"
+      ],
+      "diagrams": [
+        "poincare-conventionalism"
+      ],
+      "contentPath": "./content/obras/a-ciencia-e-a-hipotese.md",
+      "bilingualPath": "./data/bilingual/a-ciencia-e-a-hipotese.json",
+      "sourcePath": "./data/sources/a-ciencia-e-a-hipotese.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Ceticismo Superficial",
+          "stephanus": "Introdução",
+          "tab": "leitura",
+          "snippet": "Nem a matemática nem a física dispensam a hipótese.",
+          "sectionId": "papel-hipotese"
+        },
+        {
+          "title": "Geometria Cômoda",
+          "stephanus": "Cap. III",
+          "tab": "leitura",
+          "snippet": "Uma geometria não é mais verdadeira, apenas mais cômoda.",
+          "sectionId": "geometria-comoda"
+        },
+        {
+          "title": "Renunciar à Hipótese",
+          "stephanus": "Cap. IX",
+          "tab": "leitura",
+          "snippet": "Uma oportunidade inesperada de descoberta.",
+          "sectionId": "renunciar-hipotese"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 62365,
+      "accent": "#52489c",
+      "authorName": "Henri Poincaré",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se",
+      "originalTextLabel": "Original em francês (Wikisource FR)",
+      "channelSearchQuery": "Poincaré A Ciência e a Hipótese",
+      "sourceLanguage": "fr"
+    },
+    {
+      "slug": "o-valor-da-ciencia",
+      "philosopher": "poincare",
+      "order": 2,
+      "title": "O Valor da Ciência",
+      "greekTitle": "La Valeur de la Science",
+      "englishTitle": "The Value of Science",
+      "period": "Filosofia da Ciência",
+      "date": "1905",
+      "structureLabel": "Intro + 11 Capítulos (FR)",
+      "readTimeMinutes": 50,
+      "difficulty": "Intermediário",
+      "summary": "Intuição e lógica em matemática, medida do tempo, crise da física e objetividade das relações científicas.",
+      "themes": [
+        "Epistemologia",
+        "Física",
+        "Objetividade"
+      ],
+      "keyConcepts": [
+        "intuicao-matematica",
+        "convencionalismo"
+      ],
+      "diagrams": [
+        "poincare-conventionalism"
+      ],
+      "contentPath": "./content/obras/o-valor-da-ciencia.md",
+      "bilingualPath": "./data/bilingual/o-valor-da-ciencia.json",
+      "sourcePath": "./data/sources/o-valor-da-ciencia.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Bisturi e Microscópio",
+          "stephanus": "Cap. I",
+          "tab": "leitura",
+          "snippet": "Análise disseca; intuição descobre o conjunto.",
+          "sectionId": "analise-bisturi"
+        },
+        {
+          "title": "Simultaneidade",
+          "stephanus": "Cap. II",
+          "tab": "leitura",
+          "snippet": "A crítica ao tempo absoluto pré-relativista.",
+          "sectionId": "medida-tempo"
+        },
+        {
+          "title": "Relações Objetivas",
+          "stephanus": "Cap. XI",
+          "tab": "leitura",
+          "snippet": "Sequências entre antecedente e consequente.",
+          "sectionId": "ciencia-relacoes"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 56533,
+      "accent": "#2b5876",
+      "authorName": "Henri Poincaré",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/La_Valeur_de_la_Science",
+      "originalTextLabel": "Original em francês (Wikisource FR)",
+      "channelSearchQuery": "Poincaré O Valor da Ciência",
+      "sourceLanguage": "fr"
+    },
+    {
+      "slug": "ciencia-e-metodo",
+      "philosopher": "poincare",
+      "order": 3,
+      "title": "Ciência e Método",
+      "greekTitle": "Science et méthode",
+      "englishTitle": "Science and Method",
+      "period": "Filosofia da Ciência",
+      "date": "1908",
+      "structureLabel": "4 Livros · 16 Seções (FR)",
+      "readTimeMinutes": 60,
+      "difficulty": "Intermediário",
+      "summary": "Escolha dos fatos, invenção matemática, análise do acaso e debate contra o logicismo formalista.",
+      "themes": [
+        "Método Científico",
+        "Criatividade",
+        "Acaso"
+      ],
+      "keyConcepts": [
+        "intuicao-matematica",
+        "determinismo-e-acaso"
+      ],
+      "diagrams": [
+        "poincare-conventionalism"
+      ],
+      "contentPath": "./content/obras/ciencia-e-metodo.md",
+      "bilingualPath": "./data/bilingual/ciencia-e-metodo.json",
+      "sourcePath": "./data/sources/ciencia-e-metodo.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A Escolha dos Fatos",
+          "stephanus": "Livro I, § I",
+          "tab": "leitura",
+          "snippet": "O número de fatos é infinito: é preciso escolher.",
+          "sectionId": "escolha-fatos"
+        },
+        {
+          "title": "Ônibus em Coutances",
+          "stephanus": "Livro I, § III",
+          "tab": "leitura",
+          "snippet": "A iluminação súbita das funções fuchsianas.",
+          "sectionId": "onibus-coutances"
+        },
+        {
+          "title": "Pequena Causa, Grande Efeito",
+          "stephanus": "Livro I, § IV",
+          "tab": "leitura",
+          "snippet": "A sensibilidade inicial por trás do acaso.",
+          "sectionId": "acaso-causa-pequena"
+        }
+      ],
+      "sourceBadge": "Wikisource / UQAC",
+      "wordCountEn": 70797,
+      "accent": "#9a4a3a",
+      "authorName": "Henri Poincaré",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Science_et_m%C3%A9thode",
+      "originalTextLabel": "Original em francês (Wikisource FR / UQAC)",
+      "channelSearchQuery": "Poincaré Ciência e Método",
+      "sourceLanguage": "fr"
+    },
+    {
+      "slug": "a-ciencia-como-vocacao",
+      "philosopher": "max-weber",
+      "order": 1,
+      "title": "A Ciência como Vocação",
+      "greekTitle": "Wissenschaft als Beruf",
+      "englishTitle": "Science as a Vocation",
+      "period": "Teoria Social & Epistemologia",
+      "date": "1919",
+      "structureLabel": "Conferência Integral (3 Partes)",
+      "readTimeMinutes": 30,
+      "difficulty": "Introdutório",
+      "summary": "Progresso técnico, desencantamento do mundo, neutralidade axiológica e integridade intelectual na universidade.",
+      "themes": [
+        "Ciência",
+        "Modernidade",
+        "Valores"
+      ],
+      "keyConcepts": [
+        "desencantamento-do-mundo"
+      ],
+      "diagrams": [
+        "weber-domination-ethics"
+      ],
+      "contentPath": "./content/obras/a-ciencia-como-vocacao.md",
+      "bilingualPath": "./data/bilingual/a-ciencia-como-vocacao.json",
+      "sourcePath": "./data/sources/a-ciencia-como-vocacao.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Arte × Ciência",
+          "stephanus": "Parte I",
+          "tab": "leitura",
+          "snippet": "A obra de arte consumada nunca é superada.",
+          "sectionId": "arte-e-ciencia"
+        },
+        {
+          "title": "Desencantamento",
+          "stephanus": "Parte II",
+          "tab": "leitura",
+          "snippet": "Tudo pode em princípio ser dominado pelo cálculo.",
+          "sectionId": "desencantamento-trecho"
+        },
+        {
+          "title": "Cátedra sem Profeta",
+          "stephanus": "Parte II",
+          "tab": "leitura",
+          "snippet": "O demagogo não pertence à sala de aula.",
+          "sectionId": "profeta-catedra"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 11389,
+      "accent": "#3f6a58",
+      "authorName": "Max Weber",
+      "originalTextUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Wissenschaftslehre/Wissenschaft+als+Beruf",
+      "originalTextLabel": "Original em alemão (Zeno.org)",
+      "channelSearchQuery": "Max Weber A Ciência como Vocação",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "a-politica-como-vocacao",
+      "philosopher": "max-weber",
+      "order": 2,
+      "title": "A Política como Vocação",
+      "greekTitle": "Politik als Beruf",
+      "englishTitle": "Politics as a Vocation",
+      "period": "Teoria Política",
+      "date": "1919",
+      "structureLabel": "Conferência Integral (4 Partes)",
+      "readTimeMinutes": 40,
+      "difficulty": "Intermediário",
+      "summary": "O Estado e o monopólio legítimo da força, os três tipos de dominação e a tensão entre convicção e responsabilidade.",
+      "themes": [
+        "Política",
+        "Estado",
+        "Ética"
+      ],
+      "keyConcepts": [
+        "tipos-de-dominacao",
+        "etica-da-responsabilidade"
+      ],
+      "diagrams": [
+        "weber-domination-ethics"
+      ],
+      "contentPath": "./content/obras/a-politica-como-vocacao.md",
+      "bilingualPath": "./data/bilingual/a-politica-como-vocacao.json",
+      "sourcePath": "./data/sources/a-politica-como-vocacao.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Monopólio da Força",
+          "stephanus": "Parte I",
+          "tab": "leitura",
+          "snippet": "A definição sociológica clássica do Estado.",
+          "sectionId": "monopolio-forca"
+        },
+        {
+          "title": "Duas Éticas",
+          "stephanus": "Parte IV",
+          "tab": "leitura",
+          "snippet": "Convicção versus responsabilidade diante do poder.",
+          "sectionId": "duas-eticas"
+        },
+        {
+          "title": "Perfurar Tábuas Duras",
+          "stephanus": "Parte IV",
+          "tab": "leitura",
+          "snippet": "Paixão aliada ao senso de proporção.",
+          "sectionId": "tabuas-duras"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 19675,
+      "accent": "#7f4f24",
+      "authorName": "Max Weber",
+      "originalTextUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Politik/Politik+als+Beruf",
+      "originalTextLabel": "Original em alemão (Zeno.org)",
+      "channelSearchQuery": "Max Weber A Política como Vocação",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "a-etica-protestante",
+      "philosopher": "max-weber",
+      "order": 3,
+      "title": "A Ética Protestante e o Espírito do Capitalismo",
+      "greekTitle": "Die protestantische Ethik und der Geist des Kapitalismus",
+      "englishTitle": "The Protestant Ethic and the Spirit of Capitalism",
+      "period": "Sociologia Histórica",
+      "date": "1904–1905",
+      "structureLabel": "2 Partes · 5 Seções (DE)",
+      "readTimeMinutes": 75,
+      "difficulty": "Intermediário",
+      "summary": "A afinidade eletiva entre a vocação profissional (Beruf), a ascese intramundana e a racionalização moderna.",
+      "themes": [
+        "História",
+        "Religião",
+        "Capitalismo"
+      ],
+      "keyConcepts": [
+        "etica-protestante-beruf",
+        "desencantamento-do-mundo"
+      ],
+      "diagrams": [
+        "weber-domination-ethics"
+      ],
+      "contentPath": "./content/obras/a-etica-protestante.md",
+      "bilingualPath": "./data/bilingual/a-etica-protestante.json",
+      "sourcePath": "./data/sources/a-etica-protestante.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Espírito do Capitalismo",
+          "stephanus": "Cap. I, 2",
+          "tab": "leitura",
+          "snippet": "Um conceito histórico, não uma definição fechada.",
+          "sectionId": "espirito-capitalismo"
+        },
+        {
+          "title": "Vocação (Beruf)",
+          "stephanus": "Cap. I, 3",
+          "tab": "leitura",
+          "snippet": "O trabalho secular como tarefa diante de Deus.",
+          "sectionId": "vocacao-beruf"
+        },
+        {
+          "title": "Jaula de Aço",
+          "stephanus": "Cap. II, 2",
+          "tab": "leitura",
+          "snippet": "O manto leve convertido em carcaça rígida.",
+          "sectionId": "jaula-de-aco"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 79667,
+      "accent": "#8c5230",
+      "authorName": "Max Weber",
+      "originalTextUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Religionssoziologie/Die+protestantische+Ethik+und+der+Geist+des+Kapitalismus",
+      "originalTextLabel": "Original em alemão (Zeno.org)",
+      "channelSearchQuery": "Max Weber Ética Protestante",
+      "sourceLanguage": "de"
     }
   ]
 }

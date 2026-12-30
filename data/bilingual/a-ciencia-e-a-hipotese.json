@@ -1,0 +1,58 @@
+{
+  "slug": "a-ciencia-e-a-hipotese",
+  "titlePt": "A Ciência e a Hipótese",
+  "subtitle": "Edição Bilíngue Comentada — Francês + PT-BR",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se",
+  "originalSourceLabel": "Francês (Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "papel-hipotese",
+      "title": "Duvidar de Tudo ou Crer em Tudo",
+      "stephanus": "Introdução",
+      "summary": "A recusa do ceticismo superficial diante do papel indispensável das hipóteses.",
+      "pairs": [
+        {
+          "stephanus": "Introdução",
+          "speaker": "Henri Poincaré",
+          "original": "on a aperçu la place tenue par l’hypothèse ; on a vu que le mathématicien ne saurait s’en passer et que l’expérimentateur ne s’en passe pas davantage. Et alors, on s’est demandé si toutes ces constructions étaient bien solides et on a cru qu’un souffle allait les abattre. Être sceptique de cette façon, c’est encore être superficiel.",
+          "pt": "percebeu-se o lugar ocupado pela hipótese; viu-se que o matemático não saberia passar sem ela e que o experimentador tampouco a dispensa. E então perguntou-se se todas essas construções eram bem sólidas e julgou-se que um sopro iria derrubá-las. Ser cético desse modo é ainda ser superficial.",
+          "note": "Poincaré distingue o espírito crítico fecundo da dúvida preguiçosa que confunde [[convencionalismo|convenção]] com arbitrariedade."
+        }
+      ]
+    },
+    {
+      "id": "geometria-comoda",
+      "title": "Verdade × Comodidade Geométrica",
+      "stephanus": "Cap. III",
+      "summary": "A tese máxima do convencionalismo diante das geometrias não-euclidianas.",
+      "pairs": [
+        {
+          "stephanus": "Cap. III",
+          "speaker": "Henri Poincaré",
+          "original": "Une géométrie ne peut pas être plus vraie qu’une autre ; elle peut seulement être plus commode.",
+          "pt": "Uma geometria não pode ser mais verdadeira do que outra; ela pode apenas ser mais cômoda.",
+          "note": "Diante das [[geometria-nao-euclidiana|geometrias não-euclidianas]], Poincaré formula a tese central do [[convencionalismo|convencionalismo]] científico moderno."
+        }
+      ]
+    },
+    {
+      "id": "renunciar-hipotese",
+      "title": "A Alegria de Refutar uma Hipótese",
+      "stephanus": "Cap. IX",
+      "summary": "Quando uma hipótese falha, abre-se uma oportunidade inesperada de descoberta.",
+      "pairs": [
+        {
+          "stephanus": "Cap. IX",
+          "speaker": "Henri Poincaré",
+          "original": "le physicien qui vient de renoncer à une de ses hypothèses devrait être, au contraire, plein de joie, car il vient de trouver une occasion inespérée de découverte.",
+          "pt": "o físico que acaba de renunciar a uma de suas hipóteses deveria, ao contrário, estar cheio de alegria, pois acaba de encontrar uma oportunidade inesperada de descoberta.",
+          "note": "Uma antecipação lúcida do falibilismo na filosofia da ciência do século XX."
+        }
+      ]
+    }
+  ]
+}

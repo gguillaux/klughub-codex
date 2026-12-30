@@ -1,0 +1,58 @@
+{
+  "slug": "a-ciencia-como-vocacao",
+  "titlePt": "A Ciência como Vocação",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Wissenschaftslehre/Wissenschaft+als+Beruf",
+  "originalSourceLabel": "Alemão (Zeno.org)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "arte-e-ciencia",
+      "title": "Arte × Ciência e Superação",
+      "stephanus": "Parte I",
+      "summary": "Por que a ciência nasce para ser ultrapassada, enquanto a obra de arte consumada não envelhece.",
+      "pairs": [
+        {
+          "stephanus": "Parte I",
+          "speaker": "Max Weber",
+          "original": "Ein Kunstwerk, das wirklich »Erfüllung« ist, wird nie überboten, es wird nie veralten;",
+          "pt": "Uma obra de arte que é verdadeiramente 'realização plena' nunca é superada, nunca envelhece;",
+          "note": "Ao contrário da arte, todo resultado científico aceita voluntariamente ser ultrapassado por pesquisas futuras."
+        }
+      ]
+    },
+    {
+      "id": "desencantamento-trecho",
+      "title": "O Desencantamento do Mundo",
+      "stephanus": "Parte II",
+      "summary": "A definição clássica de racionalização e intelectualização moderna.",
+      "pairs": [
+        {
+          "stephanus": "Parte II",
+          "speaker": "Max Weber",
+          "original": "durch Berechnen beherrschen könne. Das aber bedeutet: die Entzauberung der Welt.",
+          "pt": "possa ser dominado mediante o cálculo. Mas isso significa: o desencantamento do mundo.",
+          "note": "O [[desencantamento-do-mundo|desencantamento do mundo]] expressa a perda do horizonte mágico diante da calculabilidade técnica moderna."
+        }
+      ]
+    },
+    {
+      "id": "profeta-catedra",
+      "title": "Nem Profeta, Nem Demagogo na Cátedra",
+      "stephanus": "Parte II",
+      "summary": "O dever de neutralidade axiológica e probidade intelectual do docente.",
+      "pairs": [
+        {
+          "stephanus": "Parte II",
+          "speaker": "Max Weber",
+          "original": "weil der Prophet und der Demagoge nicht auf das Katheder eines Hörsaals gehören.",
+          "pt": "porque o profeta e o demagogo não pertencem à cátedra de um anfiteatro universitário.",
+          "note": "Na sala de aula, o cientista deve oferecer análise rigorosa e clareza — não conversão ideológica."
+        }
+      ]
+    }
+  ]
+}

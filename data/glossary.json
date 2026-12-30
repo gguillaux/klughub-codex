@@ -2441,6 +2441,167 @@
       "works": [
         "sobre-a-amizade"
       ]
+    },
+    {
+      "id": "espectador-imparcial",
+      "term": "Espectador Imparcial",
+      "greek": "impartial spectator",
+      "translit": "juiz interior",
+      "tradition": "Adam Smith",
+      "category": "Ética",
+      "short": "Instância imaginativa de consciência moral que nos permite julgar nossas próprias paixões e ações com equidistância e proporção.",
+      "definition": "Em A Teoria dos Sentimentos Morais (1759), o espectador imparcial funciona como o 'homem interior no peito' que corrige a parcialidade natural do amor-próprio.",
+      "works": [
+        "teoria-dos-sentimentos-morais",
+        "a-riqueza-das-nacoes"
+      ]
+    },
+    {
+      "id": "simpatia-smith",
+      "term": "Simpatia (Fellow-Feeling)",
+      "greek": "sympathy",
+      "translit": "ressonância imaginativa",
+      "tradition": "Adam Smith",
+      "category": "Ética",
+      "short": "Capacidade imaginativa de nos colocarmos na situação do outro para julgar se suas paixões e respostas são adequadas à circunstância.",
+      "definition": "Diferente de mera compaixão, a simpatia em Adam Smith abrange qualquer sentimento compartilhado e sustenta a aprovação ou reprovação moral na vida em sociedade.",
+      "works": [
+        "teoria-dos-sentimentos-morais"
+      ]
+    },
+    {
+      "id": "mao-invisivel",
+      "term": "Mão Invisível",
+      "greek": "invisible hand",
+      "translit": "ordem espontânea",
+      "tradition": "Adam Smith",
+      "category": "Política",
+      "short": "Metáfora para os efeitos coletivos não planejados que emergem de trocas voluntárias guiadas pelo interesse próprio sob regras de justiça.",
+      "definition": "Usada com sobriedade em A Riqueza das Nações (IV, 2), a expressão ilustra como a coordenação descentralizada pelo mercado pode promover o bem comum sem comando central — exigindo porém leis justas e ausência de monopólios.",
+      "works": [
+        "a-riqueza-das-nacoes"
+      ]
+    },
+    {
+      "id": "divisao-do-trabalho",
+      "term": "Divisão do Trabalho",
+      "greek": "division of labour",
+      "translit": "especialização produtiva",
+      "tradition": "Adam Smith",
+      "category": "Política",
+      "short": "Fragmentação de um processo produtivo em tarefas especializadas que multiplica a destreza, economiza tempo e favorece a invenção de ferramentas.",
+      "definition": "Ilustrada pela célebre fábrica de alfinetes no Livro I de A Riqueza das Nações, a divisão do trabalho é limitada pela extensão do mercado e requer atenção educativa contra a monotonia.",
+      "works": [
+        "a-riqueza-das-nacoes"
+      ]
+    },
+    {
+      "id": "convencionalismo",
+      "term": "Convencionalismo",
+      "greek": "conventionnalisme",
+      "translit": "comodidade teórica",
+      "tradition": "Henri Poincaré",
+      "category": "Epistemologia",
+      "short": "Tese de que princípios geométricos e certas definições científicas não são verdades a priori absolutas nem fatos empíricos puros, mas convenções escolhidas por comodidade.",
+      "definition": "Para Poincaré, uma convenção científica não é arbitrária: ela é orientada pela experiência e julgada por sua simplicidade, coerência e fertilidade na descrição dos fenômenos.",
+      "works": [
+        "a-ciencia-e-a-hipotese",
+        "o-valor-da-ciencia"
+      ]
+    },
+    {
+      "id": "geometria-nao-euclidiana",
+      "term": "Geometria Não-Euclidiana",
+      "greek": "géométrie non euclidienne",
+      "translit": "espaços curvos",
+      "tradition": "Henri Poincaré",
+      "category": "Epistemologia",
+      "short": "Sistemas geométricos logicamente consistentes que negam o quinto postulado de Euclides (como os modelos hiperbólico de Lobachevski e elíptico de Riemann).",
+      "definition": "Em A Ciência e a Hipótese, a pluralidade das geometrias leva Poincaré a concluir que nenhuma é 'mais verdadeira' em si mesma — a euclidiana prevalece apenas por maior comodidade prática na escala cotidiana.",
+      "works": [
+        "a-ciencia-e-a-hipotese"
+      ]
+    },
+    {
+      "id": "intuicao-matematica",
+      "term": "Intuição Matemática",
+      "greek": "intuition mathématique",
+      "translit": "invenção criativa",
+      "tradition": "Henri Poincaré",
+      "category": "Epistemologia",
+      "short": "Capacidade sintética e estética de apreender relações profundas e fecundas na criação matemática, complementar ao rigor da demonstração lógica.",
+      "definition": "Em O Valor da Ciência e Ciência e Método, Poincaré resume sua tese célebre: 'Com a lógica provamos; com a intuição inventamos' — destacando o papel da incubação inconsciente.",
+      "works": [
+        "o-valor-da-ciencia",
+        "ciencia-e-metodo"
+      ]
+    },
+    {
+      "id": "determinismo-e-acaso",
+      "term": "Determinismo e Acaso",
+      "greek": "hasard",
+      "translit": "sensibilidade inicial",
+      "tradition": "Henri Poincaré",
+      "category": "Epistemologia",
+      "short": "Noção de que causas minúsculas, que nos escapam, podem gerar efeitos consideráveis que atribuímos ao acaso — prefiguração direta da teoria do caos.",
+      "definition": "Em Ciência e Método (Livro I, § IV), Poincaré analisa o acaso não como ausência de leis, mas como amplificação de pequenas variações nas condições iniciais, como na meteorologia.",
+      "works": [
+        "a-ciencia-e-a-hipotese",
+        "ciencia-e-metodo"
+      ]
+    },
+    {
+      "id": "desencantamento-do-mundo",
+      "term": "Desencantamento do Mundo",
+      "greek": "Entzauberung der Welt",
+      "translit": "racionalização moderna",
+      "tradition": "Max Weber",
+      "category": "História & Método",
+      "short": "Processo histórico de intelectualização em que a natureza e a vida social deixam de ser explicadas por forças mágicas e passam a ser vistas como calculáveis.",
+      "definition": "Formulado em A Ciência como Vocação (1919), o conceito descreve não que todos saibam mais sobre como as coisas funcionam, mas a crença de que tudo pode, em princípio, ser dominado pelo cálculo técnico.",
+      "works": [
+        "a-ciencia-como-vocacao",
+        "a-etica-protestante"
+      ]
+    },
+    {
+      "id": "etica-da-responsabilidade",
+      "term": "Ética da Responsabilidade",
+      "greek": "Verantwortungsethik",
+      "translit": "ética das consequências",
+      "tradition": "Max Weber",
+      "category": "Ética",
+      "short": "Postura moral do agente político que presta contas das consequências previsíveis de suas decisões, em tensão complementar com a ética da convicção.",
+      "definition": "Em A Política como Vocação (1919), Weber contrapõe a ética da convicção (Gesinnungsethik), voltada à pureza absoluta dos princípios, à ética da responsabilidade, indispensável a quem lida com poder e força.",
+      "works": [
+        "a-politica-como-vocacao"
+      ]
+    },
+    {
+      "id": "tipos-de-dominacao",
+      "term": "Tipos de Dominação Legítima",
+      "greek": "Herrschaftstypen",
+      "translit": "autoridade legítima",
+      "tradition": "Max Weber",
+      "category": "Política",
+      "short": "Tipologia ideal dos três fundamentos pelos quais os governados aceitam a autoridade: tradicional, carismática e racional-legal.",
+      "definition": "Definidos por Weber para compreender a obediência estável no Estado moderno, os tipos puros nunca aparecem inteiramente isolados na história, mas combinam-se em graus variados.",
+      "works": [
+        "a-politica-como-vocacao"
+      ]
+    },
+    {
+      "id": "etica-protestante-beruf",
+      "term": "Vocação Profissional (Beruf)",
+      "greek": "Beruf · innerweltliche Askese",
+      "translit": "ascese intramundana",
+      "tradition": "Max Weber",
+      "category": "História & Método",
+      "short": "Noção protestante de que o trabalho metódico e disciplinado no mundo secular constitui um dever moral e uma vocação espiritual.",
+      "definition": "Em A Ética Protestante e o Espírito do Capitalismo, Weber mostra como a ética puritana do trabalho — aliada à frugalidade — favoreceu uma afinidade eletiva com a racionalização do capitalismo moderno.",
+      "works": [
+        "a-etica-protestante"
+      ]
     }
   ]
 }

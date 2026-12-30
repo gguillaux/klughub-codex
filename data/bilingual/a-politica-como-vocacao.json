@@ -1,0 +1,58 @@
+{
+  "slug": "a-politica-como-vocacao",
+  "titlePt": "A Política como Vocação",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Politik/Politik+als+Beruf",
+  "originalSourceLabel": "Alemão (Zeno.org)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "monopolio-forca",
+      "title": "O Monopólio Legítimo da Força",
+      "stephanus": "Parte I",
+      "summary": "A célebre definição sociológica do Estado moderno.",
+      "pairs": [
+        {
+          "stephanus": "Parte I",
+          "speaker": "Max Weber",
+          "original": "das Monopol legitimer physischer Gewaltsamkeit für sich (mit Erfolg) beansprucht.",
+          "pt": "reivindica (com êxito) para si o monopólio da violência física legítima.",
+          "note": "A legitimidade dessa força repousa nos três [[tipos-de-dominacao|tipos de dominação legítima]]: tradicional, carismática e racional-legal."
+        }
+      ]
+    },
+    {
+      "id": "duas-eticas",
+      "title": "Convicção × Responsabilidade",
+      "stephanus": "Parte IV",
+      "summary": "A tensão ética decisiva de toda ação política.",
+      "pairs": [
+        {
+          "stephanus": "Parte IV",
+          "speaker": "Max Weber",
+          "original": "Nicht daß Gesinnungsethik mit Verantwortungslosigkeit und Verantwortungsethik mit Gesinnungslosigkeit identisch wäre. Davon ist natürlich keine Rede. Aber es ist ein abgrundtiefer Gegensatz, ob man unter der gesinnungsethischen Maxime handelt – religiös geredet: »Der Christ tut recht und stellt den Erfolg Gott anheim«",
+          "pt": "Não que a ética da convicção seja idêntica à irresponsabilidade, nem a ética da responsabilidade à ausência de convicções. Disso naturalmente não se trata. Mas há uma oposição abissal entre agir sob a máxima da ética da convicção — em linguagem religiosa: 'o cristão age corretamente e entrega o resultado a Deus' —",
+          "note": "A [[etica-da-responsabilidade|ética da responsabilidade]] obriga o político a responder pelas consequências previsíveis do uso do poder."
+        }
+      ]
+    },
+    {
+      "id": "tabuas-duras",
+      "title": "Perfurar Tábuas Duras",
+      "stephanus": "Parte IV",
+      "summary": "A imagem final de maturidade política: paixão aliada ao senso de proporção.",
+      "pairs": [
+        {
+          "stephanus": "Parte IV",
+          "speaker": "Max Weber",
+          "original": "Die Politik bedeutet ein starkes langsames Bohren von harten Brettern mit Leidenschaft und Augenmaß zugleich.",
+          "pt": "A política significa um forte e lento perfurar de tábuas duras, com paixão e senso de proporção ao mesmo tempo.",
+          "note": "Síntese lapidar da vocação política moderna entre realismo histórico e fidelidade a valores."
+        }
+      ]
+    }
+  ]
+}

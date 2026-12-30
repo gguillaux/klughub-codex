@@ -42,6 +42,12 @@ export const DIAGRAM_LOADERS = {
   "mill-liberty": () => import("./mill-liberty.js").then((m) => m.mountMillLibertyDiagram),
   "lucretius-atoms": () => import("./lucretius-atoms.js").then((m) => m.mountLucretiusAtomsDiagram),
   "cicero-humanitas": () => import("./cicero-humanitas.js").then((m) => m.mountCiceroHumanitasDiagram),
+  "smith-sympathy-wealth": () =>
+    import("./smith-sympathy-wealth.js").then((m) => m.mountSmithSympathyWealthDiagram),
+  "poincare-conventionalism": () =>
+    import("./poincare-conventionalism.js").then((m) => m.mountPoincareConventionalismDiagram),
+  "weber-domination-ethics": () =>
+    import("./weber-domination-ethics.js").then((m) => m.mountWeberDominationEthicsDiagram),
 };
 
 export const DIAGRAM_MOUNTERS = DIAGRAM_LOADERS;
@@ -321,6 +327,27 @@ export const DIAGRAM_CATALOG = [
     workSlug: "dos-deveres",
     workTitle: "Cícero · Dos Deveres, Amizade & Velhice",
     description: "Dilemas éticos do Livro III (Mercador de Rodes, Piratas e Anel de Giges) e síntese das 4 virtudes da humanitas romana.",
+  },
+  {
+    id: "smith-sympathy-wealth",
+    title: "Simpatia, Espectador Imparcial & Divisão do Trabalho",
+    workSlug: "teoria-dos-sentimentos-morais",
+    workTitle: "Adam Smith · Sentimentos Morais & Riqueza das Nações",
+    description: "Da simpatia imaginativa e do juiz interior à especialização produtiva, troca voluntária e instituições públicas.",
+  },
+  {
+    id: "poincare-conventionalism",
+    title: "Convencionalismo, Hipóteses & Invenção Matemática",
+    workSlug: "a-ciencia-e-a-hipotese",
+    workTitle: "Henri Poincaré · Ciência, Valor & Método",
+    description: "Os 3 níveis das hipóteses científicas (convenções, indiferentes e verificáveis) e o ciclo criativo da descoberta matemática.",
+  },
+  {
+    id: "weber-domination-ethics",
+    title: "Tipos de Dominação & Ética da Convicção × Responsabilidade",
+    workSlug: "a-politica-como-vocacao",
+    workTitle: "Max Weber · Vocação Científica, Política & Ética Protestante",
+    description: "Dominação tradicional, carismática e racional-legal, mais a tensão complementar entre convicção e responsabilidade.",
   },
 ];
 

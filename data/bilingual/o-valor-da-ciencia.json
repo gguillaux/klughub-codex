@@ -1,0 +1,58 @@
+{
+  "slug": "o-valor-da-ciencia",
+  "titlePt": "O Valor da Ciência",
+  "subtitle": "Edição Bilíngue Comentada — Francês + PT-BR",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/La_Valeur_de_la_Science",
+  "originalSourceLabel": "Francês (Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "analise-bisturi",
+      "title": "A Lógica como Bisturi e Microscópio",
+      "stephanus": "Cap. I",
+      "summary": "Por que o rigor analítico sozinho não basta para inventar novos territórios matemáticos.",
+      "pairs": [
+        {
+          "stephanus": "Cap. I",
+          "speaker": "Henri Poincaré",
+          "original": "En Mathématiques, la logique s’appelle Analyse et analyse veut dire division, dissection. Elle ne peut donc avoir d’autre outil que le scalpel et le microscope.",
+          "pt": "Em Matemática, a lógica chama-se Análise e análise quer dizer divisão, dissecação. Ela não pode, portanto, ter outro instrumento além do bisturi e do microscópio.",
+          "note": "A [[intuicao-matematica|intuição matemática]] oferece a visão sintética do todo que a análise lógica posteriormente verifica."
+        }
+      ]
+    },
+    {
+      "id": "medida-tempo",
+      "title": "A Questão da Simultaneidade",
+      "stephanus": "Cap. II",
+      "summary": "Poincaré antecipa o problema operacional da simultaneidade em física.",
+      "pairs": [
+        {
+          "stephanus": "Cap. II",
+          "speaker": "Henri Poincaré",
+          "original": "Mais cela ne peut passer pour une définition de la simultanéité, puisque cette intelligence hypothétique, si même elle existait, serait impénétrable pour nous.",
+          "pt": "Mas isso não pode valer como definição de simultaneidade, pois essa inteligência hipotética, mesmo que existisse, seria impenetrável para nós.",
+          "note": "Poucos anos antes da relatividade restrita de Einstein, Poincaré já problematiza o tempo absoluto newtoniano."
+        }
+      ]
+    },
+    {
+      "id": "ciencia-relacoes",
+      "title": "Sequências e Relações Objetivas",
+      "stephanus": "Cap. XI",
+      "summary": "Como a ciência salva sua objetividade concentrando-se em relações comunicáveis.",
+      "pairs": [
+        {
+          "stephanus": "Cap. XI",
+          "speaker": "Henri Poincaré",
+          "original": "Supposons que nous puissions embrasser la série de tous les phénomènes de l’univers dans toute la suite des temps. Nous pourrions envisager ce que l’on pourrait appeler les séquences, je veux dire des relations entre antécédent et conséquent.",
+          "pt": "Suponhamos que pudéssemos abarcar a série de todos os fenômenos do universo em toda a sequência dos tempos. Poderíamos considerar o que se poderia chamar de sequências, isto é, relações entre antecedente e consequente.",
+          "note": "O realismo estrutural de Poincaré complementa seu [[convencionalismo|convencionalismo]] ao preservar o valor objetivo das leis matemáticas."
+        }
+      ]
+    }
+  ]
+}

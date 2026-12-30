@@ -1,0 +1,58 @@
+{
+  "slug": "a-etica-protestante",
+  "titlePt": "A Ética Protestante e o Espírito do Capitalismo",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Religionssoziologie/Die+protestantische+Ethik+und+der+Geist+des+Kapitalismus",
+  "originalSourceLabel": "Alemão (Zeno.org)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "espirito-capitalismo",
+      "title": "O «Espírito» do Capitalismo",
+      "stephanus": "Cap. I, 2",
+      "summary": "Por que um conceito histórico não se reduz a uma definição abstrata prévia.",
+      "pairs": [
+        {
+          "stephanus": "Cap. I, 2",
+          "speaker": "Max Weber",
+          "original": "In dem Titel dieser Studie ist der etwas anspruchsvoll klingende Begriff: »Geist des Kapitalismus« verwendet. Was soll darunter verstanden werden?",
+          "pt": "No título deste estudo empregou-se o conceito um tanto pretensioso de 'espírito do capitalismo'. O que se deve entender por ele?",
+          "note": "Weber constrói um tipo ideal histórico em vez de oferecer uma fórmula dogmática fechada."
+        }
+      ]
+    },
+    {
+      "id": "vocacao-beruf",
+      "title": "A Ideia de Vocação (Beruf / Calling)",
+      "stephanus": "Cap. I, 3",
+      "summary": "A ressonância religiosa inscrita no trabalho secular após a Reforma.",
+      "pairs": [
+        {
+          "stephanus": "Cap. I, 3",
+          "speaker": "Max Weber",
+          "original": "daß schon in dem deutschen Worte »Beruf« ebenso wie in vielleicht noch deutlicherer Weise in dem englischen »calling«, eine religiöse Vorstellung: – die einer von Gott gestellten Aufgabe – wenigstens mitklingt",
+          "pt": "que já na palavra alemã 'Beruf' — bem como, de modo talvez ainda mais claro, no inglês 'calling' — ressoa ao menos uma concepção religiosa: a de uma tarefa imposta por Deus.",
+          "note": "A [[etica-protestante-beruf|vocação profissional (Beruf)]] desloca a ascese do mosteiro para a disciplina cotidiana do ofício."
+        }
+      ]
+    },
+    {
+      "id": "jaula-de-aco",
+      "title": "O Manto que Virou Jaula de Aço",
+      "stephanus": "Cap. II, 2",
+      "summary": "A conclusão trágica da racionalização moderna quando o sistema se emancipa da crença.",
+      "pairs": [
+        {
+          "stephanus": "Cap. II, 2",
+          "speaker": "Max Weber",
+          "original": "Aber aus dem Mantel ließ das Verhängnis ein stahlhartes Gehäuse werden.",
+          "pt": "Mas o destino transformou o manto leve em uma carcaça rígida como aço ('jaula de aço').",
+          "note": "A imagem sintetiza o encontro entre o capitalismo consolidado e o [[desencantamento-do-mundo|desencantamento do mundo]]."
+        }
+      ]
+    }
+  ]
+}

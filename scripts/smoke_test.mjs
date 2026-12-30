@@ -429,14 +429,14 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 7`, "7 trilhas");
     assert(true, "Rota #/trilhas renderiza as 7 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 39 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 42 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 39`, "39 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 42`, "42 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 39 && diagStats.svgs === 39, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 42 && diagStats.svgs === 42, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
     // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
     await cdp.eval(`location.hash = '#/filosofo/platao'`);
@@ -515,6 +515,19 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/dos-deveres'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="cicero-humanitas"] svg')`, "Cícero Dos Deveres");
     assert(true, "Cícero (Dos Deveres) renderiza artigo .prose e diagrama SVG cicero-humanitas", failures);
+
+    // 8c. Adam Smith, Henri Poincaré e Max Weber (Fase 1 v53)
+    await cdp.eval(`location.hash = '#/obra/teoria-dos-sentimentos-morais'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="smith-sympathy-wealth"] svg')`, "Smith Sentimentos Morais");
+    assert(true, "Adam Smith (Sentimentos Morais) renderiza artigo .prose e diagrama SVG smith-sympathy-wealth", failures);
+
+    await cdp.eval(`location.hash = '#/obra/a-ciencia-e-a-hipotese'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="poincare-conventionalism"] svg')`, "Poincaré Ciência e Hipótese");
+    assert(true, "Henri Poincaré (A Ciência e a Hipótese) renderiza artigo .prose e diagrama SVG poincare-conventionalism", failures);
+
+    await cdp.eval(`location.hash = '#/obra/a-politica-como-vocacao'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="weber-domination-ethics"] svg')`, "Weber Política como Vocação");
+    assert(true, "Max Weber (A Política como Vocação) renderiza artigo .prose e diagrama SVG weber-domination-ethics", failures);
 
     // 8a2. Regressão Kant & Hegel
     await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento'`);

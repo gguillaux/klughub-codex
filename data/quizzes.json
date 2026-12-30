@@ -2635,6 +2635,286 @@
         "correctIndex": 1,
         "explanation": "A serenidade diante da finitude coroa o ideal de [[humanitas|humanitas]] ciceroniana."
       }
+    ],
+    "teoria-dos-sentimentos-morais": [
+      {
+        "question": "O que é o 'espectador imparcial' em A Teoria dos Sentimentos Morais?",
+        "options": [
+          "Um magistrado estatal encarregado de fixar preços justos.",
+          "A instância imaginativa de consciência moral que nos permite avaliar nossas próprias paixões com equidistância.",
+          "O cálculo utilitarista puro da soma de prazeres futuros.",
+          "A indiferença completa diante do sofrimento alheio."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[espectador-imparcial|espectador imparcial]] funciona como um 'juiz no peito' que modera o amor-próprio e exige proporção moral."
+      },
+      {
+        "question": "Como Adam Smith define a 'simpatia' (sympathy)?",
+        "options": [
+          "Como um instinto exclusivamente egoísta de sobrevivência.",
+          "Como a capacidade imaginativa de nos colocarmos na situação do outro e compartilhar ou avaliar sua paixão.",
+          "Como uma pena condescendente reservada apenas aos mais fracos.",
+          "Como um mandamento religioso independente da experiência humana."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Smith, a [[simpatia-smith|simpatia]] nasce da imaginação moral que aproxima o observador da situação real de quem age ou sente."
+      },
+      {
+        "question": "Qual é a diferença entre justiça e beneficência segundo Smith?",
+        "options": [
+          "Nenhuma: ambas devem ser impostas pelo Estado sob pena de prisão.",
+          "A justiça é o pilar estrutural sem o qual a sociedade desmorona; a beneficência é um ornamento louvável, mas não coercitivo.",
+          "A beneficência é obrigatória por lei, enquanto a justiça é opcional.",
+          "Apenas a beneficência importa em sociedades comerciais."
+        ],
+        "correctIndex": 1,
+        "explanation": "Smith sustenta que a sociedade pode subsistir sem beneficência voluntária, mas jamais sem regras firmes de justiça que impeçam o dano mútuo."
+      }
+    ],
+    "a-riqueza-das-nacoes": [
+      {
+        "question": "O que a célebre fábrica de alfinetes ilustra no Livro I de A Riqueza das Nações?",
+        "options": [
+          "A necessidade de proibir o comércio entre nações.",
+          "O salto extraordinário de produtividade gerado pela divisão do trabalho.",
+          "A superioridade do entesouramento de ouro sobre o trabalho produtivo.",
+          "A inviabilidade de qualquer indústria manufatureira."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[divisao-do-trabalho|divisão do trabalho]] eleva a produção por meio da destreza, da economia de tempo e da invenção de máquinas e ferramentas."
+      },
+      {
+        "question": "Em que contexto Adam Smith emprega a metáfora da 'mão invisível'?",
+        "options": [
+          "Para defender a abolição total de leis e tribunais.",
+          "Para descrever como trocas voluntárias guiadas pelo interesse próprio podem gerar efeitos coletivos benéficos não planejados.",
+          "Para justificar monopólios estatais permanentes.",
+          "Para explicar o destino providencial dos impérios antigos."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[mao-invisivel|mão invisível]] opera dentro de um quadro de justiça, confiança e competição livre — não como licença para monopólios."
+      },
+      {
+        "question": "Qual é a posição de Smith sobre o papel do Estado no Livro V?",
+        "options": [
+          "O Estado não deve desempenhar absolutamente nenhuma função.",
+          "Cabe ao soberano defesa, administração imparcial da justiça e obras/educação pública que o mercado sozinho não sustenta.",
+          "O Estado deve centralizar toda a produção agrícola e industrial.",
+          "O Estado deve proibir o ensino público aos trabalhadores."
+        ],
+        "correctIndex": 1,
+        "explanation": "Smith rejeita o laissez-faire caricatural e defende instituições públicas essenciais, inclusive educação básica contra os efeitos da especialização repetitiva."
+      }
+    ],
+    "a-ciencia-e-a-hipotese": [
+      {
+        "question": "Qual é a conclusão de Poincaré sobre a geometria euclidiana frente às geometrias não-euclidianas?",
+        "options": [
+          "A geometria euclidiana é a única logicamente possível.",
+          "Os axiomas geométricos são convenções: nenhuma geometria é mais verdadeira, apenas mais cômoda.",
+          "As geometrias não-euclidianas são meros erros de cálculo.",
+          "A experiência direta prova matematicamente o quinto postulado."
+        ],
+        "correctIndex": 1,
+        "explanation": "Esse é o núcleo do [[convencionalismo|convencionalismo]] geométrico diante das [[geometria-nao-euclidiana|geometrias não-euclidianas]]."
+      },
+      {
+        "question": "O que distingue uma 'generalização verificável' das convenções em física?",
+        "options": [
+          "Ser impossível de testar experimentalmente.",
+          "Arriscar previsões empíricas que os fatos podem confirmar ou refutar.",
+          "Depender exclusivamente da autoridade dos filósofos antigos.",
+          "Ser definida apenas por escolha linguística."
+        ],
+        "correctIndex": 1,
+        "explanation": "Convenções organizam a linguagem da física, enquanto hipóteses verificáveis ampliam o conhecimento ao se exporem ao teste da experiência."
+      },
+      {
+        "question": "Qual é o papel da experiência na escolha de uma geometria segundo Poincaré?",
+        "options": [
+          "Nenhum: a geometria ignora totalmente o mundo sensível.",
+          "A experiência guia nossa escolha de qual convenção é mais cômoda, embora não possa impor logicamente uma única.",
+          "Um único experimento com réguas basta para provar um axioma.",
+          "A experiência substitui integralmente a matemática."
+        ],
+        "correctIndex": 1,
+        "explanation": "O convencionalismo de Poincaré evita tanto o empirismo ingênuo quanto o apriorismo absoluto."
+      }
+    ],
+    "o-valor-da-ciencia": [
+      {
+        "question": "Como Poincaré responde aos críticos que o acusaram de tornar a ciência 'artificial'?",
+        "options": [
+          "Concordando que a ciência é pura ficção arbitrária.",
+          "Defendendo que a ciência alcança objetividade ao revelar relações estruturais comunicáveis entre fenômenos.",
+          "Abandonando completamente o convencionalismo.",
+          "Afirmando que apenas a filosofia especulativa é objetiva."
+        ],
+        "correctIndex": 1,
+        "explanation": "A objetividade científica, para Poincaré, não está na imagem provisória dos objetos, mas nas relações matemáticas invariantes entre eles."
+      },
+      {
+        "question": "Qual frase sintetiza o papel complementar entre lógica e intuição em Poincaré?",
+        "options": [
+          "Com a lógica inventamos; com a intuição calculamos.",
+          "Com a lógica provamos; com a intuição inventamos.",
+          "Sem a lógica, a matemática é pura poesia.",
+          "A intuição deve ser inteiramente banida das ciências."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[intuicao-matematica|intuição matemática]] orienta a descoberta; o rigor lógico verifica e consolida cada teorema."
+      },
+      {
+        "question": "Qual problema físico clássico Poincaré analisa com grande antecipação em O Valor da Ciência?",
+        "options": [
+          "A teoria do flogisto do século XVIII.",
+          "A medida do tempo, a simultaneidade e a crise da física matemática pré-relativista.",
+          "A astronomia geocêntrica de Ptolomeu.",
+          "O vitalismo botânico medieval."
+        ],
+        "correctIndex": 1,
+        "explanation": "Poincaré discute explicitamente a dificuldade de definir simultaneidade entre eventos distantes usando sinais luminosos."
+      }
+    ],
+    "ciencia-e-metodo": [
+      {
+        "question": "No relato da invenção matemática em Ciência e Método, o que precede a 'iluminação súbita'?",
+        "options": [
+          "O repouso absoluto sem jamais estudar o problema.",
+          "Um período prévio de trabalho consciente intenso seguido de incubação inconsciente.",
+          "A simples leitura passiva de manuais escolares.",
+          "A eliminação completa da sensibilidade estética."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Poincaré, a inspiração inconsciente só funciona depois do esforço deliberado e exige verificação consciente posterior."
+      },
+      {
+        "question": "Como Poincaré explica o fenômeno do 'acaso' no Livro I de Ciência e Método?",
+        "options": [
+          "Como uma violação mágica das leis naturais.",
+          "Como situações em que pequenas causas imperceptíveis produzem grandes efeitos (alta sensibilidade às condições iniciais).",
+          "Como uma ilusão causada exclusivamente pela linguagem.",
+          "Como prova de que a física não possui regularidades."
+        ],
+        "correctIndex": 1,
+        "explanation": "A análise de [[determinismo-e-acaso|determinismo e acaso]] em Poincaré prefigurou a moderna teoria do caos."
+      },
+      {
+        "question": "Qual é o critério que guia o cientista na 'escolha dos fatos' relevantes?",
+        "options": [
+          "Registrar indiscriminadamente cada detalhe trivial do universo.",
+          "Priorizar fatos simples e recorrentes que revelem relações gerais e harmonia estrutural.",
+          "Escolher apenas fatos que confirmem suas preferências pessoais.",
+          "Evitar qualquer fato ligado à física experimental."
+        ],
+        "correctIndex": 1,
+        "explanation": "Poincaré compara a ciência a uma casa construída com pedras selecionadas: fatos que se repetem e iluminam leis mais amplas."
+      }
+    ],
+    "a-ciencia-como-vocacao": [
+      {
+        "question": "O que significa o 'desencantamento do mundo' (Entzauberung der Welt) em Max Weber?",
+        "options": [
+          "A perda total da curiosidade científica.",
+          "A convicção moderna de que já não há forças mágicas misteriosas e que tudo pode, em princípio, ser dominado pelo cálculo.",
+          "A substituição das universidades por escolas de arte.",
+          "A certeza de que todos os cidadãos dominam a física avançada."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[desencantamento-do-mundo|desencantamento do mundo]] refere-se à racionalização e intelectualização progressivas da cultura ocidental."
+      },
+      {
+        "question": "Qual é a diferença fundamental entre a obra de arte e o trabalho científico segundo Weber?",
+        "options": [
+          "A arte envelhece rapidamente, enquanto a ciência permanece imutável.",
+          "Toda obra científica nasce com o destino de ser superada, ao passo que uma obra de arte autêntica nunca é 'ultrapassada'.",
+          "Ambas visam exclusivamente ao progresso técnico.",
+          "A ciência não exige paixão nem inspiração."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ser superada cientificamente é, paradoxalmente, o próprio sentido e objetivo da pesquisa cumulativa."
+      },
+      {
+        "question": "Qual dever moral Weber atribui ao professor universitário em sala de aula?",
+        "options": [
+          "Converter os alunos à própria posição política.",
+          "Respeitar a neutralidade axiológica e promover clareza intelectual sobre os pressupostos e custos das escolhas.",
+          "Atuar como profeta religioso da juventude.",
+          "Recusar qualquer método empírico de ensino."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Weber, a cátedra exige probidade intelectual, separando análise de fatos de tomada de posição partidária."
+      }
+    ],
+    "a-politica-como-vocacao": [
+      {
+        "question": "Como Max Weber define sociologicamente o Estado moderno?",
+        "options": [
+          "Pela realização garantida da felicidade individual.",
+          "Como a comunidade humana que reivindica o monopólio do uso legítimo da força física dentro de um território.",
+          "Como um sindicato econômico sem autoridade jurídica.",
+          "Como uma instituição exclusivamente religiosa."
+        ],
+        "correctIndex": 1,
+        "explanation": "Weber define o Estado pelo seu meio específico (a violência legítima), e não por uma lista fixa de fins."
+      },
+      {
+        "question": "Quais são os três tipos puros de dominação legítima identificados por Weber?",
+        "options": [
+          "Monarquia, república e anarquia.",
+          "Tradicional, carismática e racional-legal.",
+          "Agrária, industrial e digital.",
+          "Religiosa, estética e filosófica."
+        ],
+        "correctIndex": 1,
+        "explanation": "Os [[tipos-de-dominacao|tipos de dominação legítima]] explicam os diferentes fundamentos pelos quais os governados aceitam a autoridade."
+      },
+      {
+        "question": "Qual é o núcleo da 'ética da responsabilidade' (Verantwortungsethik)?",
+        "options": [
+          "Ignorar completamente os resultados de uma ação em nome da pureza da intenção.",
+          "Avaliar e assumir responsabilidade pelas consequências previsíveis da própria ação política.",
+          "Obedecer mecanicamente à burocracia sem juízo próprio.",
+          "Recusar qualquer envolvimento com decisões públicas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Em tensão complementar com a ética da convicção, a [[etica-da-responsabilidade|ética da responsabilidade]] é indispensável a quem lida com poder."
+      }
+    ],
+    "a-etica-protestante": [
+      {
+        "question": "O que Weber entende por 'espírito do capitalismo' moderno?",
+        "options": [
+          "Simplesmente a ganância e a pirataria presentes em todas as épocas.",
+          "Uma conduta racional e metódica que trata o trabalho disciplinado e o dever profissional como fim em si mesmo.",
+          "A rejeição total da contabilidade e do planejamento.",
+          "Um fenômeno exclusivamente restrito à Antiguidade clássica."
+        ],
+        "correctIndex": 1,
+        "explanation": "O capitalismo moderno exige cálculo, disciplina e organização racional — muito distintos do mero apetite por saque."
+      },
+      {
+        "question": "Qual papel desempenha a ideia de Beruf (vocação/profissão) após a Reforma?",
+        "options": [
+          "Isola o dever espiritual exclusivamente dentro dos mosteiros.",
+          "Transfere o cumprimento do dever moral para o trabalho cotidiano no mundo secular.",
+          "Condena toda atividade econômica produtiva.",
+          "Elimina qualquer vínculo entre ética e vida prática."
+        ],
+        "correctIndex": 1,
+        "explanation": "A noção de [[etica-protestante-beruf|vocação (Beruf)]] eleva o ofício secular à dignidade de tarefa moral diante de Deus."
+      },
+      {
+        "question": "Weber afirma que a religião foi a 'única causa' do surgimento do capitalismo?",
+        "options": [
+          "Sim: nega totalmente o papel da economia e da técnica.",
+          "Não: propõe uma análise de afinidade eletiva e recusa tanto o idealismo unilateral quanto o materialismo mecânico.",
+          "Sim: reduz a história moderna apenas à teologia medieval.",
+          "Não: conclui que não há relação alguma entre valores e conduta econômica."
+        ],
+        "correctIndex": 1,
+        "explanation": "Weber explicitamente rejeita explicações monocausais, tratando ideias e interesses materiais como forças históricas interdependentes."
+      }
     ]
   }
 }

@@ -1,0 +1,58 @@
+{
+  "slug": "teoria-dos-sentimentos-morais",
+  "titlePt": "A Teoria dos Sentimentos Morais",
+  "subtitle": "Edição Bilíngue Comentada — Inglês + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/67363",
+  "originalSourceLabel": "Inglês (Project Gutenberg #67363)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "simpatia-abertura",
+      "title": "Princípios da Simpatia",
+      "stephanus": "I.i.1",
+      "summary": "A frase inaugural em que Adam Smith recusa reduzir a natureza humana ao egoísmo puro.",
+      "pairs": [
+        {
+          "stephanus": "I.i.1",
+          "speaker": "Adam Smith",
+          "original": "How selfish soever man may be supposed, there are evidently some principles in his nature, which interest him in the fortune of others, and render their happiness necessary to him, though he derives nothing from it, except the pleasure of seeing it.",
+          "pt": "Por mais egoísta que se possa supor o ser humano, há evidentemente certos princípios em sua natureza que o interessam na fortuna dos outros e tornam a felicidade alheia necessária para ele, ainda que nada dela obtenha além do prazer de contemplá-la.",
+          "note": "A [[simpatia-smith|simpatia]] smithiana inaugura a teoria moral moderna a partir da imaginação social, e não apenas do cálculo de interesse próprio."
+        }
+      ]
+    },
+    {
+      "id": "espectador-imparcial-trecho",
+      "title": "O Espectador Imparcial",
+      "stephanus": "I.i.5",
+      "summary": "Como a perspectiva equidistante do juiz interior modera ressentimento e vingança.",
+      "pairs": [
+        {
+          "stephanus": "I.i.5",
+          "speaker": "Adam Smith",
+          "original": "indignation which they naturally call forth in that of the impartial spectator; which allows no word, no gesture, to escape it beyond what this more equitable sentiment would dictate; which never, even in thought, attempts any greater vengeance, nor desires to inflict any greater punishment, than what every indifferent person would rejoice to see executed.",
+          "pt": "a indignação que naturalmente despertam no ânimo do espectador imparcial; que não permite escapar palavra nem gesto algum além do que esse sentimento mais equitativo ditaria; que nunca, nem mesmo em pensamento, busca vingança maior nem deseja infligir punição mais severa do que aquela que qualquer pessoa indiferente aprovaria ver executada.",
+          "note": "O [[espectador-imparcial|espectador imparcial]] opera como tribunal interno que disciplina a paixão egoísta em nome da equidade."
+        }
+      ]
+    },
+    {
+      "id": "justica-beneficencia",
+      "title": "Justiça × Beneficência",
+      "stephanus": "II.ii.3",
+      "summary": "Por que a sociedade pode subsistir sem beneficência voluntária, mas jamais sem justiça.",
+      "pairs": [
+        {
+          "stephanus": "II.ii.3",
+          "speaker": "Adam Smith",
+          "original": "Beneficence, therefore, is less essential to the exigence of society than justice. Society may subsist, though not in the most comfortable state, without beneficence; but the prevalence of injustice must utterly destroy it.",
+          "pt": "A beneficência é, portanto, menos essencial à subsistência da sociedade do que a justiça. A sociedade pode subsistir, embora não no estado mais confortável, sem beneficência; mas o predomínio da injustiça necessariamente a destruirá por completo.",
+          "note": "Essa distinção prepara o quadro institucional que sustenta a economia política em *A Riqueza das Nações*."
+        }
+      ]
+    }
+  ]
+}

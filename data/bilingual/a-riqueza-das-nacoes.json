@@ -1,0 +1,58 @@
+{
+  "slug": "a-riqueza-das-nacoes",
+  "titlePt": "A Riqueza das Nações",
+  "subtitle": "Edição Bilíngue Comentada — Inglês + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/3300",
+  "originalSourceLabel": "Inglês (Project Gutenberg #3300)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "fabrica-alfinetes",
+      "title": "A Fábrica de Alfinetes",
+      "stephanus": "I.1",
+      "summary": "O exemplo inaugural sobre os ganhos produtivos da especialização.",
+      "pairs": [
+        {
+          "stephanus": "I.1",
+          "speaker": "Adam Smith",
+          "original": "the trade of a pin-maker: a workman not educated to this business (which the division of labour has rendered a distinct trade), nor acquainted with the use of the machinery employed in it (to the invention of which the same division of labour has probably given occasion), could scarce, perhaps, with his utmost industry, make one pin in a day",
+          "pt": "o ofício de fabricante de alfinetes: um trabalhador não instruído nessa atividade (que a divisão do trabalho tornou um ofício distinto), nem familiarizado com o uso das máquinas nela empregadas (cuja invenção a própria divisão do trabalho provavelmente ocasionou), mal conseguiria, talvez, com todo o seu esforço, fabricar um único alfinete em um dia.",
+          "note": "A [[divisao-do-trabalho|divisão do trabalho]] inaugura a explicação smithiana sobre por que nações enriquecem pelo aumento da produtividade."
+        }
+      ]
+    },
+    {
+      "id": "acougueiro-padeiro",
+      "title": "O Açougueiro, o Cervejeiro e o Padeiro",
+      "stephanus": "I.2",
+      "summary": "Como a troca voluntária coordena interesses recíprocos sem exigir altruísmo constante.",
+      "pairs": [
+        {
+          "stephanus": "I.2",
+          "speaker": "Adam Smith",
+          "original": "It is not from the benevolence of the butcher, the brewer, or the baker that we expect our dinner, but from their regard to their own interest. We address ourselves, not to their humanity, but to their self-love, and never talk to them of our own necessities, but of their advantages.",
+          "pt": "Não é da benevolência do açougueiro, do cervejeiro ou do padeiro que esperamos o nosso jantar, mas da consideração que eles têm pelo próprio interesse. Dirigimo-nos não à sua humanidade, mas ao seu amor-próprio, e nunca lhes falamos de nossas necessidades, mas de suas vantagens.",
+          "note": "Longe de negar a [[simpatia-smith|simpatia]] de 1759, Smith descreve como a reciprocidade contratual permite cooperar com milhões de desconhecidos."
+        }
+      ]
+    },
+    {
+      "id": "mao-invisivel-trecho",
+      "title": "A Mão Invisível",
+      "stephanus": "IV.2",
+      "summary": "A metáfora dos efeitos coletivos não intencionais da alocação descentralizada.",
+      "pairs": [
+        {
+          "stephanus": "IV.2",
+          "speaker": "Adam Smith",
+          "original": "he is in this, as in many other cases, led by an invisible hand to promote an end which was no part of his intention. Nor is it always the worse for the society that it was no part of it. By pursuing his own interest, he frequently promotes that of the society more effectually than when he really intends to promote it.",
+          "pt": "ele é, neste como em muitos outros casos, conduzido por uma mão invisível a promover um fim que não fazia parte de sua intenção. Nem sempre é pior para a sociedade que não fizesse parte dela. Ao buscar seu próprio interesse, frequentemente promove o da sociedade de modo mais eficaz do que quando realmente pretende promovê-lo.",
+          "note": "A [[mao-invisivel|mão invisível]] exige concorrência livre e regras de justiça garantidas sob o olhar do [[espectador-imparcial|senso de equidade]]."
+        }
+      ]
+    }
+  ]
+}
