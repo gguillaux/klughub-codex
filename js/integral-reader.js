@@ -2,6 +2,7 @@
 
 import { escapeHtml } from "./markdown.js";
 import { buildSharePayload, openShareDialog, applySharedQuoteHighlight } from "./share.js";
+import { getHighlightsForCell, renderHighlightedText } from "./highlights.js";
 import { computeSectionWeights, getReadingProgress } from "./reading-progress.js";
 import {
   buildTranslationIssueUrl,
@@ -327,28 +328,33 @@ export async function renderFullTextReader(container, work, initialSectionId = n
           .slice(fromIdx, toIdx)
           .map((origP, offset) => {
             const idx = fromIdx + offset;
+            const ptText = ptSec.paragraphs[idx] || "";
+            const ptHtml = renderHighlightedText(ptText, getHighlightsForCell(work.slug, sec.id, idx, "pt"));
+            const origHtml = renderHighlightedText(origP, getHighlightsForCell(work.slug, sec.id, idx, "orig"));
             return `
               <div class="source-para-bilingual" data-item-idx="${idx}">
                 <div class="source-bilingual-pt" lang="pt-BR">
                   <span class="source-para-num">${idx + 1}</span>
-                  <div>${escapeHtml(ptSec.paragraphs[idx] || "")}</div>
+                  <div data-hl-col="pt">${ptHtml}</div>
                 </div>
                 <div class="source-bilingual-orig" lang="${escapeHtml(srcLang)}">
-                  <div>${escapeHtml(origP)}</div>
+                  <div data-hl-col="orig">${origHtml}</div>
                 </div>
               </div>
             `;
           })
           .join("");
       }
+      const singleCol = usePt ? "pt" : "orig";
       return paragraphs
         .slice(fromIdx, toIdx)
         .map((p, offset) => {
           const idx = fromIdx + offset;
+          const pHtml = renderHighlightedText(p, getHighlightsForCell(work.slug, sec.id, idx, singleCol));
           return `
             <div class="source-para" data-item-idx="${idx}">
               <span class="source-para-num">${idx + 1}</span>
-              <div>${escapeHtml(p)}</div>
+              <div data-hl-col="${singleCol}">${pHtml}</div>
             </div>
           `;
         })
@@ -367,7 +373,7 @@ export async function renderFullTextReader(container, work, initialSectionId = n
             </div>`
           : ""
       }
-      <article class="source-reader${useBoth ? " source-reader-bilingual" : ""}" lang="${usePt ? "pt-BR" : escapeHtml(srcLang)}">
+      <article class="source-reader${useBoth ? " source-reader-bilingual" : ""}" data-hl-work="${escapeHtml(work.slug)}" data-hl-sec="${escapeHtml(sec.id)}" lang="${usePt ? "pt-BR" : escapeHtml(srcLang)}">
         <div class="section-head-row" style="margin-bottom:0.35rem;">
           <h2 style="margin:0;">${escapeHtml(sec.title)}</h2>
           <div style="display:inline-flex; gap:0.4rem; flex-wrap:wrap;">
@@ -575,6 +581,35 @@ export async function renderFullTextReader(container, work, initialSectionId = n
 
   paint();
 
+  // Repinta apenas o parágrafo alterado quando um grifo é criado, editado ou removido
+  const onHighlightsChanged = (e) => {
+    if (!container.isConnected) {
+      window.removeEventListener("codex:highlights-changed", onHighlightsChanged);
+      return;
+    }
+    const d = e.detail || {};
+    const curSec = source.sections[activeSectionIdx];
+    if (!curSec) return;
+    if (d.action === "clear" || d.action === "import") {
+      stage.querySelectorAll("[data-item-idx] [data-hl-col]").forEach((el) => {
+        const idx = Number(el.closest("[data-item-idx]")?.dataset.itemIdx);
+        const col = el.dataset.hlCol;
+        const ptSec = ptSectionsById.get(curSec.id);
+        const raw = col === "pt" ? ptSec?.paragraphs[idx] || "" : curSec.paragraphs[idx] || "";
+        el.innerHTML = renderHighlightedText(raw, getHighlightsForCell(work.slug, curSec.id, idx, col));
+      });
+      return;
+    }
+    if (d.workSlug !== work.slug || d.sectionId !== curSec.id) return;
+    if (!Number.isInteger(d.paraIdx) || !d.column) return;
+    const cell = stage.querySelector(`[data-item-idx="${d.paraIdx}"] [data-hl-col="${d.column}"]`);
+    if (!cell) return;
+    const ptSec = ptSectionsById.get(curSec.id);
+    const raw = d.column === "pt" ? ptSec?.paragraphs[d.paraIdx] || "" : curSec.paragraphs[d.paraIdx] || "";
+    cell.innerHTML = renderHighlightedText(raw, getHighlightsForCell(work.slug, curSec.id, d.paraIdx, d.column));
+  };
+  window.addEventListener("codex:highlights-changed", onHighlightsChanged);
+
   return {
     prevSection() {
       if (activeSectionIdx > 0) {
@@ -599,6 +634,9 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     getShareContext() {
       const sec = source.sections[activeSectionIdx];
       return {
+        workSlug: work.slug,
+        workTitle: work.title,
+        authorName: work.authorName || "",
         sectionId: sec?.id || "",
         sectionTitle: sec?.title || "",
         baseHash: sec ? `#/obra/${work.slug}/integral/${encodeURIComponent(sec.id)}` : `#/obra/${work.slug}/integral`,

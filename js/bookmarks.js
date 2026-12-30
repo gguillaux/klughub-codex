@@ -2,6 +2,16 @@
 
 import { escapeHtml } from "./markdown.js";
 import { getAllReadingProgress, clearWorkProgress } from "./reading-progress.js";
+import {
+  HIGHLIGHT_COLORS,
+  getHighlights,
+  removeHighlight,
+  clearHighlights,
+  buildHighlightDeepHash,
+  exportHighlightsMarkdown,
+  exportHighlightsBackupJson,
+  importHighlightsBackupJson,
+} from "./highlights.js";
 
 const STORAGE_KEY = "klughub-codex-bookmarks";
 
@@ -92,6 +102,7 @@ export function exportBookmarksMarkdown(items = getBookmarks()) {
 
 export function renderBookmarksPage(view, catalog = null) {
   const items = getBookmarks();
+  const highlights = getHighlights();
   const readings = getAllReadingProgress();
   const workMap = new Map((catalog?.works || []).map((w) => [w.slug, w]));
 
@@ -144,13 +155,74 @@ export function renderBookmarksPage(view, catalog = null) {
     <header class="work-header">
       <div class="work-header-top">
         <span class="badge-eyebrow">Caderno Pessoal · localStorage</span>
-        <span class="work-card-steph">${items.length} ${items.length === 1 ? "trecho" : "trechos"}</span>
+        <span class="work-card-steph">${items.length} ${items.length === 1 ? "passagem" : "passagens"} · ${highlights.length} ${highlights.length === 1 ? "grifo" : "grifos"}</span>
       </div>
-      <h1>Passagens Salvas</h1>
-      <p class="work-subtitle">Reúna seus trechos favoritos e acompanhe seu progresso de leitura em todas as obras do Codex.</p>
+      <h1>Passagens Salvas &amp; Grifos</h1>
+      <p class="work-subtitle">Reúna seus trechos favoritos, grifos da Leitura Integral Bilíngue e acompanhe seu progresso em todas as obras do Codex.</p>
     </header>
 
     ${readingsHtml}
+
+    <section class="highlights-section" aria-label="Meus Grifos na Leitura Integral">
+      <div class="reading-progress-head">
+        <h2>Meus Grifos (Leitura Integral)</h2>
+        <span class="work-card-steph">${highlights.length} ${highlights.length === 1 ? "grifo" : "grifos"}</span>
+      </div>
+      <div class="bookmarks-toolbar">
+        <div class="bookmarks-toolbar-left">
+          ${highlights.length > 0 ? `<button type="button" class="btn btn-primary btn-sm" id="hl-copy-md">Copiar grifos (.md)</button>` : ""}
+          ${highlights.length > 0 ? `<button type="button" class="btn btn-secondary btn-sm" id="hl-download-md">Baixar .md</button>` : ""}
+          <button type="button" class="btn btn-secondary btn-sm" id="hl-export-json">Backup (.json)</button>
+          <label class="btn btn-secondary btn-sm" style="cursor:pointer;">
+            Restaurar (.json)
+            <input type="file" id="hl-import-json" accept=".json,application/json" hidden />
+          </label>
+        </div>
+        ${highlights.length > 0 ? `<button type="button" class="btn btn-ghost btn-sm" id="hl-clear-all">Limpar grifos</button>` : ""}
+      </div>
+      <p id="hl-import-status" class="hl-import-status" hidden role="status"></p>
+      ${
+        highlights.length === 0
+          ? `<div class="state-box" style="margin-bottom:1.5rem;">
+              <strong>Nenhum grifo ainda.</strong>
+              <p>Na aba <em>Texto Integral (Bilíngue)</em> de qualquer obra, selecione qualquer trecho em PT-BR ou no original e clique em uma das 3 cores (Âmbar, Sálvia ou Índigo) na barra flutuante.</p>
+            </div>`
+          : `<div class="bookmarks-grid" style="margin-bottom:1.8rem;">
+              ${highlights
+                .map((h) => {
+                  const deepHash = buildHighlightDeepHash(h);
+                  const colLabel = h.column === "orig" ? "Original" : "PT-BR";
+                  const colorLabel = HIGHLIGHT_COLORS.find((c) => c.id === h.color)?.label || "Âmbar";
+                  return `
+                    <article class="bookmark-card hl-card hl-card-${escapeHtml(h.color)}" data-hl-card-id="${escapeHtml(h.id)}">
+                      <div class="bookmark-card-head">
+                        <div>
+                          <div class="bookmark-card-meta">
+                            <span class="hl-dot-inline hl-swatch-${escapeHtml(h.color)}" title="${escapeHtml(colorLabel)}"></span>
+                            <strong>${escapeHtml(h.workTitle)}</strong>${h.authorName ? ` · ${escapeHtml(h.authorName)}` : ""}
+                            · <span class="work-card-steph">§${h.paraIdx + 1} · ${colLabel}</span>
+                          </div>
+                          <h3><a href="${escapeHtml(deepHash)}">${escapeHtml(h.sectionTitle || h.workTitle)}</a></h3>
+                        </div>
+                        <button type="button" class="btn btn-ghost btn-sm" data-hl-remove="${escapeHtml(h.id)}" aria-label="Remover grifo">Remover</button>
+                      </div>
+                      <blockquote class="bookmark-quote hl-quote-${escapeHtml(h.color)}">${escapeHtml(h.quote)}</blockquote>
+                      ${h.note ? `<p class="hl-card-note"><strong>Nota:</strong> ${escapeHtml(h.note)}</p>` : ""}
+                      <div class="bookmark-card-actions">
+                        <a href="${escapeHtml(deepHash)}" class="btn btn-secondary btn-sm">Ir para o trecho →</a>
+                      </div>
+                    </article>
+                  `;
+                })
+                .join("")}
+            </div>`
+      }
+    </section>
+
+    <div class="reading-progress-head" style="margin-top:0.5rem;">
+      <h2>Passagens Salvas (Bilíngues)</h2>
+      <span class="work-card-steph">${items.length} ${items.length === 1 ? "trecho" : "trechos"}</span>
+    </div>
 
     ${
       items.length > 0
@@ -280,6 +352,90 @@ export function renderBookmarksPage(view, catalog = null) {
           btn.classList.remove("copied");
         }, 1800);
       } catch (_) {}
+    });
+  });
+
+  // Ações da seção Meus Grifos
+  view.querySelector("#hl-copy-md")?.addEventListener("click", async (e) => {
+    const btn = e.currentTarget;
+    try {
+      await navigator.clipboard.writeText(exportHighlightsMarkdown(highlights));
+      const orig = btn.textContent;
+      btn.textContent = "Copiado ✓";
+      setTimeout(() => {
+        btn.textContent = orig;
+      }, 1800);
+    } catch (_) {}
+  });
+
+  view.querySelector("#hl-download-md")?.addEventListener("click", () => {
+    const blob = new Blob([exportHighlightsMarkdown(highlights)], { type: "text/markdown;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "klughub-codex-grifos.md";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  view.querySelector("#hl-export-json")?.addEventListener("click", () => {
+    const blob = new Blob([exportHighlightsBackupJson()], { type: "application/json;charset=utf-8" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = "klughub-codex-grifos-backup.json";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  });
+
+  view.querySelector("#hl-import-json")?.addEventListener("change", async (e) => {
+    const file = e.target.files?.[0];
+    const statusEl = view.querySelector("#hl-import-status");
+    if (!file) return;
+    try {
+      const txt = await file.text();
+      const res = importHighlightsBackupJson(txt);
+      if (!res.ok) {
+        if (statusEl) {
+          statusEl.hidden = false;
+          statusEl.textContent = `Erro ao restaurar: ${res.error}`;
+          statusEl.classList.add("is-error");
+        }
+        return;
+      }
+      renderBookmarksPage(view, catalog);
+      const nextStatus = view.querySelector("#hl-import-status");
+      if (nextStatus) {
+        nextStatus.hidden = false;
+        nextStatus.textContent = `Backup restaurado: ${res.added} ${res.added === 1 ? "novo grifo adicionado" : "novos grifos adicionados"} (${res.total} no total).`;
+        nextStatus.classList.remove("is-error");
+      }
+    } catch (_) {
+      if (statusEl) {
+        statusEl.hidden = false;
+        statusEl.textContent = "Não foi possível ler o arquivo JSON selecionado.";
+        statusEl.classList.add("is-error");
+      }
+    } finally {
+      e.target.value = "";
+    }
+  });
+
+  view.querySelector("#hl-clear-all")?.addEventListener("click", () => {
+    if (window.confirm("Deseja remover todos os grifos salvos deste navegador?")) {
+      clearHighlights();
+      renderBookmarksPage(view, catalog);
+    }
+  });
+
+  view.querySelectorAll("[data-hl-remove]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      removeHighlight(btn.dataset.hlRemove);
+      renderBookmarksPage(view, catalog);
     });
   });
 }

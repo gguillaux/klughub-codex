@@ -1,6 +1,7 @@
 // Compartilhamento de trechos selecionados (deep links, redes sociais, WhatsApp e destaque automático)
 
 import { escapeHtml } from "./markdown.js";
+import { HIGHLIGHT_COLORS, addHighlight } from "./highlights.js";
 
 const READING_SCOPE_SELECTOR = "#app-view .prose, #app-view .pair-card, #app-view .source-reader";
 const MAX_URL_QUOTE_CHARS = 140;
@@ -205,6 +206,13 @@ export function initSelectionShare(getContext) {
   bar.setAttribute("aria-label", "Compartilhar trecho selecionado");
   bar.hidden = true;
   bar.innerHTML = `
+    <div class="selection-hl-group" data-hl-group hidden role="group" aria-label="Grifar trecho selecionado">
+      ${HIGHLIGHT_COLORS.map(
+        (c) =>
+          `<button type="button" class="hl-swatch hl-swatch-${c.id}" data-sel-hl="${c.id}" aria-label="Grifar em ${escapeHtml(c.label)}" title="Grifar em ${escapeHtml(c.label)}"></button>`
+      ).join("")}
+      <span class="selection-share-sep" aria-hidden="true"></span>
+    </div>
     <button type="button" class="selection-share-btn" data-sel-act="modal" title="Abrir opções de compartilhamento">
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
@@ -230,13 +238,17 @@ export function initSelectionShare(getContext) {
 
   const waAnchor = bar.querySelector('[data-sel-act="wa"]');
   const copyBtn = bar.querySelector('[data-sel-act="copy"]');
+  const hlGroup = bar.querySelector("[data-hl-group]");
   let currentPayload = null;
+  let currentHighlight = null;
   let hideTimer = null;
 
   function hideBar() {
     bar.hidden = true;
     bar.classList.remove("below");
     currentPayload = null;
+    currentHighlight = null;
+    if (hlGroup) hlGroup.hidden = true;
   }
 
   function updateFromSelection() {
@@ -285,13 +297,49 @@ export function initSelectionShare(getContext) {
     const ctx = (typeof getContext === "function" ? getContext() : null) || {};
     currentPayload = buildSharePayload({
       quote,
-      author: ctx.author || "Klughub Codex",
+      author: ctx.author || ctx.authorName || "Klughub Codex",
       workTitle: ctx.workTitle || "",
       sectionTitle: ctx.sectionTitle || "",
       baseHash: ctx.baseHash || window.location.hash,
       paraIdx,
     });
     waAnchor.href = currentPayload.whatsappUrl;
+
+    // Detecta seleção dentro de uma única célula grifável da Leitura Integral
+    currentHighlight = null;
+    const startEl = range.startContainer.nodeType === Node.ELEMENT_NODE ? range.startContainer : range.startContainer.parentElement;
+    const endEl = range.endContainer.nodeType === Node.ELEMENT_NODE ? range.endContainer : range.endContainer.parentElement;
+    const startCol = startEl?.closest?.("[data-hl-col]");
+    const endCol = endEl?.closest?.("[data-hl-col]");
+    const readerArt = startCol?.closest?.(".source-reader[data-hl-work][data-hl-sec]");
+    if (startCol && startCol === endCol && readerArt && paraIdx !== null) {
+      try {
+        const preStart = document.createRange();
+        preStart.selectNodeContents(startCol);
+        preStart.setEnd(range.startContainer, range.startOffset);
+        const startOffset = preStart.toString().length;
+        const preEnd = document.createRange();
+        preEnd.selectNodeContents(startCol);
+        preEnd.setEnd(range.endContainer, range.endOffset);
+        const endOffset = preEnd.toString().length;
+        const exactQuote = startCol.textContent.slice(startOffset, endOffset);
+        if (endOffset > startOffset && exactQuote.trim().length >= 3) {
+          currentHighlight = {
+            workSlug: readerArt.dataset.hlWork,
+            workTitle: ctx.workTitle || readerArt.dataset.hlWork,
+            authorName: ctx.authorName || ctx.author || "",
+            sectionId: readerArt.dataset.hlSec,
+            sectionTitle: ctx.sectionTitle || "",
+            paraIdx,
+            column: startCol.dataset.hlCol === "orig" ? "orig" : "pt",
+            start: startOffset,
+            end: endOffset,
+            quote: exactQuote,
+          };
+        }
+      } catch (_) {}
+    }
+    if (hlGroup) hlGroup.hidden = !currentHighlight;
 
     // Medir largura/altura com segurança antes de posicionar
     bar.hidden = false;
@@ -321,6 +369,18 @@ export function initSelectionShare(getContext) {
     if (e.target.closest("button")) {
       e.preventDefault();
     }
+  });
+
+  bar.querySelectorAll("[data-sel-hl]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      if (!currentHighlight) return;
+      const color = btn.dataset.selHl;
+      addHighlight({ ...currentHighlight, color });
+      try {
+        window.getSelection()?.removeAllRanges();
+      } catch (_) {}
+      hideBar();
+    });
   });
 
   bar.querySelector('[data-sel-act="modal"]')?.addEventListener("click", () => {

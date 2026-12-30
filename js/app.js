@@ -18,8 +18,25 @@ import {
   getPhilosopherSortKey,
 } from "./sidebar.js";
 import { renderTrailsPage } from "./trails.js";
-import { initSelectionShare, applySharedQuoteHighlight } from "./share.js";
+import { initSelectionShare, applySharedQuoteHighlight, buildSharePayload, openShareDialog } from "./share.js";
+import { getHighlights, initHighlightPopover, buildHighlightDeepHash } from "./highlights.js";
 import { trackSiteVisit, trackWorkView, trackPhilosopherView, trackDiagramView, observeDiagramAccess, renderStatsPage, isWorkLiked, getWorkLikeCount, likeWork } from "./stats.js";
+
+async function ensureQuizzesLoaded() {
+  if (state.quizzes) return state.quizzes;
+  if (!state.quizzesPromise) {
+    state.quizzesPromise = fetchJson("./data/quizzes.json")
+      .then((data) => {
+        state.quizzes = data || { works: {} };
+        return state.quizzes;
+      })
+      .catch(() => {
+        state.quizzes = { works: {} };
+        return state.quizzes;
+      });
+  }
+  return state.quizzesPromise;
+}
 
 function attachDiagramTracking(rootEl, opts) {
   if (!rootEl) return;
@@ -34,7 +51,8 @@ const SIDEBAR_COLLAPSED_KEY = "klughub-codex-sidebar-collapsed";
 const state = {
   catalog: null,
   glossary: null,
-  quizzes: { works: {} },
+  quizzes: null,
+  quizzesPromise: null,
   trails: { trails: [] },
   mdCache: new Map(),
   articlesBundlePromise: null,
@@ -620,7 +638,7 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
       panel.querySelector("[data-print-study]")?.addEventListener("click", () => window.print());
       mountAllDiagramSlots(panel);
       attachDiagramTracking(panel, { dwellMs: 800, threshold: 0.35 });
-      renderWorkQuiz(panel.querySelector("#work-quiz-mount"), work.slug, state.quizzes);
+      renderWorkQuiz(panel.querySelector("#work-quiz-mount"), work.slug, await ensureQuizzesLoaded());
       renderToc(parsed.toc);
       if (shareTarget && (shareTarget.quote || shareTarget.paraIdx !== null)) {
         applySharedQuoteHighlight(panel, shareTarget);
@@ -934,10 +952,12 @@ async function boot() {
     updatePwaInstallBtn();
   });
 
-  window.addEventListener("codex:bookmarks-changed", (e) => {
+  const updateSavedBadge = () => {
     const badge = document.getElementById("bookmarks-nav-badge");
-    if (badge) badge.textContent = String(e.detail?.count ?? getBookmarks().length);
-  });
+    if (badge) badge.textContent = String(getBookmarks().length + getHighlights().length);
+  };
+  window.addEventListener("codex:bookmarks-changed", updateSavedBadge);
+  window.addEventListener("codex:highlights-changed", updateSavedBadge);
 
   window.addEventListener("codex:progress-changed", (e) => {
     const slug = e.detail?.slug;
@@ -969,19 +989,32 @@ async function boot() {
   bindGlossaryButtons(view);
 
   try {
-    const [catalog, glossary, quizzes, trails] = await Promise.all([
+    const [catalog, glossary, trails] = await Promise.all([
       fetchJson("./data/catalog.json"),
       fetchJson("./data/glossary.json"),
-      fetchJson("./data/quizzes.json").catch(() => ({ works: {} })),
       fetchJson("./data/trails.json").catch(() => ({ trails: [] })),
     ]);
     state.catalog = catalog;
     state.glossary = glossary;
-    state.quizzes = quizzes;
     state.trails = trails;
 
     initSearch({ catalog, glossary, trails });
     trackSiteVisit();
+    initHighlightPopover({
+      onShare: (h) => {
+        const deepHash = buildHighlightDeepHash(h).split("?")[0];
+        openShareDialog(
+          buildSharePayload({
+            quote: h.quote,
+            author: h.authorName || "Klughub Codex",
+            workTitle: h.workTitle || "",
+            sectionTitle: h.sectionTitle || "",
+            baseHash: deepHash,
+            paraIdx: h.paraIdx,
+          })
+        );
+      },
+    });
     initSelectionShare(() => {
       const base = state.activeShareContext || {};
       const readerCtx = state.activeReaderNav?.getShareContext?.();

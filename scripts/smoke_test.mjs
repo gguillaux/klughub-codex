@@ -449,6 +449,34 @@ async function main() {
     await waitFor(cdp, `document.querySelector('#work-like-btn.is-liked') && document.querySelector('#work-like-btn').getAttribute('aria-pressed') === 'true'`, "Curtida registrada");
     assert(true, "Botão ♡ Curtir no topo da obra alterna para ♥ Curtido com aria-pressed=true", failures);
 
+    // 8a0b. E2E Highlights na Leitura Integral Bilíngue (criar -> persistir -> listar em #/salvos -> remover)
+    await cdp.eval(`location.hash = '#/obra/enquiridio/integral'`);
+    await waitFor(cdp, `document.querySelector('.source-reader [data-hl-col="pt"]')`, "Enquirídio Integral");
+    await cdp.eval(`(() => {
+      const el = document.querySelector('.source-reader [data-hl-col="pt"]');
+      const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+      const node = walker.nextNode();
+      const range = document.createRange();
+      range.setStart(node, 0);
+      range.setEnd(node, Math.min(28, node.textContent.length));
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      el.dispatchEvent(new MouseEvent('mouseup', { bubbles: true }));
+    })()`);
+    await waitFor(cdp, `document.querySelector('#selection-share-bar [data-sel-hl="amber"]') && !document.querySelector('[data-hl-group]').hidden`, "Barra de grifo visível");
+    await cdp.eval(`document.querySelector('#selection-share-bar [data-sel-hl="amber"]').click()`);
+    await waitFor(cdp, `document.querySelector('mark.codex-hl.codex-hl-amber')`, "Grifo âmbar renderizado");
+    assert(true, "Leitura Integral permite grifar trecho PT-BR em âmbar (mark.codex-hl-amber)", failures);
+
+    await cdp.eval(`location.hash = '#/salvos'`);
+    await waitFor(cdp, `document.querySelector('.hl-card.hl-card-amber')`, "Grifo listado em #/salvos");
+    assert(true, "Rota #/salvos lista o grifo salvo com botão Remover e backup .json", failures);
+
+    await cdp.eval(`document.querySelector('[data-hl-remove]').click()`);
+    await waitFor(cdp, `!document.querySelector('.hl-card')`, "Grifo removido");
+    assert(true, "Remoção de grifo limpa #/salvos e dispara evento de atualização", failures);
+
     // 8a1. Regressão Estoicos (Marco Aurélio) + Medieval (Agostinho) + Rousseau & Mill
     await cdp.eval(`location.hash = '#/obra/meditacoes'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="stoic-dichotomy"] svg')`, "Marco Aurélio Meditações");

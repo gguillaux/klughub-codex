@@ -3,6 +3,7 @@
 import { escapeHtml } from "./markdown.js";
 import { getBestWorkProgress } from "./reading-progress.js";
 import { getBookmarks } from "./bookmarks.js";
+import { getHighlights } from "./highlights.js";
 import { DIAGRAM_CATALOG } from "./visuals/index.js";
 
 const TREE_STORAGE_KEY = "klughub-codex-sidebar-tree";
@@ -350,7 +351,7 @@ export function renderSidebar(route, state, { onInstallClick } = {}) {
         <li><a href="#/trilhas" class="nav-link${route.name === "trails" ? " active" : ""}"><span class="nav-link-inner">Trilhas de Estudo</span><span class="nav-badge">${state.trails?.trails?.length || 6}</span></a></li>
         <li><a href="#/diagramas" class="nav-link${route.name === "diagrams" ? " active" : ""}"><span class="nav-link-inner">Laboratório de Diagramas</span><span class="nav-badge">${DIAGRAM_CATALOG.length}</span></a></li>
         <li><a href="#/glossario" class="nav-link${route.name === "glossary" ? " active" : ""}"><span class="nav-link-inner">Glossário Filosófico</span><span class="nav-badge">${state.glossary.terms.length}</span></a></li>
-        <li><a href="#/salvos" class="nav-link${route.name === "bookmarks" ? " active" : ""}"><span class="nav-link-inner">Passagens Salvas</span><span class="nav-badge" id="bookmarks-nav-badge">${getBookmarks().length}</span></a></li>
+        <li><a href="#/salvos" class="nav-link${route.name === "bookmarks" ? " active" : ""}"><span class="nav-link-inner">Passagens Salvas</span><span class="nav-badge" id="bookmarks-nav-badge">${getBookmarks().length + getHighlights().length}</span></a></li>
         <li><a href="#/estatisticas" class="nav-link${route.name === "stats" ? " active" : ""}"><span class="nav-link-inner">Estatísticas</span></a></li>
         <li><a href="#/sobre" class="nav-link${route.name === "about" ? " active" : ""}"><span class="nav-link-inner">Sobre o Klughub Codex</span></a></li>
       </ul>
