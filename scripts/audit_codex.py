@@ -307,8 +307,12 @@ def main() -> int:
             if miss:
                 q_issues.append(f"Bilíngue {w['slug']}: metadados ausentes {miss}")
 
-    # Raw HTML tags check in sources and translations
+    # Raw HTML tags + external scraper/ad/wiki leaks check in sources and translations
     html_tag_re = re.compile(r"</?(?:i|b|em|strong|sup|sub|p|br|span|div)(?:\s*/?>|\s+[a-z][a-z0-9-]*=)", re.I)
+    src_leak_re = re.compile(
+        r"END OF (?:THE|THIS) PROJECT GUTENBERG|Project Gutenberg trademark|use this eBook for nearly any purpose|Seiten,\s*\d+[.,]\d+\s*Euro|==+\s*[^=]+?\s*==+",
+        re.I,
+    )
     for folder in ("sources", "translations"):
         for fp in sorted((ROOT / "data" / folder).glob("*.json")):
             fd = json.loads(fp.read_text(encoding="utf-8"))
@@ -317,6 +321,10 @@ def main() -> int:
                     m = html_tag_re.search(para)
                     if m:
                         q_issues.append(f"HTML cru '{m.group(0)}' em data/{folder}/{fp.name} ({sec['id']}[{pi}])")
+                    if folder == "sources":
+                        ml = src_leak_re.search(para)
+                        if ml:
+                            q_issues.append(f"Ruído de fonte '{ml.group(0)}' em data/sources/{fp.name} ({sec['id']}[{pi}])")
 
     # SVG url(#id) integrity check in js/visuals/*.js
     for vp in sorted((ROOT / "js" / "visuals").glob("*.js")):

@@ -1,7 +1,7 @@
 // Service Worker leve com cache LRU para livros grandes (compatível com subpaths do GitHub Pages)
 
-const CORE_CACHE = "klughub-codex-core-v53";
-const DATA_CACHE = "klughub-codex-data-v53";
+const CORE_CACHE = "klughub-codex-core-v54";
+const DATA_CACHE = "klughub-codex-data-v54";
 const MAX_DATA_ENTRIES = 16;
 
 const CORE_ASSETS = [
@@ -40,6 +40,15 @@ const CORE_ASSETS = [
 
 function isHeavyDataPath(pathname) {
   return pathname.includes("/data/sources/") || pathname.includes("/data/translations/");
+}
+
+function isCacheFirstAsset(pathname) {
+  return (
+    isHeavyDataPath(pathname) ||
+    pathname.includes("/assets/portraits/") ||
+    pathname.includes("/js/visuals/") ||
+    pathname.includes("/assets/icon")
+  );
 }
 
 async function putDataWithLru(req, res) {
@@ -83,17 +92,34 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
 
   const heavy = isHeavyDataPath(url.pathname);
+  const cacheFirst = isCacheFirstAsset(url.pathname);
+
+  if (cacheFirst) {
+    event.respondWith(
+      caches.match(req).then((cached) => {
+        if (cached) return cached;
+        return fetch(req).then((res) => {
+          if (res && res.ok && res.type === "basic") {
+            const clone = res.clone();
+            if (heavy) {
+              putDataWithLru(req, clone);
+            } else {
+              caches.open(CORE_CACHE).then((cache) => cache.put(req, clone)).catch(() => {});
+            }
+          }
+          return res;
+        });
+      })
+    );
+    return;
+  }
 
   event.respondWith(
     fetch(req, { cache: "no-cache" })
       .then((res) => {
         if (res && res.ok && res.type === "basic") {
           const clone = res.clone();
-          if (heavy) {
-            putDataWithLru(req, clone);
-          } else {
-            caches.open(CORE_CACHE).then((cache) => cache.put(req, clone)).catch(() => {});
-          }
+          caches.open(CORE_CACHE).then((cache) => cache.put(req, clone)).catch(() => {});
         }
         return res;
       })

@@ -50,8 +50,6 @@ export const DIAGRAM_LOADERS = {
     import("./weber-domination-ethics.js").then((m) => m.mountWeberDominationEthicsDiagram),
 };
 
-export const DIAGRAM_MOUNTERS = DIAGRAM_LOADERS;
-
 const mounterCache = new Map();
 
 export const DIAGRAM_CATALOG = [

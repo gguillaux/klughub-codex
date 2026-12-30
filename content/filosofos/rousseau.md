@@ -7,6 +7,12 @@ Nascido em Genebra (1712–1778), **Jean-Jacques Rousseau** fecha o grande triâ
 > [!CONCEITO] Rousseau no Klughub Codex
 > Esta coleção reúne **2 clássicos completos em francês original** (*Wikisource FR*): **Do Contrato Social** (1762) e **Discurso sobre a Origem da Desigualdade** (1755), com tradução integral bilíngue PT-BR e o diagrama interativo **Vontade Geral × Vontade de Todos**.
 
+## Conexões no Klughub Codex
+
+- **Com Thomas Hobbes e John Locke:** reformula o pacto social ao recusar tanto a submissão absoluta ao soberano hobbesiano quanto a naturalização lockeana da propriedade ilimitada.
+- **Com Immanuel Kant:** a ideia de que a liberdade moral consiste na obediência à lei que damos a nós mesmos inspira diretamente a autonomia kantiana.
+- **Com Adam Smith:** Smith leu atentamente o *Segundo Discurso* e respondeu ao diagnóstico rousseauniano da vaidade e da dependência comercial com sua própria teoria do espectador imparcial.
+
 ## Obras publicadas no Codex
 
 1. **Do Contrato Social** (*Du contrat social*, 1762) — soberania popular, **[[vontade-geral|vontade geral]]** e liberdade civil.

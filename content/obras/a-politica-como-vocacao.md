@@ -10,5 +10,9 @@ Conferência irmã de *A Ciência como Vocação*, proferida em Munique em janei
 
 :::diagram weber-domination-ethics :::
 
+## Como Ler Hoje
+
+Ao comparar o político ocasional, o funcionário burocrático e o líder com vocação própria, Weber ajuda a identificar dois riscos opostos da vida democrática contemporânea: o **moralismo irresponsável**, que ignora os efeitos reais de suas decisões, e o **cinismo técnico**, que trata o poder como mero jogo vazio sem causa nem horizonte ético.
+
 > [!NOTA] Três Qualidades do Político
 > Paixão (dedicação a uma causa), senso de responsabilidade e senso de proporção — o equilíbrio capaz de impedir tanto a vaidade estéril quanto o cinismo burocrático.

@@ -274,6 +274,111 @@
           "why": "Como Montaigne assimila e humaniza a tradição estoica no Renascimento."
         }
       ]
+    },
+    {
+      "id": "antiguidade-tardia-e-medieval",
+      "title": "De Roma à Síntese Medieval",
+      "subtitle": "Átomos, dever cívico, autodisciplina estoica e encontro entre fé e razão",
+      "level": "Intermediário",
+      "accent": "#3b5f82",
+      "description": "Acompanhe como a filosofia atravessou a República e o Império Romano até os grandes sistemas cristãos de Agostinho e Tomás de Aquino.",
+      "steps": [
+        {
+          "slug": "sobre-a-natureza-das-coisas",
+          "suggestedTab": "leitura",
+          "why": "O poema epicurista de Lucrécio: átomos, clinamen e serenidade diante da morte."
+        },
+        {
+          "slug": "dos-deveres",
+          "suggestedTab": "leitura",
+          "why": "A ética cívica romana de Cícero e a unidade entre o honesto e o útil."
+        },
+        {
+          "slug": "meditacoes",
+          "suggestedTab": "integral",
+          "why": "O diário íntimo do imperador estoico sobre finitude, razão e dever."
+        },
+        {
+          "slug": "confissoes",
+          "suggestedTab": "integral",
+          "why": "Interioridade, memória e o enigma do tempo em Santo Agostinho."
+        },
+        {
+          "slug": "o-ente-e-a-essencia",
+          "suggestedTab": "integral",
+          "why": "A síntese tomista entre essência e existência em diálogo com Aristóteles."
+        }
+      ]
+    },
+    {
+      "id": "etica-civica-e-economia-moral",
+      "title": "Ética Cívica, Simpatia e Economia Moral",
+      "subtitle": "Da amizade virtuosa à ordem espontânea e à ética do trabalho moderno",
+      "level": "Intermediário",
+      "accent": "#2d6a6a",
+      "description": "Um percurso que desconstrói o mito do homo economicus puro, ligando sentimentos morais, confiança institucional e a racionalização moderna.",
+      "steps": [
+        {
+          "slug": "sobre-a-amizade",
+          "suggestedTab": "leitura",
+          "why": "Por que a verdadeira comunidade exige benevolência e retidão, não cálculo imediato."
+        },
+        {
+          "slug": "tratado-natureza-humana",
+          "suggestedTab": "estudo",
+          "why": "Hume fundamenta a moral nos sentimentos e no hábito social antes de Adam Smith."
+        },
+        {
+          "slug": "teoria-dos-sentimentos-morais",
+          "suggestedTab": "leitura",
+          "why": "A simpatia e o espectador imparcial como freios interiores do amor-próprio."
+        },
+        {
+          "slug": "a-riqueza-das-nacoes",
+          "suggestedTab": "leitura",
+          "why": "Divisão do trabalho, coordenação de preços e deveres essenciais do Estado."
+        },
+        {
+          "slug": "a-etica-protestante",
+          "suggestedTab": "leitura",
+          "why": "Max Weber investiga como a vocação secular moldou o espírito do capitalismo."
+        }
+      ]
+    },
+    {
+      "id": "ciencia-metodo-e-modernidade",
+      "title": "Ciência, Interpretação e Modernidade",
+      "subtitle": "Convenções científicas, hermenêutica e os dilemas da ação intelectual e política",
+      "level": "Avançado",
+      "accent": "#483c6b",
+      "description": "Como compreender a ciência moderna sem ingenuidade positivista nem relativismo — da religião e hermenêutica em Schleiermacher à vocação em Weber.",
+      "steps": [
+        {
+          "slug": "sobre-a-religiao",
+          "suggestedTab": "integral",
+          "why": "Schleiermacher defende a experiência intuitiva e a pluralidade da interpretação."
+        },
+        {
+          "slug": "a-ciencia-e-a-hipotese",
+          "suggestedTab": "leitura",
+          "why": "O convencionalismo de Poincaré diante das geometrias não-euclidianas."
+        },
+        {
+          "slug": "ciencia-e-metodo",
+          "suggestedTab": "leitura",
+          "why": "Invenção matemática, escolha dos fatos e o acaso como sensibilidade inicial."
+        },
+        {
+          "slug": "a-ciencia-como-vocacao",
+          "suggestedTab": "leitura",
+          "why": "Desencantamento do mundo e honestidade intelectual na universidade moderna."
+        },
+        {
+          "slug": "a-politica-como-vocacao",
+          "suggestedTab": "leitura",
+          "why": "Tipos de dominação e o equilíbrio entre convicção e responsabilidade."
+        }
+      ]
     }
   ]
 }

@@ -122,38 +122,35 @@ export function initSearch({ catalog, glossary, trails }) {
   function ensureBilingualCorpus() {
     if (bilingualLoaded || bilingualPromise) return bilingualPromise;
     statusEl.textContent = "Indexando traduções bilíngues em PT-BR…";
-    bilingualPromise = Promise.allSettled(
-      catalog.works.map(async (w) => {
-        const res = await fetch(resolveAppUrl(w.bilingualPath));
-        if (!res.ok) return null;
-        return { work: w, data: await res.json() };
+    bilingualPromise = fetch(resolveAppUrl("./data/bilingual-index.json"))
+      .then((res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
       })
-    ).then((results) => {
-      let pairCount = 0;
-      for (const r of results) {
-        if (r.status !== "fulfilled" || !r.value) continue;
-        const { work: w, data } = r.value;
-        for (const sec of data.sections || []) {
-          for (const pair of sec.pairs || []) {
-            if (!pair.pt) continue;
-            index.push({
-              kind: "Trecho PT-BR",
-              title: `${sec.title} (${w.title})`,
-              stephanus: pair.stephanus || sec.stephanus || "",
-              rawText: pair.pt,
-              tokens: normalize(`${pair.pt} ${pair.note || ""} ${sec.title} ${w.title} ${w.authorName || ""}`),
-              action: () => navigate(`#/obra/${w.slug}/leitura/${encodeURIComponent(sec.id)}`),
-            });
-            pairCount++;
-          }
+      .then((bundle) => {
+        let pairCount = 0;
+        for (const e of bundle.entries || []) {
+          if (!e.pt) continue;
+          index.push({
+            kind: "Trecho PT-BR",
+            title: `${e.st} (${e.t})`,
+            stephanus: e.p || "",
+            rawText: e.pt,
+            tokens: normalize(`${e.pt} ${e.n || ""} ${e.st} ${e.t} ${e.a || ""}`),
+            action: () => navigate(`#/obra/${e.w}/leitura/${encodeURIComponent(e.s)}`),
+          });
+          pairCount++;
         }
-      }
-      bilingualLoaded = true;
-      statusEl.textContent = `↑↓ navegar · Enter abrir · Esc fechar · ${pairCount} trechos PT-BR indexados`;
-      if (dialog.open && input.value.trim().length > 0) {
-        renderResults(input.value);
-      }
-    });
+        bilingualLoaded = true;
+        statusEl.textContent = `↑↓ navegar · Enter abrir · Esc fechar · ${pairCount} trechos PT-BR indexados`;
+        if (dialog.open && input.value.trim().length > 0) {
+          renderResults(input.value);
+        }
+      })
+      .catch(() => {
+        bilingualPromise = null;
+        statusEl.textContent = "↑↓ navegar · Enter abrir · Esc fechar";
+      });
     return bilingualPromise;
   }
 

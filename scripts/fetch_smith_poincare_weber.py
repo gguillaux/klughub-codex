@@ -104,6 +104,11 @@ def ws_paras(html_str: str) -> list[str]:
     out = []
     for m in re.finditer(r"<p[^>]*>(.*?)</p>", html_str, flags=re.S | re.I):
         t = clean_html(m.group(1))
+        # Remove MediaWiki heading markers ("== Le cantorisme. ==")
+        if re.fullmatch(r"==+\s*[^=]+?\s*==+", t):
+            continue
+        t = re.sub(r"^==+\s*([^=]+?)\s*==+\s*", r"\1 — ", t)
+        t = t.replace("c onsidérations", "considérations")
         if len(t) < 20:
             continue
         if "wikisource" in t.lower():
@@ -147,10 +152,10 @@ def split_long(p: str, max_chars: int = 1800) -> list[str]:
 
 def strip_gutenberg(txt: str) -> str:
     txt = txt.replace("\r\n", "\n").replace("\r", "\n").replace("\ufffd", "")
-    m1 = re.search(r"\*\*\*\s*START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*?\*\*\*", txt, flags=re.I)
-    m2 = re.search(r"\*\*\*\s*END OF (?:THE|THIS) PROJECT GUTENBERG EBOOK.*?\*\*\*", txt, flags=re.I)
+    m1 = re.search(r"^\s*\*\*\*\s*START OF (?:THE|THIS) PROJECT GUTENBERG EBOOK[^\n]*\*\*\*", txt, flags=re.I | re.M)
     if m1:
         txt = txt[m1.end():]
+    m2 = re.search(r"^\s*\*\*\*\s*END OF (?:THE|THIS) PROJECT GUTENBERG EBOOK", txt, flags=re.I | re.M)
     if m2:
         txt = txt[:m2.start()]
     return txt.strip()
@@ -236,17 +241,26 @@ def write_source(slug: str, title_pt: str, title_orig: str, lang: str, translato
 def build_moral_sentiments():
     url = "https://www.gutenberg.org/cache/epub/67363/pg67363.txt"
     txt = strip_gutenberg(fetch_text(url, "pg67363_tms.txt"))
-    # Skip frontmatter TOC: find second occurrence of "PART I." (body start)
+    # Skip frontmatter & TOC: find the real body start right before "How selfish soever man may be supposed"
+    body_idx = txt.find("How selfish soever man may be supposed")
+    if body_idx > 0:
+        # Step back to include "PART I." heading cleanly if nearby
+        p1_idx = txt.rfind("PART I.", 0, body_idx)
+        txt = txt[p1_idx if p1_idx >= 0 and body_idx - p1_idx < 400 else body_idx:]
     matches = list(re.finditer(r"^\s*PART\s+(I|II|III|IV|V|VI|VII)\.\s*$", txt, flags=re.M))
     if len(matches) < 7:
         matches = list(re.finditer(r"^\s*PART\s+(I|II|III|IV|V|VI|VII)\b", txt, flags=re.M))
-    # Keep only the final occurrence of each PART I..VII in document order
-    last_by_roman = {}
-    for m in matches:
-        roman = m.group(1)
-        last_by_roman[roman] = m.start()
+    # Keep first strictly increasing occurrence of each PART I..VII in body
+    starts_by_roman = {}
+    cursor = 0
     romans = ["I", "II", "III", "IV", "V", "VI", "VII"]
-    starts = [last_by_roman[r] for r in romans if r in last_by_roman]
+    for r in romans:
+        for m in matches:
+            if m.group(1) == r and m.start() >= cursor:
+                starts_by_roman[r] = m.start()
+                cursor = m.start() + 10
+                break
+    starts = [starts_by_roman[r] for r in romans if r in starts_by_roman]
     meta = [
         ("parte-1", "Parte I — Da Propriedade da Ação e da Simpatia", "Part I — Of the Propriety of Action"),
         ("parte-2", "Parte II — Do Mérito e do Demérito", "Part II — Of Merit and Demerit"),
@@ -261,7 +275,6 @@ def build_moral_sentiments():
         for i, (sid, tpt, torig) in enumerate(meta):
             s_pos = starts[i]
             e_pos = starts[i + 1] if i + 1 < len(starts) else len(txt)
-            # Strip trailing "APPENDIX" or footnote block only if at very end
             ps = clean_pg_block(txt[s_pos:e_pos])
             sections.append({"id": sid, "title": tpt, "originalTitle": torig, "paragraphs": ps})
     else:
@@ -577,16 +590,33 @@ class ZenoExtractor(HTMLParser):
 
 def zeno_paras(url: str, cache_name: str) -> list[str]:
     html_str = fetch_text(url, cache_name)
-    # Remove footnote div blocks before parsing
+    # Cut strictly before Zeno.org footer & promo ads ("200 Seiten, 9.80 Euro")
+    for marker in ('<div class="zenoCOFooter">', '<div class="zenoLSInnerProduct', '<div class="zenoCOFoot'):
+        if marker in html_str:
+            html_str = html_str.split(marker, 1)[0]
+    # Remove footnote div blocks and inline Zeno footnote paragraphs (<a ...#N123 class="zenoTXLinkInt">123</a>)
     html_str = re.sub(r'<div[^>]*class="[^"]*zenoTXFn[^"]*"[^>]*>.*?</div>', " ", html_str, flags=re.S | re.I)
+    html_str = re.sub(
+        r'<p[^>]*>\s*<a[^>]*href="[^"]*#N\d+"[^>]*class="zenoTXLinkInt"[^>]*>\d+</a>.*?</p>',
+        " ",
+        html_str,
+        flags=re.S | re.I,
+    )
+    html_str = re.sub(
+        r'<p[^>]*>\s*<a[^>]*name="F\d+"[^>]*>.*?</a>.*?</p>',
+        " ",
+        html_str,
+        flags=re.S | re.I,
+    )
     ex = ZenoExtractor()
     ex.feed(html_str)
     ex._flush()
-    # Filter trailing editorial signature / Zeno breadcrumbs
     out = []
     for p in ex.paragraphs:
         if re.match(r"^(Fußnoten|Anmerkungen)\s*$", p, flags=re.I):
             break
+        if re.search(r"Seiten,\s*\d+[.,]\d+\s*Euro", p, flags=re.I):
+            continue
         if "zeno.org" in p.lower() or "lizenz:" in p.lower():
             continue
         out.append(p)
