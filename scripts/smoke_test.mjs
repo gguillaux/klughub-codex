@@ -365,7 +365,7 @@ async function main() {
 
     // 3. Perfil Galileu
     await cdp.eval(`location.hash = '#/filosofo/galileu'`);
-    await waitFor(cdp, `document.querySelector('#app-view').innerText.includes('O Ensaiador')`, "Perfil Galileu");
+    await waitFor(cdp, `document.querySelector('.profile-works-section') && document.querySelector('#app-view').innerText.includes('O Mensageiro das Estrelas')`, "Perfil Galileu");
     const galText = await cdp.eval(`document.querySelector('#app-view').innerText`);
     assert(galText.includes("O Mensageiro das Estrelas") && galText.includes("Diálogo sobre os Dois Máximos Sistemas") && galText.includes("O Ensaiador") && galText.includes("Duas Novas Ciências"), "Perfil de Galileu lista as 4 obras ativas", failures);
 
@@ -429,14 +429,26 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 7`, "7 trilhas");
     assert(true, "Rota #/trilhas renderiza as 7 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 36 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 37 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 36`, "36 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 37`, "37 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 36 && diagStats.svgs === 36, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 37 && diagStats.svgs === 37, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+
+    // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
+    await cdp.eval(`location.hash = '#/filosofo/platao'`);
+    await waitFor(cdp, `document.querySelector('.philosopher-hero-plate img')`, "Retrato Art Nouveau Platão");
+    const platImgOk = await cdp.eval(`(() => { const i = document.querySelector('.philosopher-hero-plate img'); return Boolean(i && i.complete && i.naturalWidth > 0); })()`);
+    assert(platImgOk, "Visão Geral de Platão carrega retrato Art Nouveau 3:4 (naturalWidth > 0)", failures);
+
+    await cdp.eval(`location.hash = '#/obra/enquiridio'`);
+    await waitFor(cdp, `document.querySelector('#work-like-btn')`, "Botão curtir");
+    await cdp.eval(`document.querySelector('#work-like-btn').click()`);
+    await waitFor(cdp, `document.querySelector('#work-like-btn.is-liked') && document.querySelector('#work-like-btn').getAttribute('aria-pressed') === 'true'`, "Curtida registrada");
+    assert(true, "Botão ♡ Curtir no topo da obra alterna para ♥ Curtido com aria-pressed=true", failures);
 
     // 8a1. Regressão Estoicos (Marco Aurélio) + Medieval (Agostinho) + Rousseau & Mill
     await cdp.eval(`location.hash = '#/obra/meditacoes'`);
@@ -457,8 +469,8 @@ async function main() {
 
     // 8a1b. Regressão Lote D (Aristóteles Poética integral + Galileu Duas Novas Ciências)
     await cdp.eval(`location.hash = '#/obra/poetica'`);
-    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="golden-mean"] svg')`, "Aristóteles Poética");
-    assert(true, "Aristóteles (Poética) renderiza artigo .prose e diagrama SVG golden-mean", failures);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="aristotle-metaphysics-poetics"] svg')`, "Aristóteles Poética");
+    assert(true, "Aristóteles (Poética) renderiza artigo .prose e diagrama SVG aristotle-metaphysics-poetics", failures);
 
     await cdp.eval(`location.hash = '#/obra/poetica/integral'`);
     await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .source-para-bilingual').length > 0`, "Poética Integral");

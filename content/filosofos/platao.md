@@ -34,10 +34,10 @@ A alma humana não é um bloco monolítico, mas um campo de tensão entre três 
 ### 3. Saber como Recordação e Ascensão
 Aprender não é apenas acumular dados externos (crítica presente no mito do [[pharmakon|phármakon]] no *Fedro*), mas despertar a [[anamnesis|anámnese]] e converter o olhar das sombras em direção à [[aletheia|alétheia]] — o desvelamento da verdade.
 
-## A Ponte com Nietzsche (Próximo Capítulo do Codex)
+## A Ponte com Nietzsche
 
 > [!KLUGHUB] Conexão com o Canal @klughub
-> No canal **Klughub**, você já encontra análises dedicadas a **Friedrich Nietzsche** (*Assim Falou Zaratustra* e *O Nascimento da Tragédia*). Estudar Platão é a melhor preparação para entender Nietzsche: o filósofo alemão atacou ferozmente a ideia de um "mundo verdadeiro" além da vida terrena, diagnosticando no platonismo e no socratismo o ponto de virada que, segundo ele, enfraqueceu o espírito trágico grego.
+> No canal **Klughub**, você já encontra análises dedicadas a **Friedrich Nietzsche** (*Assim Falou Zaratustra* e *O Nascimento da Tragédia*), ambos também publicados aqui no Codex. Estudar Platão é a melhor preparação para entender Nietzsche: o filósofo alemão atacou ferozmente a ideia de um "mundo verdadeiro" além da vida terrena, diagnosticando no platonismo e no socratismo o ponto de virada que, segundo ele, enfraqueceu o espírito trágico grego.
 
 ## Ordem de Leitura Sugerida no Codex
 

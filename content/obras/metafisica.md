@@ -9,7 +9,7 @@ Reunida em **14 livros** (*Α, α, Β, Γ, Δ, Ε, Ζ, Η, Θ, Ι, Κ, Λ, Μ, �
 - **Livros Ζ–Θ — [[substancia-ousia|Substância (Ousía)]], Ato e Potência:** investiga o que permanece sob as mudanças acidentais — a substância concreta composta de matéria (*hýlē*) e forma (*morphé*). No Livro Θ, a dupla *potência (dýnamis)* e *ato (enérgeia)* explica tanto o devir biológico quanto a realização da excelência humana.
 - **Livro Λ — O [[motor-imovel|Primeiro Motor Imóvel]]:** argumenta que o movimento eterno dos céus exige um primeiro princípio imutável, eterno e em ato puro — pensamento que pensa a si mesmo e move o universo inteiro *"como objeto amado"*.
 
-:::diagram golden-mean :::
+:::diagram aristotle-metaphysics-poetics :::
 
 > [!CONCEITO] Ponte para o Medievo e a Modernidade
 > O par *ato e potência* e o *Motor Imóvel* do Livro Λ moldam diretamente a escolástica de **Tomás de Aquino** (*O Ente e a Essência*) — e a crítica moderna a essa tradição abre caminho para **Descartes**, **Spinoza** e **Kant**.

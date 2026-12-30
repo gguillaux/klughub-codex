@@ -39,7 +39,8 @@
       ],
       "historicalPeriod": "Filosofia Antiga",
       "periodOrder": 1,
-      "birthYear": -428
+      "birthYear": -428,
+      "portraitPath": "./assets/portraits/platao.webp"
     },
     {
       "slug": "nietzsche",
@@ -67,7 +68,8 @@
       ],
       "historicalPeriod": "Filosofia Contemporânea",
       "periodOrder": 5,
-      "birthYear": 1844
+      "birthYear": 1844,
+      "portraitPath": "./assets/portraits/nietzsche.webp"
     },
     {
       "slug": "bergson",
@@ -424,7 +426,8 @@
       ],
       "historicalPeriod": "Renascimento",
       "periodOrder": 3,
-      "birthYear": 1564
+      "birthYear": 1564,
+      "portraitPath": "./assets/portraits/galileu.webp"
     },
     {
       "slug": "kant",
@@ -590,7 +593,8 @@
       "themes": [
         "Metafísica & Mente",
         "Ética & Sabedoria"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/agostinho.webp"
     },
     {
       "slug": "tomas-de-aquino",
@@ -4998,7 +5002,7 @@
         "catarse-aristotelica"
       ],
       "diagrams": [
-        "golden-mean"
+        "aristotle-metaphysics-poetics"
       ],
       "contentPath": "./content/obras/poetica.md",
       "bilingualPath": "./data/bilingual/poetica.json",
@@ -5022,7 +5026,7 @@
       ],
       "sourceBadge": "Perseus (GRC)",
       "wordCountEn": 10238,
-      "accent": "#9a6c3a",
+      "accent": "#8c4a52",
       "authorName": "Aristóteles",
       "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml",
       "originalTextLabel": "Original em grego (R. Kassel / Perseus)",
@@ -5161,7 +5165,7 @@
         "motor-imovel"
       ],
       "diagrams": [
-        "golden-mean"
+        "aristotle-metaphysics-poetics"
       ],
       "contentPath": "./content/obras/metafisica.md",
       "bilingualPath": "./data/bilingual/metafisica.json",
@@ -5185,7 +5189,7 @@
       ],
       "sourceBadge": "Perseus (GRC)",
       "wordCountEn": 78653,
-      "accent": "#9a6c3a",
+      "accent": "#5b6d3b",
       "authorName": "Aristóteles",
       "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml",
       "originalTextLabel": "Original em grego (W. D. Ross / Perseus)",

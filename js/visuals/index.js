@@ -1,4 +1,4 @@
-// Registro unificado das 36 ilustrações interativas em JavaScript/SVG
+// Registro unificado das 37 ilustrações interativas em JavaScript/SVG
 // (Platão, Aristóteles, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel, Galileu, Estoicos, Medievais, Rousseau & Mill)
 
 import { mountTrialDiagram } from "./trial.js";
@@ -17,6 +17,7 @@ import { mountHermeneuticCircleDiagram } from "./hermeneutic-circle.js";
 import { mountSchleiermacherIntuitionDiagram } from "./schleiermacher-intuition.js";
 import { mountErklarenVerstehenDiagram } from "./erklaren-verstehen.js";
 import { mountAristotleGoldenMeanDiagram } from "./aristotle-golden-mean.js";
+import { mountAristotleMetaphysicsPoeticsDiagram } from "./aristotle-metaphysics-poetics.js";
 import { mountSpinozaSubstanceDiagram } from "./spinoza-substance.js";
 import { mountSchopenhauerWillDiagram } from "./schopenhauer-will.js";
 import { mountMontaigneBalanceDiagram } from "./montaigne-balance.js";
@@ -55,6 +56,7 @@ export const DIAGRAM_MOUNTERS = {
   "intuition-feeling": mountSchleiermacherIntuitionDiagram,
   "erklaren-verstehen": mountErklarenVerstehenDiagram,
   "golden-mean": mountAristotleGoldenMeanDiagram,
+  "aristotle-metaphysics-poetics": mountAristotleMetaphysicsPoeticsDiagram,
   "spinoza-substance": mountSpinozaSubstanceDiagram,
   "schopenhauer-will": mountSchopenhauerWillDiagram,
   "montaigne-balance": mountMontaigneBalanceDiagram,
@@ -189,6 +191,13 @@ export const DIAGRAM_CATALOG = [
     workSlug: "etica-a-nicomaco",
     workTitle: "Aristóteles · Ética & Política",
     description: "Simulador da justa medida entre falta e excesso e tabela comparativa dos regimes retos e desviados.",
+  },
+  {
+    id: "aristotle-metaphysics-poetics",
+    title: "As 4 Causas, Motor Imóvel & Arco Trágico",
+    workSlug: "metafisica",
+    workTitle: "Aristóteles · Metafísica & Poética",
+    description: "Causas material, formal, eficiente e final até o Motor Imóvel (Livro Λ) e arco dramático da tragédia (Mímese → Catarse).",
   },
   {
     id: "spinoza-substance",

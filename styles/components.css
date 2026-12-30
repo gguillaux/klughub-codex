@@ -3484,3 +3484,187 @@ mark.shared-quote-highlight {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+
+/* Botão de curtida no cabeçalho da obra */
+.work-like-btn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.28rem 0.72rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-subtle);
+  color: var(--text-secondary);
+  font-family: var(--font-sans);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 140ms ease, background 140ms ease, color 140ms ease, transform 140ms ease;
+}
+
+.work-like-btn:hover:not(.is-liked) {
+  border-color: var(--gold, #c9973e);
+  color: var(--text);
+  background: var(--bg-elevated);
+}
+
+.work-like-btn.is-liked {
+  border-color: color-mix(in srgb, var(--gold, #c9973e) 65%, transparent);
+  background: color-mix(in srgb, var(--gold, #c9973e) 16%, var(--bg-elevated));
+  color: var(--text);
+  cursor: default;
+}
+
+.work-like-btn .work-like-icon {
+  font-size: 0.9rem;
+  line-height: 1;
+  color: var(--gold, #c9973e);
+}
+
+.work-like-btn .work-like-count {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  padding-left: 0.28rem;
+  border-left: 1px solid var(--border);
+  color: var(--text);
+}
+
+@keyframes likePop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.work-like-btn.just-liked {
+  animation: likePop 320ms ease;
+}
+
+/* Ex-libris Art Nouveau na Visão Geral do filósofo */
+.philosopher-hero-plate {
+  display: grid;
+  grid-template-columns: 224px minmax(0, 1fr);
+  gap: 1.65rem;
+  align-items: center;
+  padding: 1.35rem;
+  margin: 0.5rem 0 1.85rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md, 14px);
+  background: var(--bg-elevated);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
+}
+
+.philosopher-portrait-frame {
+  margin: 0;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--gold, #c9973e) 42%, var(--border));
+  background: #f5efe0;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+}
+
+.philosopher-portrait-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+[data-theme="dark"] .philosopher-portrait-frame img {
+  filter: brightness(0.88) contrast(1.05);
+}
+
+[data-theme="sepia"] .philosopher-portrait-frame img {
+  filter: sepia(0.08) contrast(1.02);
+}
+
+.philosopher-hero-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  min-width: 0;
+}
+
+.philosopher-hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+}
+
+.philosopher-hero-copy h1 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.philosopher-hero-meta {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.philosopher-hero-summary {
+  margin: 0;
+  font-size: 0.98rem;
+  line-height: 1.62;
+  color: var(--text-secondary);
+}
+
+.philosopher-hero-quote {
+  margin: 0.35rem 0 0;
+  padding: 0.6rem 0 0.6rem 0.95rem;
+  border-left: 3px solid var(--accent);
+}
+
+.philosopher-hero-quote p {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1rem;
+  line-height: 1.48;
+  color: var(--text);
+}
+
+.philosopher-hero-quote cite {
+  font-style: normal;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* Evita H1 duplicado quando o herói Art Nouveau já exibe o nome do filósofo */
+.prose.prose-has-hero > h1:first-child {
+  display: none;
+}
+
+@media (max-width: 720px) {
+  .philosopher-hero-plate {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    padding: 1.1rem;
+    gap: 1.1rem;
+  }
+
+  .philosopher-portrait-frame {
+    max-width: 220px;
+    width: 100%;
+  }
+
+  .philosopher-hero-badges {
+    justify-content: center;
+  }
+
+  .philosopher-hero-quote {
+    text-align: left;
+  }
+
+  .work-like-btn {
+    margin-left: 0;
+  }
+}

@@ -9,7 +9,7 @@ Escrita por **Aristóteles** por volta de **335 a.C.**, a ***Poética*** (*Perì
 - **Caps. 13–18 — Hamartia, Peripécia e Reconhecimento:** o herói trágico não cai por maldade absoluta, mas por um erro de julgamento (*hamartía*). As melhores tramas articulam a reviravolta dos acontecimentos (*peripéteia*) com a descoberta decisiva (*anagnórisis*), como em *Édipo Rei*.
 - **Caps. 19–26 — Elocução e Epopeia:** analisa metáfora, estilo e a superioridade estrutural da tragédia concentrada sobre a epopeia mais extensa.
 
-:::diagram golden-mean :::
+:::diagram aristotle-metaphysics-poetics :::
 
 > [!CONCEITO] Diálogo com Platão e Nietzsche
 > Na *Poética*, Aristóteles transforma a condenação moral platônica em análise estética formal — e dois milênios depois **Friedrich Nietzsche** reabrirá esse debate em *O Nascimento da Tragédia*, contrapondo o equilíbrio racional à embriaguez dionisíaca.

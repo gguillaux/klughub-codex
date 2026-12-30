@@ -7,10 +7,81 @@ import { DIAGRAM_CATALOG } from "./visuals/index.js";
 const ABACUS_BASE = "https://abacus.jasoncameron.dev";
 const NAMESPACE = "gguillaux-github-io-klughub-codex";
 const LOCAL_STATS_KEY = "klughub-codex-stats-local-v1";
+const LOCAL_LIKES_KEY = "klughub-codex-likes-v1";
+const LIKES_COUNT_CACHE_KEY = "klughub-codex-work-like-cache-v1";
 const SESSION_SEEN_KEY = "klughub-codex-stats-session-v1";
-const SNAPSHOT_CACHE_KEY = "klughub-codex-stats-snapshot-v2";
-const PERSISTED_SNAPSHOT_KEY = "klughub-codex-stats-persisted-v2";
+const SNAPSHOT_CACHE_KEY = "klughub-codex-stats-snapshot-v3";
+const PERSISTED_SNAPSHOT_KEY = "klughub-codex-stats-persisted-v3";
 const SNAPSHOT_TTL_MS = 300_000;
+const LIKE_CACHE_TTL_MS = 60_000;
+
+function getLocalLikes() {
+  const data = readJsonStorage(localStorage, LOCAL_LIKES_KEY, null);
+  return {
+    likedWorks: Array.isArray(data?.likedWorks) ? data.likedWorks : [],
+    workCounts: data?.workCounts && typeof data.workCounts === "object" ? data.workCounts : {},
+    philCounts: data?.philCounts && typeof data.philCounts === "object" ? data.philCounts : {},
+  };
+}
+
+function saveLocalLikes(likes) {
+  writeJsonStorage(localStorage, LOCAL_LIKES_KEY, likes);
+}
+
+export function isWorkLiked(slug) {
+  if (!slug) return false;
+  return getLocalLikes().likedWorks.includes(slug);
+}
+
+export async function getWorkLikeCount(slug) {
+  if (!slug) return 0;
+  const likes = getLocalLikes();
+  const localVal = Number(likes.workCounts[slug]) || (likes.likedWorks.includes(slug) ? 1 : 0);
+  const cache = readJsonStorage(sessionStorage, LIKES_COUNT_CACHE_KEY, {});
+  const entry = cache[slug];
+  if (entry && Date.now() - entry.ts < LIKE_CACHE_TTL_MS) {
+    return Math.max(Number(entry.val) || 0, localVal);
+  }
+  const remote = await getRemoteCount(`like-w-${slug}`, 4500);
+  const merged = typeof remote === "number" ? Math.max(remote, localVal) : localVal;
+  cache[slug] = { val: merged, ts: Date.now() };
+  writeJsonStorage(sessionStorage, LIKES_COUNT_CACHE_KEY, cache);
+  return merged;
+}
+
+export async function likeWork(work) {
+  if (!work || !work.slug) return { liked: false, count: 0 };
+  const slug = work.slug;
+  const likes = getLocalLikes();
+  const cache = readJsonStorage(sessionStorage, LIKES_COUNT_CACHE_KEY, {});
+  const currentCached = Number(cache[slug]?.val) || 0;
+  const currentLocal = Number(likes.workCounts[slug]) || 0;
+  const base = Math.max(currentCached, currentLocal);
+
+  if (likes.likedWorks.includes(slug)) {
+    return { liked: true, count: Math.max(base, 1) };
+  }
+
+  likes.likedWorks.push(slug);
+  likes.workCounts[slug] = base + 1;
+  if (work.philosopher) {
+    likes.philCounts[work.philosopher] = (Number(likes.philCounts[work.philosopher]) || 0) + 1;
+  }
+  saveLocalLikes(likes);
+
+  cache[slug] = { val: likes.workCounts[slug], ts: Date.now() };
+  writeJsonStorage(sessionStorage, LIKES_COUNT_CACHE_KEY, cache);
+
+  // Invalida snapshot de estatísticas para refletir a curtida imediatamente
+  try {
+    sessionStorage.removeItem(SNAPSHOT_CACHE_KEY);
+  } catch (_) {}
+
+  hitRemote(`like-w-${slug}`);
+  if (work.philosopher) hitRemote(`like-p-${work.philosopher}`);
+
+  return { liked: true, count: likes.workCounts[slug] };
+}
 
 function getPersistedSnapshot() {
   const saved = readJsonStorage(localStorage, PERSISTED_SNAPSHOT_KEY, null);
@@ -18,6 +89,7 @@ function getPersistedSnapshot() {
     return null;
   }
   const local = getLocalStats();
+  const likes = getLocalLikes();
   const philosophers = { ...saved.philosophers };
   for (const [slug, val] of Object.entries(local.philosophers)) {
     philosophers[slug] = Math.max(Number(philosophers[slug]) || 0, Number(val) || 0);
@@ -30,6 +102,14 @@ function getPersistedSnapshot() {
   for (const [id, val] of Object.entries(local.diagrams)) {
     diagrams[id] = Math.max(Number(diagrams[id]) || 0, Number(val) || 0);
   }
+  const workLikes = { ...(saved.workLikes || {}) };
+  for (const [slug, val] of Object.entries(likes.workCounts)) {
+    workLikes[slug] = Math.max(Number(workLikes[slug]) || 0, Number(val) || 0);
+  }
+  const philLikes = { ...(saved.philLikes || {}) };
+  for (const [slug, val] of Object.entries(likes.philCounts)) {
+    philLikes[slug] = Math.max(Number(philLikes[slug]) || 0, Number(val) || 0);
+  }
   return {
     ...saved,
     online: true,
@@ -40,6 +120,8 @@ function getPersistedSnapshot() {
     philosophers,
     works,
     diagrams,
+    workLikes,
+    philLikes,
   };
 }
 
@@ -254,19 +336,24 @@ export function observeDiagramAccess(diagramId, el, { dwellMs = 800, threshold =
   }
 }
 
-function buildSnapshot({ online, partial, uniqueVisitors, totalSessions, philosophers, works, diagrams, updatedAt }) {
-  return { online, partial, uniqueVisitors, totalSessions, philosophers, works, diagrams, updatedAt };
+function buildSnapshot({ online, partial, uniqueVisitors, totalSessions, philosophers, works, diagrams, workLikes = {}, philLikes = {}, updatedAt }) {
+  return { online, partial, uniqueVisitors, totalSessions, philosophers, works, diagrams, workLikes, philLikes, updatedAt };
 }
 
 function getLocalFallbackSnapshot(catalog) {
   const local = getLocalStats();
+  const likes = getLocalLikes();
   const philosophers = {};
+  const philLikes = {};
   for (const p of catalog.philosophers || []) {
     philosophers[p.slug] = Number(local.philosophers[p.slug]) || 0;
+    philLikes[p.slug] = Number(likes.philCounts[p.slug]) || 0;
   }
   const works = {};
+  const workLikes = {};
   for (const w of catalog.works || []) {
     works[w.slug] = Number(local.works[w.slug]) || 0;
+    workLikes[w.slug] = Number(likes.workCounts[w.slug]) || (likes.likedWorks.includes(w.slug) ? 1 : 0);
   }
   const diagrams = {};
   for (const d of DIAGRAM_CATALOG) {
@@ -280,6 +367,8 @@ function getLocalFallbackSnapshot(catalog) {
     philosophers,
     works,
     diagrams,
+    workLikes,
+    philLikes,
     updatedAt: Date.now(),
   });
 }
@@ -323,6 +412,7 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
   }
 
   const local = getLocalStats();
+  const likes = getLocalLikes();
   const philList = catalog.philosophers || [];
   const workList = catalog.works || [];
   const worksBySlug = new Map(workList.map((w) => [w.slug, w]));
@@ -358,8 +448,15 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
   });
 
   const works = {};
+  const workLikes = {};
   for (const w of workList) {
     works[w.slug] = Number(local.works[w.slug]) || 0;
+    workLikes[w.slug] = Number(likes.workCounts[w.slug]) || (likes.likedWorks.includes(w.slug) ? 1 : 0);
+  }
+
+  const philLikes = {};
+  for (const p of philList) {
+    philLikes[p.slug] = Number(likes.philCounts[p.slug]) || 0;
   }
 
   const diagrams = {};
@@ -387,6 +484,8 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
           philosophers,
           works,
           diagrams,
+          workLikes,
+          philLikes,
           updatedAt: Date.now(),
         })
       );
@@ -395,30 +494,79 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
 
   emitPartial();
 
-  // Fase 2: busca apenas obras de autores com >0 acessos (ou já vistas localmente)
-  const candidateWorks = workList
-    .filter((w) => (philosophers[w.philosopher] || 0) > 0 || (local.works[w.slug] || 0) > 0)
-    .sort((a, b) => (philosophers[b.philosopher] || 0) - (philosophers[a.philosopher] || 0));
-
+  // Fase 1b: busca curtidas por autor (demanda agregada — leve: 1 chave por autor)
   let keepFetching = true;
-  const WORK_BATCH = 6;
-  for (let i = 0; i < candidateWorks.length; i += WORK_BATCH) {
-    if (i > 0) await sleep(1500);
-    const batch = candidateWorks.slice(i, i + WORK_BATCH);
+  for (let i = 0; i < philList.length; i += 6) {
+    if (i > 0) await sleep(600);
+    const batch = philList.slice(i, i + 6);
     keepFetching = await fetchBatchWithRetry(
       batch,
-      (w) => `w-${w.slug}`,
-      (w, val) => {
-        works[w.slug] = Math.max(val, Number(local.works[w.slug]) || 0);
+      (p) => `like-p-${p.slug}`,
+      (p, val) => {
+        philLikes[p.slug] = Math.max(val, Number(likes.philCounts[p.slug]) || 0);
       }
     );
     emitPartial();
     if (!keepFetching) break;
   }
 
+  // Fase 2: busca apenas obras de autores com >0 acessos (ou já vistas/curtidas localmente)
+  const candidateWorks = workList
+    .filter(
+      (w) =>
+        (philosophers[w.philosopher] || 0) > 0 ||
+        (philLikes[w.philosopher] || 0) > 0 ||
+        (local.works[w.slug] || 0) > 0 ||
+        likes.likedWorks.includes(w.slug)
+    )
+    .sort(
+      (a, b) =>
+        (philLikes[b.philosopher] || 0) - (philLikes[a.philosopher] || 0) ||
+        (philosophers[b.philosopher] || 0) - (philosophers[a.philosopher] || 0)
+    );
+
+  const WORK_BATCH = 6;
+  if (keepFetching) {
+    for (let i = 0; i < candidateWorks.length; i += WORK_BATCH) {
+      if (i > 0) await sleep(1200);
+      const batch = candidateWorks.slice(i, i + WORK_BATCH);
+      keepFetching = await fetchBatchWithRetry(
+        batch,
+        (w) => `w-${w.slug}`,
+        (w, val) => {
+          works[w.slug] = Math.max(val, Number(local.works[w.slug]) || 0);
+        }
+      );
+      emitPartial();
+      if (!keepFetching) break;
+    }
+  }
+
+  // Fase 2b: busca curtidas das obras de autores com curtidas > 0 ou curtidas localmente
+  const likeCandidateWorks = workList
+    .filter((w) => (philLikes[w.philosopher] || 0) > 0 || likes.likedWorks.includes(w.slug))
+    .sort((a, b) => (philLikes[b.philosopher] || 0) - (philLikes[a.philosopher] || 0));
+
+  if (keepFetching && likeCandidateWorks.length > 0) {
+    for (let i = 0; i < likeCandidateWorks.length; i += WORK_BATCH) {
+      await sleep(1100);
+      const batch = likeCandidateWorks.slice(i, i + WORK_BATCH);
+      keepFetching = await fetchBatchWithRetry(
+        batch,
+        (w) => `like-w-${w.slug}`,
+        (w, val) => {
+          const prev = Number(likes.workCounts[w.slug]) || (likes.likedWorks.includes(w.slug) ? 1 : 0);
+          workLikes[w.slug] = Math.max(val, prev);
+        }
+      );
+      emitPartial();
+      if (!keepFetching) break;
+    }
+  }
+
   // Fase 3: busca contadores dos diagramas (prioriza os já acessados localmente ou de autores/obras ativos)
   if (keepFetching) {
-    await sleep(candidateWorks.length > 0 ? 1800 : 1200);
+    await sleep(candidateWorks.length > 0 ? 1500 : 1000);
     const sortedDiagrams = [...DIAGRAM_CATALOG].sort((a, b) => {
       const aScore =
         ((local.diagrams[a.id] || 0) > 0 ? 4 : 0) +
@@ -433,7 +581,7 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
 
     const DIAG_BATCH = 6;
     for (let i = 0; i < sortedDiagrams.length; i += DIAG_BATCH) {
-      if (i > 0) await sleep(2200);
+      if (i > 0) await sleep(2000);
       const batch = sortedDiagrams.slice(i, i + DIAG_BATCH);
       keepFetching = await fetchBatchWithRetry(
         batch,
@@ -455,6 +603,8 @@ export async function fetchGlobalStats(catalog, { force = false, onPartial = nul
     philosophers,
     works,
     diagrams,
+    workLikes,
+    philLikes,
     updatedAt: Date.now(),
   });
   writeJsonStorage(sessionStorage, SNAPSHOT_CACHE_KEY, finalSnap);
@@ -597,6 +747,46 @@ export async function renderStatsPage(view, catalog) {
 
     const totalWorkHits = Object.values(snap.works || {}).reduce((acc, n) => acc + (Number(n) || 0), 0);
     const totalDiagramHits = Object.values(snap.diagrams || {}).reduce((acc, n) => acc + (Number(n) || 0), 0);
+    const totalWorkLikes = Object.values(snap.workLikes || {}).reduce((acc, n) => acc + (Number(n) || 0), 0);
+    const totalPhilLikes = Object.values(snap.philLikes || {}).reduce((acc, n) => acc + (Number(n) || 0), 0);
+    const displayedLikes = Math.max(totalWorkLikes, totalPhilLikes);
+
+    const workLikeRanking = Object.entries(snap.workLikes || {})
+      .filter(([, count]) => count > 0)
+      .map(([slug, count]) => {
+        const w = worksBySlug.get(slug);
+        if (!w) return null;
+        return {
+          slug,
+          name: w.title,
+          meta: w.authorName || "",
+          accent: w.accent,
+          href: `#/obra/${w.slug}`,
+          count,
+        };
+      })
+      .filter(Boolean)
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 10);
+
+    const philLikeRanking = Object.entries(snap.philLikes || {})
+      .filter(([, count]) => count > 0)
+      .map(([slug, count]) => {
+        const p = philsBySlug.get(slug);
+        if (!p) return null;
+        return {
+          slug,
+          name: p.name,
+          meta: p.languageLabel || "",
+          accent: p.accent,
+          href: `#/filosofo/${p.slug}`,
+          count,
+        };
+      })
+      .filter(Boolean)
+      .sort((a, b) => b.count - a.count)
+      .slice(0, 10);
+
     const topDiagram = diagramRanking[0] || null;
 
     const topDiagramHtml = topDiagram
@@ -657,9 +847,42 @@ export async function renderStatsPage(view, catalog) {
           <strong class="stats-kpi-value">${formatNum(totalDiagramHits)}</strong>
           <span class="stats-kpi-sub">${diagramRanking.length} de ${DIAGRAM_CATALOG.length} modelos explorados</span>
         </article>
+        <article class="stats-kpi-card">
+          <span class="stats-kpi-label">Curtidas em Obras</span>
+          <strong class="stats-kpi-value">♥ ${formatNum(displayedLikes)}</strong>
+          <span class="stats-kpi-sub">${workLikeRanking.length} ${workLikeRanking.length === 1 ? "obra curtida" : "obras curtidas"}</span>
+        </article>
       </section>
 
       <section class="stats-rankings-grid">
+        <article class="stats-panel">
+          <div class="stats-panel-head">
+            <h2>Obras mais curtidas</h2>
+            <span class="nav-badge">Top ${Math.max(workLikeRanking.length, 0)}</span>
+          </div>
+          ${renderRankListHtml(
+            workLikeRanking,
+            snap.partial
+              ? "Carregando curtidas por obra…"
+              : "Ainda não há curtidas registradas. Clique em ♡ Curtir no topo de qualquer obra para inaugurar o ranking!",
+            (c) => (c === 1 ? "curtida" : "curtidas")
+          )}
+        </article>
+
+        <article class="stats-panel">
+          <div class="stats-panel-head">
+            <h2>Autores com maior demanda (curtidas)</h2>
+            <span class="nav-badge">Top ${Math.max(philLikeRanking.length, 0)}</span>
+          </div>
+          ${renderRankListHtml(
+            philLikeRanking,
+            snap.partial
+              ? "Carregando demanda por autor…"
+              : "As curtidas das obras se somam automaticamente por filósofo para guiar novos vídeos e traduções.",
+            (c) => (c === 1 ? "curtida" : "curtidas")
+          )}
+        </article>
+
         <article class="stats-panel">
           <div class="stats-panel-head">
             <h2>Obras mais acessadas</h2>

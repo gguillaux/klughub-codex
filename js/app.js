@@ -19,7 +19,7 @@ import {
 } from "./sidebar.js";
 import { renderTrailsPage } from "./trails.js";
 import { initSelectionShare, applySharedQuoteHighlight } from "./share.js";
-import { trackSiteVisit, trackWorkView, trackPhilosopherView, trackDiagramView, observeDiagramAccess, renderStatsPage } from "./stats.js";
+import { trackSiteVisit, trackWorkView, trackPhilosopherView, trackDiagramView, observeDiagramAccess, renderStatsPage, isWorkLiked, getWorkLikeCount, likeWork } from "./stats.js";
 
 function attachDiagramTracking(rootEl, opts) {
   if (!rootEl) return;
@@ -492,6 +492,7 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
   const origLabel = work.originalTextLabel || "Texto original";
   const integralTabLabel = work.hasFullTranslation ? "Texto Integral (Bilíngue)" : "Texto Integral (Original)";
 
+  const initialLiked = isWorkLiked(work.slug);
   view.innerHTML = `
     <nav class="breadcrumbs" aria-label="Caminho">
       <a href="#/">Início</a><span>/</span>
@@ -506,6 +507,18 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
         <span class="work-card-steph">${escapeHtml(sourceBadge)}</span>
         ${work.hasFullTranslation ? `<span class="badge-integral">Integral Bilíngue</span>` : ""}
         ${work.isExcerptOnly ? `<span class="badge-excerpt">Trechos Canônicos</span>` : ""}
+        <button
+          type="button"
+          class="work-like-btn${initialLiked ? " is-liked" : ""}"
+          id="work-like-btn"
+          aria-pressed="${initialLiked}"
+          aria-label="${initialLiked ? "Obra curtida" : "Curtir esta obra"}"
+          title="${initialLiked ? "Obrigado por curtir esta obra!" : "Curtir esta obra para ajudar a priorizar estudos e vídeos no @klughub"}"
+        >
+          <span class="work-like-icon" aria-hidden="true">${initialLiked ? "♥" : "♡"}</span>
+          <span class="work-like-label">${initialLiked ? "Curtido" : "Curtir"}</span>
+          <span class="work-like-count" id="work-like-count" hidden>0</span>
+        </button>
       </div>
       <h1>${escapeHtml(work.title)}</h1>
       <p class="work-subtitle">${escapeHtml(work.greekTitle)} · ${escapeHtml(work.englishTitle)}</p>
@@ -529,6 +542,44 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
 
     <div id="work-tab-panel" role="tabpanel"></div>
   `;
+
+  const likeBtn = view.querySelector("#work-like-btn");
+  const likeCountEl = view.querySelector("#work-like-count");
+  const updateLikeUi = (liked, count) => {
+    if (!likeBtn) return;
+    likeBtn.classList.toggle("is-liked", liked);
+    likeBtn.setAttribute("aria-pressed", String(liked));
+    likeBtn.setAttribute("aria-label", liked ? `Obra curtida (${count})` : `Curtir esta obra (${count})`);
+    likeBtn.title = liked
+      ? "Obrigado por curtir esta obra!"
+      : "Curtir esta obra para ajudar a priorizar estudos e vídeos no @klughub";
+    const iconEl = likeBtn.querySelector(".work-like-icon");
+    const labelEl = likeBtn.querySelector(".work-like-label");
+    if (iconEl) iconEl.textContent = liked ? "♥" : "♡";
+    if (labelEl) labelEl.textContent = liked ? "Curtido" : "Curtir";
+    if (likeCountEl) {
+      if (count > 0) {
+        likeCountEl.hidden = false;
+        likeCountEl.textContent = Number(count).toLocaleString("pt-BR");
+      } else {
+        likeCountEl.hidden = true;
+      }
+    }
+  };
+  if (likeBtn) {
+    getWorkLikeCount(work.slug).then((cnt) => {
+      if (seq === state.renderSeq) updateLikeUi(isWorkLiked(work.slug), cnt);
+    });
+    likeBtn.addEventListener("click", async () => {
+      if (isWorkLiked(work.slug)) return;
+      const cur = Number((likeCountEl?.textContent || "0").replace(/\D/g, "")) || 0;
+      updateLikeUi(true, cur + 1);
+      likeBtn.classList.add("just-liked");
+      setTimeout(() => likeBtn.classList.remove("just-liked"), 360);
+      const res = await likeWork(work);
+      if (seq === state.renderSeq) updateLikeUi(res.liked, res.count);
+    });
+  }
 
   const tabButtons = [...view.querySelectorAll("[data-tab]")];
   const activateTab = (next) => {
@@ -594,9 +645,9 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
   appendFooter(view);
 }
 
-async function renderMarkdownPage(view, { breadcrumb, path, titleSuffix, afterHtml = "" }, seq) {
+async function renderMarkdownPage(view, { breadcrumb, path, titleSuffix, afterHtml = "", beforeHtml = "", proseClass = "" }, seq) {
   view.classList.remove("wide");
-  view.innerHTML = `<div class="state-box">Carregando página…</div>`;
+  view.innerHTML = `<nav class="breadcrumbs" aria-label="Caminho">${breadcrumb}</nav>${beforeHtml}<div class="state-box">Carregando página…</div>`;
   try {
     const md = await fetchMarkdown(path);
     if (seq !== state.renderSeq) return;
@@ -604,7 +655,8 @@ async function renderMarkdownPage(view, { breadcrumb, path, titleSuffix, afterHt
     document.title = `${titleSuffix} — Klughub Codex`;
     view.innerHTML = `
       <nav class="breadcrumbs" aria-label="Caminho">${breadcrumb}</nav>
-      <article class="prose">${parsed.html}</article>
+      ${beforeHtml}
+      <article class="prose${proseClass ? ` ${proseClass}` : ""}">${parsed.html}</article>
       ${afterHtml}
     `;
     mountAllDiagramSlots(view);
@@ -616,6 +668,44 @@ async function renderMarkdownPage(view, { breadcrumb, path, titleSuffix, afterHt
     renderToc([]);
   }
   appendFooter(view);
+}
+
+function buildPhilosopherHeroHtml(phil) {
+  if (!phil?.portraitPath) return "";
+  const accent = escapeHtml(phil.accent || "var(--accent)");
+  const metaParts = [phil.dates, phil.origin].filter(Boolean).map((x) => escapeHtml(x));
+  const quoteHtml = phil.quote
+    ? `
+      <blockquote class="philosopher-hero-quote" style="border-left-color:${accent};">
+        <p>“${escapeHtml(phil.quote)}”</p>
+        ${phil.quoteSource ? `<cite>— ${escapeHtml(phil.quoteSource)}</cite>` : ""}
+      </blockquote>
+    `
+    : "";
+  return `
+    <section class="philosopher-hero-plate" aria-label="Apresentação ilustrada de ${escapeHtml(phil.name)}">
+      <figure class="philosopher-portrait-frame" style="--plate-accent:${accent};">
+        <img
+          src="${escapeHtml(phil.portraitPath)}"
+          alt="Ilustração Art Nouveau de ${escapeHtml(phil.name)}"
+          width="480"
+          height="640"
+          loading="eager"
+          decoding="async"
+        />
+      </figure>
+      <div class="philosopher-hero-copy">
+        <div class="philosopher-hero-badges">
+          <span class="badge-eyebrow" style="color:${accent}; border-color:${accent}44;">${escapeHtml(phil.era || phil.historicalPeriod || "Filosofia")}</span>
+          ${phil.languageLabel ? `<span class="work-card-steph">${escapeHtml(phil.languageLabel)}</span>` : ""}
+        </div>
+        <h1>${escapeHtml(phil.name)}</h1>
+        ${metaParts.length ? `<p class="philosopher-hero-meta">${metaParts.join(" · ")}</p>` : ""}
+        ${phil.summary ? `<p class="philosopher-hero-summary">${escapeHtml(phil.summary)}</p>` : ""}
+        ${quoteHtml}
+      </div>
+    </section>
+  `;
 }
 
 function buildPhilosopherWorksSection(phil) {
@@ -766,12 +856,15 @@ async function renderCurrentRoute() {
       sectionTitle: "Perfil filosófico",
       baseHash: `#/filosofo/${phil.slug}`,
     };
+    const heroHtml = buildPhilosopherHeroHtml(phil);
     await renderMarkdownPage(
       view,
       {
         breadcrumb: `<a href="#/">Início</a><span>/</span><span>${escapeHtml(phil.name)}</span>`,
         path: phil.contentPath,
         titleSuffix: phil.name,
+        beforeHtml: heroHtml,
+        proseClass: heroHtml ? "prose-has-hero" : "",
         afterHtml: buildPhilosopherWorksSection(phil),
       },
       seq

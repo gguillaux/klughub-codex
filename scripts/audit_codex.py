@@ -186,6 +186,10 @@ def main() -> int:
         actual_wc = sum(1 for w in cat["works"] if w["philosopher"] == p["slug"])
         if p.get("worksCount") != actual_wc:
             m_issues.append(f"{p['slug']}.worksCount={p.get('worksCount')} != {actual_wc}")
+        if p.get("portraitPath"):
+            pp = ROOT / p["portraitPath"].lstrip("./")
+            if not pp.exists():
+                m_issues.append(f"{p['slug']}.portraitPath -> {p['portraitPath']} ausente")
     for w in cat["works"]:
         src = json.loads((ROOT / "data" / "sources" / f"{w['slug']}.json").read_text(encoding="utf-8"))
         if w.get("sourceLanguage") != src.get("language"):
@@ -237,6 +241,16 @@ def main() -> int:
                 elif len(orig) > 250 and orig.strip()[:60] == pt.strip()[:60]:
                     q_issues.append(f"Tradução ECHO: {slug}/{s['id']}[{i}] ({len(orig)}c)")
                     tr_defects += 1
+                elif w.get("philosopher") == "platao":
+                    st_re = re.compile(r"\[(\d+[a-e])\]")
+                    ms = st_re.findall(orig)
+                    mt = st_re.findall(pt)
+                    if ms and mt and ms[0] != mt[0]:
+                        q_issues.append(f"Stephanus shift: {slug}/{s['id']}[{i}] (orig={ms[0]} != pt={mt[0]})")
+                        tr_defects += 1
+                    elif ms and not mt:
+                        q_issues.append(f"Stephanus ausente: {slug}/{s['id']}[{i}] (orig={ms[0]})")
+                        tr_defects += 1
 
     for f in (ROOT / "content").rglob("*.md"):
         for ln, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
