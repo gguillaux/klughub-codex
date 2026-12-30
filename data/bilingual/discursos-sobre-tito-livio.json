@@ -1,0 +1,43 @@
+{
+  "slug": "discursos-sobre-tito-livio",
+  "titlePt": "Discursos sobre a Primeira Década de Tito Lívio",
+  "subtitle": "Edição Bilíngue Comentada — Italiano + PT-BR",
+  "originalLang": "it",
+  "originalLangName": "Italiano",
+  "originalSourceUrl": "https://it.wikisource.org/wiki/Discorsi_sopra_la_prima_Deca_di_Tito_Livio",
+  "originalSourceLabel": "Italiano (Wikisource IT)",
+  "originalLicense": "Domínio Público · Wikisource IT",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Italiano.",
+  "sections": [
+    {
+      "id": "dois-humores-republica",
+      "title": "O Conflito entre Grandes e Povo",
+      "stephanus": "Livro I, Cap. 4",
+      "summary": "Por que a tensão institucional controlada fortalece a liberdade republicana.",
+      "pairs": [
+        {
+          "stephanus": "I, 4",
+          "speaker": "Maquiavel",
+          "original": "due umori diversi, quello del popolo, e quello de’ grandi; e come tutte le leggi che si fanno in favore della libertà,",
+          "pt": "dois humores diversos, o do povo e o dos grandes; e como todas as leis que se fazem em favor da liberdade,",
+          "note": "Contra a idealização da harmonia imóvel, o [[republicanismo-maquiavel|republicanismo de Maquiavel]] sustenta que o conflito regulado entre elite e povo gera leis livres."
+        }
+      ]
+    },
+    {
+      "id": "retorno-ao-principio",
+      "title": "Renovar a República Voltando ao Seu Princípio",
+      "stephanus": "Livro III, Cap. 1",
+      "summary": "A receita maquiaveliana para conter a corrupção política ao longo do tempo.",
+      "pairs": [
+        {
+          "stephanus": "III, 1",
+          "speaker": "Maquiavel",
+          "original": "A volere che una setta o una republica viva lungamente, è necessario ritirarla spesso verso il suo principio.",
+          "pt": "Para querer que uma seita ou uma república viva longamente, é necessário reconduzi-la com frequência de volta ao seu princípio.",
+          "note": "Sem reformas cívicas periódicas que reativem as virtudes originais, toda instituição humana degenera pela comodidade e pela corrupção."
+        }
+      ]
+    }
+  ]
+}

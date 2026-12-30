@@ -1,0 +1,58 @@
+{
+  "slug": "fundamentacao-metafisica-costumes",
+  "titlePt": "Fundamentação da Metafísica dos Costumes",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Kant,+Immanuel/Grundlegung+zur+Metaphysik+der+Sitten",
+  "originalSourceLabel": "Alemão (Zeno.org DE)",
+  "originalLicense": "Domínio Público · Zeno.org DE",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "unica-coisa-boa",
+      "title": "A Boa Vontade Sem Restrição",
+      "stephanus": "Seção I",
+      "summary": "A abertura clássica sobre o único bem absoluto na moral kantiana.",
+      "pairs": [
+        {
+          "stephanus": "Erster Abschnitt",
+          "speaker": "Kant",
+          "original": "Es ist überall nichts in der Welt, ja überhaupt auch außer derselben zu denken möglich, was ohne Einschränkung für gut könnte gehalten werden, als allein ein guter Wille.",
+          "pt": "Não há em parte alguma do mundo, e sequer fora dele, algo que se possa pensar como bom sem restrição, a não ser unicamente uma boa vontade.",
+          "note": "Talentos, coragem ou riqueza só têm valor moral quando orientados pela [[boa-vontade-kant|boa vontade]], que age por dever e não por interesse."
+        }
+      ]
+    },
+    {
+      "id": "formula-lei-universal",
+      "title": "Fórmula da Lei Universal",
+      "stephanus": "Seção II",
+      "summary": "A primeira formulação do imperativo categórico.",
+      "pairs": [
+        {
+          "stephanus": "Zweiter Abschnitt",
+          "speaker": "Kant",
+          "original": "handle nur nach derjenigen Maxime, durch die du zugleich wollen kannst, daß sie ein allgemeines Gesetz werde.",
+          "pt": "Age apenas segundo aquela máxima pela qual possas ao mesmo tempo querer que ela se torne uma lei universal.",
+          "note": "O [[imperativo-categorico|imperativo categórico]] testa a coerência racional e imparcial de qualquer princípio subjetivo de ação."
+        }
+      ]
+    },
+    {
+      "id": "formula-humanidade",
+      "title": "Fórmula da Humanidade como Fim",
+      "stephanus": "Seção II",
+      "summary": "O fundamento filosófico da dignidade humana inegociável.",
+      "pairs": [
+        {
+          "stephanus": "Zweiter Abschnitt",
+          "speaker": "Kant",
+          "original": "Handle so, daß du die Menschheit, sowohl in deiner Person, als in der Person eines jeden andern, jederzeit zugleich als Zweck, niemals bloß als Mittel brauchest.",
+          "pt": "Age de tal modo que trates a humanidade, tanto na tua pessoa como na pessoa de qualquer outro, sempre ao mesmo tempo como fim, e nunca meramente como meio.",
+          "note": "Ao proibir a instrumentalização total das pessoas, Kant distingue o que tem *preço* (equivalência) do que tem *dignidade* (valor intrínseco)."
+        }
+      ]
+    }
+  ]
+}

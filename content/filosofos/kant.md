@@ -5,7 +5,7 @@
 Nascido em Königsberg (1724–1804), na Prússia Oriental, **Immanuel Kant** é o grande divisor de águas da filosofia moderna. Despertado de seu "sono dogmático" pelo ceticismo de [David Hume](#/filosofo/hume), Kant realizou uma [[revolucao-copernicana|Revolução Copernicana]] na teoria do conhecimento: em vez de a mente ser um espelho passivo da realidade, são as formas da sensibilidade (**espaço e tempo**) e as **categorias do entendimento** que organizam ativamente toda experiência possível.
 
 > [!CONCEITO] Immanuel Kant no Klughub Codex
-> Esta coleção reúne **4 obras centrais** em **alemão original** (*Project Gutenberg*): **O Que é Esclarecimento?** (`#30821`), **À Paz Perpétua** (`#46873`), **Crítica da Razão Prática** (`#49543`, Akad.-Ausg. Bd. V) e **Crítica da Razão Pura** (`#6343`, 2ª ed. 1787 — Edição B), com passagens bilíngues comentadas, glossário próprio e dois diagramas interativos: **Arquitetura da Razão Pura** e **Imperativo Categórico, Esclarecimento & Paz Perpétua**.
+> Esta coleção reúne **6 obras centrais** em **alemão original** (*Project Gutenberg* e *Zeno.org DE*): **O Que é Esclarecimento?** (`#30821`), **À Paz Perpétua** (`#46873`), **Crítica da Razão Prática** (`#49543`), **Crítica da Razão Pura** (`#6343`), **Fundamentação da Metafísica dos Costumes** e **Crítica da Faculdade do Juízo**, com passagens bilíngues comentadas, glossário próprio e dois diagramas interativos: **Arquitetura da Razão Pura** e **Imperativo Categórico, Esclarecimento & Paz Perpétua**.
 
 ## O Sistema Crítico em Quatro Perguntas
 
@@ -29,3 +29,5 @@ Kant resumiu o projeto da filosofia em quatro perguntas célebres:
 2. **À Paz Perpétua** (*Zum ewigen Frieden*, 1795) — projeto republicano, federalista e cosmopolita para superar o estado de guerra entre nações.
 3. **Crítica da Razão Prática** (*Kritik der praktischen Vernunft*, 1788) — ética do dever, [[imperativo-categorico|imperativo categórico]], autonomia da vontade e postulados da razão prática.
 4. **Crítica da Razão Pura** (*Kritik der reinen Vernunft*, 2ª ed. 1787 / Edição B) — estética transcendental, categorias, antinomias e fronteiras do conhecimento humano.
+5. **Fundamentação da Metafísica dos Costumes** (*Grundlegung zur Metaphysik der Sitten*, 1785) — [[boa-vontade-kant|boa vontade]], dever, formulações do imperativo categórico e dignidade humana.
+6. **Crítica da Faculdade do Juízo** (*Kritik der Urteilskraft*, 1790) — [[juizo-estetico-sublime|belo e sublime]], juízo reflexionante, gênio artístico e teleologia da natureza.

@@ -2244,6 +2244,97 @@
       "works": [
         "utilitarismo"
       ]
+    },
+    {
+      "id": "mimese-poetica",
+      "term": "Mímese Poética",
+      "greek": "μίμησις",
+      "translit": "mímēsis · representação criativa",
+      "tradition": "Aristóteles",
+      "category": "Estética",
+      "short": "A representação artística de ações e caracteres humanos — não cópia servil, mas organização cognitiva que gera prazer pelo reconhecimento da forma.",
+      "definition": "Na Poética, Aristóteles reabilita a mímese contra a crítica platônica, mostrando que o ser humano aprende e se compraz contemplando imitações verossímeis que revelam o universal.",
+      "works": [
+        "poetica"
+      ]
+    },
+    {
+      "id": "catarse-aristotelica",
+      "term": "Catarse",
+      "greek": "κάθαρσις",
+      "translit": "kátharsis · purificação emocional",
+      "tradition": "Aristóteles",
+      "category": "Estética",
+      "short": "A purificação ou clarificação das paixões de compaixão e temor operada pela tragédia bem construída.",
+      "definition": "Definida no Capítulo 6 da Poética (1449b), a catarse descreve o efeito estético e afetivo próprio da experiência trágica quando o enredo articula erro trágico (hamartia), peripécia e reconhecimento.",
+      "works": [
+        "poetica"
+      ]
+    },
+    {
+      "id": "boa-vontade-kant",
+      "term": "Boa Vontade",
+      "greek": "guter Wille",
+      "translit": "único bem sem restrição",
+      "tradition": "Kant",
+      "category": "Ética",
+      "short": "Na abertura da Fundamentação, o único bem incondicional: a vontade que age puramente por dever, não por interesse ou inclinação.",
+      "definition": "Talentos intelectuais, coragem ou prosperidade podem ser usados para o mal; somente a boa vontade — determinada pelo respeito à lei moral — conserva seu valor moral intrínseco independentemente dos resultados.",
+      "works": [
+        "fundamentacao-metafisica-costumes"
+      ]
+    },
+    {
+      "id": "substancia-ousia",
+      "term": "Substância (Ousía)",
+      "greek": "οὐσία",
+      "translit": "ousía · ser em sentido primário",
+      "tradition": "Aristóteles",
+      "category": "Metafísica",
+      "short": "A realidade individual concreta (composta de matéria e forma) que existe em si mesma e serve de suporte aos acidentes.",
+      "definition": "Nos Livros Ζ e Η da Metafísica, Aristóteles identifica a substância como o foco central da ciência do ser enquanto ser, distinguindo-a das propriedades variáveis (qualidade, quantidade, lugar).",
+      "works": [
+        "metafisica"
+      ]
+    },
+    {
+      "id": "motor-imovel",
+      "term": "Primeiro Motor Imóvel",
+      "greek": "πρῶτον κινοῦν ἀκίνητον",
+      "translit": "prôton kinoûn akínēton",
+      "tradition": "Aristóteles",
+      "category": "Metafísica",
+      "short": "Princípio eterno, imaterial e em ato puro que move o universo inteiro como causa final — “como objeto amado” — sem se mover.",
+      "definition": "Exposto no Livro Λ da Metafísica, o Motor Imóvel é pensamento que pensa a si mesmo (nóēsis noḗseōs), explicando a ordem e a eternidade do movimento cósmico sem regresso infinito.",
+      "works": [
+        "metafisica"
+      ]
+    },
+    {
+      "id": "republicanismo-maquiavel",
+      "term": "Republicanismo Cívico (Maquiavel)",
+      "greek": "vivere libero",
+      "translit": "liberdade sob leis e conflito regulado",
+      "tradition": "Maquiavel",
+      "category": "Política",
+      "short": "A concepção de que repúblicas duradouras nascem do conflito institucional entre povo e grandes, sob leis impessoais e renovação periódica.",
+      "definition": "Nos Discursos sobre Tito Lívio, Maquiavel mostra que a liberdade de Roma não resultou de concórdia passiva, mas dos dois humores em tensão criativa e do retorno frequente aos princípios fundadores.",
+      "works": [
+        "discursos-sobre-tito-livio"
+      ]
+    },
+    {
+      "id": "juizo-estetico-sublime",
+      "term": "Belo e Sublime (Kant)",
+      "greek": "Schön & Erhaben",
+      "translit": "juízo estético reflexionante",
+      "tradition": "Kant",
+      "category": "Estética",
+      "short": "O belo agrada universalmente sem conceito pela harmonia da forma; o sublime espanta pela grandeza ilimitada e desperta nossa autonomia moral.",
+      "definition": "Na Crítica da Faculdade do Juízo (1790), o juízo estético não conhece propriedades objetivas da coisa, mas expressa o livre jogo entre imaginação e entendimento (belo) ou entre imaginação e razão (sublime).",
+      "works": [
+        "critica-da-faculdade-do-juizo"
+      ]
     }
   ]
 }

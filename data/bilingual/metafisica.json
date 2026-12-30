@@ -1,0 +1,58 @@
+{
+  "slug": "metafisica",
+  "titlePt": "Metafísica",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (W. D. Ross / Perseus)",
+  "originalLicense": "CC BY-SA 4.0 · Perseus Digital Library",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Grego Antigo.",
+  "sections": [
+    {
+      "id": "desejo-de-conhecer",
+      "title": "Todos Desejam Saber por Natureza",
+      "stephanus": "Α · 980a",
+      "summary": "A abertura célebre sobre a curiosidade humana e o prazer desinteressado de ver.",
+      "pairs": [
+        {
+          "stephanus": "Livro Α · 980a",
+          "speaker": "Aristóteles",
+          "original": "πάντες ἄνθρωποι τοῦ εἰδέναι ὀρέγονται φύσει. σημεῖον δʼ ἡ τῶν αἰσθήσεων ἀγάπησις· καὶ γὰρ χωρὶς τῆς χρείας ἀγαπῶνται διʼ αὑτάς,",
+          "pt": "Todos os seres humanos desejam por natureza conhecer. Sinal disso é o apreço pelos sentidos, pois mesmo à parte da utilidade são amados por si mesmos,",
+          "note": "O conhecimento nasce do espanto (*thaumázein*) e da contemplação das causas primeiras, culminando na filosofia primeira."
+        }
+      ]
+    },
+    {
+      "id": "ser-enquanto-ser",
+      "title": "A Ciência do Ser enquanto Ser",
+      "stephanus": "Γ · 1003a",
+      "summary": "A definição clássica da ontologia aristotélica.",
+      "pairs": [
+        {
+          "stephanus": "Livro Γ · 1003a",
+          "speaker": "Aristóteles",
+          "original": "ἔστιν ἐπιστήμη τις ἣ θεωρεῖ τὸ ὂν ᾗ ὂν καὶ τὰ τούτῳ ὑπάρχοντα καθʼ αὑτό.",
+          "pt": "Existe uma ciência que investiga o ser enquanto ser e os atributos que lhe pertencem por si mesmo.",
+          "note": "Diferente das ciências particulares que recortam um setor da realidade, a metafísica estuda a [[substancia-ousia|substância (ousía)]] e os princípios universais de todo ente."
+        }
+      ]
+    },
+    {
+      "id": "move-como-amado",
+      "title": "O Motor Imóvel Move como Objeto de Amor",
+      "stephanus": "Λ · 1072b",
+      "summary": "Como o primeiro princípio eterno gera movimento sem se mover.",
+      "pairs": [
+        {
+          "stephanus": "Livro Λ · 1072b",
+          "speaker": "Aristóteles",
+          "original": "κινεῖ δὴ ὡς ἐρώμενον, κινούμενα δὲ τἆλλα κινεῖ.",
+          "pt": "Move, pois, como objeto amado, e pelo que é movido move todas as demais coisas.",
+          "note": "O [[motor-imovel|Primeiro Motor Imóvel]] é ato puro (*enérgeia*) e pensamento que pensa a si mesmo — causa final que atrai todo o cosmos."
+        }
+      ]
+    }
+  ]
+}

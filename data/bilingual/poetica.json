@@ -1,0 +1,58 @@
+{
+  "slug": "poetica",
+  "titlePt": "Poética",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (R. Kassel / Perseus)",
+  "originalLicense": "CC BY-SA 4.0 · Perseus Digital Library",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Grego Antigo.",
+  "sections": [
+    {
+      "id": "prazer-da-mimese",
+      "title": "O Prazer de Contemplar Imagens (Mímese)",
+      "stephanus": "1448b",
+      "summary": "Por que nos comprazemos até diante de representações artísticas de coisas que causam dor no real.",
+      "pairs": [
+        {
+          "stephanus": "Cap. 4 · 1448b",
+          "speaker": "Aristóteles",
+          "original": "ἃ γὰρ αὐτὰ λυπηρῶς ὁρῶμεν, τούτων τὰς εἰκόνας τὰς μάλιστα ἠκριβωμένας χαίρομεν θεωροῦντες, οἷον θηρίων τε μορφὰς τῶν ἀτιμοτάτων καὶ νεκρῶν.",
+          "pt": "Pois aquilo que na realidade vemos com dor, contemplamos com prazer em suas imagens mais exatas, como as formas dos animais mais vis e de cadáveres.",
+          "note": "A [[mimese-poetica|mímese]] não é cópia servil, mas operação cognitiva e estética que produz prazer pelo reconhecimento da forma."
+        }
+      ]
+    },
+    {
+      "id": "definicao-tragedia-catarse",
+      "title": "Definição da Tragédia e Catarse",
+      "stephanus": "1449b",
+      "summary": "A formulação mais influente da teoria dramática ocidental.",
+      "pairs": [
+        {
+          "stephanus": "Cap. 6 · 1449b",
+          "speaker": "Aristóteles",
+          "original": "ἔστιν οὖν τραγῳδία μίμησις πράξεως σπουδαίας καὶ τελείας μέγεθος ἐχούσης, ἡδυσμένῳ λόγῳ χωρὶς ἑκάστῳ τῶν εἰδῶν ἐν τοῖς μορίοις, δρώντων καὶ οὐ δι’ ἀπαγγελίας, δι’ ἐλέου καὶ φόβου περαίνουσα τὴν τῶν τοιούτων παθημάτων κάθαρσιν.",
+          "pt": "É, pois, a tragédia a imitação de uma ação de caráter elevado e completa, de certa extensão, em linguagem ornamentada, cada espécie de ornamento distribuída pelas partes, por meio de atores em ação e não de narrativa, e que mediante a compaixão e o temor opera a purificação de tais emoções.",
+          "note": "A célebre noção de [[catarse-aristotelica|catarse]] (*kátharsis*) sintetiza o efeito emocional e ético próprio da tragédia."
+        }
+      ]
+    },
+    {
+      "id": "poesia-mais-filosofica",
+      "title": "A Poesia é Mais Filosófica que a História",
+      "stephanus": "1451b",
+      "summary": "O universal na ficção verossímil contra o particular no relato histórico.",
+      "pairs": [
+        {
+          "stephanus": "Cap. 9 · 1451b",
+          "speaker": "Aristóteles",
+          "original": "διὸ καὶ φιλοσοφώτερον καὶ σπουδαιότερον ποίησις ἱστορίας ἐστίν· ἡ μὲν γὰρ ποίησις μᾶλλον τὰ καθόλου, ἡ δ’ ἱστορία τὰ καθ’ ἕκαστον λέγει.",
+          "pt": "Por isso a poesia é mais filosófica e mais elevada do que a história; pois a poesia diz antes o universal, enquanto a história diz o particular.",
+          "note": "Enquanto o historiador relata o que aconteceu a alguém singular, o poeta mostra o que tende a acontecer segundo a verossimilhança ou a necessidade."
+        }
+      ]
+    }
+  ]
+}

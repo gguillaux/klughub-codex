@@ -1,0 +1,43 @@
+{
+  "slug": "duas-novas-ciencias",
+  "titlePt": "Duas Novas Ciências",
+  "subtitle": "Edição Bilíngue Comentada — Italiano + PT-BR",
+  "originalLang": "it",
+  "originalLangName": "Italiano",
+  "originalSourceUrl": "https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze_(Favaro)",
+  "originalSourceLabel": "Italiano (Edizione Nazionale Favaro · Wikisource IT)",
+  "originalLicense": "Domínio Público · Wikisource IT (Favaro)",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Italiano.",
+  "sections": [
+    {
+      "id": "arsenal-de-veneza",
+      "title": "O Arsenal de Veneza como Laboratório",
+      "stephanus": "Jornada I",
+      "summary": "O diálogo entre ciência especulativa e técnica artesanal prática.",
+      "pairs": [
+        {
+          "stephanus": "Giornata I",
+          "speaker": "Salviati",
+          "original": "Largo campo di filosofare a gl’intelletti specolativi parmi che porga la frequente pratica del famoso arsenale di voi, Signori Veneziani, ed in particolare in quella parte che mecanica si domanda;",
+          "pt": "Amplo campo para filosofar aos intelectos especulativos parece-me oferecer a prática frequente do famoso arsenal de vós, senhores venezianos, e em particular naquela parte que se chama mecânica;",
+          "note": "Galileu rompe a velha separação antiga entre teoria nobre e trabalho artesanal: a oficina naval torna-se fonte direta de problemas matemáticos e físicos."
+        }
+      ]
+    },
+    {
+      "id": "movimento-acelerado",
+      "title": "Sobre o Movimento Naturalmente Acelerado",
+      "stephanus": "Jornada III",
+      "summary": "A transição da cinemática uniforme para o estudo matemático da queda dos corpos.",
+      "pairs": [
+        {
+          "stephanus": "Giornata III",
+          "speaker": "Salviati",
+          "original": "Passeremo dunque a più sottile e nuova contemplazione intorno al moto naturalmente accelerato, quale è quello che generalmente è esercitato da i mobili gravi descendenti:",
+          "pt": "Passaremos, pois, a mais sutil e nova contemplação acerca do movimento naturalmente acelerado, qual é aquele geralmente exercido pelos móveis pesados em queda:",
+          "note": "A Jornada III estabelece matematicamente a lei dos espaços proporcionais ao quadrado dos tempos — pedra angular da mecânica moderna."
+        }
+      ]
+    }
+  ]
+}

@@ -162,7 +162,7 @@
       "languageCode": "grc",
       "summary": "Discípulo de Platão e fundador do Liceu. Criador da ética das virtudes (eudaimonia e justa medida) e da análise comparativa das constituições políticas.",
       "homeSummary": "Ética das virtudes, justa medida (mesótes) e teoria política em grego antigo (Perseus OCT).",
-      "worksCount": 2,
+      "worksCount": 4,
       "contentPath": "./content/filosofos/aristoteles.md",
       "accent": "#7a5c2e",
       "quote": "Todos os seres humanos desejam por natureza conhecer.",
@@ -384,8 +384,8 @@
       "languageLabel": "Italiano",
       "languageCode": "it",
       "summary": "Fundador do realismo político moderno e pensador da liberdade republicana. No pipeline com O Príncipe, Discursos sobre a Primeira Década de Tito Lívio e A Arte da Guerra (Wikisource IT).",
-      "homeSummary": "Virtù, fortuna, realismo político e conflito republicano no Renascimento italiano.",
-      "worksCount": 2,
+      "homeSummary": "O Príncipe, A Arte da Guerra e Discursos sobre Tito Lívio em italiano original.",
+      "worksCount": 3,
       "contentPath": "./content/filosofos/maquiavel.md",
       "accent": "#8f2d2d",
       "quote": "É mais seguro ser temido do que amado, quando se tem de faltar a uma das duas coisas.",
@@ -410,19 +410,9 @@
       "languageLabel": "Italiano / Latim",
       "languageCode": "it",
       "summary": "Pioneiro do método científico experimental e da matematização da natureza. No acervo com O Mensageiro das Estrelas, Diálogo sobre os Dois Máximos Sistemas do Mundo e O Ensaiador (Il Saggiatore).",
-      "homeSummary": "Observação telescópica, método experimental e o livro da natureza escrito em linguagem matemática.",
-      "worksCount": 3,
+      "homeSummary": "Mensageiro das Estrelas, O Ensaiador, Diálogo e Duas Novas Ciências.",
+      "worksCount": 4,
       "plannedLabel": "No pipeline",
-      "plannedWorks": [
-        {
-          "title": "Discursos e Demonstrações Matemáticas acerca de Duas Novas Ciências",
-          "originalTitle": "Discorsi e dimostrazioni matematiche",
-          "year": "1638",
-          "sourceLabel": "Wikisource IT · Domínio Público",
-          "sourceUrl": "https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze",
-          "summary": "Obra da maturidade que funda a mecânica moderna, a resistência dos materiais e a análise matemática da queda livre e do movimento parabólico."
-        }
-      ],
       "contentPath": "./content/filosofos/galileu.md",
       "accent": "#2a5c8a",
       "quote": "O livro da natureza está escrito em linguagem matemática.",
@@ -448,7 +438,7 @@
       "languageCode": "de",
       "summary": "Autor das três Críticas e do manifesto do Esclarecimento. Promoveu a Revolução Copernicana na epistemologia, fundou a ética da autonomia e projetou o direito cosmopolita da paz perpétua.",
       "homeSummary": "Razão Pura, Razão Prática, Paz Perpétua e Esclarecimento em alemão original.",
-      "worksCount": 4,
+      "worksCount": 6,
       "contentPath": "./content/filosofos/kant.md",
       "accent": "#2c4a6e",
       "quote": "Duas coisas enchem o ânimo de admiração e veneração sempre novas: o céu estrelado acima de mim e a lei moral dentro de mim.",
@@ -4984,6 +4974,329 @@
       "channelSearchQuery": "John Stuart Mill Utilitarismo",
       "sourceLanguage": "en",
       "translationPath": "./data/translations/utilitarismo.json"
+    },
+    {
+      "slug": "poetica",
+      "philosopher": "aristoteles",
+      "order": 3,
+      "title": "Poética",
+      "greekTitle": "Περὶ ποιητικῆς",
+      "englishTitle": "Poetics",
+      "period": "Filosofia Clássica",
+      "date": "c. 335 a.C.",
+      "structureLabel": "26 Capítulos",
+      "readTimeMinutes": 45,
+      "difficulty": "Intermediário",
+      "summary": "O tratado fundador da estética dramática e da teoria literária: mímese, enredo (mythos), hamartia e catarse na tragédia.",
+      "themes": [
+        "Estética",
+        "Arte",
+        "Retórica"
+      ],
+      "keyConcepts": [
+        "mimese-poetica",
+        "catarse-aristotelica"
+      ],
+      "diagrams": [
+        "golden-mean"
+      ],
+      "contentPath": "./content/obras/poetica.md",
+      "bilingualPath": "./data/bilingual/poetica.json",
+      "sourcePath": "./data/sources/poetica.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Catarse",
+          "stephanus": "1449b",
+          "tab": "leitura",
+          "snippet": "Definição clássica da tragédia.",
+          "sectionId": "definicao-tragedia-catarse"
+        },
+        {
+          "title": "Poesia vs. História",
+          "stephanus": "1451b",
+          "tab": "leitura",
+          "snippet": "A poesia diz o universal.",
+          "sectionId": "poesia-mais-filosofica"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 10238,
+      "accent": "#9a6c3a",
+      "authorName": "Aristóteles",
+      "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg034/tlg0086.tlg034.perseus-grc2.xml",
+      "originalTextLabel": "Original em grego (R. Kassel / Perseus)",
+      "channelSearchQuery": "Aristóteles Poética",
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/poetica.json"
+    },
+    {
+      "slug": "fundamentacao-metafisica-costumes",
+      "philosopher": "kant",
+      "order": 5,
+      "title": "Fundamentação da Metafísica dos Costumes",
+      "greekTitle": "Grundlegung zur Metaphysik der Sitten",
+      "englishTitle": "Groundwork of the Metaphysics of Morals",
+      "period": "Criticismo",
+      "date": "1785",
+      "structureLabel": "Prefácio + 3 Seções",
+      "readTimeMinutes": 55,
+      "difficulty": "Intermediário",
+      "summary": "A porta de entrada mais direta para a ética kantiana: boa vontade, dever, imperativo categórico e dignidade humana.",
+      "themes": [
+        "Ética",
+        "Autonomia",
+        "Deontologia"
+      ],
+      "keyConcepts": [
+        "boa-vontade-kant",
+        "imperativo-categorico"
+      ],
+      "diagrams": [
+        "kant-ethics-peace"
+      ],
+      "contentPath": "./content/obras/fundamentacao-metafisica-costumes.md",
+      "bilingualPath": "./data/bilingual/fundamentacao-metafisica-costumes.json",
+      "sourcePath": "./data/sources/fundamentacao-metafisica-costumes.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Boa Vontade",
+          "stephanus": "Seção I",
+          "tab": "leitura",
+          "snippet": "O único bem sem restrição.",
+          "sectionId": "unica-coisa-boa"
+        },
+        {
+          "title": "Fim em Si",
+          "stephanus": "Seção II",
+          "tab": "leitura",
+          "snippet": "Nunca tratar a humanidade meramente como meio.",
+          "sectionId": "formula-humanidade"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 25769,
+      "accent": "#3a5c7e",
+      "authorName": "Immanuel Kant",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Kant,+Immanuel/Grundlegung+zur+Metaphysik+der+Sitten",
+      "originalTextLabel": "Original em alemão (Zeno.org DE)",
+      "channelSearchQuery": "Kant Fundamentação Metafísica Costumes",
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/fundamentacao-metafisica-costumes.json"
+    },
+    {
+      "slug": "duas-novas-ciencias",
+      "philosopher": "galileu",
+      "order": 4,
+      "title": "Duas Novas Ciências",
+      "greekTitle": "Discorsi e dimostrazioni matematiche",
+      "englishTitle": "Two New Sciences",
+      "period": "Revolução Científica",
+      "date": "1638",
+      "structureLabel": "4 Jornadas",
+      "readTimeMinutes": 80,
+      "difficulty": "Avançado",
+      "summary": "Testamento científico da maturidade de Galileu (Ed. Favaro): resistência dos materiais, queda acelerada e parábola dos projéteis.",
+      "themes": [
+        "Ciência",
+        "Física",
+        "Matemática"
+      ],
+      "keyConcepts": [
+        "livro-da-natureza"
+      ],
+      "diagrams": [
+        "galileo-method"
+      ],
+      "contentPath": "./content/obras/duas-novas-ciencias.md",
+      "bilingualPath": "./data/bilingual/duas-novas-ciencias.json",
+      "sourcePath": "./data/sources/duas-novas-ciencias.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Arsenal de Veneza",
+          "stephanus": "Jornada I",
+          "tab": "leitura",
+          "snippet": "A técnica artesanal como laboratório filosófico.",
+          "sectionId": "arsenal-de-veneza"
+        },
+        {
+          "title": "Queda Acelerada",
+          "stephanus": "Jornada III",
+          "tab": "leitura",
+          "snippet": "Fundamento matemático do movimento dos graves.",
+          "sectionId": "movimento-acelerado"
+        }
+      ],
+      "sourceBadge": "Wikisource (IT · Favaro)",
+      "wordCountEn": 97122,
+      "accent": "#2d6082",
+      "authorName": "Galileu Galilei",
+      "originalTextUrl": "https://it.wikisource.org/wiki/Discorsi_e_dimostrazioni_matematiche_intorno_a_due_nuove_scienze_(Favaro)",
+      "originalTextLabel": "Original em italiano (Edizione Nazionale Favaro · Wikisource IT)",
+      "channelSearchQuery": "Galileu Duas Novas Ciências",
+      "sourceLanguage": "it"
+    },
+    {
+      "slug": "metafisica",
+      "philosopher": "aristoteles",
+      "order": 4,
+      "title": "Metafísica",
+      "greekTitle": "Τὰ μετὰ τὰ φυσικά",
+      "englishTitle": "Metaphysics",
+      "period": "Filosofia Clássica",
+      "date": "c. 340–325 a.C.",
+      "structureLabel": "14 Livros (Α–Ν)",
+      "readTimeMinutes": 90,
+      "difficulty": "Avançado",
+      "summary": "A investigação fundadora do ser enquanto ser, da substância (ousía), de ato e potência e do Primeiro Motor Imóvel.",
+      "themes": [
+        "Metafísica",
+        "Ontologia",
+        "Teologia Filosófica"
+      ],
+      "keyConcepts": [
+        "substancia-ousia",
+        "motor-imovel"
+      ],
+      "diagrams": [
+        "golden-mean"
+      ],
+      "contentPath": "./content/obras/metafisica.md",
+      "bilingualPath": "./data/bilingual/metafisica.json",
+      "sourcePath": "./data/sources/metafisica.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Desejo de Saber",
+          "stephanus": "Α · 980a",
+          "tab": "leitura",
+          "snippet": "Todos os seres humanos desejam conhecer.",
+          "sectionId": "desejo-de-conhecer"
+        },
+        {
+          "title": "Motor Imóvel",
+          "stephanus": "Λ · 1072b",
+          "tab": "leitura",
+          "snippet": "Move como objeto amado.",
+          "sectionId": "move-como-amado"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 78653,
+      "accent": "#9a6c3a",
+      "authorName": "Aristóteles",
+      "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0086/tlg025/tlg0086.tlg025.perseus-grc2.xml",
+      "originalTextLabel": "Original em grego (W. D. Ross / Perseus)",
+      "channelSearchQuery": "Aristóteles Metafísica",
+      "sourceLanguage": "grc"
+    },
+    {
+      "slug": "discursos-sobre-tito-livio",
+      "philosopher": "maquiavel",
+      "order": 3,
+      "title": "Discursos sobre a Primeira Década de Tito Lívio",
+      "greekTitle": "Discorsi sopra la prima Deca di Tito Livio",
+      "englishTitle": "Discourses on Livy",
+      "period": "Renascimento",
+      "date": "1531",
+      "structureLabel": "3 Livros (142 Capítulos)",
+      "readTimeMinutes": 95,
+      "difficulty": "Avançado",
+      "summary": "A grande obra republicana de Maquiavel: conflito regulado entre povo e grandes, liberdade sob leis e renovação institucional.",
+      "themes": [
+        "Política",
+        "Republicanismo",
+        "História"
+      ],
+      "keyConcepts": [
+        "republicanismo-maquiavel"
+      ],
+      "diagrams": [
+        "machiavelli-virtu"
+      ],
+      "contentPath": "./content/obras/discursos-sobre-tito-livio.md",
+      "bilingualPath": "./data/bilingual/discursos-sobre-tito-livio.json",
+      "sourcePath": "./data/sources/discursos-sobre-tito-livio.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Dois Humores",
+          "stephanus": "I, 4",
+          "tab": "leitura",
+          "snippet": "O conflito que protege a liberdade.",
+          "sectionId": "dois-humores-republica"
+        },
+        {
+          "title": "Retorno ao Princípio",
+          "stephanus": "III, 1",
+          "tab": "leitura",
+          "snippet": "Renovar a república contra a corrupção.",
+          "sectionId": "retorno-ao-principio"
+        }
+      ],
+      "sourceBadge": "Wikisource (IT)",
+      "wordCountEn": 118817,
+      "accent": "#8c3b34",
+      "authorName": "Nicolau Maquiavel",
+      "originalTextUrl": "https://it.wikisource.org/wiki/Discorsi_sopra_la_prima_Deca_di_Tito_Livio",
+      "originalTextLabel": "Original em italiano (Wikisource IT)",
+      "channelSearchQuery": "Maquiavel Discursos Tito Lívio",
+      "sourceLanguage": "it"
+    },
+    {
+      "slug": "critica-da-faculdade-do-juizo",
+      "philosopher": "kant",
+      "order": 6,
+      "title": "Crítica da Faculdade do Juízo",
+      "greekTitle": "Kritik der Urteilskraft",
+      "englishTitle": "Critique of Judgment",
+      "period": "Criticismo",
+      "date": "1790",
+      "structureLabel": "Introdução + 2 Partes",
+      "readTimeMinutes": 95,
+      "difficulty": "Avançado",
+      "summary": "A Terceira Crítica de Kant: ponte entre natureza e liberdade por meio do belo, do sublime, do gênio e da finalidade biológica.",
+      "themes": [
+        "Estética",
+        "Teleologia",
+        "Criticismo"
+      ],
+      "keyConcepts": [
+        "juizo-estetico-sublime"
+      ],
+      "diagrams": [
+        "kant-critique"
+      ],
+      "contentPath": "./content/obras/critica-da-faculdade-do-juizo.md",
+      "bilingualPath": "./data/bilingual/critica-da-faculdade-do-juizo.json",
+      "sourcePath": "./data/sources/critica-da-faculdade-do-juizo.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Belo",
+          "stephanus": "§9",
+          "tab": "leitura",
+          "snippet": "Agrada universalmente sem conceito.",
+          "sectionId": "belo-sem-conceito"
+        },
+        {
+          "title": "Sublime",
+          "stephanus": "§25",
+          "tab": "leitura",
+          "snippet": "Aquilo que é absolutamente grande.",
+          "sectionId": "definicao-sublime"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 101175,
+      "accent": "#3a5c7e",
+      "authorName": "Immanuel Kant",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Kant,+Immanuel/Kritik+der+Urteilskraft",
+      "originalTextLabel": "Original em alemão (Zeno.org DE)",
+      "channelSearchQuery": "Kant Crítica Faculdade Juízo",
+      "sourceLanguage": "de"
     }
   ]
 }

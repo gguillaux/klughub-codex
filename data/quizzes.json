@@ -2285,6 +2285,216 @@
         "correctIndex": 1,
         "explanation": "Mill parte da definição de prazer e ausência de dor, mas a refina qualitativamente e a vincula à dignidade e à justiça no Capítulo V."
       }
+    ],
+    "poetica": [
+      {
+        "question": "Por que Aristóteles afirma que a poesia é mais filosófica do que a história?",
+        "options": [
+          "Porque usa rimas obrigatórias.",
+          "Porque a poesia diz o universal (o verossímil/necessário), enquanto a história relata o particular.",
+          "Porque dispensa qualquer relação com ações humanas.",
+          "Porque foi escrita antes da história."
+        ],
+        "correctIndex": 1,
+        "explanation": "No Capítulo 9 da Poética (1451b), a [[mimese-poetica|mímese]] poética eleva a narrativa ao plano das leis humanas universais."
+      },
+      {
+        "question": "Que emoções a tragédia mobiliza para produzir a catarse segundo a definição do Cap. 6?",
+        "options": [
+          "Ódio e vingança.",
+          "Compaixão (éleos) e temor (phóbos).",
+          "Orgulho e indiferença.",
+          "Ironia e tédio."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[catarse-aristotelica|catarse]] realiza-se por meio da compaixão e do temor despertados por uma ação elevada e completa."
+      },
+      {
+        "question": "Qual elemento Aristóteles considera a “alma da tragédia”?",
+        "options": [
+          "O cenário luxuoso.",
+          "O enredo bem articulado (mythos).",
+          "A duração máxima de dez horas.",
+          "O uso exclusivo de comédias."
+        ],
+        "correctIndex": 1,
+        "explanation": "O mythos — especialmente quando integra peripécia e reconhecimento — estrutura o efeito dramático mesmo sem encenação."
+      }
+    ],
+    "fundamentacao-metafisica-costumes": [
+      {
+        "question": "O que Kant considera o único bem sem restrição em todo o mundo?",
+        "options": [
+          "A inteligência brilhante.",
+          "Uma boa vontade.",
+          "A riqueza material.",
+          "O poder político."
+        ],
+        "correctIndex": 1,
+        "explanation": "A abertura da Seção I define a [[boa-vontade-kant|boa vontade]] como o único bem incondicional, acima de talentos ou fortunas."
+      },
+      {
+        "question": "Qual formulação resume a Fórmula da Humanidade do imperativo categórico?",
+        "options": [
+          "Use os outros sempre como meio para seu prazer.",
+          "Trate a humanidade, em si e nos outros, sempre como fim e nunca meramente como meio.",
+          "Siga apenas a tradição local.",
+          "Aja segundo o maior lucro imediato."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[imperativo-categorico|imperativo categórico]] fundamenta a dignidade (*Würde*) insubstituível das pessoas racionais."
+      },
+      {
+        "question": "Qual é a diferença entre preço e dignidade em Kant?",
+        "options": [
+          "Não há diferença.",
+          "O que tem preço admite equivalente; o que tem dignidade está acima de todo preço.",
+          "A dignidade vale apenas para reis.",
+          "O preço é sempre moralmente superior."
+        ],
+        "correctIndex": 1,
+        "explanation": "A autonomia moral confere à pessoa humana um valor intrínseco que recusa equivalentes mercantis."
+      }
+    ],
+    "duas-novas-ciencias": [
+      {
+        "question": "Que local prático de Veneza inspira a abertura das Duas Novas Ciências?",
+        "options": [
+          "O teatro da ópera.",
+          "O Arsenal naval de Veneza.",
+          "Um mosteiro medieval.",
+          "A bolsa de valores de Amsterdã."
+        ],
+        "correctIndex": 1,
+        "explanation": "Salviati destaca como o trabalho dos engenheiros e artesãos do Arsenal oferece amplo campo para a investigação matemática da mecânica."
+      },
+      {
+        "question": "Que lei matemática Galileu estabelece para a queda livre sem resistência na Jornada III?",
+        "options": [
+          "Velocidade constante independente do tempo.",
+          "Espaços percorridos proporcionais ao quadrado dos tempos.",
+          "Corpos pesados param no ar antes de cair.",
+          "Trajetória necessariamente circular."
+        ],
+        "correctIndex": 1,
+        "explanation": "O estudo do *motus naturaliter acceleratus* funda a cinemática moderna antes de Newton."
+      },
+      {
+        "question": "Que curva geométrica descreve a trajetória de um projétil na Jornada IV?",
+        "options": [
+          "Uma linha reta vertical.",
+          "Uma parábola.",
+          "Um triângulo isósceles.",
+          "Uma espiral de Arquimedes."
+        ],
+        "correctIndex": 1,
+        "explanation": "A composição entre movimento horizontal uniforme e queda vertical acelerada gera uma trajetória parabólica."
+      }
+    ],
+    "metafisica": [
+      {
+        "question": "Qual frase célebre abre o Livro Α (I) da Metafísica de Aristóteles?",
+        "options": [
+          "O homem nasce livre.",
+          "Todos os seres humanos desejam por natureza conhecer.",
+          "Só sei que nada sei.",
+          "Penso, logo existo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Abertura clássica (980a): o desejo de saber se manifesta já no prazer desinteressado dos sentidos, sobretudo da visão."
+      },
+      {
+        "question": "Como Aristóteles define a filosofia primeira no Livro Γ (1003a)?",
+        "options": [
+          "A ciência exclusiva dos números.",
+          "A ciência do ser enquanto ser e dos atributos que lhe pertencem por si mesmo.",
+          "A arte de persuadir tribunais.",
+          "O estudo das receitas médicas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Diferente das ciências particulares, a metafísica investiga a [[substancia-ousia|substância (ousía)]] e os princípios universais."
+      },
+      {
+        "question": "De que modo o Primeiro Motor Imóvel move o cosmos segundo o Livro Λ?",
+        "options": [
+          "Empurrando os planetas com força física.",
+          "Como objeto amado (causa final), sem mover a si mesmo.",
+          "Por puro acaso atômico.",
+          "Criando novas leis a cada século."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[motor-imovel|Primeiro Motor Imóvel]] é ato puro eterno que atrai o movimento cósmico como perfeição final."
+      }
+    ],
+    "discursos-sobre-tito-livio": [
+      {
+        "question": "Que papel os conflitos entre povo e grandes desempenham em Roma segundo os Discursos (I, 4)?",
+        "options": [
+          "Foram sempre a ruína imediata da cidade.",
+          "Foram a fonte das leis e instituições em favor da liberdade republicana.",
+          "Nunca existiram antes do Império.",
+          "Eram apenas disputas artísticas."
+        ],
+        "correctIndex": 1,
+        "explanation": "No [[republicanismo-maquiavel|republicanismo de Maquiavel]], a tensão regulada entre os dois humores protege a liberdade contra o monopólio de poder."
+      },
+      {
+        "question": "O que é necessário fazer para que uma república dure longamente (Livro III, Cap. 1)?",
+        "options": [
+          "Eliminar todas as leis escritas.",
+          "Reconduzi-la frequentemente de volta ao seu princípio.",
+          "Depender exclusivamente de exércitos mercenários.",
+          "Proibir qualquer reforma cívica."
+        ],
+        "correctIndex": 1,
+        "explanation": "Retornar aos princípios fundadores contém a corrupção acumulada pelo tempo e reativa a virtù coletiva."
+      },
+      {
+        "question": "Como os Discursos complementam a leitura de O Príncipe?",
+        "options": [
+          "Mostram o lado republicano de Maquiavel focado na liberdade duradoura sob leis.",
+          "Defendem o retorno ao feudalismo medieval.",
+          "Negam a importância da história antiga.",
+          "Tratam apenas de astronomia."
+        ],
+        "correctIndex": 0,
+        "explanation": "Enquanto *O Príncipe* examina crises e fundações rápidas, os *Discursos* estudam a estabilidade institucional das repúblicas livres."
+      }
+    ],
+    "critica-da-faculdade-do-juizo": [
+      {
+        "question": "Qual é a famosa definição kantiana do belo no §9 da Terceira Crítica?",
+        "options": [
+          "O que gera maior lucro material.",
+          "Aquilo que agrada universalmente sem conceito.",
+          "Aquilo que obedece à regra moral escrita.",
+          "A simples cópia exata da natureza."
+        ],
+        "correctIndex": 1,
+        "explanation": "No [[juizo-estetico-sublime|juízo estético]], o prazer do belo nasce do livre jogo entre imaginação e entendimento."
+      },
+      {
+        "question": "Como o sublime se distingue do belo na Crítica da Faculdade do Juízo?",
+        "options": [
+          "O belo refere-se à forma limitada; o sublime evoca grandeza absoluta e ilimitada.",
+          "O sublime depende apenas de utilidade doméstica.",
+          "Não existe diferença entre os dois.",
+          "O belo só existe na matemática."
+        ],
+        "correctIndex": 0,
+        "explanation": "Diante do ilimitado natural, o sublime desperta primeiro assombro e depois a consciência da grandeza racional humana."
+      },
+      {
+        "question": "Que ponte arquitetônica a Terceira Crítica procura construir no sistema de Kant?",
+        "options": [
+          "Entre física e geografia.",
+          "Entre o domínio da natureza (necessidade causal) e o da liberdade (moralidade).",
+          "Entre lógica e culinária.",
+          "Entre política antiga e astrologia."
+        ],
+        "correctIndex": 1,
+        "explanation": "Pelo juízo reflexionante (estético e teleológico), Kant articula o sensível e o suprassensível em seu sistema crítico."
+      }
     ]
   }
 }

@@ -367,7 +367,7 @@ async function main() {
     await cdp.eval(`location.hash = '#/filosofo/galileu'`);
     await waitFor(cdp, `document.querySelector('#app-view').innerText.includes('O Ensaiador')`, "Perfil Galileu");
     const galText = await cdp.eval(`document.querySelector('#app-view').innerText`);
-    assert(galText.includes("O Mensageiro das Estrelas") && galText.includes("Diálogo sobre os Dois Máximos Sistemas") && galText.includes("O Ensaiador"), "Perfil de Galileu lista as 3 obras ativas", failures);
+    assert(galText.includes("O Mensageiro das Estrelas") && galText.includes("Diálogo sobre os Dois Máximos Sistemas") && galText.includes("O Ensaiador") && galText.includes("Duas Novas Ciências"), "Perfil de Galileu lista as 4 obras ativas", failures);
 
     // 4. Obra O Ensaiador (Estudo + Diagrama SVG + Quiz + YouTube @klughub)
     await cdp.eval(`location.hash = '#/obra/o-ensaiador'`);
@@ -454,6 +454,19 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/sobre-a-liberdade'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="mill-liberty"] svg')`, "Mill Sobre a Liberdade");
     assert(true, "J. S. Mill (Sobre a Liberdade) renderiza artigo .prose e diagrama SVG mill-liberty", failures);
+
+    // 8a1b. Regressão Lote D (Aristóteles Poética integral + Galileu Duas Novas Ciências)
+    await cdp.eval(`location.hash = '#/obra/poetica'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="golden-mean"] svg')`, "Aristóteles Poética");
+    assert(true, "Aristóteles (Poética) renderiza artigo .prose e diagrama SVG golden-mean", failures);
+
+    await cdp.eval(`location.hash = '#/obra/poetica/integral'`);
+    await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .source-para-bilingual').length > 0`, "Poética Integral");
+    assert(true, "Aristóteles (Poética) carrega tradução integral lado a lado (PT-BR + Grego)", failures);
+
+    await cdp.eval(`location.hash = '#/obra/duas-novas-ciencias'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="galileo-method"] svg')`, "Galileu Duas Novas Ciências");
+    assert(true, "Galileu (Duas Novas Ciências) renderiza artigo .prose e diagrama SVG galileo-method", failures);
 
     // 8a2. Regressão Kant & Hegel
     await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento'`);

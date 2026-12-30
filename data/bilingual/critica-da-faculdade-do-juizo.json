@@ -1,0 +1,43 @@
+{
+  "slug": "critica-da-faculdade-do-juizo",
+  "titlePt": "Crítica da Faculdade do Juízo",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Kant,+Immanuel/Kritik+der+Urteilskraft",
+  "originalSourceLabel": "Alemão (Zeno.org DE)",
+  "originalLicense": "Domínio Público · Zeno.org DE",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "belo-sem-conceito",
+      "title": "O Belo Agrada Universalmente Sem Conceito",
+      "stephanus": "§9",
+      "summary": "A célebre definição da universalidade estética subjetiva.",
+      "pairs": [
+        {
+          "stephanus": "Analítica do Belo · §9",
+          "speaker": "Kant",
+          "original": "Schön ist das, was ohne Begriff allgemein gefällt.",
+          "pt": "Belo é aquilo que agrada universalmente sem conceito.",
+          "note": "No [[juizo-estetico-sublime|juízo estético]], o prazer resulta do livre jogo harmônico entre imaginação e entendimento — não de regras conceituais ou utilidade prática."
+        }
+      ]
+    },
+    {
+      "id": "definicao-sublime",
+      "title": "O Que Chamamos de Sublime",
+      "stephanus": "§25",
+      "summary": "A diferença entre grandeza mensurável e aquilo que é absolutamente grande.",
+      "pairs": [
+        {
+          "stephanus": "Analítica do Sublime · §25",
+          "speaker": "Kant",
+          "original": "Erhaben nennen wir das, was schlechthin groß ist.",
+          "pt": "Sublime chamamos aquilo que é absolutamente grande.",
+          "note": "Enquanto o belo encanta pela forma limitada, o sublime evoca inicialmente espanto diante do ilimitado da natureza para despertar a consciência de nossa grandeza racional."
+        }
+      ]
+    }
+  ]
+}
