@@ -178,7 +178,8 @@
       ],
       "historicalPeriod": "Filosofia Antiga",
       "periodOrder": 1,
-      "birthYear": -384
+      "birthYear": -384,
+      "portraitPath": "./assets/portraits/aristoteles.webp"
     },
     {
       "slug": "spinoza",
@@ -264,7 +265,8 @@
       ],
       "historicalPeriod": "Renascimento",
       "periodOrder": 3,
-      "birthYear": 1533
+      "birthYear": 1533,
+      "portraitPath": "./assets/portraits/montaigne.webp"
     },
     {
       "slug": "descartes",
@@ -292,7 +294,8 @@
       ],
       "historicalPeriod": "Filosofia Moderna",
       "periodOrder": 4,
-      "birthYear": 1596
+      "birthYear": 1596,
+      "portraitPath": "./assets/portraits/descartes.webp"
     },
     {
       "slug": "hobbes",
@@ -513,7 +516,8 @@
       "themes": [
         "Ética & Sabedoria",
         "Existencialismo & Vida"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/marco-aurelio.webp"
     },
     {
       "slug": "epicteto",
@@ -539,7 +543,8 @@
       "quoteSource": "Enquirídio, §5",
       "themes": [
         "Ética & Sabedoria"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/epicteto.webp"
     },
     {
       "slug": "seneca",
@@ -566,7 +571,8 @@
       "themes": [
         "Ética & Sabedoria",
         "Existencialismo & Vida"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/seneca.webp"
     },
     {
       "slug": "agostinho",
@@ -648,7 +654,8 @@
       "themes": [
         "Política & Sociedade",
         "Ética & Liberdade"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/rousseau.webp"
     },
     {
       "slug": "mill",
@@ -702,7 +709,8 @@
       "themes": [
         "Metafísica & Mente",
         "Ética & Liberdade"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/lucrecio.webp"
     },
     {
       "slug": "cicero",
@@ -729,7 +737,8 @@
       "themes": [
         "Ética & Liberdade",
         "Política & Sociedade"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/cicero.webp"
     }
   ],
   "works": [
