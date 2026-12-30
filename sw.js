@@ -1,7 +1,7 @@
 // Service Worker leve com cache LRU para livros grandes (compatível com subpaths do GitHub Pages)
 
-const CORE_CACHE = "klughub-codex-core-v54";
-const DATA_CACHE = "klughub-codex-data-v54";
+const CORE_CACHE = "klughub-codex-core-v55";
+const DATA_CACHE = "klughub-codex-data-v55";
 const MAX_DATA_ENTRIES = 16;
 
 const CORE_ASSETS = [

@@ -123,7 +123,8 @@
       ],
       "historicalPeriod": "Filosofia Contemporânea",
       "periodOrder": 5,
-      "birthYear": 1768
+      "birthYear": 1768,
+      "portraitPath": "./assets/portraits/schleiermacher.webp"
     },
     {
       "slug": "dilthey",
@@ -208,7 +209,8 @@
       ],
       "historicalPeriod": "Filosofia Moderna",
       "periodOrder": 4,
-      "birthYear": 1632
+      "birthYear": 1632,
+      "portraitPath": "./assets/portraits/spinoza.webp"
     },
     {
       "slug": "schopenhauer",
@@ -321,7 +323,8 @@
       ],
       "historicalPeriod": "Filosofia Moderna",
       "periodOrder": 4,
-      "birthYear": 1588
+      "birthYear": 1588,
+      "portraitPath": "./assets/portraits/hobbes.webp"
     },
     {
       "slug": "locke",
@@ -348,7 +351,8 @@
       ],
       "historicalPeriod": "Filosofia Moderna",
       "periodOrder": 4,
-      "birthYear": 1632
+      "birthYear": 1632,
+      "portraitPath": "./assets/portraits/locke.webp"
     },
     {
       "slug": "hume",
@@ -376,7 +380,8 @@
       ],
       "historicalPeriod": "Filosofia Moderna",
       "periodOrder": 4,
-      "birthYear": 1711
+      "birthYear": 1711,
+      "portraitPath": "./assets/portraits/hume.webp"
     },
     {
       "slug": "maquiavel",
@@ -402,7 +407,8 @@
       ],
       "historicalPeriod": "Renascimento",
       "periodOrder": 3,
-      "birthYear": 1469
+      "birthYear": 1469,
+      "portraitPath": "./assets/portraits/maquiavel.webp"
     },
     {
       "slug": "galileu",
@@ -460,7 +466,8 @@
       ],
       "historicalPeriod": "Filosofia Moderna",
       "periodOrder": 4,
-      "birthYear": 1724
+      "birthYear": 1724,
+      "portraitPath": "./assets/portraits/kant.webp"
     },
     {
       "slug": "hegel",
@@ -489,7 +496,8 @@
       ],
       "historicalPeriod": "Filosofia Contemporânea",
       "periodOrder": 5,
-      "birthYear": 1770
+      "birthYear": 1770,
+      "portraitPath": "./assets/portraits/hegel.webp"
     },
     {
       "slug": "marco-aurelio",
@@ -627,7 +635,8 @@
       "themes": [
         "Metafísica & Mente",
         "Ciência & Epistemologia"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/tomas-de-aquino.webp"
     },
     {
       "slug": "rousseau",
@@ -682,7 +691,8 @@
       "themes": [
         "Ética & Liberdade",
         "Política & Sociedade"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/mill.webp"
     },
     {
       "slug": "lucrecio",
