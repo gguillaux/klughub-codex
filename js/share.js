@@ -440,11 +440,22 @@ function wrapQuoteInTextNodes(scopeEl, needle) {
   const cleanNeedle = normalizeSpaces(needle).toLowerCase();
   if (!cleanNeedle || cleanNeedle.length < 4) return null;
 
+  // Se o trecho já estiver dentro de um grifo salvo pelo usuário, pulsa o <mark> existente sem aninhar
+  const existingMarks = scopeEl.querySelectorAll("mark.codex-hl");
+  for (const mark of existingMarks) {
+    const markText = normalizeSpaces(mark.textContent || "").toLowerCase();
+    if (!markText) continue;
+    if (markText.includes(cleanNeedle) || (markText.length >= 6 && cleanNeedle.includes(markText))) {
+      mark.classList.add("shared-quote-pulse");
+      return mark;
+    }
+  }
+
   const walker = document.createTreeWalker(scopeEl, NodeFilter.SHOW_TEXT, {
     acceptNode(node) {
       const parent = node.parentElement;
       if (!parent) return NodeFilter.FILTER_REJECT;
-      if (parent.closest("button, script, style, .source-para-num, .shared-quote-banner")) {
+      if (parent.closest("button, script, style, .source-para-num, .shared-quote-banner, mark.codex-hl, mark.shared-quote-highlight")) {
         return NodeFilter.FILTER_REJECT;
       }
       return node.nodeValue && node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
@@ -484,7 +495,7 @@ function wrapQuoteInTextNodes(scopeEl, needle) {
   const walker2 = document.createTreeWalker(scopeEl, NodeFilter.SHOW_TEXT, {
     acceptNode(node) {
       const parent = node.parentElement;
-      if (!parent || parent.closest("button, script, style, .source-para-num, .shared-quote-banner")) {
+      if (!parent || parent.closest("button, script, style, .source-para-num, .shared-quote-banner, mark.codex-hl, mark.shared-quote-highlight")) {
         return NodeFilter.FILTER_REJECT;
       }
       return node.nodeValue && node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP;
@@ -562,6 +573,7 @@ export function applySharedQuoteHighlight(container, shareTarget) {
   banner.querySelector("[data-sq-close]")?.addEventListener("click", () => {
     banner.remove();
     container.querySelectorAll(".shared-para-highlight").forEach((el) => el.classList.remove("shared-para-highlight"));
+    container.querySelectorAll("mark.codex-hl.shared-quote-pulse").forEach((el) => el.classList.remove("shared-quote-pulse"));
     container.querySelectorAll("mark.shared-quote-highlight").forEach((mark) => {
       const parent = mark.parentNode;
       if (parent) {

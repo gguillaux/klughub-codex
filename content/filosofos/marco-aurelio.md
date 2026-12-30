@@ -11,7 +11,7 @@ Imperador romano de 161 a 180 d.C., **Marco Aurélio** (*Marcus Aurelius Antonin
 
 - **Com Epicteto:** Marco Aurélio agradece no Livro I ter recebido as *Dissertações* de Epicteto, transformando o ensino de um ex-escravo no guia moral de um imperador.
 - **Com Sêneca:** compartilha a meditação cotidiana sobre a morte (**[[memento-mori|memento mori]]**) e a brevidade do instante presente.
-- **Com Platão e Aristóteles:** dialoga com o ideal platônico do governante-filósofo e com a ética das virtudes cardeais (justiça, prudência, coragem e temperança).
+- **Com Platão e Aristóteles:** dialoga com o ideal platônico do governante-filósofo e com a ética das virtudes cardeais (justiça, prudência, coragem e temperança), ampliadas pela noção estoica de **[[oikeiosis|oikeiosis]]** (o círculo de cuidado que parte de si até abraçar toda a humanidade).
 
 ## Obra publicada no Codex
 

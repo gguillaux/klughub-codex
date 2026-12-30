@@ -23,6 +23,36 @@
           "note": "A [[amicitia-virtude|amizade]] ciceroniana une memória afetiva, retidão moral e diálogo vivo."
         }
       ]
+    },
+    {
+      "id": "definicao-amizade",
+      "title": "Definição de Amizade e Virtude",
+      "stephanus": "§20",
+      "summary": "A célebre fórmula de Lélio: a amizade como consonância nas coisas divinas e humanas unida à benevolência.",
+      "pairs": [
+        {
+          "stephanus": "§20",
+          "speaker": "Lélio",
+          "original": "est enim amicitia nihil aliud nisi omnium divinarum humanarumque rerum cum benevolentia et caritate consensio, qua quidem haud scio an excepta sapientia nil quicquam melius homini sit a dis immortalibus datum.",
+          "pt": "Pois a amizade nada mais é do que o acordo em todas as coisas divinas e humanas, acompanhado de benevolência e afeição; excetuada talvez a sabedoria, não sei se algo melhor foi dado ao ser humano pelos deuses imortais.",
+          "note": "Diferente de alianças utilitárias, a [[amicitia-virtude|amicitia]] repousa na concordância ética e na [[humanitas|humanitas]], tendo a virtude como condição indispensável."
+        }
+      ]
+    },
+    {
+      "id": "sol-da-vida",
+      "title": "Tirar o Sol do Mundo",
+      "stephanus": "§47",
+      "summary": "Contra a frieza que evita vínculos para fugir da dor: sem amizade, a própria vida perde sua luz.",
+      "pairs": [
+        {
+          "stephanus": "§47",
+          "speaker": "Lélio",
+          "original": "solem enim e mundo tollere videntur ei, qui amicitiam e vita tollunt, qua nihil a dis immortalibus melius habemus, nihil iucundius.",
+          "pt": "Pois parecem tirar o sol do mundo aqueles que retiram a amizade da vida, pois nada melhor nem mais agradável recebemos dos deuses imortais.",
+          "note": "Ao refutar a busca egoísta por tranquilidade sem afeto, Cícero afirma que o cuidado genuíno pelo outro é inseparável do bem viver e da [[honestum-e-utile|unidade entre o honesto e o útil]]."
+        }
+      ]
     }
   ]
 }

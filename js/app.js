@@ -832,6 +832,7 @@ function renderDiagramsLab(view, focusDiagramId = null) {
 
 async function renderCurrentRoute() {
   const seq = ++state.renderSeq;
+  state.activeReaderNav?.destroy?.();
   state.activeReaderNav = null;
   state.activeShareContext = null;
   const route = parseRoute();

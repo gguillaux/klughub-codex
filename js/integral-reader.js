@@ -642,5 +642,8 @@ export async function renderFullTextReader(container, work, initialSectionId = n
         baseHash: sec ? `#/obra/${work.slug}/integral/${encodeURIComponent(sec.id)}` : `#/obra/${work.slug}/integral`,
       };
     },
+    destroy() {
+      window.removeEventListener("codex:highlights-changed", onHighlightsChanged);
+    },
   };
 }

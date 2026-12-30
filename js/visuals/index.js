@@ -1,87 +1,52 @@
-// Registro unificado das 39 ilustrações interativas em JavaScript/SVG
+// Registro unificado das 39 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
 // (Platão, Aristóteles, Lucrécio, Cícero, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel, Galileu, Estoicos, Medievais, Rousseau & Mill)
 
-import { mountTrialDiagram } from "./trial.js";
-import { mountChariotDiagram } from "./chariot.js";
-import { mountErosLadderDiagram } from "./eros-ladder.js";
-import { mountCaveDiagram } from "./cave.js";
-import { mountTripartiteDiagram } from "./tripartite.js";
-import { mountApolloDionysusDiagram } from "./apollo-dionysus.js";
-import { mountMetamorphosesDiagram } from "./metamorphoses.js";
-import { mountGenealogyMoralsDiagram } from "./genealogy-morals.js";
-import { mountFreeSpiritDiagram } from "./free-spirit.js";
-import { mountMemoryConeDiagram } from "./memory-cone.js";
-import { mountComicMechanismDiagram } from "./comic-mechanism.js";
-import { mountDureeElanDiagram } from "./duree-elan.js";
-import { mountHermeneuticCircleDiagram } from "./hermeneutic-circle.js";
-import { mountSchleiermacherIntuitionDiagram } from "./schleiermacher-intuition.js";
-import { mountErklarenVerstehenDiagram } from "./erklaren-verstehen.js";
-import { mountAristotleGoldenMeanDiagram } from "./aristotle-golden-mean.js";
-import { mountAristotleMetaphysicsPoeticsDiagram } from "./aristotle-metaphysics-poetics.js";
-import { mountSpinozaSubstanceDiagram } from "./spinoza-substance.js";
-import { mountSchopenhauerWillDiagram } from "./schopenhauer-will.js";
-import { mountMontaigneBalanceDiagram } from "./montaigne-balance.js";
-import { mountDescartesCogitoDiagram } from "./descartes-cogito.js";
-import { mountHobbesLeviathanDiagram } from "./hobbes-leviathan.js";
-import { mountLockeEmpiricismDiagram } from "./locke-empiricism.js";
-import { mountHumeForkDiagram } from "./hume-fork.js";
-import { mountMachiavelliVirtuDiagram } from "./machiavelli-virtu.js";
-import { mountGalileoMethodDiagram } from "./galileo-method.js";
-import { mountPlatoEpistemologyDiagram } from "./plato-epistemology.js";
-import { mountPlatoParmenidesDiagram } from "./plato-parmenides.js";
-import { mountPlatoCosmosDiagram } from "./plato-cosmos.js";
-import { mountKantCritiqueDiagram } from "./kant-critique.js";
-import { mountKantEthicsPeaceDiagram } from "./kant-ethics-peace.js";
-import { mountHegelPhenomenologyDiagram } from "./hegel-phenomenology.js";
-import { mountStoicDichotomyDiagram } from "./stoic-dichotomy.js";
-import { mountSenecaTimeDiagram } from "./seneca-time.js";
-import { mountMedievalSynthesisDiagram } from "./medieval-synthesis.js";
-import { mountRousseauContractDiagram } from "./rousseau-contract.js";
-import { mountMillLibertyDiagram } from "./mill-liberty.js";
-import { mountLucretiusAtomsDiagram } from "./lucretius-atoms.js";
-import { mountCiceroHumanitasDiagram } from "./cicero-humanitas.js";
-
-export const DIAGRAM_MOUNTERS = {
-  trial: mountTrialDiagram,
-  chariot: mountChariotDiagram,
-  "eros-ladder": mountErosLadderDiagram,
-  cave: mountCaveDiagram,
-  tripartite: mountTripartiteDiagram,
-  "apollo-dionysus": mountApolloDionysusDiagram,
-  metamorphoses: mountMetamorphosesDiagram,
-  "genealogy-morals": mountGenealogyMoralsDiagram,
-  "free-spirit": mountFreeSpiritDiagram,
-  "memory-cone": mountMemoryConeDiagram,
-  "comic-mechanism": mountComicMechanismDiagram,
-  "duree-elan": mountDureeElanDiagram,
-  "hermeneutic-circle": mountHermeneuticCircleDiagram,
-  "intuition-feeling": mountSchleiermacherIntuitionDiagram,
-  "erklaren-verstehen": mountErklarenVerstehenDiagram,
-  "golden-mean": mountAristotleGoldenMeanDiagram,
-  "aristotle-metaphysics-poetics": mountAristotleMetaphysicsPoeticsDiagram,
-  "spinoza-substance": mountSpinozaSubstanceDiagram,
-  "schopenhauer-will": mountSchopenhauerWillDiagram,
-  "montaigne-balance": mountMontaigneBalanceDiagram,
-  "descartes-cogito": mountDescartesCogitoDiagram,
-  "hobbes-leviathan": mountHobbesLeviathanDiagram,
-  "locke-empiricism": mountLockeEmpiricismDiagram,
-  "hume-fork": mountHumeForkDiagram,
-  "machiavelli-virtu": mountMachiavelliVirtuDiagram,
-  "galileo-method": mountGalileoMethodDiagram,
-  "plato-epistemology": mountPlatoEpistemologyDiagram,
-  "plato-parmenides": mountPlatoParmenidesDiagram,
-  "plato-cosmos": mountPlatoCosmosDiagram,
-  "kant-critique": mountKantCritiqueDiagram,
-  "kant-ethics-peace": mountKantEthicsPeaceDiagram,
-  "hegel-phenomenology": mountHegelPhenomenologyDiagram,
-  "stoic-dichotomy": mountStoicDichotomyDiagram,
-  "seneca-time": mountSenecaTimeDiagram,
-  "medieval-synthesis": mountMedievalSynthesisDiagram,
-  "rousseau-contract": mountRousseauContractDiagram,
-  "mill-liberty": mountMillLibertyDiagram,
-  "lucretius-atoms": mountLucretiusAtomsDiagram,
-  "cicero-humanitas": mountCiceroHumanitasDiagram,
+export const DIAGRAM_LOADERS = {
+  trial: () => import("./trial.js").then((m) => m.mountTrialDiagram),
+  chariot: () => import("./chariot.js").then((m) => m.mountChariotDiagram),
+  "eros-ladder": () => import("./eros-ladder.js").then((m) => m.mountErosLadderDiagram),
+  cave: () => import("./cave.js").then((m) => m.mountCaveDiagram),
+  tripartite: () => import("./tripartite.js").then((m) => m.mountTripartiteDiagram),
+  "apollo-dionysus": () => import("./apollo-dionysus.js").then((m) => m.mountApolloDionysusDiagram),
+  metamorphoses: () => import("./metamorphoses.js").then((m) => m.mountMetamorphosesDiagram),
+  "genealogy-morals": () => import("./genealogy-morals.js").then((m) => m.mountGenealogyMoralsDiagram),
+  "free-spirit": () => import("./free-spirit.js").then((m) => m.mountFreeSpiritDiagram),
+  "memory-cone": () => import("./memory-cone.js").then((m) => m.mountMemoryConeDiagram),
+  "comic-mechanism": () => import("./comic-mechanism.js").then((m) => m.mountComicMechanismDiagram),
+  "duree-elan": () => import("./duree-elan.js").then((m) => m.mountDureeElanDiagram),
+  "hermeneutic-circle": () => import("./hermeneutic-circle.js").then((m) => m.mountHermeneuticCircleDiagram),
+  "intuition-feeling": () => import("./schleiermacher-intuition.js").then((m) => m.mountSchleiermacherIntuitionDiagram),
+  "erklaren-verstehen": () => import("./erklaren-verstehen.js").then((m) => m.mountErklarenVerstehenDiagram),
+  "golden-mean": () => import("./aristotle-golden-mean.js").then((m) => m.mountAristotleGoldenMeanDiagram),
+  "aristotle-metaphysics-poetics": () =>
+    import("./aristotle-metaphysics-poetics.js").then((m) => m.mountAristotleMetaphysicsPoeticsDiagram),
+  "spinoza-substance": () => import("./spinoza-substance.js").then((m) => m.mountSpinozaSubstanceDiagram),
+  "schopenhauer-will": () => import("./schopenhauer-will.js").then((m) => m.mountSchopenhauerWillDiagram),
+  "montaigne-balance": () => import("./montaigne-balance.js").then((m) => m.mountMontaigneBalanceDiagram),
+  "descartes-cogito": () => import("./descartes-cogito.js").then((m) => m.mountDescartesCogitoDiagram),
+  "hobbes-leviathan": () => import("./hobbes-leviathan.js").then((m) => m.mountHobbesLeviathanDiagram),
+  "locke-empiricism": () => import("./locke-empiricism.js").then((m) => m.mountLockeEmpiricismDiagram),
+  "hume-fork": () => import("./hume-fork.js").then((m) => m.mountHumeForkDiagram),
+  "machiavelli-virtu": () => import("./machiavelli-virtu.js").then((m) => m.mountMachiavelliVirtuDiagram),
+  "galileo-method": () => import("./galileo-method.js").then((m) => m.mountGalileoMethodDiagram),
+  "plato-epistemology": () => import("./plato-epistemology.js").then((m) => m.mountPlatoEpistemologyDiagram),
+  "plato-parmenides": () => import("./plato-parmenides.js").then((m) => m.mountPlatoParmenidesDiagram),
+  "plato-cosmos": () => import("./plato-cosmos.js").then((m) => m.mountPlatoCosmosDiagram),
+  "kant-critique": () => import("./kant-critique.js").then((m) => m.mountKantCritiqueDiagram),
+  "kant-ethics-peace": () => import("./kant-ethics-peace.js").then((m) => m.mountKantEthicsPeaceDiagram),
+  "hegel-phenomenology": () => import("./hegel-phenomenology.js").then((m) => m.mountHegelPhenomenologyDiagram),
+  "stoic-dichotomy": () => import("./stoic-dichotomy.js").then((m) => m.mountStoicDichotomyDiagram),
+  "seneca-time": () => import("./seneca-time.js").then((m) => m.mountSenecaTimeDiagram),
+  "medieval-synthesis": () => import("./medieval-synthesis.js").then((m) => m.mountMedievalSynthesisDiagram),
+  "rousseau-contract": () => import("./rousseau-contract.js").then((m) => m.mountRousseauContractDiagram),
+  "mill-liberty": () => import("./mill-liberty.js").then((m) => m.mountMillLibertyDiagram),
+  "lucretius-atoms": () => import("./lucretius-atoms.js").then((m) => m.mountLucretiusAtomsDiagram),
+  "cicero-humanitas": () => import("./cicero-humanitas.js").then((m) => m.mountCiceroHumanitasDiagram),
 };
+
+export const DIAGRAM_MOUNTERS = DIAGRAM_LOADERS;
+
+const mounterCache = new Map();
 
 export const DIAGRAM_CATALOG = [
   {
@@ -359,15 +324,30 @@ export const DIAGRAM_CATALOG = [
   },
 ];
 
-export function mountDiagram(id, el) {
-  const mounter = DIAGRAM_MOUNTERS[id];
-  if (!mounter || !el) return false;
-  mounter(el);
-  return true;
+export async function mountDiagram(id, el) {
+  const loader = DIAGRAM_LOADERS[id];
+  if (!loader || !el) return false;
+  try {
+    let mounterPromise = mounterCache.get(id);
+    if (!mounterPromise) {
+      mounterPromise = loader();
+      mounterCache.set(id, mounterPromise);
+    }
+    const mounter = await mounterPromise;
+    if (!mounter || !el.isConnected) return false;
+    mounter(el);
+    return true;
+  } catch (err) {
+    mounterCache.delete(id);
+    console.error(`Falha ao carregar diagrama "${id}":`, err);
+    return false;
+  }
 }
 
 export function mountAllDiagramSlots(rootEl) {
+  const tasks = [];
   rootEl.querySelectorAll(".diagram-slot[data-diagram]").forEach((slot) => {
-    mountDiagram(slot.dataset.diagram, slot);
+    tasks.push(mountDiagram(slot.dataset.diagram, slot));
   });
+  return Promise.all(tasks);
 }
