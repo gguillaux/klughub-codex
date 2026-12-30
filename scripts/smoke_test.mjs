@@ -429,20 +429,19 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 7`, "7 trilhas");
     assert(true, "Rota #/trilhas renderiza as 7 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 37 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 39 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 37`, "37 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 39`, "39 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 37 && diagStats.svgs === 37, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 39 && diagStats.svgs === 39, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
     // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
     await cdp.eval(`location.hash = '#/filosofo/platao'`);
-    await waitFor(cdp, `document.querySelector('.philosopher-hero-plate img')`, "Retrato Art Nouveau Platão");
-    const platImgOk = await cdp.eval(`(() => { const i = document.querySelector('.philosopher-hero-plate img'); return Boolean(i && i.complete && i.naturalWidth > 0); })()`);
-    assert(platImgOk, "Visão Geral de Platão carrega retrato Art Nouveau 3:4 (naturalWidth > 0)", failures);
+    await waitFor(cdp, `(() => { const i = document.querySelector('.philosopher-hero-plate img'); return Boolean(i && i.complete && i.naturalWidth > 0); })()`, "Retrato Art Nouveau Platão carregado");
+    assert(true, "Visão Geral de Platão carrega retrato Art Nouveau 3:4 (naturalWidth > 0)", failures);
 
     await cdp.eval(`location.hash = '#/obra/enquiridio'`);
     await waitFor(cdp, `document.querySelector('#work-like-btn')`, "Botão curtir");
@@ -479,6 +478,15 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/duas-novas-ciencias'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="galileo-method"] svg')`, "Galileu Duas Novas Ciências");
     assert(true, "Galileu (Duas Novas Ciências) renderiza artigo .prose e diagrama SVG galileo-method", failures);
+
+    // 8a1c. Regressão Lucrécio & Cícero (v47)
+    await cdp.eval(`location.hash = '#/obra/sobre-a-natureza-das-coisas'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="lucretius-atoms"] svg')`, "Lucrécio DRN");
+    assert(true, "Lucrécio (De Rerum Natura) renderiza artigo .prose e diagrama SVG lucretius-atoms", failures);
+
+    await cdp.eval(`location.hash = '#/obra/dos-deveres'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="cicero-humanitas"] svg')`, "Cícero Dos Deveres");
+    assert(true, "Cícero (Dos Deveres) renderiza artigo .prose e diagrama SVG cicero-humanitas", failures);
 
     // 8a2. Regressão Kant & Hegel
     await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento'`);

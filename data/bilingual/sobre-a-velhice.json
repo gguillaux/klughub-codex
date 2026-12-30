@@ -1,0 +1,43 @@
+{
+  "slug": "sobre-a-velhice",
+  "titlePt": "Sobre a Velhice",
+  "subtitle": "Edição Bilíngue Comentada — Latim + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi051/phi0474.phi051.perseus-lat2.xml",
+  "originalSourceLabel": "Latim (Perseus · phi0474.phi051)",
+  "originalLicense": "CC BY-SA 4.0 · Perseus Digital Library",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "paradoxo-velhice",
+      "title": "Todos Desejam Alcançá-la e Depois a Acusam",
+      "stephanus": "§4",
+      "summary": "A ironia de Catão diante da incoerência humana frente ao tempo.",
+      "pairs": [
+        {
+          "stephanus": "§4",
+          "speaker": "Catão",
+          "original": "senectus, quam ut adipiscantur omnes optant, eandem accusant adeptam; tanta est stultitiae inconstantia atque perversitas.",
+          "pt": "a velhice, que todos desejam alcançar, mas que todos acusam depois de alcançá-la; tamanho é o desvario e a incoerência da tolice.",
+          "note": "Na ótica da [[humanitas|humanitas]], aceitar o ritmo natural da vida é condição da sabedoria serena."
+        }
+      ]
+    },
+    {
+      "id": "breve-resto-vida",
+      "title": "Nem Ambicionar Demais nem Abandonar Sem Causa",
+      "stephanus": "§72",
+      "summary": "A medida justa com que o sábio acolhe os anos finais.",
+      "pairs": [
+        {
+          "stephanus": "§72",
+          "speaker": "Catão",
+          "original": "breve vitae reliquum nec avide appetendum senibus nec sine causa deserendum sit;",
+          "pt": "o breve resto da vida não deve ser nem cobiçado avidamente pelos velhos nem abandonado sem motivo;",
+          "note": "A serenidade ciceroniana dialoga diretamente com a ética do tempo em Sêneca."
+        }
+      ]
+    }
+  ]
+}

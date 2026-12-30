@@ -1,0 +1,58 @@
+{
+  "slug": "sobre-a-natureza-das-coisas",
+  "titlePt": "Sobre a Natureza das Coisas",
+  "subtitle": "Edição Bilíngue Comentada — Latim + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0550/phi001/phi0550.phi001.perseus-lat1.xml",
+  "originalSourceLabel": "Latim (Perseus · phi0550)",
+  "originalLicense": "CC BY-SA 4.0 · Perseus Digital Library",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "hino-a-venus",
+      "title": "Hino a Vênus (Abertura)",
+      "stephanus": "I, 1–5",
+      "summary": "A invocação solene à força criadora da natureza no pórtico do poema.",
+      "pairs": [
+        {
+          "stephanus": "I, 1–5",
+          "speaker": "Lucrécio",
+          "original": "Aeneadum genetrix, hominum divomque voluptas, alma Venus, caeli subter labentia signa quae mare navigerum, quae terras frugiferentis concelebras, per te quoniam genus omne animantum concipitur visitque exortum lumina solis:",
+          "pt": "Mãe dos descendentes de Eneias, deleite dos homens e dos deuses, nutriz Vênus, que sob os astros deslizantes do céu povoas o mar navegável e as terras férteis, pois por ti toda espécie de ser vivo é concebida e ergue-se para contemplar a luz do sol:",
+          "note": "Lucrécio abre seu tratado [[atomismo-epicurista|materialista]] com uma invocação luminosa à força geradora da própria natureza."
+        }
+      ]
+    },
+    {
+      "id": "desvio-clinamen",
+      "title": "O Mínimo Desvio dos Átomos (Clinamen)",
+      "stephanus": "II, 292–293",
+      "summary": "Como uma mínima inclinação espontânea rompe o determinismo absoluto.",
+      "pairs": [
+        {
+          "stephanus": "II, 292–293",
+          "speaker": "Lucrécio",
+          "original": "id facit exiguum clinamen principiorum nec regione loci certa nec tempore certo.",
+          "pt": "isso é produzido por um pequeníssimo desvio dos átomos, em região do espaço não determinada e em tempo não determinado.",
+          "note": "O [[clinamen|clinamen]] abre espaço simultaneamente à formação de todos os mundos e à liberdade da vontade humana."
+        }
+      ]
+    },
+    {
+      "id": "morte-nada-para-nos",
+      "title": "A Morte Não é Nada para Nós",
+      "stephanus": "III, 830–831",
+      "summary": "O núcleo terapêutico do Livro III contra o temor do além.",
+      "pairs": [
+        {
+          "stephanus": "III, 830–831",
+          "speaker": "Lucrécio",
+          "original": "Nil igitur mors est ad nos neque pertinet hilum, quandoquidem natura animi mortalis habetur.",
+          "pt": "Portanto, a morte não é nada para nós nem nos atinge minimamente, visto que a natureza da alma é mortal.",
+          "note": "Eco direto do [[tetrapharmakos|tetrapharmakos]] de Epicuro: dissipando o medo da morte, resta-nos viver o presente com [[voluptas-epicurista|serenidade]]."
+        }
+      ]
+    }
+  ]
+}

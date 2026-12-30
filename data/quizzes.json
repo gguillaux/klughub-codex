@@ -2495,6 +2495,146 @@
         "correctIndex": 1,
         "explanation": "Pelo juízo reflexionante (estético e teleológico), Kant articula o sensível e o suprassensível em seu sistema crítico."
       }
+    ],
+    "sobre-a-natureza-das-coisas": [
+      {
+        "question": "Qual é a função do clinamen no Livro II de De Rerum Natura?",
+        "options": [
+          "Impedir que a luz chegue à Terra.",
+          "Introduzir um desvio mínimo e espontâneo na queda dos átomos, possibilitando colisões e liberdade humana.",
+          "Provar que os deuses controlam cada raio.",
+          "Negar a existência do vazio."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[clinamen|clinamen]] quebra o determinismo absoluto das quedas retas paralelas."
+      },
+      {
+        "question": "O que significa a máxima 'Nil igitur mors est ad nos' no Livro III?",
+        "options": [
+          "A morte é o maior de todos os males.",
+          "A morte não é nada para nós, pois quando chega já não há sensibilidade.",
+          "Devemos temer constantemente o além.",
+          "A alma sobrevive em castigo eterno."
+        ],
+        "correctIndex": 1,
+        "explanation": "Princípio central do [[tetrapharmakos|tetrapharmakos]] epicurista em Lucrécio."
+      },
+      {
+        "question": "A obra de Lucrécio traduz em verso latino a filosofia de qual pensador grego?",
+        "options": [
+          "Platão",
+          "Epicuro",
+          "Hegel",
+          "Parmênides"
+        ],
+        "correctIndex": 1,
+        "explanation": "Lucrécio expõe o [[atomismo-epicurista|atomismo]] e a ética da serenidade de Epicuro em 6 livros de hexâmetros."
+      }
+    ],
+    "dos-deveres": [
+      {
+        "question": "Qual é a tese central de Cícero no Livro III de Dos Deveres?",
+        "options": [
+          "O útil sempre deve esmagar o honesto.",
+          "O honesto e o verdadeiramente útil nunca se contradizem.",
+          "A justiça é apenas invenção dos mais fracos.",
+          "Somente piratas podem fazer promessas válidas."
+        ],
+        "correctIndex": 1,
+        "explanation": "A unidade entre [[honestum-e-utile|honestum e utile]] é o coração da ética cívica de Cícero."
+      },
+      {
+        "question": "Que frase célebre do Livro I (§22) sintetiza o dever cívico romano?",
+        "options": [
+          "Só sei que nada sei.",
+          "Não nascemos apenas para nós mesmos.",
+          "O homem é o lobo do homem.",
+          "Penso, logo existo."
+        ],
+        "correctIndex": 1,
+        "explanation": "Expressão clássica da [[humanitas|humanitas]]: parte de nossa vida pertence à pátria e aos amigos."
+      },
+      {
+        "question": "O que o conceito de decorum expressa em Dos Deveres?",
+        "options": [
+          "O luxo ostentatório em banquetes.",
+          "A medida, conveniência e harmonia entre caráter, ação e circunstância.",
+          "A recusa absoluta da vida em sociedade.",
+          "A indiferença frente aos outros."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[decorum-cicero|decorum]] traduz a temperança e o respeito social no comportamento cotidiano."
+      }
+    ],
+    "sobre-a-amizade": [
+      {
+        "question": "Segundo Lélio em Sobre a Amizade, qual é a única base duradoura da amizade verdadeira?",
+        "options": [
+          "O interesse financeiro mútuo.",
+          "A virtude compartilhada e a benevolência sincera.",
+          "A adulação constante.",
+          "A disputa por cargos políticos."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[amicitia-virtude|amicitia]] verdadeira sobrevive às oscilações da fortuna porque se apoia no caráter."
+      },
+      {
+        "question": "Quem Cícero aponta como o pior inimigo disfarçado dentro de uma amizade?",
+        "options": [
+          "O crítico honesto",
+          "O adulador que esconde a verdade",
+          "O amigo pobre",
+          "O filósofo"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sem franqueza e amor pela verdade, a amizade perde seu núcleo moral."
+      },
+      {
+        "question": "Um amigo pode pedir ao outro que cometa um crime contra a república?",
+        "options": [
+          "Sim, a amizade está acima de qualquer lei.",
+          "Não, a amizade nunca pode justificar injustiça ou desonestidade.",
+          "Apenas em anos eleitorais.",
+          "Sim, se houver lucro garantido."
+        ],
+        "correctIndex": 1,
+        "explanation": "Cícero subordina a aliança pessoal à justiça e ao bem comum."
+      }
+    ],
+    "sobre-a-velhice": [
+      {
+        "question": "Que paradoxo sobre a velhice Catão aponta logo no início do diálogo (§4)?",
+        "options": [
+          "Ninguém deseja envelhecer, mas todos gostam quando chegam lá.",
+          "Todos desejam alcançar a velhice, mas quase todos a acusam depois que chega.",
+          "A velhice só existe nos livros.",
+          "Os jovens têm mais memória que os anciãos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Catão mostra que o problema raramente é a idade em si, mas a falta de cultivo interior ao longo da vida."
+      },
+      {
+        "question": "Com que imagem Cícero responde à acusação de que a velhice afasta da ação?",
+        "options": [
+          "O timoneiro que governa o navio com serenidade sem precisar escalar os mastros.",
+          "O soldado que foge do campo.",
+          "O agricultor que abandona a terra.",
+          "O viajante perdido no mar."
+        ],
+        "correctIndex": 0,
+        "explanation": "A prudência, a memória e o conselho governam os grandes empreendimentos humanos."
+      },
+      {
+        "question": "Como o sábio deve encarar o breve tempo restante na velhice (§72)?",
+        "options": [
+          "Com pânico permanente.",
+          "Sem cobiça ansiosa, mas também sem abandoná-lo sem causa.",
+          "Apenas buscando riquezas.",
+          "Cortando todo contato com amigos."
+        ],
+        "correctIndex": 1,
+        "explanation": "A serenidade diante da finitude coroa o ideal de [[humanitas|humanitas]] ciceroniana."
+      }
     ]
   }
 }

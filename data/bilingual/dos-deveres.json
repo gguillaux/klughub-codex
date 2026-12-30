@@ -1,0 +1,43 @@
+{
+  "slug": "dos-deveres",
+  "titlePt": "Dos Deveres",
+  "subtitle": "Edição Bilíngue Comentada — Latim + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi055/phi0474.phi055.perseus-lat2.xml",
+  "originalSourceLabel": "Latim (Perseus · phi0474.phi055)",
+  "originalLicense": "CC BY-SA 4.0 · Perseus Digital Library",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "nao-nascemos-para-nos",
+      "title": "Não Nascemos Apenas para Nós Mesmos",
+      "stephanus": "Livro I, §22",
+      "summary": "A vocação social e cívica da justiça romana.",
+      "pairs": [
+        {
+          "stephanus": "I, 22",
+          "speaker": "Cícero",
+          "original": "non nobis solum nati sumus ortusque nostri partem patria vindicat, partem amici,",
+          "pt": "não nascemos apenas para nós mesmos: de nosso nascimento, uma parte a pátria reivindica, outra os amigos,",
+          "note": "Essa divisa resume a ética da [[humanitas|humanitas]] romana e da justiça voltada ao bem comum."
+        }
+      ]
+    },
+    {
+      "id": "honesto-e-util",
+      "title": "Quando o Honesto e o Útil Parecem Colidir",
+      "stephanus": "Livro III, §7",
+      "summary": "A apresentação do grande problema moral do terceiro livro.",
+      "pairs": [
+        {
+          "stephanus": "III, 7",
+          "speaker": "Cícero",
+          "original": "si id, quod speciem haberet honesti, pugnaret cum eo, quod utile videretur, quo modo ea discerni oporteret,",
+          "pt": "se aquilo que possui a aparência do honesto entrasse em conflito com o que parece útil, de que modo conviria discerni-los,",
+          "note": "Para Cícero, o conflito entre [[honestum-e-utile|honestum e utile]] é sempre apenas aparente: nada desonesto pode ser realmente útil."
+        }
+      ]
+    }
+  ]
+}

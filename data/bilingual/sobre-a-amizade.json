@@ -1,0 +1,28 @@
+{
+  "slug": "sobre-a-amizade",
+  "titlePt": "Sobre a Amizade",
+  "subtitle": "Edição Bilíngue Comentada — Latim + PT-BR",
+  "originalLang": "la",
+  "originalLangName": "Latim",
+  "originalSourceUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi052/phi0474.phi052.perseus-lat2.xml",
+  "originalSourceLabel": "Latim (Perseus · phi0474.phi052)",
+  "originalLicense": "CC BY-SA 4.0 · Perseus Digital Library",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Latim.",
+  "sections": [
+    {
+      "id": "dialogo-lelio",
+      "title": "Memória do Diálogo sobre a Amizade",
+      "stephanus": "§3",
+      "summary": "Como Cícero compõe a conversa de Lélio após a morte de Cipião Africano.",
+      "pairs": [
+        {
+          "stephanus": "§3",
+          "speaker": "Cícero",
+          "original": "eius disputationis sententias memoriae mandavi, quas hoc libro exposui arbitratu meo;",
+          "pt": "Os pensamentos dessa discussão confiei à memória e os expus neste livro conforme meu próprio juízo;",
+          "note": "A [[amicitia-virtude|amizade]] ciceroniana une memória afetiva, retidão moral e diálogo vivo."
+        }
+      ]
+    }
+  ]
+}

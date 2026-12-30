@@ -1,5 +1,5 @@
-// Registro unificado das 37 ilustrações interativas em JavaScript/SVG
-// (Platão, Aristóteles, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel, Galileu, Estoicos, Medievais, Rousseau & Mill)
+// Registro unificado das 39 ilustrações interativas em JavaScript/SVG
+// (Platão, Aristóteles, Lucrécio, Cícero, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel, Galileu, Estoicos, Medievais, Rousseau & Mill)
 
 import { mountTrialDiagram } from "./trial.js";
 import { mountChariotDiagram } from "./chariot.js";
@@ -38,6 +38,8 @@ import { mountSenecaTimeDiagram } from "./seneca-time.js";
 import { mountMedievalSynthesisDiagram } from "./medieval-synthesis.js";
 import { mountRousseauContractDiagram } from "./rousseau-contract.js";
 import { mountMillLibertyDiagram } from "./mill-liberty.js";
+import { mountLucretiusAtomsDiagram } from "./lucretius-atoms.js";
+import { mountCiceroHumanitasDiagram } from "./cicero-humanitas.js";
 
 export const DIAGRAM_MOUNTERS = {
   trial: mountTrialDiagram,
@@ -77,6 +79,8 @@ export const DIAGRAM_MOUNTERS = {
   "medieval-synthesis": mountMedievalSynthesisDiagram,
   "rousseau-contract": mountRousseauContractDiagram,
   "mill-liberty": mountMillLibertyDiagram,
+  "lucretius-atoms": mountLucretiusAtomsDiagram,
+  "cicero-humanitas": mountCiceroHumanitasDiagram,
 };
 
 export const DIAGRAM_CATALOG = [
@@ -338,6 +342,20 @@ export const DIAGRAM_CATALOG = [
     workSlug: "sobre-a-liberdade",
     workTitle: "J. S. Mill · Sobre a Liberdade & Utilitarismo",
     description: "Fronteira interativa entre esfera privada protegida e dano a terceiros, mais a hierarquia qualitativa dos prazeres.",
+  },
+  {
+    id: "lucretius-atoms",
+    title: "Átomos, Vazio, Clinamen & Tetrapharmakos",
+    workSlug: "sobre-a-natureza-das-coisas",
+    workTitle: "Lucrécio · De Rerum Natura",
+    description: "Simulador visual entre queda determinista e desvio atômico livre (clinamen), mais os 4 remédios epicuristas.",
+  },
+  {
+    id: "cicero-humanitas",
+    title: "Honestum × Utile & As 4 Virtudes Cardeais",
+    workSlug: "dos-deveres",
+    workTitle: "Cícero · Dos Deveres, Amizade & Velhice",
+    description: "Dilemas éticos do Livro III (Mercador de Rodes, Piratas e Anel de Giges) e síntese das 4 virtudes da humanitas romana.",
   },
 ];
 

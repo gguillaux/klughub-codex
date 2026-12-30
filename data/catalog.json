@@ -676,6 +676,60 @@
         "Ética & Liberdade",
         "Política & Sociedade"
       ]
+    },
+    {
+      "slug": "lucrecio",
+      "name": "Lucrécio",
+      "greekName": "Titus Lucretius Carus",
+      "dates": "c. 99–55 a.C.",
+      "origin": "Roma, República Romana",
+      "status": "active",
+      "era": "Filosofia Antiga · Epicurismo Romano",
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": -99,
+      "languageLabel": "Latim",
+      "languageCode": "la",
+      "nationality": "Romana",
+      "sortName": "Lucrécio",
+      "summary": "Autor do monumental poema filosófico De Rerum Natura: átomos, vazio, clinamen e cura do medo da morte.",
+      "homeSummary": "Sobre a Natureza das Coisas completo (6 livros em blocos poéticos) em latim original.",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/lucrecio.md",
+      "accent": "#3f6a56",
+      "quote": "Portanto, a morte não é nada para nós.",
+      "quoteSource": "De Rerum Natura, Livro III, v. 830",
+      "themes": [
+        "Metafísica & Mente",
+        "Ética & Liberdade"
+      ]
+    },
+    {
+      "slug": "cicero",
+      "name": "Marco Túlio Cícero",
+      "greekName": "Marcus Tullius Cicero",
+      "dates": "106–43 a.C.",
+      "origin": "Arpino / Roma, República Romana",
+      "status": "active",
+      "era": "Filosofia Antiga · Humanitas & Ética Cívica",
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": -106,
+      "languageLabel": "Latim",
+      "languageCode": "la",
+      "nationality": "Romana",
+      "sortName": "Cícero",
+      "summary": "Grande ponte entre a filosofia grega e o humanismo ocidental: dever cívico, amizade e serenidade.",
+      "homeSummary": "Dos Deveres, Sobre a Amizade e Sobre a Velhice em latim original.",
+      "worksCount": 3,
+      "contentPath": "./content/filosofos/cicero.md",
+      "accent": "#3b5f82",
+      "quote": "Não nascemos apenas para nós mesmos.",
+      "quoteSource": "Dos Deveres, Livro I, §22",
+      "themes": [
+        "Ética & Liberdade",
+        "Política & Sociedade"
+      ]
     }
   ],
   "works": [
@@ -5301,6 +5355,217 @@
       "originalTextLabel": "Original em alemão (Zeno.org DE)",
       "channelSearchQuery": "Kant Crítica Faculdade Juízo",
       "sourceLanguage": "de"
+    },
+    {
+      "slug": "sobre-a-natureza-das-coisas",
+      "philosopher": "lucrecio",
+      "order": 1,
+      "title": "Sobre a Natureza das Coisas",
+      "greekTitle": "De Rerum Natura",
+      "englishTitle": "On the Nature of Things",
+      "period": "Epicurismo Romano",
+      "date": "c. 55 a.C.",
+      "structureLabel": "6 Livros (Poema em Blocos)",
+      "readTimeMinutes": 85,
+      "difficulty": "Intermediário",
+      "summary": "Poema filosófico completo em 6 livros sobre átomos, vazio, clinamen, alma mortal, origem da civilização e serenidade epicurista.",
+      "themes": [
+        "Física",
+        "Ética",
+        "Poesia Filosófica"
+      ],
+      "keyConcepts": [
+        "clinamen",
+        "atomismo-epicurista",
+        "tetrapharmakos",
+        "voluptas-epicurista"
+      ],
+      "diagrams": [
+        "lucretius-atoms"
+      ],
+      "contentPath": "./content/obras/sobre-a-natureza-das-coisas.md",
+      "bilingualPath": "./data/bilingual/sobre-a-natureza-das-coisas.json",
+      "sourcePath": "./data/sources/sobre-a-natureza-das-coisas.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Hino a Vênus",
+          "stephanus": "I, 1–5",
+          "tab": "leitura",
+          "snippet": "Abertura luminosa do poema.",
+          "sectionId": "hino-a-venus"
+        },
+        {
+          "title": "Clinamen",
+          "stephanus": "II, 292–293",
+          "tab": "leitura",
+          "snippet": "Desvio atômico mínimo e liberdade.",
+          "sectionId": "desvio-clinamen"
+        }
+      ],
+      "sourceBadge": "Perseus (LA)",
+      "wordCountEn": 49761,
+      "accent": "#3f6a56",
+      "authorName": "Lucrécio",
+      "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0550/phi001/phi0550.phi001.perseus-lat1.xml",
+      "originalTextLabel": "Original em latim (Perseus · phi0550)",
+      "channelSearchQuery": "Lucrécio De Rerum Natura",
+      "sourceLanguage": "la"
+    },
+    {
+      "slug": "dos-deveres",
+      "philosopher": "cicero",
+      "order": 1,
+      "title": "Dos Deveres",
+      "greekTitle": "De Officiis",
+      "englishTitle": "On Duties",
+      "period": "Ética Cívica Romana",
+      "date": "44 a.C.",
+      "structureLabel": "3 Livros",
+      "readTimeMinutes": 65,
+      "difficulty": "Intermediário",
+      "summary": "Tratado fundador da ética cívica ocidental: as quatro virtudes cardeais, o decorum e a convergência entre honesto e útil.",
+      "themes": [
+        "Ética",
+        "Política",
+        "Virtude"
+      ],
+      "keyConcepts": [
+        "humanitas",
+        "honestum-e-utile",
+        "decorum-cicero"
+      ],
+      "diagrams": [
+        "cicero-humanitas"
+      ],
+      "contentPath": "./content/obras/dos-deveres.md",
+      "bilingualPath": "./data/bilingual/dos-deveres.json",
+      "sourcePath": "./data/sources/dos-deveres.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Bem Comum",
+          "stephanus": "I, 22",
+          "tab": "leitura",
+          "snippet": "Não nascemos apenas para nós mesmos.",
+          "sectionId": "nao-nascemos-para-nos"
+        },
+        {
+          "title": "Honesto × Útil",
+          "stephanus": "III, 7",
+          "tab": "leitura",
+          "snippet": "O conflito aparente entre dever e vantagem.",
+          "sectionId": "honesto-e-util"
+        }
+      ],
+      "sourceBadge": "Perseus (LA)",
+      "wordCountEn": 34224,
+      "accent": "#3b5f82",
+      "authorName": "Marco Túlio Cícero",
+      "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi055/phi0474.phi055.perseus-lat2.xml",
+      "originalTextLabel": "Original em latim (Perseus · phi0474.phi055)",
+      "channelSearchQuery": "Cícero Dos Deveres De Officiis",
+      "sourceLanguage": "la"
+    },
+    {
+      "slug": "sobre-a-amizade",
+      "philosopher": "cicero",
+      "order": 2,
+      "title": "Sobre a Amizade",
+      "greekTitle": "Laelius de Amicitia",
+      "englishTitle": "On Friendship",
+      "period": "Ética Cívica Romana",
+      "date": "44 a.C.",
+      "structureLabel": "104 Seções (4 Partes)",
+      "readTimeMinutes": 35,
+      "difficulty": "Introdutório",
+      "summary": "Diálogo clássico sobre a amizade verdadeira fundada na virtude, na franqueza e na constância acima do interesse.",
+      "themes": [
+        "Ética",
+        "Amizade",
+        "Virtude"
+      ],
+      "keyConcepts": [
+        "amicitia-virtude",
+        "humanitas"
+      ],
+      "diagrams": [
+        "cicero-humanitas"
+      ],
+      "contentPath": "./content/obras/sobre-a-amizade.md",
+      "bilingualPath": "./data/bilingual/sobre-a-amizade.json",
+      "sourcePath": "./data/sources/sobre-a-amizade.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Memória de Lélio",
+          "stephanus": "§3",
+          "tab": "leitura",
+          "snippet": "O diálogo após a morte de Cipião.",
+          "sectionId": "dialogo-lelio"
+        }
+      ],
+      "sourceBadge": "Perseus (LA)",
+      "wordCountEn": 9418,
+      "accent": "#5b6d8a",
+      "authorName": "Marco Túlio Cícero",
+      "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi052/phi0474.phi052.perseus-lat2.xml",
+      "originalTextLabel": "Original em latim (Perseus · phi0474.phi052)",
+      "channelSearchQuery": "Cícero Sobre a Amizade",
+      "sourceLanguage": "la"
+    },
+    {
+      "slug": "sobre-a-velhice",
+      "philosopher": "cicero",
+      "order": 3,
+      "title": "Sobre a Velhice",
+      "greekTitle": "Cato Maior de Senectute",
+      "englishTitle": "On Old Age",
+      "period": "Ética Cívica Romana",
+      "date": "44 a.C.",
+      "structureLabel": "85 Seções (4 Partes)",
+      "readTimeMinutes": 30,
+      "difficulty": "Introdutório",
+      "summary": "Defesa serena da maturidade e do sentido da vida diante da passagem do tempo, pela voz de Catão aos 84 anos.",
+      "themes": [
+        "Ética",
+        "Sabedoria Prática",
+        "Finitude"
+      ],
+      "keyConcepts": [
+        "humanitas"
+      ],
+      "diagrams": [
+        "cicero-humanitas"
+      ],
+      "contentPath": "./content/obras/sobre-a-velhice.md",
+      "bilingualPath": "./data/bilingual/sobre-a-velhice.json",
+      "sourcePath": "./data/sources/sobre-a-velhice.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Paradoxo da Velhice",
+          "stephanus": "§4",
+          "tab": "leitura",
+          "snippet": "Todos a desejam e depois a acusam.",
+          "sectionId": "paradoxo-velhice"
+        },
+        {
+          "title": "Medida Justa",
+          "stephanus": "§72",
+          "tab": "leitura",
+          "snippet": "Nem cobiçar demais nem abandonar sem causa.",
+          "sectionId": "breve-resto-vida"
+        }
+      ],
+      "sourceBadge": "Perseus (LA)",
+      "wordCountEn": 8338,
+      "accent": "#4c726d",
+      "authorName": "Marco Túlio Cícero",
+      "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi051/phi0474.phi051.perseus-lat2.xml",
+      "originalTextLabel": "Original em latim (Perseus · phi0474.phi051)",
+      "channelSearchQuery": "Cícero Sobre a Velhice",
+      "sourceLanguage": "la"
     }
   ]
 }

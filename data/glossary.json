@@ -2335,6 +2335,112 @@
       "works": [
         "critica-da-faculdade-do-juizo"
       ]
+    },
+    {
+      "id": "clinamen",
+      "term": "Clinamen",
+      "greek": "declinatio · παρέγκλισις",
+      "translit": "desvio atômico mínimo",
+      "tradition": "Lucrécio / Epicurismo",
+      "category": "Física",
+      "short": "Pequeníssimo desvio espontâneo e imprevisível na queda reta dos átomos no vazio, condição para colisões cósmicas e liberdade humana.",
+      "definition": "No Livro II de De Rerum Natura, Lucrécio usa o clinamen para explicar tanto como os átomos formam mundos quanto como escapamos de um determinismo físico rígido.",
+      "works": [
+        "sobre-a-natureza-das-coisas"
+      ]
+    },
+    {
+      "id": "atomismo-epicurista",
+      "term": "Atomismo Epicurista",
+      "greek": "ἄτομον & κενόν",
+      "translit": "átomos e vazio",
+      "tradition": "Lucrécio / Epicurismo",
+      "category": "Metafísica",
+      "short": "A concepção de que toda a realidade — corpos, mente e astros — compõe-se de partículas indivisíveis e espaço vazio, sem criação a partir do nada.",
+      "definition": "Herdeiro de Leucipo, Demócrito e Epicuro, Lucrécio expõe no Livro I que nada nasce do nada (ex nihilo nihil fit) e tudo obedece a leis naturais regulares.",
+      "works": [
+        "sobre-a-natureza-das-coisas"
+      ]
+    },
+    {
+      "id": "tetrapharmakos",
+      "term": "Tetrapharmakos",
+      "greek": "τετραφάρμακος",
+      "translit": "quádruplo remédio",
+      "tradition": "Lucrécio / Epicurismo",
+      "category": "Ética",
+      "short": "Síntese prática do epicurismo: não temer os deuses, não temer a morte, lembrar que o bem é fácil de obter e que a dor é suportável.",
+      "definition": "As quatro máximas terapêuticas visam libertar a alma das angústias supersticiosas e reconduzir a pessoa à tranquilidade (ataraxia).",
+      "works": [
+        "sobre-a-natureza-das-coisas"
+      ]
+    },
+    {
+      "id": "voluptas-epicurista",
+      "term": "Voluptas (Prazer Sereno)",
+      "greek": "ἡδονή · voluptas",
+      "translit": "ausência de dor e perturbação",
+      "tradition": "Lucrécio / Epicurismo",
+      "category": "Ética",
+      "short": "No epicurismo, não é excesso sensorial, mas serenidade (ataraxia) e ausência de dor física (aponia) alcançadas pela moderação e amizade.",
+      "definition": "Lucrécio abre De Rerum Natura saudando a força criadora de Vênus como voluptas, celebrando o prazer natural e equilibrado liberto de medos vãos.",
+      "works": [
+        "sobre-a-natureza-das-coisas"
+      ]
+    },
+    {
+      "id": "humanitas",
+      "term": "Humanitas",
+      "greek": "παιδεία & φιλανθρωπία",
+      "translit": "cultura, civilidade e empatia",
+      "tradition": "Cícero",
+      "category": "Ética",
+      "short": "Ideal ciceroniano que une educação filosófica e literária, retidão cívica e respeito benevolente pela dignidade compartilhada entre os humanos.",
+      "definition": "Forjado na Roma tardia por Cícero, o conceito de humanitas tornou-se matriz do humanismo renascentista e dos direitos humanos modernos.",
+      "works": [
+        "dos-deveres",
+        "sobre-a-velhice",
+        "sobre-a-amizade"
+      ]
+    },
+    {
+      "id": "honestum-e-utile",
+      "term": "Honestum e Utile",
+      "greek": "καλόν & συμφέρον",
+      "translit": "o honesto e o útil",
+      "tradition": "Cícero",
+      "category": "Ética",
+      "short": "Tese central de Dos Deveres: o moralmente reto (honestum) jamais se separa do verdadeiramente útil (utile) para o indivíduo e a república.",
+      "definition": "No Livro III de De Officiis, Cícero enfrenta dilemas práticos para demonstrar que lucros obtidos por fraude ou traição apenas parecem úteis, pois corrompem a confiança humana.",
+      "works": [
+        "dos-deveres"
+      ]
+    },
+    {
+      "id": "decorum-cicero",
+      "term": "Decorum",
+      "greek": "πρέπον",
+      "translit": "medida e conveniência ética",
+      "tradition": "Cícero",
+      "category": "Ética",
+      "short": "A harmonia visível entre caráter, palavras, gestos e circunstância — expressão social da temperança e do respeito aos outros.",
+      "definition": "No Livro I de Dos Deveres, Cícero associa o decorum ao equilíbrio interior que evita tanto a arrogância quanto o servilismo.",
+      "works": [
+        "dos-deveres"
+      ]
+    },
+    {
+      "id": "amicitia-virtude",
+      "term": "Amicitia (Amizade pela Virtude)",
+      "greek": "φιλία · amicitia",
+      "translit": "amizade verdadeira",
+      "tradition": "Cícero",
+      "category": "Ética",
+      "short": "Acordo benevolente e duradouro que só floresce entre pessoas virtuosas — superior às alianças passageiras de interesse ou adulação.",
+      "definition": "No diálogo Laelius de Amicitia, Cícero retoma a philia aristotélica em tom cívico romano, sublinhando sinceridade, lealdade e limites éticos da amizade.",
+      "works": [
+        "sobre-a-amizade"
+      ]
     }
   ]
 }
