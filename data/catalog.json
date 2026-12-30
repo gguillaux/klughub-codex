@@ -5386,7 +5386,7 @@
       "contentPath": "./content/obras/sobre-a-natureza-das-coisas.md",
       "bilingualPath": "./data/bilingual/sobre-a-natureza-das-coisas.json",
       "sourcePath": "./data/sources/sobre-a-natureza-das-coisas.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Hino a Vênus",
@@ -5410,7 +5410,8 @@
       "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0550/phi001/phi0550.phi001.perseus-lat1.xml",
       "originalTextLabel": "Original em latim (Perseus · phi0550)",
       "channelSearchQuery": "Lucrécio De Rerum Natura",
-      "sourceLanguage": "la"
+      "sourceLanguage": "la",
+      "translationPath": "./data/translations/sobre-a-natureza-das-coisas.json"
     },
     {
       "slug": "dos-deveres",
@@ -5441,7 +5442,7 @@
       "contentPath": "./content/obras/dos-deveres.md",
       "bilingualPath": "./data/bilingual/dos-deveres.json",
       "sourcePath": "./data/sources/dos-deveres.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Bem Comum",
@@ -5465,7 +5466,8 @@
       "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi055/phi0474.phi055.perseus-lat2.xml",
       "originalTextLabel": "Original em latim (Perseus · phi0474.phi055)",
       "channelSearchQuery": "Cícero Dos Deveres De Officiis",
-      "sourceLanguage": "la"
+      "sourceLanguage": "la",
+      "translationPath": "./data/translations/dos-deveres.json"
     },
     {
       "slug": "sobre-a-amizade",
@@ -5495,7 +5497,7 @@
       "contentPath": "./content/obras/sobre-a-amizade.md",
       "bilingualPath": "./data/bilingual/sobre-a-amizade.json",
       "sourcePath": "./data/sources/sobre-a-amizade.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Memória de Lélio",
@@ -5512,7 +5514,8 @@
       "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi052/phi0474.phi052.perseus-lat2.xml",
       "originalTextLabel": "Original em latim (Perseus · phi0474.phi052)",
       "channelSearchQuery": "Cícero Sobre a Amizade",
-      "sourceLanguage": "la"
+      "sourceLanguage": "la",
+      "translationPath": "./data/translations/sobre-a-amizade.json"
     },
     {
       "slug": "sobre-a-velhice",
@@ -5541,7 +5544,7 @@
       "contentPath": "./content/obras/sobre-a-velhice.md",
       "bilingualPath": "./data/bilingual/sobre-a-velhice.json",
       "sourcePath": "./data/sources/sobre-a-velhice.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Paradoxo da Velhice",
@@ -5565,7 +5568,8 @@
       "originalTextUrl": "https://raw.githubusercontent.com/PerseusDL/canonical-latinLit/master/data/phi0474/phi051/phi0474.phi051.perseus-lat2.xml",
       "originalTextLabel": "Original em latim (Perseus · phi0474.phi051)",
       "channelSearchQuery": "Cícero Sobre a Velhice",
-      "sourceLanguage": "la"
+      "sourceLanguage": "la",
+      "translationPath": "./data/translations/sobre-a-velhice.json"
     }
   ]
 }
