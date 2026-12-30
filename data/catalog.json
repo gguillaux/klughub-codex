@@ -5703,7 +5703,7 @@
       "contentPath": "./content/obras/teoria-dos-sentimentos-morais.md",
       "bilingualPath": "./data/bilingual/teoria-dos-sentimentos-morais.json",
       "sourcePath": "./data/sources/teoria-dos-sentimentos-morais.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Princípios da Simpatia",
@@ -5734,7 +5734,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/67363",
       "originalTextLabel": "Original em inglês (Project Gutenberg #67363)",
       "channelSearchQuery": "Adam Smith Teoria dos Sentimentos Morais",
-      "sourceLanguage": "en"
+      "sourceLanguage": "en",
+      "translationPath": "./data/translations/teoria-dos-sentimentos-morais.json"
     },
     {
       "slug": "a-riqueza-das-nacoes",
@@ -5826,7 +5827,7 @@
       "contentPath": "./content/obras/a-ciencia-e-a-hipotese.md",
       "bilingualPath": "./data/bilingual/a-ciencia-e-a-hipotese.json",
       "sourcePath": "./data/sources/a-ciencia-e-a-hipotese.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Ceticismo Superficial",
@@ -5857,7 +5858,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/La_Science_et_l%E2%80%99Hypoth%C3%A8se",
       "originalTextLabel": "Original em francês (Wikisource FR)",
       "channelSearchQuery": "Poincaré A Ciência e a Hipótese",
-      "sourceLanguage": "fr"
+      "sourceLanguage": "fr",
+      "translationPath": "./data/translations/a-ciencia-e-a-hipotese.json"
     },
     {
       "slug": "o-valor-da-ciencia",
@@ -5887,7 +5889,7 @@
       "contentPath": "./content/obras/o-valor-da-ciencia.md",
       "bilingualPath": "./data/bilingual/o-valor-da-ciencia.json",
       "sourcePath": "./data/sources/o-valor-da-ciencia.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Bisturi e Microscópio",
@@ -5918,7 +5920,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/La_Valeur_de_la_Science",
       "originalTextLabel": "Original em francês (Wikisource FR)",
       "channelSearchQuery": "Poincaré O Valor da Ciência",
-      "sourceLanguage": "fr"
+      "sourceLanguage": "fr",
+      "translationPath": "./data/translations/o-valor-da-ciencia.json"
     },
     {
       "slug": "ciencia-e-metodo",
@@ -5948,7 +5951,7 @@
       "contentPath": "./content/obras/ciencia-e-metodo.md",
       "bilingualPath": "./data/bilingual/ciencia-e-metodo.json",
       "sourcePath": "./data/sources/ciencia-e-metodo.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "A Escolha dos Fatos",
@@ -5979,7 +5982,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Science_et_m%C3%A9thode",
       "originalTextLabel": "Original em francês (Wikisource FR / UQAC)",
       "channelSearchQuery": "Poincaré Ciência e Método",
-      "sourceLanguage": "fr"
+      "sourceLanguage": "fr",
+      "translationPath": "./data/translations/ciencia-e-metodo.json"
     },
     {
       "slug": "a-ciencia-como-vocacao",
@@ -6008,7 +6012,7 @@
       "contentPath": "./content/obras/a-ciencia-como-vocacao.md",
       "bilingualPath": "./data/bilingual/a-ciencia-como-vocacao.json",
       "sourcePath": "./data/sources/a-ciencia-como-vocacao.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Arte × Ciência",
@@ -6039,7 +6043,8 @@
       "originalTextUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Wissenschaftslehre/Wissenschaft+als+Beruf",
       "originalTextLabel": "Original em alemão (Zeno.org)",
       "channelSearchQuery": "Max Weber A Ciência como Vocação",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/a-ciencia-como-vocacao.json"
     },
     {
       "slug": "a-politica-como-vocacao",
@@ -6069,7 +6074,7 @@
       "contentPath": "./content/obras/a-politica-como-vocacao.md",
       "bilingualPath": "./data/bilingual/a-politica-como-vocacao.json",
       "sourcePath": "./data/sources/a-politica-como-vocacao.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Monopólio da Força",
@@ -6100,7 +6105,8 @@
       "originalTextUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Politik/Politik+als+Beruf",
       "originalTextLabel": "Original em alemão (Zeno.org)",
       "channelSearchQuery": "Max Weber A Política como Vocação",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/a-politica-como-vocacao.json"
     },
     {
       "slug": "a-etica-protestante",
@@ -6130,7 +6136,7 @@
       "contentPath": "./content/obras/a-etica-protestante.md",
       "bilingualPath": "./data/bilingual/a-etica-protestante.json",
       "sourcePath": "./data/sources/a-etica-protestante.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Espírito do Capitalismo",
@@ -6161,7 +6167,8 @@
       "originalTextUrl": "http://www.zeno.org/Soziologie/M/Weber,+Max/Schriften+zur+Religionssoziologie/Die+protestantische+Ethik+und+der+Geist+des+Kapitalismus",
       "originalTextLabel": "Original em alemão (Zeno.org)",
       "channelSearchQuery": "Max Weber Ética Protestante",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/a-etica-protestante.json"
     }
   ]
 }
