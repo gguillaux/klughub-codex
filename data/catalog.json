@@ -50,15 +50,15 @@
       "origin": "Röcken, Prússia (Alemanha)",
       "status": "active",
       "era": "Filosofia Contemporânea",
-      "summary": "Filólogo, crítico radical do platonismo, da moral tradicional e do niilismo. Seis obras essenciais com originais em alemão, tradução comentada por IA e diagramas interativos — conectadas aos vídeos do canal @klughub.",
-      "worksCount": 6,
+      "summary": "Filólogo, crítico radical do platonismo, da moral tradicional e do niilismo. Sete obras essenciais com originais em alemão, tradução comentada por IA e diagramas interativos — conectadas aos vídeos do canal @klughub.",
+      "worksCount": 7,
       "contentPath": "./content/filosofos/nietzsche.md",
       "accent": "#9e3b2e",
       "quote": "Para onde foram os deuses? Vou dizer-vos: nós os matamos!",
       "quoteSource": "A Gaia Ciência, §125",
       "languageLabel": "Alemão",
       "languageCode": "de",
-      "homeSummary": "Seis obras essenciais com originais em alemão, tradução comentada e textos integrais bilíngues.",
+      "homeSummary": "Sete obras essenciais com originais em alemão, tradução comentada e textos integrais bilíngues.",
       "sortName": "Nietzsche",
       "nationality": "Alemã",
       "themes": [
@@ -1913,10 +1913,83 @@
       "sourceLanguage": "de"
     },
     {
-      "slug": "assim-falou-zaratustra",
+      "slug": "a-gaia-ciencia",
       "philosopher": "nietzsche",
       "authorName": "Friedrich Nietzsche",
       "order": 3,
+      "title": "A Gaia Ciência",
+      "greekTitle": "Die fröhliche Wissenschaft",
+      "englishTitle": "The Gay Science",
+      "period": "Espírito Livre & Virada Trágica",
+      "date": "1882 / 1887",
+      "structureLabel": "Prefácio + Prelúdio + 5 Livros (§1–§383) + Apêndice",
+      "readTimeMinutes": 135,
+      "difficulty": "Intermediário–Avançado",
+      "summary": "A obra de virada de Nietzsche: reúne o anúncio da morte de Deus (§125), as sombras de Deus (§108), o amor fati (§276), o experimento do eterno retorno (§341) e a grande saúde (§382).",
+      "themes": [
+        "Morte de Deus",
+        "Amor Fati",
+        "Eterno Retorno",
+        "Espírito Livre",
+        "Perspectivismo"
+      ],
+      "keyConcepts": [
+        "gaia-ciencia",
+        "morte-de-deus",
+        "amor-fati",
+        "eterno-retorno",
+        "grande-saude"
+      ],
+      "diagrams": [
+        "nietzsche-gay-science"
+      ],
+      "contentPath": "./content/obras/a-gaia-ciencia.md",
+      "bilingualPath": "./data/bilingual/a-gaia-ciencia.json",
+      "sourcePath": "./data/sources/a-gaia-ciencia.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Sombras de Deus",
+          "stephanus": "§108",
+          "tab": "leitura",
+          "snippet": "Depois que Deus morreu, ainda restam suas sombras na caverna.",
+          "sectionId": "novas-lutas"
+        },
+        {
+          "title": "O Homem Louco",
+          "stephanus": "§125",
+          "tab": "leitura",
+          "snippet": "Acender uma lanterna pela manhã para anunciar a morte de Deus.",
+          "sectionId": "homem-louco"
+        },
+        {
+          "title": "Amor Fati",
+          "stephanus": "§276",
+          "tab": "leitura",
+          "snippet": "Ver como belo aquilo que é necessário nas coisas.",
+          "sectionId": "amor-fati"
+        },
+        {
+          "title": "O Maior Peso (Eterno Retorno)",
+          "stephanus": "§341",
+          "tab": "leitura",
+          "snippet": "O experimento existencial do demônio: viver tudo infinitas vezes.",
+          "sectionId": "maior-peso"
+        }
+      ],
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Nietzsche,+Friedrich/Die+fr%C3%B6hliche+Wissenschaft",
+      "originalTextLabel": "Original em Alemão (Zeno.org)",
+      "wordCountEn": 78713,
+      "accent": "#2d6a6a",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Nietzsche A Gaia Ciência",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "assim-falou-zaratustra",
+      "philosopher": "nietzsche",
+      "authorName": "Friedrich Nietzsche",
+      "order": 4,
       "title": "Assim Falou Zaratustra",
       "greekTitle": "Also sprach Zarathustra",
       "englishTitle": "Thus Spoke Zarathustra",
@@ -2027,7 +2100,7 @@
       "slug": "alem-do-bem-e-do-mal",
       "philosopher": "nietzsche",
       "authorName": "Friedrich Nietzsche",
-      "order": 4,
+      "order": 5,
       "title": "Além do Bem e do Mal",
       "greekTitle": "Jenseits von Gut und Böse",
       "englishTitle": "Beyond Good and Evil",
@@ -2095,7 +2168,7 @@
       "slug": "genealogia-da-moral",
       "philosopher": "nietzsche",
       "authorName": "Friedrich Nietzsche",
-      "order": 5,
+      "order": 6,
       "title": "Genealogia da Moral",
       "greekTitle": "Zur Genealogie der Moral",
       "englishTitle": "On the Genealogy of Morality",
@@ -2172,7 +2245,7 @@
       "slug": "ecce-homo",
       "philosopher": "nietzsche",
       "authorName": "Friedrich Nietzsche",
-      "order": 6,
+      "order": 7,
       "title": "Ecce Homo",
       "greekTitle": "Ecce homo: Wie man wird, was man ist",
       "englishTitle": "Ecce Homo",

@@ -3650,6 +3650,41 @@
         "correctIndex": 1,
         "explanation": "É a distinção clássica entre [[doxa|opinião]] verdadeira e [[episteme|conhecimento]] estável."
       }
+    ],
+    "a-gaia-ciencia": [
+      {
+        "question": "O que Nietzsche quer dizer com 'as sombras de Deus' no §108 de A Gaia Ciência?",
+        "options": [
+          "Apenas os vitrais antigos das catedrais europeias.",
+          "Crenças absolutas laicizadas (como moral universal e fé incondicional na verdade) que sobrevivem mesmo após o fim da crença explícita em Deus.",
+          "Um argumento cosmológico a favor da existência de anjos.",
+          "Uma defesa do teísmo tradicional contra a ciência."
+        ],
+        "correctIndex": 1,
+        "explanation": "Assim como a sombra de Buda continuou sendo exibida em uma caverna após sua morte, os valores herdados da [[morte-de-deus|morte de Deus]] exigem novo exame."
+      },
+      {
+        "question": "Como o conceito de Amor Fati é definido no §276 ('Para o ano novo')?",
+        "options": [
+          "Resignação passiva e obediência cega aos poderosos.",
+          "Aprender a ver como belo aquilo que é necessário nas coisas, afirmando a própria vida com um Sim.",
+          "Fuga do sofrimento em direção a um mundo inteligível perfeito.",
+          "Negação total da arte e da poesia."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[amor-fati|amor fati]] transforma necessidade e acaso em matéria de afirmação estética."
+      },
+      {
+        "question": "Qual é a função filosófica do experimento do demônio no §341 ('O maior peso')?",
+        "options": [
+          "Provar matematicamente a física cíclica do universo.",
+          "Servir como teste ético e existencial de afirmação integral da vida diante do eterno retorno.",
+          "Condenar a liberdade individual em favor do destino fixo.",
+          "Substituir a ética socrática por uma religião revelada."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[eterno-retorno|eterno retorno]] mede quão disposto você está a confirmar e querer reviver cada instante da existência."
+      }
     ]
   }
 }

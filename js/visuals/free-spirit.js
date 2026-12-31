@@ -18,6 +18,13 @@ const TIMELINE = [
     desc: "Ruptura com o romantismo: nascimento da filosofia histórica, do estilo aforístico e do ethos do andarilho."
   },
   {
+    year: "1882/87",
+    title: "A Gaia Ciência",
+    phase: "Virada Trágica",
+    slug: "a-gaia-ciencia",
+    desc: "Morte de Deus (§125), Sombras de Deus (§108), Amor Fati (§276), Eterno Retorno (§341) e Grande Saúde (§382)."
+  },
+  {
     year: "1883–85",
     title: "Assim Falou Zaratustra",
     phase: "Poema Filosófico",
@@ -56,16 +63,16 @@ export function mountFreeSpiritDiagram(el) {
       <div class="diagram-header">
         <div>
           <span class="diagram-eyebrow">Linha do Tempo Interativa · Nietzsche (1872–1888)</span>
-          <h3 class="diagram-title">As Três Fases Filosóficas &amp; Seis Obras do Codex</h3>
+          <h3 class="diagram-title">As Três Fases Filosóficas &amp; Sete Obras do Codex</h3>
           <p class="diagram-sub">Clique em qualquer ano para explorar a evolução de Nietzsche da tragédia grega até o Amor Fati.</p>
         </div>
       </div>
 
       <div class="diagram-stage">
-        <svg viewBox="0 0 640 135" role="img" aria-label="Linha do tempo das 6 obras de Nietzsche no Klughub Codex">
-          <line x1="48" y1="68" x2="592" y2="68" stroke="var(--border-strong)" stroke-width="3" />
+        <svg viewBox="0 0 640 135" role="img" aria-label="Linha do tempo das 7 obras de Nietzsche no Klughub Codex">
+          <line x1="42" y1="68" x2="598" y2="68" stroke="var(--border-strong)" stroke-width="3" />
           ${TIMELINE.map((t, i) => {
-            const x = 58 + i * 105;
+            const x = 48 + i * 90;
             return `
               <g class="fs-node" data-idx="${i}" role="button" tabindex="0" aria-label="${t.year}: ${t.title}" style="cursor:pointer;">
                 <circle cx="${x}" cy="68" r="${i === active ? 13 : 9}" fill="${i === active ? "var(--crimson)" : "var(--bg-elevated)"}" stroke="${i === active ? "var(--gold)" : "var(--border-strong)"}" stroke-width="2.5" />

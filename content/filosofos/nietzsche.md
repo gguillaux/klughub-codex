@@ -3,7 +3,7 @@
 Nascido em Röcken (Prússia) em **15 de outubro de 1844** e falecido em Weimar em **25 de agosto de 1900**, **Friedrich Nietzsche** é o pensador que mais radicalmente questionou os alicerces da tradição filosófica, moral e religiosa do Ocidente. Se Platão inaugurou o idealismo das Formas eternas, Nietzsche definiu seu próprio projeto como uma inversão dessa herança — recolocando o corpo, a arte trágica e a afirmação da vida terrena no centro da filosofia.
 
 > [!KLUGHUB] Conexão Direta com o Canal @klughub
-> No canal **[Klughub (@klughub)](https://www.youtube.com/@klughub)** você já encontra análises dedicadas a ***O Nascimento da Tragédia*** (1872) e ***Assim Falou Zaratustra*** (1883–1885). O Codex reúne **6 obras fundamentais** de Nietzsche com originais em alemão, traduções comentadas por IA e diagramas interativos.
+> No canal **[Klughub (@klughub)](https://www.youtube.com/@klughub)** você já encontra análises dedicadas a ***O Nascimento da Tragédia*** (1872) e ***Assim Falou Zaratustra*** (1883–1885). O Codex reúne **7 obras fundamentais** de Nietzsche com originais em alemão, traduções comentadas por IA e diagramas interativos.
 
 ## Biografia e Trajetória Intelectual
 
@@ -16,7 +16,7 @@ Problemas crônicos de saúde (enxaquecas severas, problemas de visão e insôni
 | Fase | Período | Espírito dominante | Obras no Codex |
 | --- | --- | --- | --- |
 | **1. Juvenil (Estética)** | 1872–1876 | Filologia trágica, influência de Schopenhauer e Wagner | *O Nascimento da Tragédia* (1872) |
-| **2. Intermediária ([[espirito-livre\|Espírito Livre]])** | 1878–1882 | Ruptura com Wagner, elogio da ciência, crítica histórica | *Humano, Demasiado Humano* (1878) |
+| **2. Intermediária ([[espirito-livre\|Espírito Livre]])** | 1878–1882 | Ruptura com Wagner, elogio da ciência, crítica histórica | *Humano, Demasiado Humano* (1878), *A Gaia Ciência* (1882/1887) |
 | **3. Maturidade ([[transvaloracao\|Transvaloração]])** | 1883–1888 | Crítica radical à moral, [[genealogia\|genealogia]] e afirmação trágica | *Assim Falou Zaratustra* (1883–85), *Além do Bem e do Mal* (1886), *Genealogia da Moral* (1887), *Ecce Homo* (1888) |
 
 :::diagram free-spirit:::
@@ -36,7 +36,7 @@ Ler Platão e Nietzsche lado a lado no **Klughub Codex** ilumina toda a históri
 ## Ordem de Leitura Sugerida no Codex
 
 1. **Comece por** *O Nascimento da Tragédia* — ótimo para entender a disputa com Sócrates e a dualidade [[apolineo|apolíneo]] × [[dionisiaco|dionisíaco]].
-2. **Passe para** *Humano, Demasiado Humano* — aforismos claros sobre ciência, psicologia e independência intelectual.
+2. **Passe para** *Humano, Demasiado Humano* e *A Gaia Ciência* — aforismos claros sobre ciência, a [[morte-de-deus|morte de Deus]] (§125), o [[amor-fati|amor fati]] (§276) e o [[eterno-retorno|eterno retorno]] (§341).
 3. **Explore** *Ecce Homo* — curto, irônico e excelente guia escrito pelo próprio autor sobre sua trajetória e o [[amor-fati|amor fati]].
 4. **Encare** *Assim Falou Zaratustra* — mergulho poético no [[ubermensch|Übermensch]] e no [[eterno-retorno|eterno retorno]].
 5. **Aprofunde com** *Além do Bem e do Mal* e *Genealogia da Moral* — o auge analítico da crítica de Nietzsche aos valores ocidentais.

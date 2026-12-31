@@ -1,5 +1,5 @@
-// Registro unificado das 51 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
-// (36 filósofos · 104 obras · Platão a Max Weber, incluindo Tetralogia Socrática, Mênon & Górgias)
+// Registro unificado das 52 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
+// (36 filósofos · 105 obras · Platão a Max Weber, incluindo A Gaia Ciência & Tetralogia Socrática)
 
 export const DIAGRAM_LOADERS = {
   trial: () => import("./trial.js").then((m) => m.mountTrialDiagram),
@@ -11,6 +11,8 @@ export const DIAGRAM_LOADERS = {
   metamorphoses: () => import("./metamorphoses.js").then((m) => m.mountMetamorphosesDiagram),
   "genealogy-morals": () => import("./genealogy-morals.js").then((m) => m.mountGenealogyMoralsDiagram),
   "free-spirit": () => import("./free-spirit.js").then((m) => m.mountFreeSpiritDiagram),
+  "nietzsche-gay-science": () =>
+    import("./nietzsche-gay-science.js").then((m) => m.mountNietzscheGayScienceDiagram),
   "memory-cone": () => import("./memory-cone.js").then((m) => m.mountMemoryConeDiagram),
   "comic-mechanism": () => import("./comic-mechanism.js").then((m) => m.mountComicMechanismDiagram),
   "duree-elan": () => import("./duree-elan.js").then((m) => m.mountDureeElanDiagram),
@@ -111,7 +113,7 @@ export const DIAGRAM_CATALOG = [
     title: "As Três Fases Filosóficas de Nietzsche",
     workSlug: "humano-demasiado-humano",
     workTitle: "Nietzsche · 1872–1888",
-    description: "Linha do tempo interativa ligando as 6 obras de Nietzsche no Codex, da tragédia grega ao Amor Fati.",
+    description: "Linha do tempo interativa ligando as 7 obras de Nietzsche no Codex, da tragédia grega ao Amor Fati.",
   },
   {
     id: "metamorphoses",
@@ -420,6 +422,13 @@ export const DIAGRAM_CATALOG = [
     workSlug: "ideias-fenomenologia",
     workTitle: "Edmund Husserl · Ciência Rigorosa & Ideias I",
     description: "Suspensão da atitude natural, ato intencional e sentido visado na fenomenologia pura.",
+  },
+  {
+    id: "nietzsche-gay-science",
+    title: "Morte de Deus, Eterno Retorno & Amor Fati",
+    workSlug: "a-gaia-ciencia",
+    workTitle: "Nietzsche · A Gaia Ciência",
+    description: "Os três núcleos da edição de 1887: sombras de Deus (§108/§125), teste do Eterno Retorno (§341) e Grande Saúde (§276/§382).",
   },
 ];
 

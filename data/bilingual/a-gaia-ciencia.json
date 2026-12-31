@@ -1,0 +1,73 @@
+{
+  "slug": "a-gaia-ciencia",
+  "titlePt": "A Gaia Ciência",
+  "subtitle": "Edição Bilíngue Comentada — Alemão Original + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Nietzsche,+Friedrich/Die+fr%C3%B6hliche+Wissenschaft",
+  "originalSourceLabel": "Alemão Original (Zeno.org · edição 1887)",
+  "originalLicense": "Domínio Público",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original alemão.",
+  "sections": [
+    {
+      "id": "novas-lutas",
+      "title": "Novas Lutas — As Sombras de Deus",
+      "stephanus": "§108",
+      "summary": "Mesmo após a queda do teísmo explícito, suas sombras ainda governam a cultura.",
+      "pairs": [
+        {
+          "stephanus": "§108",
+          "speaker": "Nietzsche",
+          "original": "§108 — Neue Kämpfe. – Nachdem Buddha tot war, zeigte man noch jahrhundertelang seinen Schatten in einer Höhle – einen ungeheuren schauerlichen Schatten. Gott ist tot: aber so wie die Art der Menschen ist, wird es vielleicht noch jahrtausendelang Höhlen geben, in denen man seinen Schatten zeigt. – Und wir – wir müssen auch noch seinen Schatten besiegen!",
+          "pt": "§108 — Novas lutas. – Depois que Buda morreu, ainda se mostrou durante séculos sua sombra em uma caverna – uma sombra imensa e terrível. Deus morreu: mas, tal como é a espécie humana, talvez ainda haja por milênios cavernas em que se mostre a sua sombra. – E nós – nós temos ainda de vencer até a sua sombra!",
+          "note": "Primeira aparição direta da [[morte-de-deus|morte de Deus]] no livro: as 'sombras' são crenças absolutas laicizadas (moral universal, fé cega na verdade, progresso linear)."
+        }
+      ]
+    },
+    {
+      "id": "homem-louco",
+      "title": "O Homem Louco",
+      "stephanus": "§125",
+      "summary": "A proclamação dramática da morte de Deus no mercado em plena luz do dia.",
+      "pairs": [
+        {
+          "stephanus": "§125",
+          "speaker": "Nietzsche",
+          "original": "§125 — Der tolle Mensch. – Habt ihr nicht von jenem tollen Menschen gehört, der am hellen Vormittage eine Laterne anzündete, auf den Markt lief und unaufhörlich schrie: »Ich suche Gott! Ich suche Gott!« – Da dort gerade viele von denen zusammenstanden, welche nicht an Gott glaubten, so erregte er ein großes Gelächter. Ist er denn verlorengegangen? sagte der eine. Hat er sich verlaufen wie ein Kind? sagte der andere. Oder hält er sich versteckt? Fürchtet er sich vor uns? Ist er zu Schiff gegangen? ausgewandert? – so schrien und lachten sie durcheinander. Der tolle Mensch sprang mitten unter sie und durchbohrte sie mit seinen Blicken. »Wohin ist Gott?« rief er, »ich will es euch sagen! Wir haben ihn getötet – ihr und ich! Wir alle sind seine Mörder! Aber wie haben wir dies gemacht? Wie vermochten wir das Meer auszutrinken? Wer gab uns den Schwamm, um den ganzen Horizont wegzuwischen? Was taten wir, als wir diese Erde von ihrer Sonne losketteten? Wohin bewegt sie sich nun? Wohin bewegen wir uns? Fort von allen Sonnen? Stürzen wir nicht fortwährend? Und rückwärts, seitwärts, vorwärts, nach allen Seiten? Gibt es noch ein Oben und ein Unten? Irren wir nicht wie durch ein unendliches Nichts? Haucht uns nicht der leere Raum an? Ist es nicht kälter geworden? Kommt nicht immerfort die Nacht und mehr Nacht? Müssen nicht Laternen am Vormittage angezündet werden? Hören wir noch nichts von dem Lärm der Totengräber, welche Gott begraben? Riechen wir noch nichts von der göttlichen Verwesung? – auch Götter verwesen! Gott ist tot! Gott bleibt tot! Und wir haben ihn getötet! Wie trösten wir uns, die Mörder aller Mörder? Das Heiligste und Mächtigste, was die Welt bisher besaß, es ist unter unsern Messern verblutet – wer wischt dies Blut von uns ab?",
+          "pt": "§125 — O homem louco. – Vocês não ouviram falar daquele homem louco que em plena manhã clara acendeu uma lanterna, correu ao mercado e gritou incessantemente: 'Procuro Deus! Procuro Deus!' – Como ali se reuniam justamente muitos dos que não criam em Deus, ele provocou uma grande gargalhada. Ele se perdeu?, disse um. Extraviou-se como uma criança?, disse outro. Ou está escondido? Tem medo de nós? Embarcou? Emigrou? – assim gritavam e riam uns sobre os outros. O homem louco saltou no meio deles e os traspassou com seus olhares. 'Para onde foi Deus?', gritou ele, 'eu vou lhes dizer! Nós o matamos – vocês e eu! Todos nós somos seus assassinos! Mas como fizemos isso? Como conseguimos beber todo o mar? Quem nos deu a esponja para apagar todo o horizonte? O que fizemos quando soltamos esta terra do seu sol? Para onde ela se move agora? Para onde nos movemos nós? Para longe de todos os sóis? Não caímos continuamente? E para trás, para os lados, para a frente, para todos os lados? Existe ainda um em cima e um embaixo? Não vagamos como que por um nada infinito? Não nos sopra no rosto o espaço vazio? Não ficou mais frio? Não chega sempre noite e mais noite? Não é preciso acender lanternas pela manhã? Ainda não ouvimos nada do barulho dos coveiros que enterram Deus? Ainda não sentimos nada da decomposição divina? – também os deuses se decompõem! Deus morreu! Deus continua morto! E nós o matamos! Como nos consolaremos, nós, os assassinos entre todos os assassinos? O que havia de mais sagrado e poderoso no mundo sangrou até a morte sob nossas facas – quem limpará de nós esse sangue? Com que água poderíamos nos purificar? Que festas de expiação, que jogos sagrados teremos de inventar? Não é a grandeza deste feito grande demais para nós? Não temos de nos tornar nós mesmos deuses, apenas para parecer dignos dele?'",
+          "note": "Diferente de um panfleto ateu, o louco se dirige justamente aos descrentes do mercado para mostrar o abismo histórico do [[niilismo|niilismo]]."
+        }
+      ]
+    },
+    {
+      "id": "amor-fati",
+      "title": "Para o Ano Novo — Amor Fati",
+      "stephanus": "§276",
+      "summary": "Abertura do Livro IV (Sanctus Januarius) e formulação clássica do amor ao destino.",
+      "pairs": [
+        {
+          "stephanus": "§276",
+          "speaker": "Nietzsche",
+          "original": "§276 — Zum neuen Jahre. – Noch lebe ich, noch denke ich: ich muß noch leben, denn ich muß noch denken. Sum, ergo cogito: cogito, ergo sum. Heute erlaubt sich jedermann, seinen Wunsch und liebsten Gedanken auszusprechen: nun, so will auch ich sagen, was ich mir heute von mir selber wünschte und welcher Gedanke mir dieses Jahr zuerst über das Herz lief – welcher Gedanke mir Grund, Bürgschaft und Süßigkeit alles weiteren Lebens sein soll! Ich will immer mehr lernen, das Notwendige an den Dingen als das Schöne sehen – so werde ich einer von denen sein, welche die Dinge schön machen. Amor fati: das sei von nun an meine Liebe! Ich will keinen Krieg gegen das Häßliche führen. Ich will nicht anklagen, ich will nicht einmal die Ankläger anklagen. Wegsehen sei meine einzige Verneinung! Und, alles in allem und großen: ich will irgendwann einmal nur noch ein Jasagender sein!",
+          "pt": "§276 — Para o ano novo. – Ainda vivo, ainda penso: ainda preciso viver, pois ainda preciso pensar. Sum, ergo cogito: cogito, ergo sum. Hoje cada um se permite expressar seu desejo e seu pensamento mais querido: pois bem, também eu quero dizer o que hoje desejei de mim mesmo e qual pensamento me passou primeiro pelo coração neste ano – qual pensamento deve ser para mim razão, garantia e doçura de toda vida futura! Quero cada vez mais aprender a ver como belo aquilo que é necessário nas coisas – assim serei um daqueles que tornam as coisas belas. Amor fati: que seja este, doravante, o meu amor! Não quero travar guerra contra o feio. Não quero acusar, não quero sequer acusar os acusadores. Desviar o olhar seja minha única negação! E, no todo e no grande: quero, alguma vez, ser apenas alguém que diz Sim!",
+          "note": "Inversão direta do cogito cartesiano e definição inaugural do [[amor-fati|amor fati]] na obra de Nietzsche."
+        }
+      ]
+    },
+    {
+      "id": "maior-peso",
+      "title": "O Maior Peso — O Eterno Retorno",
+      "stephanus": "§341",
+      "summary": "O experimento de pensamento do demônio que inaugura o eterno retorno.",
+      "pairs": [
+        {
+          "stephanus": "§341",
+          "speaker": "Nietzsche",
+          "original": "§341 — Das größte Schwergewicht. – Wie, wenn dir eines Tages oder Nachts ein Dämon in deine einsamste Einsamkeit nachschliche und dir sagte: »Dieses Leben, wie du es jetzt lebst und gelebt hast, wirst du noch einmal und noch unzählige Male leben müssen; und es wird nichts Neues daran sein, sondern jeder Schmerz und jede Lust und jeder Gedanke und Seufzer und alles unsäglich Kleine und Große deines Lebens muß dir wiederkommen, und alles in derselben Reihe und Folge – und ebenso diese Spinne und dieses Mondlicht zwischen den Bäumen, und ebenso die ser Augenblick und ich selber. Die ewige Sanduhr des Daseins wird immer wieder umgedreht – und du mit ihr, Stäubchen vom Staube!« – Würdest du dich nicht niederwerfen und mit den Zähnen knirschen und den Dämon verfluchen, der so redete? Oder hast du einmal einen ungeheuren Augenblick erlebt, wo du ihm antworten würdest: »du bist ein Gott und nie hörte ich Göttlicheres!« Wenn jener Gedanke über dich Gewalt bekäme, er würde dich, wie du bist, verwandeln und vielleicht zermalmen; die Frage bei allem und jedem: »willst du dies noch einmal und noch unzählige Male?« würde als das größte Schwergewicht auf deinem Handeln liegen! Oder wie müßtest du dir selber und dem Leben gut werden, um nach nichts mehr zu verlangen als nach dieser letzten ewigen Bestätigung und Besiegelung? –",
+          "pt": "§341 — O maior peso. – E se um dia ou uma noite um demônio lhe seguisse sorrateiramente em sua solidão mais solitária e lhe dissesse: 'Esta vida, tal como você a vive e a viveu, você terá de viver ainda uma vez e ainda inúmeras vezes; e não haverá nada de novo nela, mas cada dor e cada prazer e cada pensamento e suspiro e tudo o que é indizivelmente pequeno e grande em sua vida terá de retornar a você, e tudo na mesma ordem e sequência – e igualmente esta aranha e este luar entre as árvores, e igualmente este instante e eu mesmo. A eterna ampulheta da existência é sempre virada de novo – e você com ela, poeira das poeiras!' – Você não se lançaria ao chão e rangeria os dentes e amaldiçoaria o demônio que assim falasse? Ou você já viveu uma vez um instante descomunal em que lhe responderia: 'Você é um deus e nunca ouvi nada mais divino!' Se esse pensamento ganhasse poder sobre você, ele transformaria você tal como é e talvez o triturasse; a pergunta diante de tudo e de cada coisa: 'você quer isso ainda uma vez e ainda inúmeras vezes?' pesaria sobre sua ação como o maior peso! Ou quão bem-disposto teria você de ficar consigo mesmo e com a vida, para não desejar mais nada além dessa última, eterna confirmação e chancela?",
+          "note": "O [[eterno-retorno|eterno retorno]] surge aqui como prova ética e existencial que antecede diretamente *Assim Falou Zaratustra*."
+        }
+      ]
+    }
+  ]
+}

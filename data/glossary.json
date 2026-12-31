@@ -3030,6 +3030,35 @@
         "a-republica",
         "parmenides"
       ]
+    },
+    {
+      "id": "gaia-ciencia",
+      "term": "Gaia Ciência (La gaya scienza)",
+      "greek": "Die fröhliche Wissenschaft",
+      "translit": "alegre ciência dos trovadores",
+      "tradition": "Nietzsche",
+      "category": "Método & Estética",
+      "short": "Ideal nietzschiano que une rigor filosófico, espírito crítico, leveza poética e coragem vital diante do ocaso dos absolutos.",
+      "definition": "Inspirado na expressão provençal la gaya scienza dos trovadores medievais, o título do livro de 1882/1887 propõe uma filosofia que ri, dança e investiga sem o peso sombrio do dogmatismo metafísico ou ascético.",
+      "works": [
+        "a-gaia-ciencia",
+        "humano-demasiado-humano",
+        "assim-falou-zaratustra"
+      ]
+    },
+    {
+      "id": "grande-saude",
+      "term": "A Grande Saúde",
+      "greek": "Die grosse Gesundheit",
+      "translit": "saúde reconquistada",
+      "tradition": "Nietzsche",
+      "category": "Ética & Vida",
+      "short": "Saúde não estática ou protegida, mas conquistada continuamente pela superação da doença, da dor e dos ideais antigos (§382).",
+      "definition": "Apresentada no Livro V de A Gaia Ciência (1887), a grande saúde é a condição do espírito livre que não apenas possui força vital, mas precisa perdê-la e reconquistá-la para abrir novos horizontes de valor.",
+      "works": [
+        "a-gaia-ciencia",
+        "ecce-homo"
+      ]
     }
   ]
 }
