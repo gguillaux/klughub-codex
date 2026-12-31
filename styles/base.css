@@ -169,26 +169,77 @@ mark {
   margin-bottom: 0.75rem;
 }
 
+/* Contenção de rolagem em modais nativos */
+dialog:modal {
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Folha editorial de impressão oculta na tela */
+#codex-print-sheet {
+  display: none;
+}
+
 /* Modo Impressão / Salvar em PDF */
 @media print {
   @page {
-    margin: 18mm 16mm;
+    size: A4 portrait;
+    margin: 16mm 14mm 18mm 14mm;
   }
 
+  :root,
+  :root[data-theme="dark"],
+  :root[data-theme="light"] {
+    --bg: #ffffff !important;
+    --bg-surface: #ffffff !important;
+    --bg-elevated: #faf8f3 !important;
+    --bg-subtle: #f4f1ea !important;
+    --text: #1a1917 !important;
+    --text-secondary: #3a3630 !important;
+    --text-muted: #5c564c !important;
+    --border: #d8d2c5 !important;
+    --border-strong: #bdb4a2 !important;
+    --gold: #7a5c14 !important;
+    --gold-soft: #f6efe0 !important;
+  }
+
+  html,
   body {
-    background: #fff !important;
-    color: #111 !important;
+    background: #ffffff !important;
+    color: #1a1917 !important;
     font-family: "Source Serif 4", Georgia, serif !important;
-    font-size: 11pt !important;
+    font-size: 10.5pt !important;
     line-height: 1.55 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
+  /* Quando o motor editorial #codex-print-sheet está ativo, imprime só ele */
+  body.codex-printing > :not(#codex-print-sheet) {
+    display: none !important;
+  }
+
+  body.codex-printing > #codex-print-sheet {
+    display: block !important;
+    color: #1a1917 !important;
+    background: #ffffff !important;
+  }
+
+  /* Limpeza para Ctrl+P direto (fora do modal) */
   .topbar,
   .sidebar,
   .sidebar-backdrop,
   .toc,
   .reading-progress,
+  .tabs,
   .work-tabs,
+  .breadcrumbs,
+  .work-like-btn,
   .reader-toolbar,
   .reading-hud,
   .source-nav,
@@ -196,6 +247,8 @@ mark {
   .resume-pill-bar,
   .klughub-watch-card,
   .copy-link-btn,
+  .copy-quote-btn,
+  .bookmark-btn,
   .share-inline-btn,
   .suggest-fix-btn,
   .print-btn,
@@ -204,6 +257,11 @@ mark {
   .work-seq-nav,
   .site-footer,
   .codex-footer,
+  .bilingual-banner,
+  .reader-meta-banner,
+  .source-notice,
+  .pair-head-right button,
+  .pair-head-right a,
   #work-quiz-mount,
   .skip-link,
   dialog {
@@ -220,18 +278,346 @@ mark {
     padding: 0 !important;
   }
 
+  .source-reader,
+  .pair-card,
   .bilingual-pair,
   .source-para-bilingual,
   .source-para {
-    break-inside: avoid;
-    page-break-inside: avoid;
-    background: #fff !important;
+    background: #ffffff !important;
+    color: #1a1917 !important;
     border-color: #d8d4c8 !important;
     box-shadow: none !important;
   }
 
+  .pair-card,
+  .pair-head {
+    break-inside: auto;
+  }
+
+  .pair-note {
+    background: #faf8f3 !important;
+    border-color: #d8d2c5 !important;
+    color: #2b2722 !important;
+  }
+
+  details.pair-note > *:not(summary) {
+    display: block !important;
+  }
+
+  /* Folha de rosto, sumário e blocos do motor editorial */
+  .pdf-sheet {
+    font-family: "Source Serif 4", Georgia, serif;
+    color: #1a1917;
+    background: #ffffff;
+  }
+
+  .pdf-sheet.pdf-font-compact {
+    font-size: 9.2pt;
+    line-height: 1.48;
+  }
+
+  .pdf-sheet.pdf-font-book {
+    font-size: 10.4pt;
+    line-height: 1.56;
+  }
+
+  .pdf-sheet.pdf-font-large {
+    font-size: 11.8pt;
+    line-height: 1.62;
+  }
+
+  .pdf-cover {
+    margin-bottom: 12mm;
+  }
+
+  .pdf-cover-full {
+    break-after: page;
+    page-break-after: always;
+  }
+
+  .pdf-cover-frame {
+    border: 1.5pt solid #8c7a52;
+    outline: 0.5pt solid #c9bea5;
+    outline-offset: -4pt;
+    padding: 12mm 14mm;
+    text-align: center;
+    background: #fdfcf9;
+  }
+
+  .pdf-cover-brand {
+    font-family: "Inter", sans-serif;
+    font-size: 7.5pt;
+    letter-spacing: 0.16em;
+    color: #7a5c14;
+    font-weight: 700;
+    margin-bottom: 8mm;
+  }
+
+  .pdf-cover-author {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 13pt;
+    letter-spacing: 0.04em;
+    color: #4a4337;
+    margin-bottom: 3mm;
+  }
+
+  .pdf-cover-title {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 26pt;
+    line-height: 1.15;
+    margin: 0 0 2mm;
+    color: #141210;
+    font-weight: 700;
+  }
+
+  .pdf-cover-orig-title {
+    font-style: italic;
+    font-size: 12pt;
+    color: #5c5343;
+    margin-bottom: 5mm;
+  }
+
+  .pdf-cover-rule {
+    width: 34mm;
+    height: 1pt;
+    background: #b09862;
+    margin: 0 auto 6mm;
+  }
+
+  .pdf-cover-meta {
+    font-family: "Inter", sans-serif;
+    font-size: 8.2pt;
+    line-height: 1.6;
+    color: #3f3a32;
+    text-align: left;
+    max-width: 145mm;
+    margin: 0 auto;
+    display: grid;
+    gap: 1.2mm;
+  }
+
+  .pdf-cover-url {
+    font-size: 7.2pt;
+    color: #6b6356;
+    word-break: break-all;
+  }
+
+  .pdf-toc {
+    margin-top: 8mm;
+    padding-top: 5mm;
+    border-top: 0.8pt solid #d8d2c5;
+  }
+
+  .pdf-toc h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 14pt;
+    margin: 0 0 3mm;
+    color: #1a1917;
+  }
+
+  .pdf-toc ol {
+    margin: 0;
+    padding-left: 1.4em;
+    columns: 2;
+    column-gap: 10mm;
+    font-size: 8.5pt;
+    line-height: 1.55;
+  }
+
+  .pdf-toc li {
+    break-inside: avoid;
+    margin-bottom: 1mm;
+  }
+
+  .pdf-toc-ref {
+    color: #6b6356;
+    font-style: italic;
+  }
+
+  .pdf-toc-meta {
+    margin-left: 0.4em;
+    color: #7d7466;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 7pt;
+  }
+
+  .pdf-chapter-break {
+    break-before: page;
+    page-break-before: always;
+  }
+
+  .pdf-chapter-head {
+    break-after: avoid;
+    page-break-after: avoid;
+    margin: 0 0 4.5mm;
+    padding-bottom: 2.5mm;
+    border-bottom: 1pt solid #c9bea5;
+  }
+
+  .pdf-chapter-kicker {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 7.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #7a5c14;
+    margin-bottom: 1mm;
+  }
+
+  .pdf-chapter-head h2 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 18pt;
+    line-height: 1.2;
+    margin: 0;
+    color: #141210;
+  }
+
+  .pdf-chapter-sub {
+    margin: 1.5mm 0 0;
+    font-size: 9pt;
+    font-style: italic;
+    color: #5c5343;
+  }
+
+  .pdf-bilingual-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+    margin-bottom: 5mm;
+  }
+
+  .pdf-bilingual-table thead {
+    display: table-header-group;
+  }
+
+  .pdf-bilingual-table th {
+    width: 50%;
+    text-align: left;
+    font-family: "Inter", sans-serif;
+    font-size: 7.2pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: #5c5343;
+    background: #f5f1e8;
+    border-top: 0.8pt solid #b8ab8e;
+    border-bottom: 0.8pt solid #b8ab8e;
+    padding: 2mm 3.5mm;
+  }
+
+  .pdf-bilingual-table th + th {
+    border-left: 0.6pt solid #d8d2c5;
+  }
+
+  .pdf-bilingual-table td {
+    width: 50%;
+    vertical-align: top;
+    padding: 2.6mm 3.5mm;
+    border-bottom: 0.45pt solid #e4dfd4;
+    text-align: justify;
+    hyphens: auto;
+    orphans: 3;
+    widows: 3;
+    overflow-wrap: break-word;
+  }
+
+  .pdf-bilingual-table td.pdf-col-orig {
+    border-left: 0.6pt solid #d8d2c5;
+    color: #2c2822;
+  }
+
+  .pdf-para-num {
+    display: inline-block;
+    min-width: 1.7em;
+    margin-right: 0.35em;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72em;
+    color: #7d7466;
+    font-weight: 600;
+    vertical-align: baseline;
+  }
+
+  .pdf-single-flow {
+    margin-bottom: 5mm;
+  }
+
+  .pdf-single-para {
+    margin: 0 0 2.6mm;
+    text-align: justify;
+    hyphens: auto;
+    orphans: 3;
+    widows: 3;
+  }
+
+  .pdf-pair-block {
+    margin-bottom: 6mm;
+  }
+
+  .pdf-pair-meta {
+    break-after: avoid;
+    page-break-after: avoid;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-family: "Inter", sans-serif;
+    font-size: 8pt;
+    color: #4a4337;
+    background: #f5f1e8;
+    border-left: 2.2pt solid #8c7a52;
+    padding: 1.6mm 3mm;
+    margin-bottom: 0;
+  }
+
+  .pdf-note-box {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    margin-top: 2mm;
+    padding: 2.4mm 3.4mm;
+    border-left: 2pt solid #3d6b5e;
+    background: #f4f7f5;
+    font-size: 0.88em;
+    line-height: 1.48;
+    color: #22302b;
+  }
+
+  .pdf-colophon {
+    margin-top: 10mm;
+    padding-top: 3mm;
+    border-top: 0.6pt solid #d8d2c5;
+    font-family: "Inter", sans-serif;
+    font-size: 7.4pt;
+    line-height: 1.5;
+    color: #6b6356;
+    text-align: center;
+  }
+
+  /* Preservação legível dos grifos coloridos no papel */
+  mark.codex-hl-amber {
+    background: #fce8a6 !important;
+    color: #1a1917 !important;
+    padding: 0 1px;
+    border-radius: 2px;
+  }
+
+  mark.codex-hl-sage {
+    background: #cde8d5 !important;
+    color: #1a1917 !important;
+    padding: 0 1px;
+    border-radius: 2px;
+  }
+
+  mark.codex-hl-indigo {
+    background: #d7dffb !important;
+    color: #1a1917 !important;
+    padding: 0 1px;
+    border-radius: 2px;
+  }
+
+  .codex-hl-note-dot {
+    display: none !important;
+  }
+
   a {
-    color: #111 !important;
+    color: #1a1917 !important;
     text-decoration: none !important;
   }
 }

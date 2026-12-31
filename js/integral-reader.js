@@ -2,6 +2,7 @@
 
 import { escapeHtml } from "./markdown.js";
 import { buildSharePayload, openShareDialog, applySharedQuoteHighlight } from "./share.js";
+import { openPdfExportDialog } from "./pdf-export.js";
 import { getHighlightsForCell, renderHighlightedText } from "./highlights.js";
 import { computeSectionWeights, getReadingProgress } from "./reading-progress.js";
 import {
@@ -464,7 +465,16 @@ export async function renderFullTextReader(container, work, initialSectionId = n
     });
 
     stage.querySelector("[data-print-chapter]")?.addEventListener("click", () => {
-      window.print();
+      openPdfExportDialog({
+        mode: "integral",
+        work,
+        source,
+        translation: fullTranslation,
+        activeSectionIdx,
+        currentLangMode: langMode,
+        defaultSubtitleLang,
+        srcLang,
+      });
     });
 
     stage.querySelector("[data-share-integral-chapter]")?.addEventListener("click", () => {

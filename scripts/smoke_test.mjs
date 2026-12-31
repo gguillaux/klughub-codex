@@ -636,6 +636,70 @@ async function main() {
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="wittgenstein-tractatus"] svg')`, "Wittgenstein Tractatus");
     assert(true, "Wittgenstein (Tractatus) renderiza artigo .prose e diagrama SVG wittgenstein-tractatus", failures);
 
+    // 8i. Motor editorial de exportação para PDF (v67): Integral sem truncar (>100p) + Bilíngue real Page.printToPDF
+    await cdp.eval(`location.hash = '#/obra/ensaios-livro-2/integral/cap-12'`);
+    await waitFor(cdp, `document.querySelectorAll('[data-role="source-para-list"] [data-item-idx]').length === 100 && document.querySelector('[data-print-chapter]')`, "Apologia de Sebond paginada");
+    const pdfIntegralStats = await cdp.eval(`(async () => {
+      const origPrint = window.print;
+      const origTitle = document.title;
+      let capturedTitle = '';
+      let printCalled = false;
+      window.print = () => { printCalled = true; capturedTitle = document.title; };
+      try {
+        document.querySelector('[data-print-chapter]').click();
+        const dlg = document.querySelector('#pdf-export-dialog');
+        if (!dlg || !dlg.open) return { ok: false, reason: 'modal not open' };
+        dlg.querySelector('button[type="submit"]').click();
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+        const rows = document.querySelectorAll('#codex-print-sheet .pdf-para-row').length;
+        const hasSheet = document.body.classList.contains('codex-printing') && Boolean(document.querySelector('#codex-print-sheet .pdf-bilingual-table thead'));
+        window.dispatchEvent(new Event('afterprint'));
+        const cleaned = !document.getElementById('codex-print-sheet') && !document.body.classList.contains('codex-printing');
+        return { ok: true, printCalled, rows, hasSheet, cleaned, capturedTitle, titleRestored: document.title === origTitle };
+      } finally {
+        window.print = origPrint;
+      }
+    })()`);
+    assert(
+      pdfIntegralStats.ok && pdfIntegralStats.printCalled && pdfIntegralStats.rows > 100 && pdfIntegralStats.hasSheet && pdfIntegralStats.cleaned && pdfIntegralStats.titleRestored,
+      `PDF Integral (Apologia de Sebond) exporta capítulo inteiro sem truncar (${pdfIntegralStats.rows} §), com thead bilíngue e limpeza pós-impressão`,
+      failures
+    );
+
+    await cdp.eval(`location.hash = '#/obra/a-gaia-ciencia/leitura/amor-fati'`);
+    await waitFor(cdp, `document.querySelector('[data-print-bilingual]')`, "Botão PDF Bilíngue");
+    const pdfBilingualStats = await cdp.eval(`(async () => {
+      const origPrint = window.print;
+      window.print = () => {};
+      try {
+        document.querySelector('[data-print-bilingual]').click();
+        const dlg = document.querySelector('#pdf-export-dialog');
+        if (!dlg || !dlg.open) return { ok: false, reason: 'modal not open' };
+        const allRadio = dlg.querySelector('input[name="pdf-scope"][value="all"]');
+        allRadio.checked = true;
+        allRadio.dispatchEvent(new Event('change', { bubbles: true }));
+        dlg.querySelector('button[type="submit"]').click();
+        await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+        return {
+          ok: true,
+          chapters: document.querySelectorAll('#codex-print-sheet .pdf-chapter').length,
+          notes: document.querySelectorAll('#codex-print-sheet .pdf-note-box').length,
+          hasToc: Boolean(document.querySelector('#codex-print-sheet .pdf-toc')),
+        };
+      } finally {
+        window.print = origPrint;
+      }
+    })()`);
+    const pdfRes = await cdp.send("Page.printToPDF", { printBackground: true, preferCSSPageSize: true });
+    const pdfBuf = Buffer.from(pdfRes?.data || "", "base64");
+    const isRealPdf = pdfBuf.subarray(0, 5).toString("latin1") === "%PDF-" && pdfBuf.length > 5000;
+    await cdp.eval(`window.dispatchEvent(new Event('afterprint'))`);
+    assert(
+      pdfBilingualStats.ok && pdfBilingualStats.chapters === 4 && pdfBilingualStats.notes === 4 && pdfBilingualStats.hasToc && isRealPdf,
+      `PDF Bilíngue (A Gaia Ciência) gera arquivo %PDF- real (${Math.round(pdfBuf.length / 1024)} KB) com 4 passagens, sumário e notas expandidas`,
+      failures
+    );
+
     // 9. Busca global
     await cdp.eval(`document.querySelector('#search-open-btn').click()`);
     await waitFor(cdp, `document.querySelector('#search-dialog').open`, "Modal busca");

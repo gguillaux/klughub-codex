@@ -3,6 +3,7 @@
 import { escapeHtml, formatInline } from "./markdown.js";
 import { makeBookmarkId, isBookmarked, toggleBookmark } from "./bookmarks.js";
 import { buildSharePayload, openShareDialog, applySharedQuoteHighlight } from "./share.js";
+import { openPdfExportDialog } from "./pdf-export.js";
 import { computeSectionWeights, getReadingProgress } from "./reading-progress.js";
 import {
   buildTranslationIssueUrl,
@@ -293,7 +294,17 @@ export async function renderBilingualReader(container, work, initialSectionId = 
     `;
 
     stage.querySelector("[data-print-bilingual]")?.addEventListener("click", () => {
-      window.print();
+      openPdfExportDialog({
+        mode: "bilingual",
+        work,
+        bilingual: data,
+        activeSectionIdx,
+        currentViewMode: viewMode,
+        origVariant,
+        refPrefix,
+        origLang,
+        origLangName,
+      });
     });
 
     stage.querySelector("[data-copy-link]")?.addEventListener("click", async (e) => {
