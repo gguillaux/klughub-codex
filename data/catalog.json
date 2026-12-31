@@ -97,7 +97,8 @@
       ],
       "historicalPeriod": "Filosofia Contemporânea",
       "periodOrder": 5,
-      "birthYear": 1859
+      "birthYear": 1859,
+      "portraitPath": "./assets/portraits/bergson.webp"
     },
     {
       "slug": "schleiermacher",
@@ -151,7 +152,8 @@
       ],
       "historicalPeriod": "Filosofia Contemporânea",
       "periodOrder": 5,
-      "birthYear": 1833
+      "birthYear": 1833,
+      "portraitPath": "./assets/portraits/dilthey.webp"
     },
     {
       "slug": "aristoteles",
@@ -239,7 +241,8 @@
       ],
       "historicalPeriod": "Filosofia Contemporânea",
       "periodOrder": 5,
-      "birthYear": 1788
+      "birthYear": 1788,
+      "portraitPath": "./assets/portraits/schopenhauer.webp"
     },
     {
       "slug": "montaigne",
@@ -775,7 +778,8 @@
       "themes": [
         "Ética & Liberdade",
         "Política & Sociedade"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/adam-smith.webp"
     },
     {
       "slug": "poincare",
@@ -802,7 +806,8 @@
       "themes": [
         "Conhecimento & Razão",
         "Ciência & Linguagem"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/poincare.webp"
     },
     {
       "slug": "max-weber",
@@ -829,7 +834,8 @@
       "themes": [
         "Política & Sociedade",
         "História & Sentido"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/max-weber.webp"
     }
   ],
   "works": [
