@@ -1,0 +1,73 @@
+{
+  "slug": "criton",
+  "titlePt": "Críton",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg003.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (Burnet / Perseus OCT)",
+  "originalLicense": "Domínio Público · Perseus Digital Library (CC BY-SA 4.0)",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR, registro 'você') a partir do original grego.",
+  "sections": [
+    {
+      "id": "obedecer-apenas-a-razao",
+      "title": "Obedecer Apenas ao Melhor Argumento",
+      "stephanus": "46b",
+      "summary": "Sócrates recusa agir pelo medo ou pela pressa dos amigos.",
+      "pairs": [
+        {
+          "stephanus": "46b",
+          "speaker": "Sócrates",
+          "original": "ὡς ἐγὼ οὐ νῦν πρῶτον ἀλλὰ καὶ ἀεὶ τοιοῦτος οἷος τῶν ἐμῶν μηδενὶ ἄλλῳ πείθεσθαι ἢ τῷ λόγῳ ὃς ἄν μοι λογιζομένῳ βέλτιστος φαίνηται.",
+          "pt": "Pois não é agora pela primeira vez, mas sempre, que eu sou alguém que não obedece a nenhuma outra coisa em mim senão ao argumento que, ao refletir, me parece ser o melhor.",
+          "note": "A autonomia da razão sobrevive mesmo diante da condenação à morte."
+        }
+      ]
+    },
+    {
+      "id": "injustica-e-sempre-mal",
+      "title": "Cometer Injustiça É Sempre Mau e Vergonhoso",
+      "stephanus": "49b",
+      "summary": "A recusa absoluta da vingança e da retaliação.",
+      "pairs": [
+        {
+          "stephanus": "49b",
+          "speaker": "Sócrates",
+          "original": "εἴτε φασὶν οἱ πολλοὶ εἴτε μή, καὶ εἴτε δεῖ ἡμᾶς ἔτι τῶνδε χαλεπώτερα πάσχειν εἴτε καὶ πρᾳότερα, ὅμως τό γε ἀδικεῖν τῷ ἀδικοῦντι καὶ κακὸν καὶ αἰσχρὸν τυγχάνει ὂν παντὶ τρόπῳ.",
+          "pt": "Quer a maioria diga isso quer não, e quer tenhamos de sofrer males ainda mais duros do que estes ou mais brandos, ainda assim cometer injustiça é, de todo modo, um mal e uma vergonha para quem a comete.",
+          "note": "Princípio central que também estrutura o embate de Sócrates contra Polo e Cálicles no *Górgias*."
+        }
+      ]
+    },
+    {
+      "id": "pacto-com-a-cidade",
+      "title": "As Leis Perguntam pelo Pacto Justo",
+      "stephanus": "50a",
+      "summary": "Abertura da prosopopeia das Leis de Atenas.",
+      "pairs": [
+        {
+          "stephanus": "50a",
+          "speaker": "Sócrates",
+          "original": "ἀπιόντες ἐνθένδε ἡμεῖς μὴ πείσαντες τὴν πόλιν πότερον κακῶς τινας ποιοῦμεν, καὶ ταῦτα οὓς ἥκιστα δεῖ, ἢ οὔ; καὶ ἐμμένομεν οἷς ὡμολογήσαμεν δικαίοις οὖσιν ἢ οὔ;",
+          "pt": "Partindo daqui sem persuadir a cidade, acaso fazemos mal a alguém — e justamente a quem menos deveríamos — ou não? E permanecemos fiéis ao que concordamos ser justo ou não?",
+          "note": "Nasce aqui a formulação clássica do [[contrato-das-leis|contrato das leis]] na filosofia política ocidental."
+        }
+      ]
+    },
+    {
+      "id": "voz-das-leis",
+      "title": "O Eco das Leis na Alma",
+      "stephanus": "54d",
+      "summary": "A decisão serena de permanecer e cumprir a sentença.",
+      "pairs": [
+        {
+          "stephanus": "54d",
+          "speaker": "Sócrates",
+          "original": "καὶ ἐν ἐμοὶ αὕτη ἡ ἠχὴ τούτων τῶν λόγων βομβεῖ καὶ ποιεῖ μὴ δύνασθαι τῶν ἄλλων ἀκούειν·",
+          "pt": "E dentro de mim ressoa este eco de tais palavras e me impede de ouvir quaisquer outras.",
+          "note": "A coerência entre discurso e vida encerra o diálogo com enorme força literária."
+        }
+      ]
+    }
+  ]
+}

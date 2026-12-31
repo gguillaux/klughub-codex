@@ -1,0 +1,73 @@
+{
+  "slug": "gorgias",
+  "titlePt": "Górgias",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg023.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (Burnet / Perseus OCT)",
+  "originalLicense": "Domínio Público · Perseus Digital Library (CC BY-SA 4.0)",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR, registro 'você') a partir do original grego.",
+  "sections": [
+    {
+      "id": "retorica-como-lisonja",
+      "title": "A Retórica como Lisonja",
+      "stephanus": "463b",
+      "summary": "Sócrates compara a retórica sem verdade à culinária que finge ser medicina.",
+      "pairs": [
+        {
+          "stephanus": "463b",
+          "speaker": "Sócrates",
+          "original": "καλῶ δὲ αὐτοῦ ἐγὼ τὸ κεφάλαιον κολακείαν. ταύτης μοι δοκεῖ τῆς ἐπιτηδεύσεως πολλὰ μὲν καὶ ἄλλα μόρια εἶναι, ἓν δὲ καὶ ἡ ὀψοποιική· ὃ δοκεῖ μὲν εἶναι τέχνη, ὡς δὲ ὁ ἐμὸς λόγος, οὐκ ἔστιν τέχνη ἀλλʼ ἐμπειρία καὶ τριβή.",
+          "pt": "E eu chamo o conjunto disso de lisonja. Parece-me haver muitas outras partes nessa ocupação, e uma delas é a culinária; ela parece ser uma arte, mas, segundo o meu argumento, não é arte, e sim experiência e rotina.",
+          "note": "A tensão entre [[retorica-e-filosofia|retórica e filosofia]] define todo o conflito do diálogo."
+        }
+      ]
+    },
+    {
+      "id": "sofrer-ou-cometer-injustica",
+      "title": "É Pior Matar Injustamente do Que Morrer",
+      "stephanus": "469b",
+      "summary": "O paradoxo ético radical diante de Polo.",
+      "pairs": [
+        {
+          "stephanus": "469b",
+          "speaker": "Polo & Sócrates",
+          "original": "ΠΩΛ. ἦ που ὅ γε ἀποθνῄσκων ἀδίκως ἐλεινός τε καὶ ἄθλιός ἐστιν. ΣΩ. ἧττον ἢ ὁ ἀποκτεινύς, ὦ Πῶλε, καὶ ἧττον ἢ ὁ δικαίως ἀποθνῄσκων.",
+          "pt": "Polo: Mas quem morre injustamente é, sem dúvida, digno de pena e infeliz! — Sócrates: Menos do que quem mata, Polo, e menos do que quem morre justamente.",
+          "note": "A saúde moral da alma importa mais do que a sobrevivência física ou o poder aparente."
+        }
+      ]
+    },
+    {
+      "id": "calicles-lei-e-natureza",
+      "title": "Cálicles: Lei contra Natureza",
+      "stephanus": "483b",
+      "summary": "A defesa cínica da força natural contra a igualdade das leis.",
+      "pairs": [
+        {
+          "stephanus": "483b",
+          "speaker": "Cálicles",
+          "original": "οὐδὲ γὰρ ἀνδρὸς τοῦτό γʼ ἐστὶν τὸ πάθημα, τὸ ἀδικεῖσθαι, ἀλλʼ ἀνδραπόδου τινὸς ᾧ κρεῖττόν ἐστιν τεθνάναι ἢ ζῆν,",
+          "pt": "Pois sofrer injustiça não é algo próprio de um homem de verdade, mas de um escravo para quem é melhor morrer do que viver.",
+          "note": "A oposição [[physis-nomos|phýsis × nómos]] em Cálicles ecoará diretamente em Nietzsche."
+        }
+      ]
+    },
+    {
+      "id": "tonel-furado",
+      "title": "A Imagem do Tonel Furado",
+      "stephanus": "493b",
+      "summary": "A crítica socrática ao desejo insaciável e sem ordem.",
+      "pairs": [
+        {
+          "stephanus": "493b",
+          "speaker": "Sócrates",
+          "original": "τῶν δʼ ἀνοήτων τοῦτο τῆς ψυχῆς οὗ αἱ ἐπιθυμίαι εἰσί, τὸ ἀκόλαστον αὐτοῦ καὶ οὐ στεγανόν, ὡς τετρημένος εἴη πίθος, διὰ τὴν ἀπληστίαν ἀπεικάσας.",
+          "pt": "E, nos insensatos, aquela parte da alma onde residem os desejos — a sua parte desregrada e sem firmeza — comparou-a a um tonel furado, por causa de sua insaciabilidade.",
+          "note": "A vida boa exige ordem interior e limite, antecipando a temperança em *A República*."
+        }
+      ]
+    }
+  ]
+}

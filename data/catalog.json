@@ -20,14 +20,14 @@
       "status": "active",
       "era": "Filosofia Clássica",
       "summary": "Discípulo de Sócrates, fundador da Academia e arquiteto do idealismo ocidental. Seus diálogos unem dramaturgia, lógica, ética, política e teoria do conhecimento.",
-      "worksCount": 10,
+      "worksCount": 15,
       "contentPath": "./content/filosofos/platao.md",
       "accent": "#2f5f98",
       "quote": "A medida de um homem é o que ele faz com o poder.",
       "quoteSource": "A República (síntese didática)",
       "languageLabel": "Grego Antigo",
       "languageCode": "grc",
-      "homeSummary": "Dez diálogos fundamentais com original politônico (Burnet / Perseus) e tradução comentada em PT-BR.",
+      "homeSummary": "15 diálogos canônicos no grego politônico (Perseus / Burnet) — incluindo a Tetralogia Socrática completa, A República, Górgias e Mênon.",
       "sortName": "Platão",
       "nationality": "Grega",
       "themes": [
@@ -7427,6 +7427,358 @@
       "channelSearchQuery": "Hegel Filosofia da História",
       "sourceLanguage": "de",
       "translationPath": "./data/translations/licoes-filosofia-da-historia.json"
+    },
+    {
+      "slug": "eutifron",
+      "philosopher": "platao",
+      "order": 1,
+      "title": "Eutífron",
+      "greekTitle": "Εὐθύφρων",
+      "englishTitle": "Euthyphro",
+      "period": "Diálogos Iniciais (Socráticos)",
+      "date": "c. 399 a.C.",
+      "stephanusRange": "2a–16a",
+      "structureLabel": "Stephanus 2a–16a · 3 Seções (GRC)",
+      "readTimeMinutes": 25,
+      "difficulty": "Introdutório",
+      "summary": "Abertura da Tetralogia do Julgamento: o que é a piedade e o célebre Dilema de Eutífron sobre moral e religião.",
+      "themes": [
+        "Ética",
+        "Religião",
+        "Elenchus"
+      ],
+      "keyConcepts": [
+        "dilema-de-eutifron",
+        "elenchus",
+        "aporia"
+      ],
+      "diagrams": [
+        "plato-socratic-ethics"
+      ],
+      "contentPath": "./content/obras/eutifron.md",
+      "bilingualPath": "./data/bilingual/eutifron.json",
+      "sourcePath": "./data/sources/eutifron.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Em Busca de uma Única Forma do Piedoso",
+          "stephanus": "5d",
+          "tab": "leitura",
+          "snippet": "Ou o piedoso não é idêntico a si mesmo em toda ação, e o ímpio, por sua vez, contrário a…",
+          "sectionId": "uma-so-forma"
+        },
+        {
+          "title": "O Dilema de Eutífron",
+          "stephanus": "10a",
+          "tab": "leitura",
+          "snippet": "Acaso o piedoso é amado pelos deuses porque é piedoso, ou é piedoso porque é amado pelos…",
+          "sectionId": "dilema-eutifron-trecho"
+        },
+        {
+          "title": "A Piedade como Parte da Justiça",
+          "stephanus": "12d",
+          "tab": "leitura",
+          "snippet": "Acaso onde há justiça há também piedade? Ou onde há piedade há justiça, mas onde há…",
+          "sectionId": "piedade-e-justica"
+        },
+        {
+          "title": "A Fuga de Eutífron e a Aporia",
+          "stephanus": "15e",
+          "tab": "leitura",
+          "snippet": "Diga então, meu ótimo Eutífron, e não esconda o que você acha que isso é. — Eutífron:…",
+          "sectionId": "aporia-final-eutifron"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 5464,
+      "accent": "#2f6659",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg001.perseus-grc1.xml",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "channelSearchQuery": "Platão Eutífron",
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/eutifron.json"
+    },
+    {
+      "slug": "criton",
+      "philosopher": "platao",
+      "order": 3,
+      "title": "Críton",
+      "greekTitle": "Κρίτων",
+      "englishTitle": "Crito",
+      "period": "Diálogos Iniciais (Socráticos)",
+      "date": "c. 399 a.C.",
+      "stephanusRange": "43a–54e",
+      "structureLabel": "Stephanus 43a–54e · 3 Seções (GRC)",
+      "readTimeMinutes": 20,
+      "difficulty": "Introdutório",
+      "summary": "Sócrates na prisão recusa fugir: nunca retribuir injustiça e a célebre prosopopeia das Leis de Atenas.",
+      "themes": [
+        "Política",
+        "Justiça",
+        "Dever Cívico"
+      ],
+      "keyConcepts": [
+        "contrato-das-leis",
+        "dikaiosyne"
+      ],
+      "diagrams": [
+        "plato-socratic-ethics"
+      ],
+      "contentPath": "./content/obras/criton.md",
+      "bilingualPath": "./data/bilingual/criton.json",
+      "sourcePath": "./data/sources/criton.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "Obedecer Apenas ao Melhor Argumento",
+          "stephanus": "46b",
+          "tab": "leitura",
+          "snippet": "Pois não é agora pela primeira vez, mas sempre, que eu sou alguém que não obedece a…",
+          "sectionId": "obedecer-apenas-a-razao"
+        },
+        {
+          "title": "Cometer Injustiça É Sempre Mau e Vergonhoso",
+          "stephanus": "49b",
+          "tab": "leitura",
+          "snippet": "Quer a maioria diga isso quer não, e quer tenhamos de sofrer males ainda mais duros do…",
+          "sectionId": "injustica-e-sempre-mal"
+        },
+        {
+          "title": "As Leis Perguntam pelo Pacto Justo",
+          "stephanus": "50a",
+          "tab": "leitura",
+          "snippet": "Partindo daqui sem persuadir a cidade, acaso fazemos mal a alguém — e justamente a quem…",
+          "sectionId": "pacto-com-a-cidade"
+        },
+        {
+          "title": "O Eco das Leis na Alma",
+          "stephanus": "54d",
+          "tab": "leitura",
+          "snippet": "E dentro de mim ressoa este eco de tais palavras e me impede de ouvir quaisquer outras.",
+          "sectionId": "voz-das-leis"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 4331,
+      "accent": "#5c4a72",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg003.perseus-grc2.xml",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "channelSearchQuery": "Platão Críton",
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/criton.json"
+    },
+    {
+      "slug": "fedon",
+      "philosopher": "platao",
+      "order": 4,
+      "title": "Fédon",
+      "greekTitle": "Φαίδων",
+      "englishTitle": "Phaedo",
+      "period": "Diálogos da Maturidade",
+      "date": "c. 385 a.C.",
+      "stephanusRange": "57a–118a",
+      "structureLabel": "Stephanus 57a–118a · 6 Seções (GRC)",
+      "readTimeMinutes": 65,
+      "difficulty": "Intermediário",
+      "summary": "A última tarde de Sócrates: filosofar como exercício para morrer, argumentos pela imortalidade da alma e Teoria das Formas.",
+      "themes": [
+        "Alma",
+        "Morte",
+        "Formas"
+      ],
+      "keyConcepts": [
+        "imortalidade-da-alma",
+        "teoria-das-formas",
+        "anamnesis"
+      ],
+      "diagrams": [
+        "plato-socratic-ethics"
+      ],
+      "contentPath": "./content/obras/fedon.md",
+      "bilingualPath": "./data/bilingual/fedon.json",
+      "sourcePath": "./data/sources/fedon.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Filosofar É Preparar-se para Morrer",
+          "stephanus": "64a",
+          "tab": "leitura",
+          "snippet": "Pois parece que todos aqueles que se dedicam corretamente à filosofia passam…",
+          "sectionId": "exercicio-para-morrer"
+        },
+        {
+          "title": "Aprender Não É Senão Reminiscência",
+          "stephanus": "72e",
+          "tab": "leitura",
+          "snippet": "E também segundo aquele argumento que você costuma repetir frequentemente, Sócrates, se…",
+          "sectionId": "aprender-e-recordar"
+        },
+        {
+          "title": "A Segunda Navegação",
+          "stephanus": "99d",
+          "tab": "leitura",
+          "snippet": "Você quer, Cebes, que eu lhe faça uma exposição da segunda navegação que empreendi na…",
+          "sectionId": "segunda-navegacao-trecho"
+        },
+        {
+          "title": "O Silêncio Final",
+          "stephanus": "118a",
+          "tab": "leitura",
+          "snippet": "E ele próprio, apertando com força o pé, perguntou se Sócrates sentia algo; [118a] e ele…",
+          "sectionId": "o-fim-de-socrates"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 22814,
+      "accent": "#3a6278",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg004.perseus-grc2.xml",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "channelSearchQuery": "Platão Fédon",
+      "sourceLanguage": "grc"
+    },
+    {
+      "slug": "gorgias",
+      "philosopher": "platao",
+      "order": 5,
+      "title": "Górgias",
+      "greekTitle": "Γοργίας",
+      "englishTitle": "Gorgias",
+      "period": "Diálogos Iniciais (Transição)",
+      "date": "c. 387 a.C.",
+      "stephanusRange": "447a–527e",
+      "structureLabel": "Stephanus 447a–527e · 5 Seções (GRC)",
+      "readTimeMinutes": 75,
+      "difficulty": "Intermediário",
+      "summary": "O combate feroz contra Górgias, Polo e Cálicles: retórica como lisonja, phýsis × nómos e por que é pior cometer injustiça.",
+      "themes": [
+        "Retórica",
+        "Ética",
+        "Poder"
+      ],
+      "keyConcepts": [
+        "retorica-e-filosofia",
+        "physis-nomos",
+        "dikaiosyne"
+      ],
+      "diagrams": [
+        "plato-socratic-ethics"
+      ],
+      "contentPath": "./content/obras/gorgias.md",
+      "bilingualPath": "./data/bilingual/gorgias.json",
+      "sourcePath": "./data/sources/gorgias.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A Retórica como Lisonja",
+          "stephanus": "463b",
+          "tab": "leitura",
+          "snippet": "E eu chamo o conjunto disso de lisonja. Parece-me haver muitas outras partes nessa…",
+          "sectionId": "retorica-como-lisonja"
+        },
+        {
+          "title": "É Pior Matar Injustamente do Que Morrer",
+          "stephanus": "469b",
+          "tab": "leitura",
+          "snippet": "Polo: Mas quem morre injustamente é, sem dúvida, digno de pena e infeliz! — Sócrates:…",
+          "sectionId": "sofrer-ou-cometer-injustica"
+        },
+        {
+          "title": "Cálicles: Lei contra Natureza",
+          "stephanus": "483b",
+          "tab": "leitura",
+          "snippet": "Pois sofrer injustiça não é algo próprio de um homem de verdade, mas de um escravo para…",
+          "sectionId": "calicles-lei-e-natureza"
+        },
+        {
+          "title": "A Imagem do Tonel Furado",
+          "stephanus": "493b",
+          "tab": "leitura",
+          "snippet": "E, nos insensatos, aquela parte da alma onde residem os desejos — a sua parte desregrada…",
+          "sectionId": "tonel-furado"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 27720,
+      "accent": "#7d4f38",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg023.perseus-grc2.xml",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "channelSearchQuery": "Platão Górgias",
+      "sourceLanguage": "grc"
+    },
+    {
+      "slug": "menon",
+      "philosopher": "platao",
+      "order": 6,
+      "title": "Mênon",
+      "greekTitle": "Μένων",
+      "englishTitle": "Meno",
+      "period": "Diálogos Iniciais (Transição)",
+      "date": "c. 385 a.C.",
+      "stephanusRange": "70a–100b",
+      "structureLabel": "Stephanus 70a–100b · 4 Seções (GRC)",
+      "readTimeMinutes": 35,
+      "difficulty": "Introdutório",
+      "summary": "A virtude pode ser ensinada? Paradoxo de Mênon, demonstração geométrica da reminiscência e opinião verdadeira vs. ciência.",
+      "themes": [
+        "Virtude",
+        "Conhecimento",
+        "Reminiscência"
+      ],
+      "keyConcepts": [
+        "anamnesis",
+        "episteme",
+        "doxa"
+      ],
+      "diagrams": [
+        "plato-socratic-ethics"
+      ],
+      "contentPath": "./content/obras/menon.md",
+      "bilingualPath": "./data/bilingual/menon.json",
+      "sourcePath": "./data/sources/menon.json",
+      "hasFullTranslation": true,
+      "canonicalHighlights": [
+        {
+          "title": "A Virtude Pode Ser Ensinada?",
+          "stephanus": "70a",
+          "tab": "leitura",
+          "snippet": "Mênon: Você pode me dizer, Sócrates, se a virtude pode ser ensinada? Ou não pode ser…",
+          "sectionId": "virtude-pode-ser-ensinada"
+        },
+        {
+          "title": "A Confissão de Não Saber e a Busca Conjunta",
+          "stephanus": "80d",
+          "tab": "leitura",
+          "snippet": "E agora, sobre o que é a virtude, eu não sei; você talvez soubesse antes de me…",
+          "sectionId": "peixe-torpedo"
+        },
+        {
+          "title": "A Descoberta da Diagonal",
+          "stephanus": "85b",
+          "tab": "leitura",
+          "snippet": "Sócrates: E então, de quantos pés fica sendo esta figura? — Escravo: De oito pés. —…",
+          "sectionId": "diagonal-quadrado"
+        },
+        {
+          "title": "Amarrando as Opiniões Verdadeiras pela Razão",
+          "stephanus": "98a",
+          "tab": "leitura",
+          "snippet": "Por muito tempo elas não querem permanecer, mas fogem da alma humana, de modo que não…",
+          "sectionId": "estatuas-de-dedalo"
+        }
+      ],
+      "sourceBadge": "Perseus (GRC)",
+      "wordCountEn": 10399,
+      "accent": "#4d6b47",
+      "authorName": "Platão",
+      "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg024.perseus-grc2.xml",
+      "originalTextLabel": "Original em grego (Burnet / Perseus)",
+      "channelSearchQuery": "Platão Mênon",
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/menon.json"
     }
   ]
 }

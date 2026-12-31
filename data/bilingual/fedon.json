@@ -1,0 +1,73 @@
+{
+  "slug": "fedon",
+  "titlePt": "Fédon",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg004.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (Burnet / Perseus OCT)",
+  "originalLicense": "Domínio Público · Perseus Digital Library (CC BY-SA 4.0)",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR, registro 'você') a partir do original grego.",
+  "sections": [
+    {
+      "id": "exercicio-para-morrer",
+      "title": "Filosofar É Preparar-se para Morrer",
+      "stephanus": "64a",
+      "summary": "Por que Sócrates enfrenta a morte com esperança serena.",
+      "pairs": [
+        {
+          "stephanus": "64a",
+          "speaker": "Sócrates",
+          "original": "κινδυνεύουσι γὰρ ὅσοι τυγχάνουσιν ὀρθῶς ἁπτόμενοι φιλοσοφίας λεληθέναι τοὺς ἄλλους ὅτι οὐδὲν ἄλλο αὐτοὶ ἐπιτηδεύουσιν ἢ ἀποθνῄσκειν τε καὶ τεθνάναι.",
+          "pt": "Pois parece que todos aqueles que se dedicam corretamente à filosofia passam despercebidos aos outros por não se ocuparem de nada além de morrer e estar mortos.",
+          "note": "A filosofia como desapego às ilusões sensíveis prepara a investigação sobre a [[imortalidade-da-alma|imortalidade da alma]]."
+        }
+      ]
+    },
+    {
+      "id": "aprender-e-recordar",
+      "title": "Aprender Não É Senão Reminiscência",
+      "stephanus": "72e",
+      "summary": "Cebes evoca o argumento favorito de Sócrates sobre o conhecimento prévio.",
+      "pairs": [
+        {
+          "stephanus": "72e",
+          "speaker": "Cebes",
+          "original": "καὶ κατʼ ἐκεῖνόν γε τὸν λόγον, ὦ Σώκρατες, εἰ ἀληθής ἐστιν, ὃν σὺ εἴωθας θαμὰ λέγειν, ὅτι ἡμῖν ἡ μάθησις οὐκ ἄλλο τι ἢ ἀνάμνησις τυγχάνει οὖσα,",
+          "pt": "E também segundo aquele argumento que você costuma repetir frequentemente, Sócrates, se ele for verdadeiro: o de que aprender, para nós, não é nada além de reminiscência.",
+          "note": "A [[anamnesis|reminiscência]] liga o *Fédon* diretamente ao experimento geométrico do *Mênon*."
+        }
+      ]
+    },
+    {
+      "id": "segunda-navegacao-trecho",
+      "title": "A Segunda Navegação",
+      "stephanus": "99d",
+      "summary": "Sócrates deixa as explicações meramente físicas para buscar causas inteligíveis.",
+      "pairs": [
+        {
+          "stephanus": "99d",
+          "speaker": "Sócrates",
+          "original": "δεύτερον πλοῦν ἐπὶ τὴν τῆς αἰτίας ζήτησιν ᾗ πεπραγμάτευμαι βούλει σοι, ἔφη, ἐπίδειξιν ποιήσωμαι, ὦ Κέβης;",
+          "pt": "Você quer, Cebes, que eu lhe faça uma exposição da segunda navegação que empreendi na busca pela causa?",
+          "note": "É o momento fundador da [[teoria-das-formas|teoria das Formas]] como explicação causal inteligível."
+        }
+      ]
+    },
+    {
+      "id": "o-fim-de-socrates",
+      "title": "O Silêncio Final",
+      "stephanus": "118a",
+      "summary": "O instante em que o efeito da cicuta alcança Sócrates.",
+      "pairs": [
+        {
+          "stephanus": "118a",
+          "speaker": "Fédon",
+          "original": "καὶ αὐτὸς πιέσας σφόδρα τὸν πόδα ἤρετο εἰ αἰσθάνοιτο, [118a] ὁ δʼ οὐκ ἔφη.",
+          "pt": "E ele próprio, apertando com força o pé, perguntou se Sócrates sentia algo; [118a] e ele respondeu que não.",
+          "note": "Cena final sobriedade clássica que fecha a Tetralogia da morte de Sócrates."
+        }
+      ]
+    }
+  ]
+}

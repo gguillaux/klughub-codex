@@ -3475,6 +3475,181 @@
         "correctIndex": 1,
         "explanation": "Os 51 capítulos do livro percorrem essas quatro grandes etapas após a Introdução."
       }
+    ],
+    "eutifron": [
+      {
+        "question": "Qual é o famoso dilema apresentado por Sócrates em Eutífron (10a)?",
+        "options": [
+          "Se os deuses vivem no Olimpo ou no submundo.",
+          "Se o piedoso é amado pelos deuses porque é piedoso, ou se é piedoso porque é amado pelos deuses.",
+          "Se a música é superior à escultura.",
+          "Se os jovens devem estudar geometria antes de poesia."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[dilema-de-eutifron|dilema de Eutífron]] investiga se a moralidade possui fundamento racional autônomo."
+      },
+      {
+        "question": "Por que Sócrates recusa os primeiros exemplos de piedade citados por Eutífron?",
+        "options": [
+          "Porque ele pede uma definição essencial (uma única Forma) válida para todos os casos, e não exemplos soltos.",
+          "Porque os exemplos eram escritos em verso.",
+          "Porque Sócrates já sabia a resposta de antemão.",
+          "Porque apenas juízes podem falar sobre piedade."
+        ],
+        "correctIndex": 0,
+        "explanation": "A busca por uma única [[teoria-das-formas|Forma]] atravessa toda a dialética platônica."
+      },
+      {
+        "question": "Como o diálogo Eutífron se encerra?",
+        "options": [
+          "Com uma definição final aceita por ambos.",
+          "Em aporia, com Eutífron alegando pressa e encerrando a conversa.",
+          "Com o perdão imediato de Sócrates.",
+          "Com Eutífron tornando-se discípulo de Górgias."
+        ],
+        "correctIndex": 1,
+        "explanation": "O final em [[aporia|aporia]] expõe a fragilidade de certezas dogmáticas não examinadas."
+      }
+    ],
+    "criton": [
+      {
+        "question": "Qual princípio moral fundamental impede Sócrates de fugir da prisão mesmo condenado injustamente?",
+        "options": [
+          "O medo de perder suas propriedades na cidade.",
+          "Nunca se deve cometer injustiça, nem mesmo para retribuir uma injustiça sofrida.",
+          "A crença de que a fuga seria cara demais para Críton.",
+          "A ordem expressa dos sofistas atenienses."
+        ],
+        "correctIndex": 1,
+        "explanation": "Em Críton (49b), o bem viver coincide com a justiça acima da mera sobrevivência física."
+      },
+      {
+        "question": "Quem fala com Sócrates na célebre prosopopeia da parte final de Críton?",
+        "options": [
+          "O oráculo de Delfos.",
+          "As próprias Leis de Atenas (Nómoi).",
+          "Os soldados espartanos.",
+          "O deus Dioniso."
+        ],
+        "correctIndex": 1,
+        "explanation": "A voz das Leis formula o argumento clássico do [[contrato-das-leis|contrato das leis]]."
+      },
+      {
+        "question": "Que alternativa legítima as Leis lembram que Sócrates sempre teve enquanto morou em Atenas?",
+        "options": [
+          "Ignorar qualquer tribunal sem consequências.",
+          "Persuadir a cidade a mudar a lei injusta ou emigrar livremente para outra pólis.",
+          "Subornar os guardas apenas uma vez por ano.",
+          "Criar um exército privado."
+        ],
+        "correctIndex": 1,
+        "explanation": "O pacto tácito exige persuadir ou obedecer — preservando a integridade da ordem cívica."
+      }
+    ],
+    "fedon": [
+      {
+        "question": "Como Sócrates define a prática filosófica logo na abertura do debate em Fédon (64a)?",
+        "options": [
+          "Como arte de vencer qualquer processo judicial.",
+          "Como um exercício e preparação para morrer (desapego às distrações corporais).",
+          "Como acumulação de riquezas e honras.",
+          "Como descrição poética dos planetas."
+        ],
+        "correctIndex": 1,
+        "explanation": "A serenidade diante da morte liga-se à confiança na [[imortalidade-da-alma|imortalidade da alma]]."
+      },
+      {
+        "question": "O que significa a 'segunda navegação' (deúteros ploûs) de Sócrates em 99d?",
+        "options": [
+          "Uma viagem real de barco até a Sicília.",
+          "O abandono das causas meramente físicas para investigar as causas inteligíveis através da Teoria das Formas.",
+          "A leitura silenciosa de manuscritos antigos.",
+          "A defesa jurídica perante o Areópago."
+        ],
+        "correctIndex": 1,
+        "explanation": "Esse método consolida a [[teoria-das-formas|teoria das Formas]] na maturidade de Platão."
+      },
+      {
+        "question": "Qual objeção Símias levanta contra a imortalidade da alma?",
+        "options": [
+          "Que a alma seria como a harmonia de uma lira, desaparecendo quando o corpo se desfaz.",
+          "Que os deuses proibiram pensar na alma.",
+          "Que apenas matemáticos possuem alma.",
+          "Que o corpo é eterno e a alma é física."
+        ],
+        "correctIndex": 0,
+        "explanation": "Sócrates refuta a metáfora mostrando que a alma pode governar e contrariar os desejos corporais."
+      }
+    ],
+    "gorgias": [
+      {
+        "question": "A que prática cotidiana Sócrates compara a retórica desvinculada da verdade em Górgias?",
+        "options": [
+          "À medicina.",
+          "À culinária (ambas buscam agradar pela aparência sem cuidar do verdadeiro bem).",
+          "À astronomia.",
+          "À arquitetura naval."
+        ],
+        "correctIndex": 1,
+        "explanation": "A analogia critica a [[retorica-e-filosofia|retórica]] como simples lisonja (*kolakeía*)."
+      },
+      {
+        "question": "Que tese radical Sócrates defende contra Polo?",
+        "options": [
+          "Que é melhor cometer injustiça sem ser punido.",
+          "Que é melhor sofrer injustiça do que cometê-la.",
+          "Que força física e justiça são idênticas.",
+          "Que o tirano é sempre o mais feliz."
+        ],
+        "correctIndex": 1,
+        "explanation": "Cometer injustiça corrompe a própria alma, o pior mal possível para um ser humano."
+      },
+      {
+        "question": "O que simboliza o 'tonel furado' apresentado por Sócrates a Cálicles?",
+        "options": [
+          "O desejo desenfreado e insaciável, impossível de preencher.",
+          "O tesouro público de Atenas.",
+          "A fragilidade dos muros da cidade.",
+          "A falta de memória dos poetas."
+        ],
+        "correctIndex": 0,
+        "explanation": "A metáfora desmonta o hedonismo ilimitado defendido por Cálicles em nome da *phýsis*."
+      }
+    ],
+    "menon": [
+      {
+        "question": "Qual pergunta abre imediatamente o diálogo Mênon (70a)?",
+        "options": [
+          "O que é o belo?",
+          "A virtude pode ser ensinada?",
+          "Quantos planetas giram ao redor da Terra?",
+          "A poesia deve ser banida da cidade?"
+        ],
+        "correctIndex": 1,
+        "explanation": "Sócrates exige primeiro definir o que a virtude é antes de saber como se adquire."
+      },
+      {
+        "question": "Como o escravo resolve o problema de dobrar a área de um quadrado de lado 2 no Mênon?",
+        "options": [
+          "Dobrando o lado para 4 (área 16).",
+          "Construindo o novo quadrado sobre a diagonal (área 8).",
+          "Triplicando o lado para 6.",
+          "Memorizando uma fórmula pronta sem entender."
+        ],
+        "correctIndex": 1,
+        "explanation": "O experimento demonstra a [[anamnesis|reminiscência]]: despertar o saber racional por perguntas."
+      },
+      {
+        "question": "Por que Sócrates compara a opinião verdadeira às 'estátuas de Dédalo'?",
+        "options": [
+          "Porque são pesadas e imóveis.",
+          "Porque escapam facilmente da alma até serem amarradas pelo raciocínio causal (conhecimento).",
+          "Porque pertencem apenas aos escultores.",
+          "Porque nunca acertam nada."
+        ],
+        "correctIndex": 1,
+        "explanation": "É a distinção clássica entre [[doxa|opinião]] verdadeira e [[episteme|conhecimento]] estável."
+      }
     ]
   }
 }

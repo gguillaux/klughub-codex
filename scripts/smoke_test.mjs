@@ -429,14 +429,14 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 12`, "12 trilhas");
     assert(true, "Rota #/trilhas renderiza as 12 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 50 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 51 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 50`, "50 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 51`, "51 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 50 && diagStats.svgs === 50, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 51 && diagStats.svgs === 51, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
     // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
     await cdp.eval(`location.hash = '#/filosofo/platao'`);
@@ -612,6 +612,15 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/parmenides/integral'`);
     await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .source-para-bilingual').length > 0 && document.querySelector('#work-tab-panel [data-lang="both"]')`, "Parmênides Integral Bilíngue");
     assert(true, "Parmênides (Platão) carrega tradução integral lado a lado (PT-BR + Grego)", failures);
+
+    // 8f. Novos diálogos de Platão (Prioridade 1 v64)
+    await cdp.eval(`location.hash = '#/obra/fedon'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="plato-socratic-ethics"] svg')`, "Platão Fédon");
+    assert(true, "Platão (Fédon) renderiza artigo .prose e diagrama SVG plato-socratic-ethics", failures);
+
+    await cdp.eval(`location.hash = '#/obra/gorgias'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="plato-socratic-ethics"] svg')`, "Platão Górgias");
+    assert(true, "Platão (Górgias) renderiza artigo .prose e diagrama SVG plato-socratic-ethics", failures);
 
     // 9. Busca global
     await cdp.eval(`document.querySelector('#search-open-btn').click()`);

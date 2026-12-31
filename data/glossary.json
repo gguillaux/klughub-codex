@@ -2959,6 +2959,77 @@
         "principios-da-filosofia-do-direito",
         "licoes-filosofia-da-historia"
       ]
+    },
+    {
+      "id": "dilema-de-eutifron",
+      "term": "Dilema de Eutífron",
+      "greek": "τὸ ὅσιον φιλεῖται",
+      "translit": "dilema da piedade",
+      "tradition": "Platão",
+      "category": "Ética",
+      "short": "Pergunta socrática decisiva: o bem é amado pelos deuses porque é bom, ou é bom apenas porque os deuses o amam?",
+      "definition": "No Eutífron (10a), Sócrates expõe o problema da autonomia moral: se o bem depende de uma vontade arbitrária, perde sentido ético; se os deuses o amam por ser bom, há um critério racional anterior.",
+      "works": [
+        "eutifron"
+      ]
+    },
+    {
+      "id": "imortalidade-da-alma",
+      "term": "Imortalidade da Alma",
+      "greek": "ἀθανασία τῆς ψυχῆς",
+      "translit": "athanasía tês psychês",
+      "tradition": "Platão",
+      "category": "Metafísica",
+      "short": "Tese platônica desenvolvida no Fédon de que a alma racional sobrevive à morte corporal por sua afinidade com as Formas inteligíveis.",
+      "definition": "Nos quatro argumentos do Fédon — contrários, reminiscência, afinidade e exclusão dos opostos pela Forma da Vida —, Sócrates sustenta que cuidar da alma é a tarefa suprema do filósofo.",
+      "works": [
+        "fedon",
+        "a-republica"
+      ]
+    },
+    {
+      "id": "retorica-e-filosofia",
+      "term": "Retórica e Filosofia",
+      "greek": "ῥητορικὴ καὶ φιλοσοφία",
+      "translit": "lisonja vs. verdade",
+      "tradition": "Platão",
+      "category": "Política",
+      "short": "Oposição do Górgias entre a oratória que busca agradar e persuadir multidões e a dialética voltada à verdade e à saúde da alma.",
+      "definition": "Em Górgias (463b–466a), Sócrates classifica a retórica desvinculada do justo como 'lisonja' (kolakeía) — tão enganosa diante da justiça quanto a culinária diante da medicina.",
+      "works": [
+        "gorgias",
+        "fedro"
+      ]
+    },
+    {
+      "id": "contrato-das-leis",
+      "term": "Contrato das Leis",
+      "greek": "ὁμολογία πρὸς τοὺς νόμους",
+      "translit": "pacto cívico tácito",
+      "tradition": "Platão",
+      "category": "Política",
+      "short": "Argumento do Críton segundo o qual permanecer livremente na cidade implica um acordo tácito de obedecer às leis comuns — ou persuadi-las a mudar.",
+      "definition": "Na prosopopeia das Leis de Atenas (50a–54d), Sócrates antecipa em mais de dois milênios a reflexão contratualista sobre legitimidade política e desobediência.",
+      "works": [
+        "criton",
+        "a-republica"
+      ]
+    },
+    {
+      "id": "teoria-das-formas",
+      "term": "Teoria das Formas",
+      "greek": "εἴδη · ἰδέαι",
+      "translit": "eîdos / idéa",
+      "tradition": "Platão",
+      "category": "Metafísica",
+      "short": "Doutrina central de Platão segundo a qual realidades eternas, imutáveis e inteligíveis fundamentam o ser e o conhecimento das coisas sensíveis.",
+      "definition": "Esboçada em Eutífron e formulada em maturidade no Fédon, no Banquete e em A República, a teoria das Formas explica o que permanece idêntico em múltiplos exemplos (a Beleza em si, a Justiça em si).",
+      "works": [
+        "fedon",
+        "eutifron",
+        "a-republica",
+        "parmenides"
+      ]
     }
   ]
 }

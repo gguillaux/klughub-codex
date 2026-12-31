@@ -15,8 +15,8 @@ Esse trauma marcou toda a sua obra: como uma cidade democrática pôde condenar 
 
 | Fase | Período aproximado | Características principais | Obras em destaque no Codex |
 | --- | --- | --- | --- |
-| **Inicial (Socrática)** | 399–387 a.C. | Foco ético, uso intenso do [[elenchus\|elenchus]], finais frequentemente em [[aporia\|aporia]]. | *Apologia de Sócrates*, *Protágoras* |
-| **Intermediária (Maturidade)** | 387–367 a.C. | Teoria das Formas ([[eidos\|eidos]]), imortalidade da alma, grandes mitos e filosofia da linguagem. | *O Banquete*, *Fedro*, *A República*, *Crátilo* |
+| **Inicial (Socrática)** | 399–387 a.C. | Foco ético, uso intenso do [[elenchus\|elenchus]], finais frequentemente em [[aporia\|aporia]]. | *Eutífron*, *Apologia de Sócrates*, *Críton*, *Protágoras*, *Górgias*, *Mênon* |
+| **Intermediária (Maturidade)** | 387–367 a.C. | Teoria das Formas ([[eidos\|eidos]]), imortalidade da alma, grandes mitos e filosofia da linguagem. | *Fédon*, *O Banquete*, *Fedro*, *A República*, *Crátilo* |
 | **Tardia (Revisão & Cosmos)** | 367–347 a.C. | Autocrítica lógica, epistemologia, cosmologia e mito político. | *Parmênides*, *Teeteto*, *Timeu*, *Crítias* |
 
 ## Núcleo da Filosofia Platônica
@@ -41,8 +41,9 @@ Aprender não é apenas acumular dados externos (crítica presente no mito do [[
 
 ## Ordem de Leitura Sugerida no Codex
 
-1. **Comece por** *Apologia de Sócrates* e *Protágoras* — o rosto humano de Sócrates, o método do exame e o duelo com a [[sofistica|sofística]].
-2. **Avance para** *O Banquete* e *Fedro* — desejo, beleza, retórica e a crítica atemporal à tecnologia da escrita.
-3. **Encare** *A República* — a síntese arquitetônica de toda a filosofia política, moral e metafísica de Platão.
-4. **Aprofunde linguagem e conhecimento** em *Crátilo* ([[physis-nomos|phýsis × nómos]]) e *Teeteto* ([[episteme|epistéme]] e [[maieutica|maiêutica]]).
-5. **Explore dialética e cosmologia** em *Parmênides* (o [[terceiro-homem|Terceiro Homem]] e o [[uno-parmenides|Uno]]), *Timeu* (o [[demiurgo|Demiurgo]], a [[chora|Chóra]] e os [[solidos-platonicos|sólidos platônicos]]) e *Crítias* (Atenas primordial e Atlântida).
+1. **Tetralogia do Julgamento e Morte de Sócrates:** *Eutífron* ([[dilema-de-eutifron|dilema da piedade]]) → *Apologia de Sócrates* → *Críton* ([[contrato-das-leis|contrato das leis]]) → *Fédon* ([[imortalidade-da-alma|imortalidade da alma]] e [[teoria-das-formas|teoria das Formas]]).
+2. **Começo rápido e ética pública:** *Mênon* (paradoxo da aprendizagem e [[anamnesis|reminiscência]]), *Protágoras* (duelo com a [[sofistica|sofística]]) e *Górgias* ([[retorica-e-filosofia|retórica e filosofia]] e o embate com Cálicles).
+3. **Avance para** *O Banquete* e *Fedro* — desejo, beleza, retórica e a crítica atemporal à tecnologia da escrita.
+4. **Encare** *A República* — a síntese arquitetônica de toda a filosofia política, moral e metafísica de Platão.
+5. **Aprofunde linguagem e conhecimento** em *Crátilo* ([[physis-nomos|phýsis × nómos]]) e *Teeteto* ([[episteme|epistéme]] e [[maieutica|maiêutica]]).
+6. **Explore dialética e cosmologia** em *Parmênides* (o [[terceiro-homem|Terceiro Homem]] e o [[uno-parmenides|Uno]]), *Timeu* (o [[demiurgo|Demiurgo]], a [[chora|Chóra]] e os [[solidos-platonicos|sólidos platônicos]]) e *Crítias* (Atenas primordial e Atlântida).

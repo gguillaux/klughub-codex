@@ -1,0 +1,73 @@
+{
+  "slug": "menon",
+  "titlePt": "Mênon",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg024.perseus-grc2.xml",
+  "originalSourceLabel": "Grego Antigo (Burnet / Perseus OCT)",
+  "originalLicense": "Domínio Público · Perseus Digital Library (CC BY-SA 4.0)",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR, registro 'você') a partir do original grego.",
+  "sections": [
+    {
+      "id": "virtude-pode-ser-ensinada",
+      "title": "A Virtude Pode Ser Ensinada?",
+      "stephanus": "70a",
+      "summary": "A pergunta direta que abre o diálogo.",
+      "pairs": [
+        {
+          "stephanus": "70a",
+          "speaker": "Mênon",
+          "original": "ΜΕΝ. ἔχεις μοι εἰπεῖν, ὦ Σώκρατες, ἆρα διδακτὸν ἡ ἀρετή; ἢ οὐ διδακτὸν ἀλλʼ ἀσκητόν; ἢ οὔτε ἀσκητὸν οὔτε μαθητόν, ἀλλὰ φύσει παραγίγνεται τοῖς ἀνθρώποις ἢ ἄλλῳ τινὶ τρόπῳ;",
+          "pt": "Mênon: Você pode me dizer, Sócrates, se a virtude pode ser ensinada? Ou não pode ser ensinada, mas exercitada? Ou não é nem exercitável nem ensinável, e sim advém aos seres humanos por natureza ou de algum outro modo?",
+          "note": "Antes de responder *como* se adquire a virtude, Sócrates exige definir *o que* ela é."
+        }
+      ]
+    },
+    {
+      "id": "peixe-torpedo",
+      "title": "A Confissão de Não Saber e a Busca Conjunta",
+      "stephanus": "80d",
+      "summary": "Sócrates compartilha a perplexidade e convida Mênon a investigar juntos.",
+      "pairs": [
+        {
+          "stephanus": "80d",
+          "speaker": "Sócrates",
+          "original": "καὶ νῦν περὶ ἀρετῆς ὃ ἔστιν ἐγὼ μὲν οὐκ οἶδα, σὺ μέντοι ἴσως πρότερον μὲν ᾔδησθα πρὶν ἐμοῦ ἅψασθαι, νῦν μέντοι ὅμοιος εἶ οὐκ εἰδότι. ὅμως δὲ ἐθέλω μετὰ σοῦ σκέψασθαι καὶ συζητῆσαι ὅτι ποτέ ἐστιν.",
+          "pt": "E agora, sobre o que é a virtude, eu não sei; você talvez soubesse antes de me encontrar, mas agora parece não saber. Ainda assim, quero examinar e investigar junto com você o que ela afinal é.",
+          "note": "O choque da [[aporia|aporia]] não é derrota, mas condição da verdadeira pesquisa."
+        }
+      ]
+    },
+    {
+      "id": "diagonal-quadrado",
+      "title": "A Descoberta da Diagonal",
+      "stephanus": "85b",
+      "summary": "O ápice do experimento geométrico da reminiscência.",
+      "pairs": [
+        {
+          "stephanus": "85b",
+          "speaker": "Sócrates & Escravo",
+          "original": "ΣΩ. τόδε οὖν ποσάπουν γίγνεται; ΠΑΙ. ὀκτώπουν. ΣΩ. ἀπὸ ποίας γραμμῆς; ΠΑΙ. ἀπὸ ταύτης. ΣΩ. ἀπὸ τῆς ἐκ γωνίας εἰς γωνίαν τεινούσης τοῦ τετράποδος; ΠΑΙ. ναί.",
+          "pt": "Sócrates: E então, de quantos pés fica sendo esta figura? — Escravo: De oito pés. — Sócrates: Construída sobre qual linha? — Escravo: Sobre esta. — Sócrates: Sobre a que vai de um ângulo ao outro do quadrado de quatro pés? — Escravo: Sim.",
+          "note": "Demonstração clássica da [[anamnesis|reminiscência]] sem impor uma fórmula pronta."
+        }
+      ]
+    },
+    {
+      "id": "estatuas-de-dedalo",
+      "title": "Amarrando as Opiniões Verdadeiras pela Razão",
+      "stephanus": "98a",
+      "summary": "A diferença entre acertar por acaso e saber com fundamento causal.",
+      "pairs": [
+        {
+          "stephanus": "98a",
+          "speaker": "Sócrates",
+          "original": "πολὺν δὲ χρόνον οὐκ ἐθέλουσι παραμένειν, ἀλλὰ δραπετεύουσιν ἐκ τῆς ψυχῆς τοῦ ἀνθρώπου, ὥστε οὐ πολλοῦ ἄξιαί εἰσιν, ἕως ἄν τις αὐτὰς δήσῃ αἰτίας λογισμῷ.",
+          "pt": "Por muito tempo elas não querem permanecer, mas fogem da alma humana, de modo que não valem muito até que alguém as amarre pelo raciocínio causal.",
+          "note": "Distinção fundamental entre [[doxa|opinião]] verdadeira e [[episteme|conhecimento]] estável."
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,5 @@
-// Registro unificado das 50 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
-// (36 filósofos · 99 obras · Platão a Max Weber, incluindo Hegel Direito & História)
+// Registro unificado das 51 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
+// (36 filósofos · 104 obras · Platão a Max Weber, incluindo Tetralogia Socrática, Mênon & Górgias)
 
 export const DIAGRAM_LOADERS = {
   trial: () => import("./trial.js").then((m) => m.mountTrialDiagram),
@@ -32,6 +32,7 @@ export const DIAGRAM_LOADERS = {
   "plato-epistemology": () => import("./plato-epistemology.js").then((m) => m.mountPlatoEpistemologyDiagram),
   "plato-parmenides": () => import("./plato-parmenides.js").then((m) => m.mountPlatoParmenidesDiagram),
   "plato-cosmos": () => import("./plato-cosmos.js").then((m) => m.mountPlatoCosmosDiagram),
+  "plato-socratic-ethics": () => import("./plato-socratic-ethics.js").then((m) => m.mountPlatoSocraticEthicsDiagram),
   "kant-critique": () => import("./kant-critique.js").then((m) => m.mountKantCritiqueDiagram),
   "kant-ethics-peace": () => import("./kant-ethics-peace.js").then((m) => m.mountKantEthicsPeaceDiagram),
   "hegel-phenomenology": () => import("./hegel-phenomenology.js").then((m) => m.mountHegelPhenomenologyDiagram),
@@ -265,6 +266,13 @@ export const DIAGRAM_CATALOG = [
     workSlug: "timeu",
     workTitle: "Platão · Timeu & Crítias",
     description: "Geometria dos quatro elementos e do cosmos no Timeu, além dos anéis concêntricos da Atlântida comparados à Atenas primordial.",
+  },
+  {
+    id: "plato-socratic-ethics",
+    title: "Tetralogia Socrática, Quadrado do Mênon & Górgias",
+    workSlug: "fedon",
+    workTitle: "Platão · Eutífron, Críton, Fédon, Mênon & Górgias",
+    description: "A sequência dramática do julgamento de Sócrates, a demonstração geométrica interativa da reminiscência e o embate contra Cálicles.",
   },
   {
     id: "kant-critique",

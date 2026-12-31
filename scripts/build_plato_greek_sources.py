@@ -117,6 +117,200 @@ def extract_section_paragraphs(divs: list[ET.Element], min_words: int = 45, max_
     return merged
 
 
+def split_greek_long(text: str, max_words: int = 220) -> list[str]:
+    words = text.split()
+    if len(words) <= max_words:
+        return [text] if text else []
+    sents = re.split(r"(?<=[.;·?!])\s+", text)
+    out: list[str] = []
+    buf: list[str] = []
+    buf_wc = 0
+    for s in sents:
+        s = s.strip()
+        if not s:
+            continue
+        swc = len(s.split())
+        if buf and buf_wc + swc > max_words:
+            out.append(" ".join(buf))
+            buf = [s]
+            buf_wc = swc
+        else:
+            buf.append(s)
+            buf_wc += swc
+    if buf:
+        out.append(" ".join(buf))
+    return out
+
+
+def extract_section_paragraphs_v2(
+    divs: list[ET.Element], min_words: int = 50, max_words: int = 220
+) -> list[str]:
+    """Extrator editorial v2 para Platão:
+    - NUNCA quebra parágrafo em <milestone unit='section'> (mantém [17c] INLINE na frase!)
+    - Quebra apenas em trocas de interlocutor (<said>) e blocos <p>
+    - Preserva <label> ou atributo who='#Nome' na troca de falante
+    - Divide monólogos longos apenas em fins de sentença grega (., ;, ·)
+    """
+    raw_turns: list[str] = []
+    cur_parts: list[str] = []
+    last_who: str | None = None
+
+    def flush_turn() -> None:
+        nonlocal cur_parts
+        text = clean_greek(" ".join(cur_parts))
+        cur_parts = []
+        if text and not re.fullmatch(r"\[\d+[a-e]?\]", text):
+            raw_turns.append(text)
+
+    def walk(elem: ET.Element, inside_said: bool = False) -> None:
+        nonlocal last_who
+        tag = local_tag(elem)
+        if tag in ("note", "head", "bibl"):
+            return
+        if tag == "milestone":
+            if elem.attrib.get("unit") == "section":
+                n = elem.attrib.get("n", "").strip()
+                if n:
+                    cur_parts.append(f"[{n}]")
+            return
+        if tag == "label":
+            lbl = clean_greek("".join(elem.itertext()))
+            if lbl:
+                cur_parts.append(lbl)
+            return
+        if tag == "said":
+            flush_turn()
+            who_raw = (elem.attrib.get("who") or "").lstrip("#").strip()
+            has_child_label = any(local_tag(c) == "label" for c in elem.iter())
+            if who_raw and not has_child_label and who_raw != last_who:
+                # Só adiciona rótulo se for um nome grego simples (ex.: Σωκράτης)
+                cur_parts.append(f"{who_raw}:")
+            if who_raw:
+                last_who = who_raw
+            if elem.text:
+                cur_parts.append(elem.text)
+            for child in elem:
+                walk(child, True)
+                if child.tail:
+                    cur_parts.append(child.tail)
+            flush_turn()
+            return
+        if tag == "p" and not inside_said:
+            flush_turn()
+            if elem.text:
+                cur_parts.append(elem.text)
+            for child in elem:
+                walk(child, False)
+                if child.tail:
+                    cur_parts.append(child.tail)
+            flush_turn()
+            return
+
+        if elem.text:
+            cur_parts.append(elem.text)
+        for child in elem:
+            walk(child, inside_said)
+            if child.tail:
+                cur_parts.append(child.tail)
+
+    for d in divs:
+        walk(d, False)
+    flush_turn()
+
+    # Primeiro divide monólogos muito longos apenas em fins de sentença
+    turns: list[str] = []
+    for t in raw_turns:
+        turns.extend(split_greek_long(t, max_words=max_words))
+
+    # Mescla apenas trocas muito curtas (<35 palavras) sem quebrar parágrafos completos
+    merged: list[str] = []
+    for t in turns:
+        wc = len(t.split())
+        if not merged:
+            merged.append(t)
+            continue
+        prev_wc = len(merged[-1].split())
+        if (prev_wc < min_words or wc < 35) and (prev_wc + wc <= min(max_words, 185)):
+            merged[-1] = f"{merged[-1]} {t}"
+        else:
+            merged.append(t)
+
+    # Limpa espaço duplo e garante marcadores inline limpos
+    return [clean_greek(p) for p in merged if p.strip()]
+
+
+def parse_stephanus_grouped_v2(
+    xml_path: Path, groups: list[tuple[str, str, str, int, int]]
+) -> list[dict]:
+    root = ET.parse(xml_path).getroot()
+    body = root.find(".//t:body", NS)
+    if body is None:
+        raise ValueError(f"<body> ausente em {xml_path}")
+
+    section_divs: dict[int, list[ET.Element]] = {}
+    for d in body.findall(".//t:div", NS):
+        if d.attrib.get("type") == "textpart" and d.attrib.get("subtype") == "section":
+            n = d.attrib.get("n", "")
+            if n.isdigit():
+                section_divs.setdefault(int(n), []).append(d)
+
+    sections: list[dict] = []
+    for sid, title, subtitle, start_n, end_n in groups:
+        divs: list[ET.Element] = []
+        for n in sorted(section_divs):
+            if start_n <= n <= end_n:
+                divs.extend(section_divs[n])
+        if not divs:
+            raise ValueError(f"Nenhum div encontrado para {sid} ({start_n}..{end_n}) em {xml_path}")
+        paras = extract_section_paragraphs_v2(divs)
+        sections.append({"id": sid, "title": title, "subtitle": subtitle, "paragraphs": paras})
+    return sections
+
+
+def parse_republic_books_v2(xml_path: Path) -> list[dict]:
+    root = ET.parse(xml_path).getroot()
+    body = root.find(".//t:body", NS)
+    if body is None:
+        raise ValueError(f"<body> ausente em {xml_path}")
+
+    roman = {
+        1: "I", 2: "II", 3: "III", 4: "IV", 5: "V",
+        6: "VI", 7: "VII", 8: "VIII", 9: "IX", 10: "X",
+    }
+    subtitles = {
+        1: "O que é a justiça? Céfalo, Polemarco e Trasímaco (327a–354c)",
+        2: "Anel de Giges e a fundação da cidade ideal (357a–383c)",
+        3: "Educação dos guardiões, música e o mito dos metais (386a–417b)",
+        4: "As quatro virtudes e a alma tripartite (419a–445e)",
+        5: "Comunidade dos guardiões e o rei-filósofo (449a–480a)",
+        6: "Natureza do filósofo, o Sol e a Linha Dividida (484a–511e)",
+        7: "Alegoria da Caverna e o currículo dialético (514a–541b)",
+        8: "As quatro constituições degeneradas (543a–569c)",
+        9: "A alma tirânica e a felicidade do justo (571a–592b)",
+        10: "Crítica à poesia mimética e o Mito de Er (595a–621d)",
+    }
+
+    sections: list[dict] = []
+    for d in body.findall(".//t:div", NS):
+        if d.attrib.get("type") == "textpart" and d.attrib.get("subtype") == "book":
+            n_str = d.attrib.get("n", "")
+            if not n_str.isdigit():
+                continue
+            n = int(n_str)
+            paras = extract_section_paragraphs_v2([d], min_words=55, max_words=230)
+            sections.append(
+                {
+                    "id": f"livro-{n}",
+                    "title": f"Livro {roman.get(n, str(n))}",
+                    "subtitle": subtitles.get(n, f"Livro {n} da República"),
+                    "paragraphs": paras,
+                }
+            )
+    if len(sections) != 10:
+        raise ValueError(f"Esperados 10 livros em A República, encontrados {len(sections)}")
+    return sections
+
+
 def parse_stephanus_grouped(xml_path: Path, groups: list[tuple[str, str, str, int, int]]) -> list[dict]:
     root = ET.parse(xml_path).getroot()
     body = root.find(".//t:body", NS)

@@ -1,0 +1,73 @@
+{
+  "slug": "eutifron",
+  "titlePt": "Eutífron",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg001.perseus-grc1.xml",
+  "originalSourceLabel": "Grego Antigo (Burnet / Perseus OCT)",
+  "originalLicense": "Domínio Público · Perseus Digital Library (CC BY-SA 4.0)",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR, registro 'você') a partir do original grego.",
+  "sections": [
+    {
+      "id": "uma-so-forma",
+      "title": "Em Busca de uma Única Forma do Piedoso",
+      "stephanus": "5d",
+      "summary": "Sócrates pede a essência universal da piedade, e não apenas exemplos isolados.",
+      "pairs": [
+        {
+          "stephanus": "5d",
+          "speaker": "Sócrates",
+          "original": "ἢ οὐ ταὐτόν ἐστιν ἐν πάσῃ πράξει τὸ ὅσιον αὐτὸ αὑτῷ, καὶ τὸ ἀνόσιον αὖ τοῦ μὲν ὁσίου παντὸς ἐναντίον, αὐτὸ δὲ αὑτῷ ὅμοιον καὶ ἔχον μίαν τινὰ ἰδέαν κατὰ τὴν ἀνοσιότητα πᾶν ὅτιπερ ἂν μέλλῃ ἀνόσιον εἶναι;",
+          "pt": "Ou o piedoso não é idêntico a si mesmo em toda ação, e o ímpio, por sua vez, contrário a tudo o que é piedoso, mas semelhante a si mesmo e dotado de uma única Forma segundo a impiedade em tudo o que há de ser ímpio?",
+          "note": "Aqui já desponta a busca pela unidade inteligível que leva à [[teoria-das-formas|teoria das Formas]]."
+        }
+      ]
+    },
+    {
+      "id": "dilema-eutifron-trecho",
+      "title": "O Dilema de Eutífron",
+      "stephanus": "10a",
+      "summary": "A pergunta decisiva sobre a autonomia racional da ética diante dos deuses.",
+      "pairs": [
+        {
+          "stephanus": "10a",
+          "speaker": "Sócrates",
+          "original": "ἆρα τὸ ὅσιον ὅτι ὅσιόν ἐστιν φιλεῖται ὑπὸ τῶν θεῶν, ἢ ὅτι φιλεῖται ὅσιόν ἐστιν;",
+          "pt": "Acaso o piedoso é amado pelos deuses porque é piedoso, ou é piedoso porque é amado pelos deuses?",
+          "note": "O [[dilema-de-eutifron|dilema de Eutífron]] permanece uma das perguntas centrais da filosofia moral até hoje."
+        }
+      ]
+    },
+    {
+      "id": "piedade-e-justica",
+      "title": "A Piedade como Parte da Justiça",
+      "stephanus": "12d",
+      "summary": "Relação lógica entre dois conceitos universais.",
+      "pairs": [
+        {
+          "stephanus": "12d",
+          "speaker": "Sócrates",
+          "original": "ἆρα ἵνα δίκαιον ἔνθα καὶ ὅσιον; ἢ ἵνα μὲν ὅσιον ἔνθα καὶ δίκαιον, ἵνα δὲ δίκαιον οὐ πανταχοῦ ὅσιον· μόριον γὰρ τοῦ δικαίου τὸ ὅσιον;",
+          "pt": "Acaso onde há justiça há também piedade? Ou onde há piedade há justiça, mas onde há justiça nem sempre há piedade, pois a piedade é uma parte da justiça?",
+          "note": "Exemplo claro do rigor conceitual do [[elenchus|elenchus]] socrático."
+        }
+      ]
+    },
+    {
+      "id": "aporia-final-eutifron",
+      "title": "A Fuga de Eutífron e a Aporia",
+      "stephanus": "15e",
+      "summary": "O encerramento irônico diante da recusa em continuar o exame.",
+      "pairs": [
+        {
+          "stephanus": "15e",
+          "speaker": "Sócrates & Eutífron",
+          "original": "εἰπὲ οὖν, ὦ βέλτιστε Εὐθύφρων, καὶ μὴ ἀποκρύψῃ ὅτι αὐτὸ ἡγῇ. ΕΥΘ. εἰς αὖθις τοίνυν, ὦ Σώκρατες· νῦν γὰρ σπεύδω ποι, καί μοι ὥρα ἀπιέναι.",
+          "pt": "Diga então, meu ótimo Eutífron, e não esconda o que você acha que isso é. — Eutífron: Fica para outra vez, Sócrates; agora estou com pressa e chegou a minha hora de ir embora.",
+          "note": "O diálogo termina em [[aporia|aporia]], desnudando a arrogância de quem supõe saber sem examinar."
+        }
+      ]
+    }
+  ]
+}

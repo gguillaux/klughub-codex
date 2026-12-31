@@ -54,22 +54,18 @@ class RecitationFiltered(RuntimeError):
 
 def _is_daily_quota_error(raw_err: str) -> bool:
     low = raw_err.lower()
-    if any(
+    if any(needle in low for needle in ("perminute", "per minute", "per_minute")):
+        return False
+    return any(
         needle in low
         for needle in (
-            "per day limit exceeded",
+            "per day",
             "requests per day",
             "perday",
-            "free_tier_requests",
-            "quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests",
-            "check your plan and billing details",
+            "per_day",
+            "rpd",
         )
-    ):
-        # Ignora se for apenas limite por minuto claramente indicado
-        if "perminute" in low or "per minute" in low:
-            return False
-        return True
-    return False
+    )
 
 
 def _throttle(delay_sec: float) -> None:
@@ -158,6 +154,10 @@ def call_gemini_rest(
     }
     if "2.5-flash" in model:
         payload["generationConfig"]["thinkingConfig"] = {"thinkingBudget": 0}
+    elif "helium" in model:
+        payload["generationConfig"]["thinkingConfig"] = {"thinkingLevel": "minimal"}
+    elif any(tag in model for tag in ("hydrogen", "gemini-3.8-", "gemini-3.7-", "gemini-3.5-", "gemini-3-flash")):
+        payload["generationConfig"]["thinkingConfig"] = {"thinkingLevel": "low"}
 
     data = json.dumps(payload, ensure_ascii=False).encode("utf-8")
     req = urllib.request.Request(
@@ -167,7 +167,7 @@ def call_gemini_rest(
         method="POST",
     )
 
-    backoff_seq = [5.0, 12.0, 25.0, 45.0]
+    backoff_seq = [8.0, 20.0, 40.0, 65.0]
     last_err: Exception | None = None
     for attempt in range(1, len(backoff_seq) + 2):
         if _DAILY_ABORT.is_set():
@@ -195,6 +195,10 @@ def call_gemini_rest(
                 raise DailyQuotaExceeded(f"Cota diária excedida ({model}): {raw_err[:300]}") from e
             if e.code in (429, 500, 502, 503, 504) and attempt <= len(backoff_seq):
                 wait = backoff_seq[attempt - 1]
+                if e.code == 429:
+                    m_retry = re.search(r'retry(?:Delay["\']?\s*:\s*["\']?|\s+in\s+)(\d+(?:\.\d+)?)s', raw_err, re.I)
+                    if m_retry:
+                        wait = min(70.0, max(wait, float(m_retry.group(1)) + 2.0))
                 print(f"    ⏳ {model} HTTP {e.code}, aguardando {wait:.0f}s (tentativa {attempt})…", flush=True)
                 time.sleep(wait)
                 continue
@@ -228,6 +232,41 @@ def parse_json_paragraphs(raw_text: str) -> list[str]:
     raise ValueError(f"Formato JSON inesperado: {type(parsed)}")
 
 
+PLATO_SLUGS = {
+    "apologia-de-socrates",
+    "o-banquete",
+    "fedro",
+    "a-republica",
+    "protagoras",
+    "cratilo",
+    "parmenides",
+    "teeteto",
+    "timeu",
+    "critias",
+    "eutifron",
+    "criton",
+    "fedon",
+    "gorgias",
+    "menon",
+}
+
+PLATO_EDITORIAL_GUIDE = (
+    "DIRETRIZ EDITORIAL OBRIGATÓRIA DE PLATÃO (Klughub Codex):\n"
+    "- TRATAMENTO ÚNICO: use consistentemente 'você' / 'vocês' (3ª pessoa do singular/plural) em TODO o diálogo. "
+    "PROIBIDO usar 'tu', 'vós', 'teu', 'tua', 'teus', 'tuas', 'dizes', 'fazes', 'sabes', 'podes', 'tens', 'vês', 'ouves', 'vosso'.\n"
+    "- ESTILO: português brasileiro contemporâneo, natural, ágil e filosoficamente preciso — preserve a ironia socrática e o ritmo do diálogo.\n"
+    "- STEPHANUS INLINE: preserve EXATAMENTE todos os marcadores '[17a]', '[2a]', '[57a]', '[447a]', etc. nas posições correspondentes dentro da frase (nunca omita, nunca invente).\n"
+    "- INTERLOCUTORES: traduza rótulos e siglas gregas por extenso (ΣΩ.→Sócrates:, ΕΥΘ.→Eutífron:, ΚΡ.→Críton:, ΦΑΙΔ.→Fédon:, ΕΧ.→Equécrates:, "
+    "ΚΕΒ.→Cebes:, ΣΙΜ.→Símias:, ΓΟΡ.→Górgias:, ΠΩΛ.→Polo:, ΚΑΛ.→Cálicles:, ΧΑΙ.→Querefonte:, ΜΕΝ.→Mênon:, ΑΝ.→Ânito:, ΠΑΙ.→Escravo:, "
+    "ΘΕΟ.→Teodoro:, ΘΕΑΙ.→Teeteto:, ΕΡΜ.→Hermógenes:, ΚΡΑ.→Crátilo:, ΤΙ.→Timeu:, ΚΡΙ.→Crítias:, ΦΑΙ.→Fedro:, ΓΛ.→Gláucon:, ΑΔ.→Adimanto:, "
+    "ΑΛ.→Alcibíades:, ΠΡΩ.→Protágoras:, ΙΠ.→Hípias:). Em falas sem rótulo, use travessão (—).\n"
+    "- TERMINOLOGIA FIXA: εἶδος/ἰδέα → Forma/Ideia; ψυχή → alma; πόλις → cidade/pólis; ἀρετή → virtude/excelência; "
+    "σωφροσύνη → temperança/moderação; δικαιοσύνη → justiça; ἐπιστήμη → conhecimento/ciência; δόξα → opinião; "
+    "ἔλεγχος → refutação; ἀνάμνησις → reminiscência; ὅσιον → piedoso/piedade; ἀνόσιον → ímpio/impiedade.\n"
+    "- ZERO GREGO NO PT-BR: nunca deixe palavras em alfabeto grego no texto traduzido (translitere ou traduza)."
+)
+
+
 def translate_batch(
     api_key: str,
     model: str,
@@ -237,6 +276,7 @@ def translate_batch(
     glossary_notes: str,
     source_lang: str = "de",
     delay_sec: float = 1.0,
+    plato_editorial: bool = False,
 ) -> list[str]:
     if not paragraphs:
         return []
@@ -259,13 +299,15 @@ def translate_batch(
         else "inglês (texto original em domínio público)"
     )
 
+    plato_block = f"\n\n{PLATO_EDITORIAL_GUIDE}" if plato_editorial else ""
+
     if len(paragraphs) == 1:
         single_prompt = (
             f'Traduza fiel e integralmente o parágrafo abaixo da obra "{title}" ({section_title}) '
             f"do {lang_label} para o português do Brasil (PT-BR). "
-            f"Preserve marcadores estruturais iniciais como '[NNN]', '[1094a]', 'PROPOSITIO XV —', "
-            f"'DEMONSTRATIO —', 'SCHOLIUM —', '[Adnot. 1]' exatamente no início. "
-            f"Retorne APENAS a tradução em texto simples, sem aspas extras nem comentários.\n\n"
+            f"Preserve marcadores estruturais como '[NNN]', '[1094a]', '[17c]', 'PROPOSITIO XV —', "
+            f"'DEMONSTRATIO —', 'SCHOLIUM —', '[Adnot. 1]' nas posições correspondentes. "
+            f"Retorne APENAS a tradução em texto simples, sem aspas extras nem comentários.{plato_block}\n\n"
             f"{paragraphs[0]}"
         )
         try:
@@ -278,7 +320,7 @@ def translate_batch(
                 f'Faça uma tradução nova, original e em português brasileiro contemporâneo (com redação própria e fiel ao sentido, '
                 f'evitando reproduzir literalmente traduções antigas já publicadas) deste trecho em domínio público '
                 f'da obra "{title}" ({section_title}), escrito em {lang_label}. '
-                f"Retorne APENAS a tradução em texto simples, sem comentários.\n\n"
+                f"Retorne APENAS a tradução em texto simples, sem comentários.{plato_block}\n\n"
                 f"{paragraphs[0]}"
             )
             translated_one = call_gemini_rest(
@@ -296,10 +338,10 @@ def translate_batch(
         f"do {lang_label} para o português do Brasil (PT-BR).\n\n"
         f"Regras obrigatórias:\n"
         f"1. Tradução 100% integral, fiel e fluida em português claro e elegante (NUNCA resuma, omita ou funda parágrafos).\n"
-        f"2. Preserve o estilo e o rigor filosófico do autor (Platão, Aristóteles, Spinoza, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel ou Galileu), removendo apenas marcas tipográficas arcaicas tipo `_palavra_`.\n"
-        f"3. Preserve referências e marcadores estruturais EXATAMENTE como aparecem no original (ex.: '[NNN]', '[210e]', '[1094a]', '[Adnot. 1]', 'PROPOSITIO XV —', 'DEMONSTRATIO —', 'SCHOLIUM —', 'COROLLARIUM —', 'EXPLICATIO —' ou numerações curtas de seção '1.', '2.', '§1') no início do parágrafo correspondente — jamais invente ou troque o número do marcador. Se houver siglas gregas de interlocutor (ex.: ΣΩ., ΦΑΙ., ΚΡ., ΑΛ., ΓΛ.), traduza-as por extenso (Sócrates:, Fedro:, Críton:, Alcibíades:, Gláucon:).\n"
+        f"2. Preserve o estilo e o rigor filosófico do autor, removendo apenas marcas tipográficas arcaicas tipo `_palavra_`.\n"
+        f"3. Preserve referências e marcadores estruturais EXATAMENTE como aparecem no original (ex.: '[NNN]', '[210e]', '[1094a]', '[Adnot. 1]', 'PROPOSITIO XV —', 'DEMONSTRATIO —', 'SCHOLIUM —', 'COROLLARIUM —', 'EXPLICATIO —' ou numerações curtas de seção '1.', '2.', '§1') — jamais invente ou troque o número do marcador.\n"
         f"4. Mantenha consistência com o glossário:\n{glossary_notes}\n"
-        f'5. Retorne EXATAMENTE um JSON {{"paragraphs": ["...", ...]}} com exatamente {len(paragraphs)} strings na mesma ordem, sem texto extra.\n\n'
+        f'5. Retorne EXATAMENTE um JSON {{"paragraphs": ["...", ...]}} com exatamente {len(paragraphs)} strings na mesma ordem, sem texto extra.{plato_block}\n\n'
         f"Entrada (JSON):\n{items_json}"
     )
 
@@ -328,10 +370,10 @@ def translate_batch(
             print(f"    ↪ RECITATION em lote de {len(paragraphs)}p ({section_title}), dividindo…", flush=True)
             mid = len(paragraphs) // 2
             left = translate_batch(
-                api_key, model, title, section_title, paragraphs[:mid], glossary_notes, source_lang, delay_sec
+                api_key, model, title, section_title, paragraphs[:mid], glossary_notes, source_lang, delay_sec, plato_editorial
             )
             right = translate_batch(
-                api_key, model, title, section_title, paragraphs[mid:], glossary_notes, source_lang, delay_sec
+                api_key, model, title, section_title, paragraphs[mid:], glossary_notes, source_lang, delay_sec, plato_editorial
             )
             return left + right
         except Exception as exc:
@@ -340,10 +382,10 @@ def translate_batch(
                     raise RuntimeError(f"Falha em parágrafo único ({section_title}): {exc}") from exc
                 mid = len(paragraphs) // 2
                 left = translate_batch(
-                    api_key, model, title, section_title, paragraphs[:mid], glossary_notes, source_lang, delay_sec
+                    api_key, model, title, section_title, paragraphs[:mid], glossary_notes, source_lang, delay_sec, plato_editorial
                 )
                 right = translate_batch(
-                    api_key, model, title, section_title, paragraphs[mid:], glossary_notes, source_lang, delay_sec
+                    api_key, model, title, section_title, paragraphs[mid:], glossary_notes, source_lang, delay_sec, plato_editorial
                 )
                 return left + right
     return []
@@ -361,6 +403,7 @@ def translate_section(
     delay_sec: float,
     initial_paras: list[str] | None = None,
     on_batch_done=None,
+    plato_editorial: bool = False,
 ) -> tuple[str, list[str]]:
     paras = sec["paragraphs"]
     out: list[str] = list(initial_paras or [])
@@ -378,6 +421,7 @@ def translate_section(
             glossary_notes=glossary_notes,
             source_lang=source_lang,
             delay_sec=delay_sec,
+            plato_editorial=plato_editorial,
         )
         out.extend(translated)
         if on_batch_done is not None:
@@ -474,6 +518,11 @@ def main() -> None:
     parser.add_argument("--max-batch-words", type=int, default=2200, help="Máximo de palavras por requisição.")
     parser.add_argument("--workers", type=int, default=3, help="Seções em paralelo.")
     parser.add_argument("--delay", type=float, default=1.0, help="Intervalo mínimo (s) entre requisições.")
+    parser.add_argument("--plato-editorial", action="store_true", help="Ativa guia editorial de Platão (você + terminologia fixa).")
+    parser.add_argument("--source-file", default="", help="Caminho opcional da fonte JSON (staging).")
+    parser.add_argument("--output-file", default="", help="Caminho opcional da saída JSON (staging).")
+    parser.add_argument("--partial-file", default="", help="Caminho opcional do checkpoint parcial.")
+    parser.add_argument("--skip-catalog", action="store_true", help="Não atualiza data/catalog.json ao concluir.")
     args = parser.parse_args()
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -481,18 +530,21 @@ def main() -> None:
         print("Erro: defina a variável de ambiente GEMINI_API_KEY.", file=sys.stderr)
         sys.exit(1)
 
-    source_path = SOURCES_DIR / f"{args.slug}.json"
+    source_path = Path(args.source_file) if args.source_file else (SOURCES_DIR / f"{args.slug}.json")
     if not source_path.exists():
         print(f"Erro: fonte não encontrada em {source_path}", file=sys.stderr)
         sys.exit(1)
 
     source = json.loads(source_path.read_text(encoding="utf-8"))
+    plato_editorial = bool(args.plato_editorial or (source.get("language") == "grc" and args.slug in PLATO_SLUGS))
     glossary_notes = load_glossary_prompt()
     TRANSLATIONS_DIR.mkdir(parents=True, exist_ok=True)
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
 
-    out_path = TRANSLATIONS_DIR / f"{args.slug}.json"
-    partial_path = CACHE_DIR / f"{args.slug}-partial.json"
+    out_path = Path(args.output_file) if args.output_file else (TRANSLATIONS_DIR / f"{args.slug}.json")
+    partial_path = Path(args.partial_file) if args.partial_file else (CACHE_DIR / f"{args.slug}-partial.json")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    partial_path.parent.mkdir(parents=True, exist_ok=True)
 
     valid_lens = {s["id"]: len(s["paragraphs"]) for s in source["sections"]}
     translated_map = load_existing_sections(out_path, valid_lens)
@@ -557,6 +609,7 @@ def main() -> None:
                     args.delay,
                     in_progress_map.get(sec["id"]),
                     save_batch_progress,
+                    plato_editorial,
                 ): sec
                 for sec in pending
             }
@@ -612,7 +665,8 @@ def main() -> None:
         save_json_atomic(out_path, build_result_doc(source, args.model, translated_map))
         if partial_path.exists():
             partial_path.unlink()
-        mark_catalog_translated(args.slug)
+        if not args.skip_catalog:
+            mark_catalog_translated(args.slug)
     else:
         save_json_atomic(partial_path, build_result_doc(source, args.model, translated_map))
 
