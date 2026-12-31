@@ -862,7 +862,8 @@
       "themes": [
         "Ética & Sabedoria",
         "Existencialismo & Vida"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/epicuro.webp"
     },
     {
       "slug": "pascal",
@@ -889,7 +890,8 @@
       "themes": [
         "Existencialismo & Vida",
         "Conhecimento & Razão"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/pascal.webp"
     },
     {
       "slug": "leibniz",
@@ -916,7 +918,8 @@
       "themes": [
         "Metafísica & Mente",
         "Conhecimento & Razão"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/leibniz.webp"
     },
     {
       "slug": "francis-bacon",
@@ -943,7 +946,8 @@
       "themes": [
         "Ciência & Epistemologia",
         "Conhecimento & Razão"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/francis-bacon.webp"
     },
     {
       "slug": "karl-marx",
@@ -970,7 +974,8 @@
       "themes": [
         "Política & Sociedade",
         "História & Sentido"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/karl-marx.webp"
     },
     {
       "slug": "kierkegaard",
@@ -997,7 +1002,8 @@
       "themes": [
         "Existencialismo & Vida",
         "Ética & Liberdade"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/kierkegaard.webp"
     },
     {
       "slug": "husserl",
@@ -1024,7 +1030,8 @@
       "themes": [
         "Ciência & Epistemologia",
         "Conhecimento & Razão"
-      ]
+      ],
+      "portraitPath": "./assets/portraits/husserl.webp"
     }
   ],
   "works": [
