@@ -1,0 +1,58 @@
+{
+  "slug": "monadologia",
+  "titlePt": "Monadologia",
+  "subtitle": "Edição Bilíngue Comentada — Francês + PT-BR",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Monadologie_(%C3%89dition_Gerhardt,_1885)",
+  "originalSourceLabel": "Francês (Wikisource FR · Gerhardt)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "monadas-sem-janelas",
+      "title": "Mônadas sem Janelas",
+      "stephanus": "§7",
+      "summary": "A autonomia metafísica de cada substância simples.",
+      "pairs": [
+        {
+          "stephanus": "§7",
+          "speaker": "G. W. Leibniz",
+          "original": "Les Monades n’ont point de fenêtres, par lesquelles quelque chose y puisse entrer ou sortir. Les accidens ne sauroient se detacher ny se promener hors des substances, comme faisoient autre fois les especes sensibles des Scholastiques. Ainsi ny substance ny accident peut entrer de dehors dans une Monade.",
+          "pt": "As mônadas não têm janelas por onde algo possa entrar ou sair. Os acidentes não podem se destacar nem passear para fora das substâncias, como faziam outrora as espécies sensíveis dos escolásticos. Assim, nem substância nem acidente pode entrar de fora em uma mônada.",
+          "note": "Cada [[monada|mônada]] desdobra sua própria série de percepções sem sofrer causalidade mecânica externa."
+        }
+      ]
+    },
+    {
+      "id": "principio-razao",
+      "title": "Princípio da Razão Suficiente",
+      "stephanus": "§32",
+      "summary": "Nenhum fato pode ser verdadeiro ou existente sem uma razão suficiente.",
+      "pairs": [
+        {
+          "stephanus": "§32",
+          "speaker": "G. W. Leibniz",
+          "original": "Et celui de la raison suffisante, en vertu duquel nous considérons qu’aucun fait ne sauroit se trouver vrai ou existant, aucune énonciation véritable, sans qu’il y ait une raison suffisante pourquoi il en soit ainsi et non pas autrement,",
+          "pt": "E o da razão suficiente, em virtude do qual consideramos que nenhum fato pode ser verdadeiro ou existente, nem qualquer enunciado verdadeiro, sem que haja uma razão suficiente pela qual assim seja e não de outro modo,",
+          "note": "O [[razao-suficiente|princípio da razão suficiente]] sustenta a inteligibilidade completa do mundo contingente."
+        }
+      ]
+    },
+    {
+      "id": "harmonia-preestabelecida-trecho",
+      "title": "Harmonia Preestabelecida",
+      "stephanus": "§78",
+      "summary": "Como cada substância sincroniza-se com todo o universo.",
+      "pairs": [
+        {
+          "stephanus": "§78",
+          "speaker": "G. W. Leibniz",
+          "original": "et ils se rencontrent en vertu de l’harmonie préétablie entre toutes les substances, puisqu’elles sont toutes des représentations d’un même univers.",
+          "pt": "e encontram-se em virtude da harmonia preestabelecida entre todas as substâncias, visto que todas são representações de um mesmo universo.",
+          "note": "A [[harmonia-preestabelecida|harmonia preestabelecida]] substitui o interacionismo cartesiano entre alma e corpo."
+        }
+      ]
+    }
+  ]
+}

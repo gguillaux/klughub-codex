@@ -1,0 +1,58 @@
+{
+  "slug": "maximas-principais",
+  "titlePt": "Máximas Principais",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://el.wikisource.org/wiki/%CE%9A%CF%8D%CF%81%CE%B9%CE%B1%CE%B9_%CE%94%CF%8C%CE%BE%CE%B1%CE%B9",
+  "originalSourceLabel": "Grego Antigo (Wikisource EL)",
+  "originalLicense": "Domínio Público · Wikisource EL",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Grego Antigo.",
+  "sections": [
+    {
+      "id": "maxima-1",
+      "title": "Máxima I — A Serenidade dos Deuses",
+      "stephanus": "I",
+      "summary": "O primeiro remédio do Tetrapharmakos: o ser bem-aventurado não perturba nem é perturbado.",
+      "pairs": [
+        {
+          "stephanus": "I",
+          "speaker": "Epicuro",
+          "original": "Τὸ μακάριον καὶ ἄφθαρτον οὔτε αὐτὸ πράγματα ἔχει οὔτε ἄλλῳ παρέχει· ὥστε οὔτε ὀργαῖς οὔτε χάρισι συνέχεται·",
+          "pt": "O ser bem-aventurado e imperecível não tem preocupações nem as causa a outrem; por isso não se deixa prender por iras nem por favores.",
+          "note": "Abre o [[tetrapharmakos|tetrapharmakos]] desfazendo o temor de deuses vingativos."
+        }
+      ]
+    },
+    {
+      "id": "maxima-2",
+      "title": "Máxima II — O Que Se Dissolve Não Sente",
+      "stephanus": "II",
+      "summary": "A formulação concisa sobre a indiferença da morte.",
+      "pairs": [
+        {
+          "stephanus": "II",
+          "speaker": "Epicuro",
+          "original": "Ὁ θάνατος οὐδὲν πρὸς ἡμᾶς· τὸ γὰρ διαλυθὲν ἀναισθητεῖ, τὸ δ’ ἀναισθητοῦν οὐδὲν πρὸς ἡμᾶς.",
+          "pt": "A morte nada é para nós; pois aquilo que se dissolveu não tem sensação, e o que não tem sensação nada é para nós.",
+          "note": "Base direta para a [[ataraxia-epicurista|serenidade da alma]] diante da finitude."
+        }
+      ]
+    },
+    {
+      "id": "maxima-27",
+      "title": "Máxima XXVII — O Maior Bem: a Amizade",
+      "stephanus": "XXVII",
+      "summary": "Por que a philia coroa toda a sabedoria prática epicurista.",
+      "pairs": [
+        {
+          "stephanus": "XXVII",
+          "speaker": "Epicuro",
+          "original": "πολὺ μέγιστόν ἐστιν ἡ τῆς φιλίας κτῆσις.",
+          "pt": "muito maior do que todos os bens é a conquista da amizade.",
+          "note": "Junto dos [[desejos-epicuristas|desejos naturais necessários]], a amizade oferece segurança e alegria duradouras."
+        }
+      ]
+    }
+  ]
+}

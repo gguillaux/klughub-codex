@@ -836,6 +836,114 @@
         "História & Sentido"
       ],
       "portraitPath": "./assets/portraits/max-weber.webp"
+    },
+    {
+      "slug": "epicuro",
+      "name": "Epicuro",
+      "greekName": "Ἐπίκουρος",
+      "dates": "341–270 a.C.",
+      "origin": "Samos / Atenas, Grécia",
+      "status": "active",
+      "era": "Helenística · O Jardim",
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": -341,
+      "languageLabel": "Grego Antigo",
+      "languageCode": "grc",
+      "nationality": "Grega",
+      "sortName": "Epicuro",
+      "summary": "O prazer como ausência de dor, o tetrapharmakos contra o medo dos deuses e da morte e a amizade como maior bem.",
+      "homeSummary": "Carta a Meneceu e Máximas Principais no grego original.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/epicuro.md",
+      "accent": "#2e5e4e",
+      "quote": "A morte nada é para nós: quando existimos, a morte não está presente; quando está presente, já não existimos.",
+      "quoteSource": "Carta a Meneceu, §124–125",
+      "themes": [
+        "Ética & Sabedoria",
+        "Existencialismo & Vida"
+      ]
+    },
+    {
+      "slug": "pascal",
+      "name": "Blaise Pascal",
+      "greekName": "Blaise Pascal",
+      "dates": "1623–1662",
+      "origin": "Clermont-Ferrand / Paris, França",
+      "status": "active",
+      "era": "Racionalismo Crítico & Apologética · Séc. XVII",
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 4,
+      "birthYear": 1623,
+      "languageLabel": "Francês",
+      "languageCode": "fr",
+      "nationality": "Francesa",
+      "sortName": "Pascal",
+      "summary": "Espírito de geometria e espírito de finura, divertimento, o caniço pensante e a célebre Aposta diante do infinito.",
+      "homeSummary": "Pensamentos (edição Brunschvicg) no francês original.",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/pascal.md",
+      "accent": "#7a3b52",
+      "quote": "O homem não passa de um caniço, o mais fraco da natureza; mas é um caniço pensante.",
+      "quoteSource": "Pensamentos, fr. 347",
+      "themes": [
+        "Existencialismo & Vida",
+        "Conhecimento & Razão"
+      ]
+    },
+    {
+      "slug": "leibniz",
+      "name": "Gottfried Wilhelm Leibniz",
+      "greekName": "G. W. Leibniz",
+      "dates": "1646–1716",
+      "origin": "Leipzig / Hanôver, Alemanha",
+      "status": "active",
+      "era": "Racionalismo Continental · Séc. XVII–XVIII",
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 4,
+      "birthYear": 1646,
+      "languageLabel": "Francês",
+      "languageCode": "fr",
+      "nationality": "Alemã",
+      "sortName": "Leibniz",
+      "summary": "Mônadas sem janelas, harmonia preestabelecida, princípio da razão suficiente e o melhor dos mundos possíveis.",
+      "homeSummary": "Monadologia e Discurso de Metafísica no francês original.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/leibniz.md",
+      "accent": "#34597c",
+      "quote": "As mônadas não têm janelas por onde algo possa entrar ou sair.",
+      "quoteSource": "Monadologia, §7 (1714)",
+      "themes": [
+        "Metafísica & Mente",
+        "Conhecimento & Razão"
+      ]
+    },
+    {
+      "slug": "francis-bacon",
+      "name": "Francis Bacon",
+      "greekName": "Francis Bacon",
+      "dates": "1561–1626",
+      "origin": "Londres / St Albans, Inglaterra",
+      "status": "active",
+      "era": "Empirismo & Revolução Científica · Séc. XVII",
+      "historicalPeriod": "Filosofia Moderna",
+      "periodOrder": 4,
+      "birthYear": 1561,
+      "languageLabel": "Inglês",
+      "languageCode": "en",
+      "nationality": "Britânica",
+      "sortName": "Bacon",
+      "summary": "Crítica dos quatro ídolos da mente, indução por eliminação e a unidade entre saber e poder prático sobre a natureza.",
+      "homeSummary": "Novum Organum e Ensaios no inglês em domínio público.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/francis-bacon.md",
+      "accent": "#8a5a2b",
+      "quote": "Saber e poder humano coincidem, pois a ignorância da causa frustra o efeito.",
+      "quoteSource": "Novum Organum, I, §3 (1620)",
+      "themes": [
+        "Ciência & Epistemologia",
+        "Conhecimento & Razão"
+      ]
     }
   ],
   "works": [
@@ -6175,6 +6283,439 @@
       "channelSearchQuery": "Max Weber Ética Protestante",
       "sourceLanguage": "de",
       "translationPath": "./data/translations/a-etica-protestante.json"
+    },
+    {
+      "slug": "carta-a-meneceu",
+      "philosopher": "epicuro",
+      "order": 1,
+      "title": "Carta a Meneceu",
+      "greekTitle": "Ἐπιστολὴ πρὸς Μενοικέα",
+      "englishTitle": "Letter to Menoeceus",
+      "period": "Ética do Jardim",
+      "date": "c. 300 a.C.",
+      "structureLabel": "3 Seções · §§122–135 (GRC)",
+      "readTimeMinutes": 15,
+      "difficulty": "Introdutório",
+      "summary": "O manifesto sereno de Epicuro sobre filosofar em qualquer idade, superar o medo da morte e cultivar a ataraxia.",
+      "themes": [
+        "Ética",
+        "Prazer",
+        "Morte"
+      ],
+      "keyConcepts": [
+        "ataraxia-epicurista",
+        "hedonismo-epicurista",
+        "desejos-epicuristas"
+      ],
+      "diagrams": [
+        "epicurus-tetrapharmakos"
+      ],
+      "contentPath": "./content/obras/carta-a-meneceu.md",
+      "bilingualPath": "./data/bilingual/carta-a-meneceu.json",
+      "sourcePath": "./data/sources/carta-a-meneceu.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Nunca é Cedo ou Tarde para Filosofar",
+          "stephanus": "§122",
+          "tab": "leitura",
+          "snippet": "Que ninguém hesite em filosofar enquanto jovem, nem se canse de filosofar quando velho;…",
+          "sectionId": "idade-filosofar"
+        },
+        {
+          "title": "A Morte Nada É para Nós",
+          "stephanus": "§124",
+          "tab": "leitura",
+          "snippet": "e a morte é privação de sensação. Por isso, o reto conhecimento de que a morte nada é…",
+          "sectionId": "morte-nada-e"
+        },
+        {
+          "title": "Quando Não Sentimos Dor",
+          "stephanus": "§128",
+          "tab": "leitura",
+          "snippet": "quando sofremos pela ausência do prazer; mas quando já não sentimos dor, já não…",
+          "sectionId": "prazer-ausencia-dor"
+        }
+      ],
+      "sourceBadge": "Wikisource (GRC)",
+      "wordCountEn": 1325,
+      "accent": "#3c6e47",
+      "authorName": "Epicuro",
+      "originalTextUrl": "https://el.wikisource.org/wiki/%CE%95%CF%80%CE%B9%CF%83%CF%84%CE%BF%CE%BB%CE%AE_%CF%80%CF%81%CE%BF%CF%82_%CE%9C%CE%B5%CE%BD%CE%BF%CE%B9%CE%BA%CE%AD%CE%B1",
+      "originalTextLabel": "Original em grego (Wikisource EL)",
+      "channelSearchQuery": "Epicuro Carta a Meneceu",
+      "sourceLanguage": "grc"
+    },
+    {
+      "slug": "maximas-principais",
+      "philosopher": "epicuro",
+      "order": 2,
+      "title": "Máximas Principais",
+      "greekTitle": "Κύριαι Δόξαι",
+      "englishTitle": "Principal Doctrines",
+      "period": "Ética do Jardim",
+      "date": "c. 300 a.C.",
+      "structureLabel": "40 Máximas · 4 Blocos (GRC)",
+      "readTimeMinutes": 20,
+      "difficulty": "Introdutório",
+      "summary": "Quarenta aforismos canônicos sobre os deuses, a morte, o limite dos desejos, a amizade e a justiça contratual.",
+      "themes": [
+        "Ética",
+        "Amizade",
+        "Justiça"
+      ],
+      "keyConcepts": [
+        "tetrapharmakos",
+        "ataraxia-epicurista",
+        "desejos-epicuristas"
+      ],
+      "diagrams": [
+        "epicurus-tetrapharmakos"
+      ],
+      "contentPath": "./content/obras/maximas-principais.md",
+      "bilingualPath": "./data/bilingual/maximas-principais.json",
+      "sourcePath": "./data/sources/maximas-principais.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Máxima I — A Serenidade dos Deuses",
+          "stephanus": "I",
+          "tab": "leitura",
+          "snippet": "O ser bem-aventurado e imperecível não tem preocupações nem as causa a outrem; por isso…",
+          "sectionId": "maxima-1"
+        },
+        {
+          "title": "Máxima II — O Que Se Dissolve Não Sente",
+          "stephanus": "II",
+          "tab": "leitura",
+          "snippet": "A morte nada é para nós; pois aquilo que se dissolveu não tem sensação, e o que não tem…",
+          "sectionId": "maxima-2"
+        },
+        {
+          "title": "Máxima XXVII — O Maior Bem: a Amizade",
+          "stephanus": "XXVII",
+          "tab": "leitura",
+          "snippet": "muito maior do que todos os bens é a conquista da amizade.",
+          "sectionId": "maxima-27"
+        }
+      ],
+      "sourceBadge": "Wikisource (GRC)",
+      "wordCountEn": 1402,
+      "accent": "#2a6f68",
+      "authorName": "Epicuro",
+      "originalTextUrl": "https://el.wikisource.org/wiki/%CE%9A%CF%8D%CF%81%CE%B9%CE%B1%CE%B9_%CE%94%CF%8C%CE%BE%CE%B1%CE%B9",
+      "originalTextLabel": "Original em grego (Wikisource EL)",
+      "channelSearchQuery": "Epicuro Máximas Principais",
+      "sourceLanguage": "grc"
+    },
+    {
+      "slug": "pensamentos-pascal",
+      "philosopher": "pascal",
+      "order": 1,
+      "title": "Pensamentos",
+      "greekTitle": "Pensées",
+      "englishTitle": "Pensées",
+      "period": "Apologética & Finura",
+      "date": "1670 (póstumo)",
+      "structureLabel": "15 Seções · Éd. Brunschvicg (FR)",
+      "readTimeMinutes": 90,
+      "difficulty": "Intermediário",
+      "summary": "Fragmentos fulgurantes sobre miséria e grandeza humanas, divertimento, espírito de finura e a Aposta diante do infinito.",
+      "themes": [
+        "Finitude",
+        "Fé & Razão",
+        "Subjetividade"
+      ],
+      "keyConcepts": [
+        "espirito-de-finura",
+        "aposta-de-pascal",
+        "divertimento-pascal"
+      ],
+      "diagrams": [
+        "pascal-wager-finesse"
+      ],
+      "contentPath": "./content/obras/pensamentos-pascal.md",
+      "bilingualPath": "./data/bilingual/pensamentos-pascal.json",
+      "sourcePath": "./data/sources/pensamentos-pascal.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O Caniço Pensante",
+          "stephanus": "fr. 347",
+          "tab": "leitura",
+          "snippet": "mas é um caniço pensante. Não é preciso que o universo inteiro se arme para esmagá-lo:…",
+          "sectionId": "canico-pensante"
+        },
+        {
+          "title": "Perigos do Divertimento",
+          "stephanus": "fr. 11",
+          "tab": "leitura",
+          "snippet": "Todos os grandes divertimentos são perigosos para a vida cristã; mas, entre todos os que…",
+          "sectionId": "divertimento-trecho"
+        },
+        {
+          "title": "Você Precisa Apostar",
+          "stephanus": "fr. 233",
+          "tab": "leitura",
+          "snippet": "— Sim; mas é preciso apostar; isto não é voluntário, você já está embarcado. Qual lado…",
+          "sectionId": "aposta-pascal"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 103453,
+      "accent": "#874356",
+      "authorName": "Blaise Pascal",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal,_%C3%A9d._Brunschvicg)",
+      "originalTextLabel": "Original em francês (Wikisource FR · Brunschvicg)",
+      "channelSearchQuery": "Blaise Pascal Pensamentos",
+      "sourceLanguage": "fr"
+    },
+    {
+      "slug": "monadologia",
+      "philosopher": "leibniz",
+      "order": 1,
+      "title": "Monadologia",
+      "greekTitle": "La Monadologie",
+      "englishTitle": "Monadology",
+      "period": "Metafísica Racionalista",
+      "date": "1714",
+      "structureLabel": "90 Parágrafos · 3 Blocos (FR)",
+      "readTimeMinutes": 30,
+      "difficulty": "Avançado",
+      "summary": "Síntese em noventa parágrafos sobre substâncias simples sem janelas, razão suficiente e harmonia preestabelecida.",
+      "themes": [
+        "Metafísica",
+        "Substância",
+        "Harmonia"
+      ],
+      "keyConcepts": [
+        "monada",
+        "harmonia-preestabelecida",
+        "razao-suficiente"
+      ],
+      "diagrams": [
+        "leibniz-monads"
+      ],
+      "contentPath": "./content/obras/monadologia.md",
+      "bilingualPath": "./data/bilingual/monadologia.json",
+      "sourcePath": "./data/sources/monadologia.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Mônadas sem Janelas",
+          "stephanus": "§7",
+          "tab": "leitura",
+          "snippet": "As mônadas não têm janelas pelas quais algo possa entrar ou sair.",
+          "sectionId": "monadas-sem-janelas"
+        },
+        {
+          "title": "Princípio da Razão Suficiente",
+          "stephanus": "§32",
+          "tab": "leitura",
+          "snippet": "E o da razão suficiente, em virtude do qual consideramos que nenhum fato pode ser…",
+          "sectionId": "principio-razao"
+        },
+        {
+          "title": "Harmonia Preestabelecida",
+          "stephanus": "§78",
+          "tab": "leitura",
+          "snippet": "e encontram-se em virtude da harmonia preestabelecida entre todas as substâncias, visto…",
+          "sectionId": "harmonia-preestabelecida-trecho"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 5898,
+      "accent": "#24527a",
+      "authorName": "Gottfried Wilhelm Leibniz",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Monadologie_(%C3%89dition_Gerhardt,_1885)",
+      "originalTextLabel": "Original em francês (Wikisource FR · Gerhardt)",
+      "channelSearchQuery": "Leibniz Monadologia",
+      "sourceLanguage": "fr"
+    },
+    {
+      "slug": "discurso-de-metafisica",
+      "philosopher": "leibniz",
+      "order": 2,
+      "title": "Discurso de Metafísica",
+      "greekTitle": "Discours de métaphysique",
+      "englishTitle": "Discourse on Metaphysics",
+      "period": "Metafísica Racionalista",
+      "date": "1686",
+      "structureLabel": "37 Parágrafos · 3 Blocos (FR)",
+      "readTimeMinutes": 55,
+      "difficulty": "Avançado",
+      "summary": "Perfeição divina, noção completa de substância individual, reabilitação das causas finais e expressão cósmica.",
+      "themes": [
+        "Metafísica",
+        "Teleologia",
+        "Liberdade"
+      ],
+      "keyConcepts": [
+        "monada",
+        "harmonia-preestabelecida",
+        "razao-suficiente"
+      ],
+      "diagrams": [
+        "leibniz-monads"
+      ],
+      "contentPath": "./content/obras/discurso-de-metafisica.md",
+      "bilingualPath": "./data/bilingual/discurso-de-metafisica.json",
+      "sourcePath": "./data/sources/discurso-de-metafisica.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "A Perfeição Divina",
+          "stephanus": "§1",
+          "tab": "leitura",
+          "snippet": "Deus é um ser absolutamente perfeito, mas não se consideram suficientemente as…",
+          "sectionId": "perfeicao-divina"
+        },
+        {
+          "title": "Noção de Substância Individual",
+          "stephanus": "§8",
+          "tab": "leitura",
+          "snippet": "em que consiste a noção de uma substância individual.",
+          "sectionId": "substancia-individual"
+        },
+        {
+          "title": "Utilidade das Causas Finais na Física",
+          "stephanus": "§19",
+          "tab": "leitura",
+          "snippet": "Utilidade das causas finais na física.",
+          "sectionId": "causas-finais"
+        }
+      ],
+      "sourceBadge": "Wikisource (FR)",
+      "wordCountEn": 17712,
+      "accent": "#435585",
+      "authorName": "Gottfried Wilhelm Leibniz",
+      "originalTextUrl": "https://fr.wikisource.org/wiki/Discours_de_m%C3%A9taphysique",
+      "originalTextLabel": "Original em francês (Wikisource FR)",
+      "channelSearchQuery": "Leibniz Discurso de Metafísica",
+      "sourceLanguage": "fr"
+    },
+    {
+      "slug": "novum-organum",
+      "philosopher": "francis-bacon",
+      "order": 1,
+      "title": "Novum Organum",
+      "greekTitle": "Novum Organum Scientiarum",
+      "englishTitle": "Novum Organum",
+      "period": "Método Científico",
+      "date": "1620",
+      "structureLabel": "2 Livros · 5 Seções (EN)",
+      "readTimeMinutes": 80,
+      "difficulty": "Intermediário",
+      "summary": "O novo método experimental: crítica dos quatro ídolos da mente, indução por eliminação e unidade entre saber e poder.",
+      "themes": [
+        "Ciência",
+        "Método",
+        "Empirismo"
+      ],
+      "keyConcepts": [
+        "idolos-da-mente",
+        "inducao-baconiana",
+        "saber-e-poder"
+      ],
+      "diagrams": [
+        "bacon-idols"
+      ],
+      "contentPath": "./content/obras/novum-organum.md",
+      "bilingualPath": "./data/bilingual/novum-organum.json",
+      "sourcePath": "./data/sources/novum-organum.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Saber e Poder Humano Coincidem",
+          "stephanus": "I, §3",
+          "tab": "leitura",
+          "snippet": "Saber e poder humano são sinônimos, pois a ignorância da causa frustra o efeito; com…",
+          "sectionId": "saber-e-poder-trecho"
+        },
+        {
+          "title": "Os Quatro Ídolos da Mente",
+          "stephanus": "I, §39",
+          "tab": "leitura",
+          "snippet": "chamando aos primeiros Ídolos da Tribo, aos segundos Ídolos da Caverna, aos terceiros…",
+          "sectionId": "quatro-idolos"
+        },
+        {
+          "title": "A Indução pela Eliminação",
+          "stephanus": "I, §105",
+          "tab": "leitura",
+          "snippet": "A indução que procede por simples enumeração é pueril, conduz a conclusões incertas e…",
+          "sectionId": "inducao-verdadeira"
+        }
+      ],
+      "sourceBadge": "Gutenberg (EN)",
+      "wordCountEn": 90694,
+      "accent": "#7c5c2d",
+      "authorName": "Francis Bacon",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/45988",
+      "originalTextLabel": "Texto em inglês (Project Gutenberg #45988)",
+      "channelSearchQuery": "Francis Bacon Novum Organum",
+      "sourceLanguage": "en"
+    },
+    {
+      "slug": "ensaios-bacon",
+      "philosopher": "francis-bacon",
+      "order": 2,
+      "title": "Ensaios",
+      "greekTitle": "Essays or Counsels, Civil and Moral",
+      "englishTitle": "The Essays",
+      "period": "Sabedoria Civil",
+      "date": "1597–1625",
+      "structureLabel": "58 Ensaios · 4 Blocos (EN)",
+      "readTimeMinutes": 65,
+      "difficulty": "Introdutório",
+      "summary": "Aforismos incisivos sobre verdade, vingança, amizade, estudos, política e a psicologia prática da vida pública.",
+      "themes": [
+        "Ética",
+        "Política",
+        "Prudência"
+      ],
+      "keyConcepts": [
+        "saber-e-poder",
+        "idolos-da-mente"
+      ],
+      "diagrams": [
+        "bacon-idols"
+      ],
+      "contentPath": "./content/obras/ensaios-bacon.md",
+      "bilingualPath": "./data/bilingual/ensaios-bacon.json",
+      "sourcePath": "./data/sources/ensaios-bacon.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "I. Sobre a Verdade",
+          "stephanus": "Ensaio I",
+          "tab": "leitura",
+          "snippet": "Que é a verdade? perguntou Pilatos em tom de zombaria, sem esperar pela resposta.…",
+          "sectionId": "sobre-a-verdade"
+        },
+        {
+          "title": "IV. Sobre a Vingança",
+          "stephanus": "Ensaio IV",
+          "tab": "leitura",
+          "snippet": "A vingança é uma espécie de justiça selvagem; e quanto mais a natureza humana inclina-se…",
+          "sectionId": "sobre-a-vinganca"
+        },
+        {
+          "title": "L. Sobre os Estudos",
+          "stephanus": "Ensaio L",
+          "tab": "leitura",
+          "snippet": "Os estudos servem para o deleite, para o ornamento e para a capacidade prática. Seu uso…",
+          "sectionId": "sobre-os-estudos"
+        }
+      ],
+      "sourceBadge": "Gutenberg (EN)",
+      "wordCountEn": 52949,
+      "accent": "#6e473b",
+      "authorName": "Francis Bacon",
+      "originalTextUrl": "https://www.gutenberg.org/ebooks/575",
+      "originalTextLabel": "Texto em inglês (Project Gutenberg #575)",
+      "channelSearchQuery": "Francis Bacon Ensaios",
+      "sourceLanguage": "en"
     }
   ]
 }

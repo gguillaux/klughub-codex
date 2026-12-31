@@ -1,0 +1,58 @@
+{
+  "slug": "carta-a-meneceu",
+  "titlePt": "Carta a Meneceu",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://el.wikisource.org/wiki/%CE%95%CF%80%CE%B9%CF%83%CF%84%CE%BF%CE%BB%CE%AE_%CF%80%CF%81%CE%BF%CF%82_%CE%9C%CE%B5%CE%BD%CE%BF%CE%B9%CE%BA%CE%AD%CE%B1",
+  "originalSourceLabel": "Grego Antigo (Wikisource EL)",
+  "originalLicense": "Domínio Público · Wikisource EL",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Grego Antigo.",
+  "sections": [
+    {
+      "id": "idade-filosofar",
+      "title": "Nunca é Cedo ou Tarde para Filosofar",
+      "stephanus": "§122",
+      "summary": "A filosofia como cuidado permanente da saúde da alma em todas as idades.",
+      "pairs": [
+        {
+          "stephanus": "§122",
+          "speaker": "Epicuro",
+          "original": "Μήτε νέος τις ὢν μελλέτω φιλοσοφεῖν, μήτε γέρων ὑπάρχων κοπιάτω φιλοσοφῶν. οὔτε γὰρ ἄωρος οὐδείς ἐστιν οὔτε πάρωρος πρὸς τὸ κατὰ ψυχὴν ὑγιαῖνον.",
+          "pt": "Que ninguém hesite em filosofar enquanto jovem, nem se canse de filosofar quando velho; pois ninguém é jovem demais nem velho demais para cuidar da saúde da alma.",
+          "note": "Para Epicuro, filosofar não é ornamento erudito, mas terapia diária em busca de [[ataraxia-epicurista|ataraxia]]."
+        }
+      ]
+    },
+    {
+      "id": "morte-nada-e",
+      "title": "A Morte Nada É para Nós",
+      "stephanus": "§124",
+      "summary": "A refutação racional do medo da morte a partir da ausência de sensação.",
+      "pairs": [
+        {
+          "stephanus": "§124",
+          "speaker": "Epicuro",
+          "original": "στέρησις δέ ἐστιν αἰσθήσεως ὁ θάνατος. ὅθεν γνῶσις ὀρθὴ τοῦ μηθὲν εἶναι πρὸς ἡμᾶς τὸν θάνατον ἀπολαυστὸν ποιεῖ τὸ τῆς ζωῆς θνητόν,",
+          "pt": "e a morte é privação de sensação. Por isso, o reto conhecimento de que a morte nada é para nós torna desfrutável a condição mortal da vida,",
+          "note": "Retirado o desejo ansioso de imortalidade, valoriza-se plenamente o instante presente — eco central no [[tetrapharmakos|tetrapharmakos]]."
+        }
+      ]
+    },
+    {
+      "id": "prazer-ausencia-dor",
+      "title": "Quando Não Sentimos Dor",
+      "stephanus": "§128",
+      "summary": "O prazer racional como limite natural da ausência de sofrimento.",
+      "pairs": [
+        {
+          "stephanus": "§128",
+          "speaker": "Epicuro",
+          "original": "ὅταν ἐκ τοῦ μὴ παρεῖναι τὴν ἡδονὴν ἀλγῶμεν· ὅταν δὲ μὴ ἀλγῶμεν, οὐκέτι τῆς ἡδονῆς δεόμεθα.",
+          "pt": "quando sofremos pela ausência do prazer; mas quando já não sentimos dor, já não precisamos de mais prazer.",
+          "note": "O [[hedonismo-epicurista|hedonismo epicurista]] distingue-se radicalmente do consumo ilimitado ao moderar os [[desejos-epicuristas|desejos]]."
+        }
+      ]
+    }
+  ]
+}

@@ -429,14 +429,14 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 10`, "10 trilhas");
     assert(true, "Rota #/trilhas renderiza as 10 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 42 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 46 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 42`, "42 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 46`, "46 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 42 && diagStats.svgs === 42, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 46 && diagStats.svgs === 46, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
     // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
     await cdp.eval(`location.hash = '#/filosofo/platao'`);
@@ -528,6 +528,23 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/a-politica-como-vocacao'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="weber-domination-ethics"] svg')`, "Weber Política como Vocação");
     assert(true, "Max Weber (A Política como Vocação) renderiza artigo .prose e diagrama SVG weber-domination-ethics", failures);
+
+    // 8d. Lote A v58 (Epicuro, Pascal, Leibniz, Francis Bacon)
+    await cdp.eval(`location.hash = '#/obra/carta-a-meneceu'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="epicurus-tetrapharmakos"] svg')`, "Epicuro Carta a Meneceu");
+    assert(true, "Epicuro (Carta a Meneceu) renderiza artigo .prose e diagrama SVG epicurus-tetrapharmakos", failures);
+
+    await cdp.eval(`location.hash = '#/obra/pensamentos-pascal'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="pascal-wager-finesse"] svg')`, "Pascal Pensamentos");
+    assert(true, "Blaise Pascal (Pensamentos) renderiza artigo .prose e diagrama SVG pascal-wager-finesse", failures);
+
+    await cdp.eval(`location.hash = '#/obra/monadologia'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="leibniz-monads"] svg')`, "Leibniz Monadologia");
+    assert(true, "Leibniz (Monadologia) renderiza artigo .prose e diagrama SVG leibniz-monads", failures);
+
+    await cdp.eval(`location.hash = '#/obra/novum-organum'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="bacon-idols"] svg')`, "Bacon Novum Organum");
+    assert(true, "Francis Bacon (Novum Organum) renderiza artigo .prose e diagrama SVG bacon-idols", failures);
 
     // 8a2. Regressão Kant & Hegel
     await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento'`);

@@ -2602,6 +2602,169 @@
       "works": [
         "a-etica-protestante"
       ]
+    },
+    {
+      "id": "ataraxia-epicurista",
+      "term": "Ataraxia (Serenidade da Alma)",
+      "greek": "ἀταραξία",
+      "translit": "ataraxía",
+      "tradition": "Epicuro",
+      "category": "Ética",
+      "short": "Estado de tranquilidade e imperturbabilidade da alma livre do medo dos deuses, da morte e de desejos ansiosos.",
+      "definition": "Unida à aponia (ausência de dor corporal), a ataraxia constitui para Epicuro a meta suprema da filosofia prática e da vida bem-aventurada.",
+      "works": [
+        "carta-a-meneceu",
+        "maximas-principais"
+      ]
+    },
+    {
+      "id": "hedonismo-epicurista",
+      "term": "Hedonismo Racional (Epicurismo)",
+      "greek": "ἡδονή",
+      "translit": "hedoné",
+      "tradition": "Epicuro",
+      "category": "Ética",
+      "short": "Concepção sóbria do prazer como ausência de dor no corpo e de perturbação na alma — oposta ao excesso sensorial.",
+      "definition": "Na Carta a Meneceu, Epicuro explica que a prudência (phrónesis) calcula as consequências dos prazeres e evita dores futuras desproporcionais.",
+      "works": [
+        "carta-a-meneceu"
+      ]
+    },
+    {
+      "id": "desejos-epicuristas",
+      "term": "Classificação dos Desejos",
+      "greek": "ἐπιθυμίαι",
+      "translit": "epithymíai",
+      "tradition": "Epicuro",
+      "category": "Ética",
+      "short": "Distinção epicurista entre desejos naturais e necessários, naturais não necessários e vãos (nascidos de opiniões falsas).",
+      "definition": "Satisfazer os desejos naturais necessários (alimento simples, abrigo, filosofia, amizade) é fácil e suficiente para a paz duradoura.",
+      "works": [
+        "carta-a-meneceu",
+        "maximas-principais"
+      ]
+    },
+    {
+      "id": "espirito-de-finura",
+      "term": "Espírito de Finura",
+      "greek": "esprit de finesse",
+      "translit": "intuição sutil",
+      "tradition": "Blaise Pascal",
+      "category": "Epistemologia",
+      "short": "Faculdade de apreender de relance princípios sutis e múltiplos imersos na vida concreta, complementar ao rigor dedutivo.",
+      "definition": "Nos Pensamentos, Pascal contrasta o espírito de geometria (dedução abstrata) com o espírito de finura, ligado à frase 'o coração tem suas razões que a própria razão desconhece'.",
+      "works": [
+        "pensamentos-pascal"
+      ]
+    },
+    {
+      "id": "aposta-de-pascal",
+      "term": "Aposta de Pascal",
+      "greek": "le pari",
+      "translit": "decisão sob incerteza",
+      "tradition": "Blaise Pascal",
+      "category": "Metafísica",
+      "short": "Argumento probabilístico segundo o qual, diante da incerteza teórica sobre Deus, não decidir já é apostar — e apostar em Deus oferece ganho infinito contra risco finito.",
+      "definition": "Apresentada no fragmento 233 dos Pensamentos, a Aposta não pretende demonstrar logicamente a existência de Deus, mas interpelar o leitor existencialmente.",
+      "works": [
+        "pensamentos-pascal"
+      ]
+    },
+    {
+      "id": "divertimento-pascal",
+      "term": "Divertimento (Divertissement)",
+      "greek": "divertissement",
+      "translit": "fuga de si",
+      "tradition": "Blaise Pascal",
+      "category": "Ética",
+      "short": "Distração ativa e agitação social usadas para evitar o silêncio e o confronto com a própria finitude e angústia.",
+      "definition": "Para Pascal, toda a infelicidade humana provém de não saber permanecer em repouso em um quarto consigo mesmo.",
+      "works": [
+        "pensamentos-pascal"
+      ]
+    },
+    {
+      "id": "monada",
+      "term": "Mônada",
+      "greek": "μονάς · monade",
+      "translit": "substância simples",
+      "tradition": "G. W. Leibniz",
+      "category": "Metafísica",
+      "short": "Substância simples, indivisível e imaterial, 'sem janelas', que funciona como centro dinâmico de percepção e espelha todo o universo.",
+      "definition": "Na Monadologia (1714), Leibniz propõe que a realidade última é composta por infinitas mônadas hierarquizadas segundo a clareza de suas percepções.",
+      "works": [
+        "monadologia",
+        "discurso-de-metafisica"
+      ]
+    },
+    {
+      "id": "harmonia-preestabelecida",
+      "term": "Harmonia Preestabelecida",
+      "greek": "harmonie préétablie",
+      "translit": "sincronia cósmica",
+      "tradition": "G. W. Leibniz",
+      "category": "Metafísica",
+      "short": "Solução leibniziana para a relação mente-corpo: Deus sincronizou desde o início as séries internas de cada mônada sem causalidade física direta entre elas.",
+      "definition": "Comparada a dois relógios perfeitamente ajustados, a harmonia preestabelecida explica como alma e corpo parecem interagir mantendo sua autonomia substancial.",
+      "works": [
+        "monadologia",
+        "discurso-de-metafisica"
+      ]
+    },
+    {
+      "id": "razao-suficiente",
+      "term": "Princípio da Razão Suficiente",
+      "greek": "principe de raison suffisante",
+      "translit": "inteligibilidade universal",
+      "tradition": "G. W. Leibniz",
+      "category": "Epistemologia",
+      "short": "Princípio segundo o qual nada ocorre nem existe sem uma razão suficiente para ser assim e não de outro modo.",
+      "definition": "Complementando o princípio da não-contradição, fundamenta as verdades contingentes de fato e conduz à questão metafísica sobre por que existe algo em vez de nada.",
+      "works": [
+        "monadologia",
+        "discurso-de-metafisica"
+      ]
+    },
+    {
+      "id": "idolos-da-mente",
+      "term": "Ídolos da Mente",
+      "greek": "idola mentis",
+      "translit": "vieses cognitivos",
+      "tradition": "Francis Bacon",
+      "category": "Epistemologia",
+      "short": "Quatro tipos de ilusões e preconceitos que distorcem o juízo humano: Tribo, Caverna, Foro e Teatro.",
+      "definition": "No Novum Organum (1620), Bacon propõe expor e neutralizar esses vieses antes de iniciar a investigação empírica da natureza.",
+      "works": [
+        "novum-organum",
+        "ensaios-bacon"
+      ]
+    },
+    {
+      "id": "inducao-baconiana",
+      "term": "Indução Baconiana",
+      "greek": "inductio vera",
+      "translit": "tábuas de descoberta",
+      "tradition": "Francis Bacon",
+      "category": "Epistemologia",
+      "short": "Método experimental que constrói generalizações graduais mediante tábuas de presença, ausência e graus, buscando ativamente contraexemplos.",
+      "definition": "Em oposição à indução ingênua por simples enumeração, o método de Bacon busca eliminar hipóteses falsas por exclusão sistemática.",
+      "works": [
+        "novum-organum"
+      ]
+    },
+    {
+      "id": "saber-e-poder",
+      "term": "Saber e Poder",
+      "greek": "scientia et potentia",
+      "translit": "ciência aplicada",
+      "tradition": "Francis Bacon",
+      "category": "Epistemologia",
+      "short": "Tese baconiana de que conhecer as causas reais da natureza permite agir eficazmente para melhorar as condições da vida humana.",
+      "definition": "No aforismo 3 do Novum Organum, Bacon adverte que à natureza não se vence senão obedecendo-lhe — unindo rigor teórico e utilidade civil.",
+      "works": [
+        "novum-organum",
+        "ensaios-bacon"
+      ]
     }
   ]
 }

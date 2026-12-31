@@ -1,0 +1,58 @@
+{
+  "slug": "discurso-de-metafisica",
+  "titlePt": "Discurso de Metafísica",
+  "subtitle": "Edição Bilíngue Comentada — Francês + PT-BR",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Discours_de_m%C3%A9taphysique",
+  "originalSourceLabel": "Francês (Wikisource FR)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "perfeicao-divina",
+      "title": "A Perfeição Divina",
+      "stephanus": "§1",
+      "summary": "A noção mais ampla da sabedoria criadora em Leibniz.",
+      "pairs": [
+        {
+          "stephanus": "§1",
+          "speaker": "G. W. Leibniz",
+          "original": "Dieu est un être absolument parfait, mais on n’en considère pas assez les suites ; et pour y entrer plus avant, il est à propos de remarquer qu’il y a dans la nature plusieurs perfections toutes différentes, que Dieu les possède toutes ensemble,",
+          "pt": "Deus é um ser absolutamente perfeito, mas não se consideram suficientemente as consequências disso; e, para aprofundar a questão, convém observar que há na natureza várias perfeições inteiramente diferentes, que Deus possui todas em conjunto,",
+          "note": "Do conceito de perfeição racional decorre a orientação otimista do [[razao-suficiente|princípio da razão suficiente]]."
+        }
+      ]
+    },
+    {
+      "id": "substancia-individual",
+      "title": "Noção de Substância Individual",
+      "stephanus": "§8",
+      "summary": "A introdução clássica do sujeito metafísico completo.",
+      "pairs": [
+        {
+          "stephanus": "§8",
+          "speaker": "G. W. Leibniz",
+          "original": "en quoi consiste la notion d’une substance individuelle.",
+          "pt": "em que consiste a noção de uma substância individual.",
+          "note": "Antecipa diretamente o conceito de [[monada|mônada]] formulado na maturidade de Leibniz."
+        }
+      ]
+    },
+    {
+      "id": "causas-finais",
+      "title": "Utilidade das Causas Finais na Física",
+      "stephanus": "§19",
+      "summary": "Por que finalidade e mecanicismo cooperam na compreensão da natureza.",
+      "pairs": [
+        {
+          "stephanus": "§19",
+          "speaker": "G. W. Leibniz",
+          "original": "Utilité des causes finales dans la physique.",
+          "pt": "Utilidade das causas finais na física.",
+          "note": "Para Leibniz, as leis eficientes da física concordam com as causas finais graças à [[harmonia-preestabelecida|harmonia preestabelecida]]."
+        }
+      ]
+    }
+  ]
+}

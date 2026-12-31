@@ -1,0 +1,58 @@
+{
+  "slug": "novum-organum",
+  "titlePt": "Novum Organum",
+  "subtitle": "Edição Bilíngue Comentada — Inglês + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/45988",
+  "originalSourceLabel": "Inglês (Project Gutenberg #45988)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "saber-e-poder-trecho",
+      "title": "Saber e Poder Humano Coincidem",
+      "stephanus": "I, §3",
+      "summary": "A formulação clássica de que só comandamos a natureza obedecendo às suas leis.",
+      "pairs": [
+        {
+          "stephanus": "I, §3",
+          "speaker": "Francis Bacon",
+          "original": "Knowledge and human power are synonymous, since the ignorance of the cause frustrates the effect; for nature is only subdued by submission,",
+          "pt": "Saber e poder humano são sinônimos, pois a ignorância da causa frustra o efeito; com efeito, à natureza só se vence obedecendo-lhe,",
+          "note": "A tese [[saber-e-poder|saber e poder]] redefine o propósito prático e civil da ciência experimental moderna."
+        }
+      ]
+    },
+    {
+      "id": "quatro-idolos",
+      "title": "Os Quatro Ídolos da Mente",
+      "stephanus": "I, §39",
+      "summary": "A classificação dos vieses que distorcem a investigação da verdade.",
+      "pairs": [
+        {
+          "stephanus": "I, §39",
+          "speaker": "Francis Bacon",
+          "original": "calling the first Idols of the Tribe, the second Idols of the Den, the third Idols of the Market, the fourth Idols of the Theatre.",
+          "pt": "chamando aos primeiros Ídolos da Tribo, aos segundos Ídolos da Caverna, aos terceiros Ídolos do Foro e aos quartos Ídolos do Teatro.",
+          "note": "Os [[idolos-da-mente|ídolos da mente]] antecipam a crítica contemporânea aos vieses cognitivos e dogmas de autoridade."
+        }
+      ]
+    },
+    {
+      "id": "inducao-verdadeira",
+      "title": "A Indução pela Eliminação",
+      "stephanus": "I, §105",
+      "summary": "O método baconiano da indução por exclusão em vez da simples enumeração.",
+      "pairs": [
+        {
+          "stephanus": "I, §105",
+          "speaker": "Francis Bacon",
+          "original": "The induction which proceeds by simple enumeration is puerile, leads to uncertain conclusions, and is exposed to danger from one contradictory instance, deciding generally from too small a number of facts, and those only the most obvious. But a really useful induction for the discovery and demonstration of the arts and sciences, should separate nature by proper rejections and exclusions, and then conclude for the affirmative, after collecting a sufficient number of negatives.",
+          "pt": "A indução que procede por simples enumeração é pueril, conduz a conclusões incertas e fica exposta ao perigo de um único caso contraditório, decidindo em geral a partir de um número demasiado pequeno de fatos, e apenas os mais óbvios. Mas uma indução verdadeiramente útil para a descoberta e demonstração das artes e ciências deve separar a natureza por rejeições e exclusões adequadas e, então, concluir pela afirmativa após reunir um número suficiente de negativas.",
+          "note": "A [[inducao-baconiana|indução baconiana]] privilegia o teste rigoroso de contraexemplos."
+        }
+      ]
+    }
+  ]
+}

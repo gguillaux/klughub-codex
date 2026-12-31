@@ -1,0 +1,58 @@
+{
+  "slug": "pensamentos-pascal",
+  "titlePt": "Pensamentos",
+  "subtitle": "Edição Bilíngue Comentada — Francês + PT-BR",
+  "originalLang": "fr",
+  "originalLangName": "Francês",
+  "originalSourceUrl": "https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal,_%C3%A9d._Brunschvicg)",
+  "originalSourceLabel": "Francês (Wikisource FR · Brunschvicg)",
+  "originalLicense": "Domínio Público · Wikisource FR",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Francês.",
+  "sections": [
+    {
+      "id": "canico-pensante",
+      "title": "O Caniço Pensante",
+      "stephanus": "fr. 347",
+      "summary": "Fragilidade física e nobreza consciente do ser humano diante do universo.",
+      "pairs": [
+        {
+          "stephanus": "fr. 347",
+          "speaker": "Blaise Pascal",
+          "original": "mais c’est un roseau pensant. Il ne faut pas que l’univers entier s’arme pour l’écraser : une vapeur, une goutte d’eau, suffît pour le tuer. Mais, quand l’univers l’écraserait, l’homme serait encore plus noble que ce qui le tue, parce qu’il sait qu’il meurt,",
+          "pt": "mas é um caniço pensante. Não é preciso que o universo inteiro se arme para esmagá-lo: um vapor, uma gota d'água bastam para matá-lo. Mas, ainda que o universo o esmagasse, o homem seria ainda mais nobre do que aquilo que o mata, porque sabe que morre,",
+          "note": "Para além da razão abstrata, o [[espirito-de-finura|espírito de finura]] revela a grandeza paradoxal da consciência humana."
+        }
+      ]
+    },
+    {
+      "id": "divertimento-trecho",
+      "title": "Perigos do Divertimento",
+      "stephanus": "fr. 11",
+      "summary": "Como a distração desperta paixões que afastam o espírito do silêncio interior.",
+      "pairs": [
+        {
+          "stephanus": "fr. 11",
+          "speaker": "Blaise Pascal",
+          "original": "Tous les grands divertissements sont dangereux pour la vie chrétienne ; mais entre tous ceux que le monde a inventés, il n’y en a point qui soit plus à craindre que la comédie.",
+          "pt": "Todos os grandes divertimentos são perigosos para a vida cristã; mas, entre todos os que o mundo inventou, nenhum há mais a temer do que o teatro.",
+          "note": "O conceito de [[divertimento-pascal|divertimento]] designa toda fuga ativa que nos impede de encarar a própria finitude."
+        }
+      ]
+    },
+    {
+      "id": "aposta-pascal",
+      "title": "Você Precisa Apostar",
+      "stephanus": "fr. 233",
+      "summary": "A formulação probabilística da escolha inevitável diante do infinito.",
+      "pairs": [
+        {
+          "stephanus": "fr. 233",
+          "speaker": "Blaise Pascal",
+          "original": "— Oui ; mais il faut parier ; cela n’est pas volontaire, vous êtes embarqué. Lequel prendrez-vous donc ? Voyons. Puisqu’il faut choisir, voyons ce qui vous intéresse le moins. Vous avez deux choses à perdre : le vrai et le bien, et deux choses à engager : votre raison et votre volonté, votre connaissance et votre béatitude ; et votre nature a deux choses à fuir : l’erreur et la misère.",
+          "pt": "— Sim; mas é preciso apostar; isto não é voluntário, você já está embarcado. Qual lado escolherá, então? Vejamos. Já que é preciso escolher, vejamos o que menos lhe interessa. Você tem duas coisas a perder: o verdadeiro e o bem; e duas coisas a empenhar: sua razão e sua vontade, seu conhecimento e sua beatitude; e sua natureza tem duas coisas a evitar: o erro e a miséria.",
+          "note": "A [[aposta-de-pascal|aposta de Pascal]] mostra que abster-se da escolha já equivale a viver como se Deus não existisse."
+        }
+      ]
+    }
+  ]
+}

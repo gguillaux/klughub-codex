@@ -2915,6 +2915,251 @@
         "correctIndex": 1,
         "explanation": "Weber explicitamente rejeita explicações monocausais, tratando ideias e interesses materiais como forças históricas interdependentes."
       }
+    ],
+    "carta-a-meneceu": [
+      {
+        "question": "Por que Epicuro afirma que a morte 'nada é para nós'?",
+        "options": [
+          "Porque a alma é imortal e transmigra imediatamente.",
+          "Porque todo bem e mal residem na sensação, e a morte é justamente a privação da sensação.",
+          "Porque os deuses punem apenas os ignorantes.",
+          "Porque o prazer físico dura para sempre."
+        ],
+        "correctIndex": 1,
+        "explanation": "Quando existimos, a morte não está presente; quando chega, já não existimos — eliminando o medo irracional em favor da [[ataraxia-epicurista|ataraxia]]."
+      },
+      {
+        "question": "O que define o verdadeiro prazer no hedonismo epicurista?",
+        "options": [
+          "O luxo contínuo e os banquetes ilimitados.",
+          "A ausência de dor no corpo (aponia) e de perturbação na alma (ataraxia).",
+          "A indiferença rígida diante de qualquer afeto.",
+          "A conquista do poder político sobre Atenas."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[hedonismo-epicurista|hedonismo racional]] de Epicuro privilegia a sobriedade, a prudência e a amizade."
+      },
+      {
+        "question": "Qual categoria de desejos deve ser cultivada como essencial segundo Epicuro?",
+        "options": [
+          "Desejos vãos e artificiais (fama e riqueza infinita).",
+          "Desejos naturais e necessários (alimento simples, abrigo, filosofia e amizade).",
+          "Apenas desejos de vingança e honra pública.",
+          "Nenhum desejo: é preciso eliminar até a fome."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[desejos-epicuristas|classificação dos desejos]] mostra que os naturais necessários são fáceis de satisfazer."
+      }
+    ],
+    "maximas-principais": [
+      {
+        "question": "Quais são os quatro remédios do Tetrapharmakos que abrem as Máximas Principais?",
+        "options": [
+          "Poder, riqueza, glória e juventude eterna.",
+          "Não temer os deuses, não temer a morte, o bem é fácil de obter e o mal é suportável.",
+          "Trabalhar sem descanso, evitar amigos, desconfiar da razão e buscar honras.",
+          "Obedecer às paixões, temer o destino, acumular ouro e isolar-se."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[tetrapharmakos|tetrapharmakos]] condensa a terapia ética do Jardim de Epicuro em quatro frases."
+      },
+      {
+        "question": "Qual é o maior bem adquirido pela sabedoria para a felicidade da vida inteira nas Máximas?",
+        "options": [
+          "A fama literária póstuma.",
+          "A posse de extensas terras.",
+          "A amizade (philia).",
+          "O domínio retórico nos tribunais."
+        ],
+        "correctIndex": 2,
+        "explanation": "Na Máxima XXVII, Epicuro exalta a amizade como o bem supremo que sustenta a segurança e a alegria."
+      },
+      {
+        "question": "Como Epicuro define a justiça natural nas Máximas XXXI–XXXIII?",
+        "options": [
+          "Como direito divino exclusivo dos reis.",
+          "Como pacto útil recíproco para não causar nem sofrer dano.",
+          "Como imposição arbitrária do mais forte.",
+          "Como mera ilusão inventada pelos poetas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Essa concepção antecipa em quase dois mil anos o contratualismo político moderno."
+      }
+    ],
+    "pensamentos-pascal": [
+      {
+        "question": "O que distingue o 'espírito de finura' do 'espírito de geometria' em Pascal?",
+        "options": [
+          "A finura dispensa totalmente a verdade.",
+          "A geometria deduz a partir de axiomas abstratos; a finura apreende de relance princípios sutis da vida humana.",
+          "A geometria só serve para poesia.",
+          "Ambos são exatamente a mesma operação lógica."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[espirito-de-finura|espírito de finura]] explica a célebre expressão sobre as razões do coração."
+      },
+      {
+        "question": "Qual é a função do 'divertimento' (divertissement) segundo os Pensamentos?",
+        "options": [
+          "Curar definitivamente a mortalidade humana.",
+          "Distrair a mente para fugir do silêncio e não encarar a própria finitude.",
+          "Ensinar matemática rigorosa.",
+          "Substituir o pensamento crítico pela tradição."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Pascal, o [[divertimento-pascal|divertimento]] nasce da angústia diante do vazio interior."
+      },
+      {
+        "question": "Qual é o núcleo lógico da 'Aposta de Pascal' (fragmento 233)?",
+        "options": [
+          "Provar geometricamente que Deus existe.",
+          "Mostrar que não decidir já é apostar, e que apostar em Deus oferece ganho infinito diante de um risco finito.",
+          "Negar qualquer uso da razão humana.",
+          "Defender a indiferença cética absoluta."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[aposta-de-pascal|aposta de Pascal]] aplica o cálculo probabilístico a uma escolha existencial inevitável."
+      }
+    ],
+    "monadologia": [
+      {
+        "question": "Como Leibniz caracteriza as mônadas na abertura da Monadologia?",
+        "options": [
+          "Átomos materiais duros e indivisíveis que colidem mecanicamente.",
+          "Substâncias simples, imateriais e 'sem janelas', dotadas de percepção e apetição.",
+          "Ideias platônicas imóveis sem nenhuma relação com o mundo.",
+          "Puros produtos ilusórios dos sentidos."
+        ],
+        "correctIndex": 1,
+        "explanation": "Cada [[monada|mônada]] reflete o universo inteiro a partir de seu ponto de vista próprio."
+      },
+      {
+        "question": "Qual é a solução de Leibniz para a sincronia entre mente e corpo?",
+        "options": [
+          "Causalidade mecânica direta na glândula pineal.",
+          "Harmonia preestabelecida, como dois relógios ajustados desde o início.",
+          "Negação total da existência da mente.",
+          "Eliminação das leis físicas da natureza."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[harmonia-preestabelecida|harmonia preestabelecida]] substitui o interacionismo cartesiano."
+      },
+      {
+        "question": "O que afirma o 'princípio da razão suficiente'?",
+        "options": [
+          "Tudo acontece por puro acaso absoluto.",
+          "Nada existe ou acontece sem uma razão suficiente para ser assim e não de outro modo.",
+          "Apenas a matemática possui razões; a física não.",
+          "O universo não admite nenhuma explicação racional."
+        ],
+        "correctIndex": 1,
+        "explanation": "O [[razao-suficiente|princípio da razão suficiente]] complementa o princípio da não-contradição."
+      }
+    ],
+    "discurso-de-metafisica": [
+      {
+        "question": "O que caracteriza a 'noção completa' de uma substância individual em Leibniz?",
+        "options": [
+          "Apenas sua extensão geométrica e peso.",
+          "Conter em si todos os predicados que verdadeiramente lhe pertencem ao longo da história.",
+          "Ser inteiramente indeterminada e sem identidade.",
+          "Existir apenas durante um instante presente."
+        ],
+        "correctIndex": 1,
+        "explanation": "Cada [[monada|substância individual]] expressa todo o universo segundo uma perspectiva singular."
+      },
+      {
+        "question": "Qual crítica central Leibniz dirige ao mecanicismo cartesiano puro?",
+        "options": [
+          "Descartes usou matemática demais.",
+          "Reduzir os corpos apenas à extensão despreza a força ativa e as causas finais.",
+          "A física deve abandonar totalmente a observação.",
+          "A geometria euclidiana é inteiramente falsa."
+        ],
+        "correctIndex": 1,
+        "explanation": "Leibniz reabilita a noção dinâmica de força e a compatibilidade entre leis mecânicas e finalidade."
+      },
+      {
+        "question": "Como Leibniz concilia a perfeição divina com a existência de limites no mundo?",
+        "options": [
+          "Negando completamente a existência de Deus.",
+          "Afirmando que Deus escolhe o melhor dos mundos possíveis dentro da maior harmonia entre leis simples e riqueza de fenômenos.",
+          "Sustentando que a razão nada pode dizer sobre a ordem cósmica.",
+          "Defendendo o fatalismo cego."
+        ],
+        "correctIndex": 1,
+        "explanation": "Guiado pelo [[razao-suficiente|princípio da razão suficiente]], Deus realiza o máximo de perfeição compossível."
+      }
+    ],
+    "novum-organum": [
+      {
+        "question": "Quais são os quatro 'ídolos da mente' descritos por Francis Bacon?",
+        "options": [
+          "Terra, Água, Ar e Fogo.",
+          "Tribo, Caverna, Foro e Teatro.",
+          "Lógica, Retórica, Poética e Ética.",
+          "Corpo, Alma, Estado e Igreja."
+        ],
+        "correctIndex": 1,
+        "explanation": "Os [[idolos-da-mente|ídolos da mente]] correspondem a vieses humanos inatos, individuais, linguísticos e dogmáticos."
+      },
+      {
+        "question": "O que diferencia a 'indução baconiana' da indução por simples enumeração?",
+        "options": [
+          "Dispensa completamente a experimentação.",
+          "Emprega tábuas de presença, ausência e graus, buscando ativamente contraexemplos.",
+          "Baseia-se apenas na autoridade de Aristóteles.",
+          "Rejeita qualquer forma de registro sistemático."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[inducao-baconiana|indução verdadeira]] elimina falsas causas por exclusão metódica."
+      },
+      {
+        "question": "Qual é o sentido da máxima 'saber é poder' em Bacon?",
+        "options": [
+          "O conhecimento deve servir para oprimir os ignorantes.",
+          "Para comandar a natureza em benefício humano é preciso conhecê-la e obedecer às suas leis.",
+          "A força política substitui o método científico.",
+          "A ciência é indiferente às causas naturais."
+        ],
+        "correctIndex": 1,
+        "explanation": "A unidade entre [[saber-e-poder|saber e poder]] orienta o programa da ciência experimental moderna."
+      }
+    ],
+    "ensaios-bacon": [
+      {
+        "question": "Em 'Of Studies', qual é o famoso conselho de Bacon sobre a leitura?",
+        "options": [
+          "Ler todos os livros da mesma maneira apressada.",
+          "Alguns livros devem ser provados, outros engolidos, e poucos mastigados e digeridos.",
+          "Evitar completamente livros antigos e modernos.",
+          "Memorizar apenas títulos sem ler o conteúdo."
+        ],
+        "correctIndex": 1,
+        "explanation": "O método crítico de leitura ajuda a neutralizar os [[idolos-da-mente|ídolos da mente]]."
+      },
+      {
+        "question": "Como Bacon descreve a vingança no ensaio 'Of Revenge'?",
+        "options": [
+          "Como a mais alta virtude cívica.",
+          "Como uma 'espécie de justiça selvagem' que deve ser contida pela lei.",
+          "Como o único modo racional de governar.",
+          "Como um ideal filosófico superior ao perdão."
+        ],
+        "correctIndex": 1,
+        "explanation": "Para Bacon, superar uma ofensa pela lei e pela grandeza de alma distingue a civilização do impulso selvagem."
+      },
+      {
+        "question": "O que diferencia o estilo dos Ensaios de Bacon do estilo de Montaigne?",
+        "options": [
+          "Bacon escreve em aforismos curtos, pragmáticos e voltados à ação pública; Montaigne é mais introspectivo e digressivo.",
+          "Bacon nunca escreveu sobre política ou moral.",
+          "Montaigne adota exclusivamente tabelas científicas.",
+          "Não há qualquer diferença estilística."
+        ],
+        "correctIndex": 0,
+        "explanation": "Juntos, Montaigne e Bacon fundam as duas grandes tradições do ensaio moderno."
+      }
     ]
   }
 }

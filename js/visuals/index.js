@@ -1,5 +1,5 @@
-// Registro unificado das 39 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
-// (Platão, Aristóteles, Lucrécio, Cícero, Spinoza, Kant, Hegel, Schopenhauer, Nietzsche, Bergson, Schleiermacher, Dilthey, Montaigne, Descartes, Hobbes, Locke, Hume, Maquiavel, Galileu, Estoicos, Medievais, Rousseau & Mill)
+// Registro unificado das 46 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
+// (33 filósofos · 90 obras · Platão a Max Weber, incluindo Epicuro, Pascal, Leibniz & Francis Bacon)
 
 export const DIAGRAM_LOADERS = {
   trial: () => import("./trial.js").then((m) => m.mountTrialDiagram),
@@ -48,6 +48,12 @@ export const DIAGRAM_LOADERS = {
     import("./poincare-conventionalism.js").then((m) => m.mountPoincareConventionalismDiagram),
   "weber-domination-ethics": () =>
     import("./weber-domination-ethics.js").then((m) => m.mountWeberDominationEthicsDiagram),
+  "epicurus-tetrapharmakos": () =>
+    import("./epicurus-tetrapharmakos.js").then((m) => m.mountEpicurusTetrapharmakosDiagram),
+  "pascal-wager-finesse": () =>
+    import("./pascal-wager-finesse.js").then((m) => m.mountPascalWagerFinesseDiagram),
+  "leibniz-monads": () => import("./leibniz-monads.js").then((m) => m.mountLeibnizMonadsDiagram),
+  "bacon-idols": () => import("./bacon-idols.js").then((m) => m.mountBaconIdolsDiagram),
 };
 
 const mounterCache = new Map();
@@ -346,6 +352,34 @@ export const DIAGRAM_CATALOG = [
     workSlug: "a-politica-como-vocacao",
     workTitle: "Max Weber · Vocação Científica, Política & Ética Protestante",
     description: "Dominação tradicional, carismática e racional-legal, mais a tensão complementar entre convicção e responsabilidade.",
+  },
+  {
+    id: "epicurus-tetrapharmakos",
+    title: "Tetrapharmakos & Hierarquia dos Desejos",
+    workSlug: "carta-a-meneceu",
+    workTitle: "Epicuro · Carta a Meneceu & Máximas Principais",
+    description: "Os 4 remédios contra o medo e a distinção entre desejos naturais necessários, moderados e vãos.",
+  },
+  {
+    id: "pascal-wager-finesse",
+    title: "Geometria × Finura & Matriz da Aposta de Pascal",
+    workSlug: "pensamentos-pascal",
+    workTitle: "Blaise Pascal · Pensamentos",
+    description: "Razão geométrica versus razões do coração, o caniço pensante e a célebre matriz da Aposta.",
+  },
+  {
+    id: "leibniz-monads",
+    title: "Mônadas, Harmonia Preestabelecida & Razão Suficiente",
+    workSlug: "monadologia",
+    workTitle: "G. W. Leibniz · Monadologia & Discurso de Metafísica",
+    description: "Substâncias simples sem janelas, sincronia cósmica e o princípio da razão suficiente.",
+  },
+  {
+    id: "bacon-idols",
+    title: "Os 4 Ídolos da Mente & Método Indutivo",
+    workSlug: "novum-organum",
+    workTitle: "Francis Bacon · Novum Organum & Ensaios",
+    description: "Os quatro vieses cognitivos — Tribo, Caverna, Foro e Teatro — que bloqueiam a ciência.",
   },
 ];
 

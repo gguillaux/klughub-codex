@@ -1,0 +1,58 @@
+{
+  "slug": "ensaios-bacon",
+  "titlePt": "Ensaios",
+  "subtitle": "Edição Bilíngue Comentada — Inglês + PT-BR",
+  "originalLang": "en",
+  "originalLangName": "Inglês",
+  "originalSourceUrl": "https://www.gutenberg.org/ebooks/575",
+  "originalSourceLabel": "Inglês (Project Gutenberg #575)",
+  "originalLicense": "Domínio Público · Project Gutenberg",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Inglês.",
+  "sections": [
+    {
+      "id": "sobre-a-verdade",
+      "title": "I. Sobre a Verdade",
+      "stephanus": "Ensaio I",
+      "summary": "Abertura lapidar sobre o fascínio humano pela inconstância de opiniões.",
+      "pairs": [
+        {
+          "stephanus": "Ensaio I",
+          "speaker": "Francis Bacon",
+          "original": "WHAT is truth? said jesting Pilate, and would not stay for an answer. Certainly there be, that delight in giddiness, and count it a bondage to fix a belief;",
+          "pt": "Que é a verdade? perguntou Pilatos em tom de zombaria, sem esperar pela resposta. Certamente há quem se deleite na vertigem e considere uma escravidão fixar uma crença;",
+          "note": "Bacon alerta contra a volubilidade cética que sabota o compromisso com a verdade e expõe a mente aos [[idolos-da-mente|ídolos]]."
+        }
+      ]
+    },
+    {
+      "id": "sobre-a-vinganca",
+      "title": "IV. Sobre a Vingança",
+      "stephanus": "Ensaio IV",
+      "summary": "Por que a lei civil deve substituir o impulso privado de retaliação.",
+      "pairs": [
+        {
+          "stephanus": "Ensaio IV",
+          "speaker": "Francis Bacon",
+          "original": "REVENGE is a kind of wild justice; which the more man's nature runs to, the more ought law to weed it out.",
+          "pt": "A vingança é uma espécie de justiça selvagem; e quanto mais a natureza humana inclina-se a ela, mais a lei deve extirpá-la.",
+          "note": "Um aforismo clássico da prudência política e jurídica moderna."
+        }
+      ]
+    },
+    {
+      "id": "sobre-os-estudos",
+      "title": "L. Sobre os Estudos",
+      "stephanus": "Ensaio L",
+      "summary": "Os três usos do estudo: deleite, ornamento e capacidade prática.",
+      "pairs": [
+        {
+          "stephanus": "Ensaio L",
+          "speaker": "Francis Bacon",
+          "original": "STUDIES serve for delight, for ornament, and for ability. Their chief use for delight, is in privateness and retiring; for ornament, is in discourse; and for ability, is in the judgment, and disposition of business.",
+          "pt": "Os estudos servem para o deleite, para o ornamento e para a capacidade prática. Seu uso principal para o deleite está no recolhimento privado; para o ornamento, no discurso; e para a capacidade, no juízo e na condução dos assuntos.",
+          "note": "Exemplifica o ideal baconiano de unir cultura intelectual e ação eficaz ([[saber-e-poder|saber e poder]])."
+        }
+      ]
+    }
+  ]
+}
