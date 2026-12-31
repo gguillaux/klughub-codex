@@ -5968,7 +5968,7 @@
       "contentPath": "./content/obras/a-riqueza-das-nacoes.md",
       "bilingualPath": "./data/bilingual/a-riqueza-das-nacoes.json",
       "sourcePath": "./data/sources/a-riqueza-das-nacoes.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "A Fábrica de Alfinetes",
@@ -5999,7 +5999,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/3300",
       "originalTextLabel": "Original em inglês (Project Gutenberg #3300)",
       "channelSearchQuery": "Adam Smith A Riqueza das Nações",
-      "sourceLanguage": "en"
+      "sourceLanguage": "en",
+      "translationPath": "./data/translations/a-riqueza-das-nacoes.json"
     },
     {
       "slug": "a-ciencia-e-a-hipotese",
@@ -6401,7 +6402,7 @@
       "contentPath": "./content/obras/carta-a-meneceu.md",
       "bilingualPath": "./data/bilingual/carta-a-meneceu.json",
       "sourcePath": "./data/sources/carta-a-meneceu.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Nunca é Cedo ou Tarde para Filosofar",
@@ -6432,7 +6433,8 @@
       "originalTextUrl": "https://el.wikisource.org/wiki/%CE%95%CF%80%CE%B9%CF%83%CF%84%CE%BF%CE%BB%CE%AE_%CF%80%CF%81%CE%BF%CF%82_%CE%9C%CE%B5%CE%BD%CE%BF%CE%B9%CE%BA%CE%AD%CE%B1",
       "originalTextLabel": "Original em grego (Wikisource EL)",
       "channelSearchQuery": "Epicuro Carta a Meneceu",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/carta-a-meneceu.json"
     },
     {
       "slug": "maximas-principais",
@@ -6463,7 +6465,7 @@
       "contentPath": "./content/obras/maximas-principais.md",
       "bilingualPath": "./data/bilingual/maximas-principais.json",
       "sourcePath": "./data/sources/maximas-principais.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Máxima I — A Serenidade dos Deuses",
@@ -6494,7 +6496,8 @@
       "originalTextUrl": "https://el.wikisource.org/wiki/%CE%9A%CF%8D%CF%81%CE%B9%CE%B1%CE%B9_%CE%94%CF%8C%CE%BE%CE%B1%CE%B9",
       "originalTextLabel": "Original em grego (Wikisource EL)",
       "channelSearchQuery": "Epicuro Máximas Principais",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/maximas-principais.json"
     },
     {
       "slug": "pensamentos-pascal",
@@ -6525,7 +6528,7 @@
       "contentPath": "./content/obras/pensamentos-pascal.md",
       "bilingualPath": "./data/bilingual/pensamentos-pascal.json",
       "sourcePath": "./data/sources/pensamentos-pascal.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O Caniço Pensante",
@@ -6556,7 +6559,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Pens%C3%A9es_(Pascal,_%C3%A9d._Brunschvicg)",
       "originalTextLabel": "Original em francês (Wikisource FR · Brunschvicg)",
       "channelSearchQuery": "Blaise Pascal Pensamentos",
-      "sourceLanguage": "fr"
+      "sourceLanguage": "fr",
+      "translationPath": "./data/translations/pensamentos-pascal.json"
     },
     {
       "slug": "monadologia",
@@ -6587,7 +6591,7 @@
       "contentPath": "./content/obras/monadologia.md",
       "bilingualPath": "./data/bilingual/monadologia.json",
       "sourcePath": "./data/sources/monadologia.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Mônadas sem Janelas",
@@ -6618,7 +6622,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Monadologie_(%C3%89dition_Gerhardt,_1885)",
       "originalTextLabel": "Original em francês (Wikisource FR · Gerhardt)",
       "channelSearchQuery": "Leibniz Monadologia",
-      "sourceLanguage": "fr"
+      "sourceLanguage": "fr",
+      "translationPath": "./data/translations/monadologia.json"
     },
     {
       "slug": "discurso-de-metafisica",
@@ -6649,7 +6654,7 @@
       "contentPath": "./content/obras/discurso-de-metafisica.md",
       "bilingualPath": "./data/bilingual/discurso-de-metafisica.json",
       "sourcePath": "./data/sources/discurso-de-metafisica.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "A Perfeição Divina",
@@ -6680,7 +6685,8 @@
       "originalTextUrl": "https://fr.wikisource.org/wiki/Discours_de_m%C3%A9taphysique",
       "originalTextLabel": "Original em francês (Wikisource FR)",
       "channelSearchQuery": "Leibniz Discurso de Metafísica",
-      "sourceLanguage": "fr"
+      "sourceLanguage": "fr",
+      "translationPath": "./data/translations/discurso-de-metafisica.json"
     },
     {
       "slug": "novum-organum",
@@ -6711,7 +6717,7 @@
       "contentPath": "./content/obras/novum-organum.md",
       "bilingualPath": "./data/bilingual/novum-organum.json",
       "sourcePath": "./data/sources/novum-organum.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Saber e Poder Humano Coincidem",
@@ -6742,7 +6748,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/45988",
       "originalTextLabel": "Texto em inglês (Project Gutenberg #45988)",
       "channelSearchQuery": "Francis Bacon Novum Organum",
-      "sourceLanguage": "en"
+      "sourceLanguage": "en",
+      "translationPath": "./data/translations/novum-organum.json"
     },
     {
       "slug": "ensaios-bacon",
@@ -6772,7 +6779,7 @@
       "contentPath": "./content/obras/ensaios-bacon.md",
       "bilingualPath": "./data/bilingual/ensaios-bacon.json",
       "sourcePath": "./data/sources/ensaios-bacon.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "I. Sobre a Verdade",
@@ -6803,7 +6810,8 @@
       "originalTextUrl": "https://www.gutenberg.org/ebooks/575",
       "originalTextLabel": "Texto em inglês (Project Gutenberg #575)",
       "channelSearchQuery": "Francis Bacon Ensaios",
-      "sourceLanguage": "en"
+      "sourceLanguage": "en",
+      "translationPath": "./data/translations/ensaios-bacon.json"
     },
     {
       "slug": "teses-sobre-feuerbach",
@@ -6834,7 +6842,7 @@
       "contentPath": "./content/obras/teses-sobre-feuerbach.md",
       "bilingualPath": "./data/bilingual/teses-sobre-feuerbach.json",
       "sourcePath": "./data/sources/teses-sobre-feuerbach.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Tese I — Práxis e Crítica ao Materialismo Passivo",
@@ -6865,7 +6873,8 @@
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/Thesen+%C3%BCber+Feuerbach/Thesen+%C3%BCber+Feuerbach",
       "originalTextLabel": "Original em alemão (Zeno.org)",
       "channelSearchQuery": "Karl Marx Teses sobre Feuerbach",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/teses-sobre-feuerbach.json"
     },
     {
       "slug": "manifesto-comunista",
@@ -6896,7 +6905,7 @@
       "contentPath": "./content/obras/manifesto-comunista.md",
       "bilingualPath": "./data/bilingual/manifesto-comunista.json",
       "sourcePath": "./data/sources/manifesto-comunista.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Tudo o Que É Sólido Desmancha no Ar",
@@ -6927,7 +6936,8 @@
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/Manifest+der+kommunistischen+Partei",
       "originalTextLabel": "Original em alemão (Zeno.org)",
       "channelSearchQuery": "Karl Marx Manifesto Comunista",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/manifesto-comunista.json"
     },
     {
       "slug": "manuscritos-1844",
@@ -6958,7 +6968,7 @@
       "contentPath": "./content/obras/manuscritos-1844.md",
       "bilingualPath": "./data/bilingual/manuscritos-1844.json",
       "sourcePath": "./data/sources/manuscritos-1844.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Alienação do Produto",
@@ -6989,7 +6999,8 @@
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/%C3%96konomisch-philosophische+Manuskripte+aus+dem+Jahre+1844",
       "originalTextLabel": "Original em alemão (Zeno.org)",
       "channelSearchQuery": "Karl Marx Manuscritos 1844",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/manuscritos-1844.json"
     },
     {
       "slug": "temor-e-tremor",
@@ -7020,7 +7031,7 @@
       "contentPath": "./content/obras/temor-e-tremor.md",
       "bilingualPath": "./data/bilingual/temor-e-tremor.json",
       "sourcePath": "./data/sources/temor-e-tremor.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Prefácio — Liquidação no Mundo das Ideias",
@@ -7051,7 +7062,8 @@
       "originalTextUrl": "https://archive.org/details/frygtogbvendial00kiergoog",
       "originalTextLabel": "Original em dinamarquês (Archive.org · 1843)",
       "channelSearchQuery": "Kierkegaard Temor e Tremor",
-      "sourceLanguage": "da"
+      "sourceLanguage": "da",
+      "translationPath": "./data/translations/temor-e-tremor.json"
     },
     {
       "slug": "ou-ou",
@@ -7082,7 +7094,7 @@
       "contentPath": "./content/obras/ou-ou.md",
       "bilingualPath": "./data/bilingual/ou-ou.json",
       "sourcePath": "./data/sources/ou-ou.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O Que É um Poeta?",
@@ -7113,7 +7125,8 @@
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Kierkegaard,+S%C3%B8ren/Entweder-Oder",
       "originalTextLabel": "Tradução histórica em alemão (Zeno.org)",
       "channelSearchQuery": "Kierkegaard Ou-Ou",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/ou-ou.json"
     },
     {
       "slug": "filosofia-como-ciencia-rigorosa",
@@ -7269,7 +7282,7 @@
       "contentPath": "./content/obras/principios-da-filosofia-do-direito.md",
       "bilingualPath": "./data/bilingual/principios-da-filosofia-do-direito.json",
       "sourcePath": "./data/sources/principios-da-filosofia-do-direito.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O Racional e o Efetivo",
@@ -7300,7 +7313,8 @@
       "originalTextUrl": "http://www.zeno.org/Philosophie/M/Hegel,+Georg+Wilhelm+Friedrich/Grundlinien+der+Philosophie+des+Rechts",
       "originalTextLabel": "Original em alemão (Zeno.org)",
       "channelSearchQuery": "Hegel Filosofia do Direito",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/principios-da-filosofia-do-direito.json"
     },
     {
       "slug": "licoes-filosofia-da-historia",
@@ -7331,7 +7345,7 @@
       "contentPath": "./content/obras/licoes-filosofia-da-historia.md",
       "bilingualPath": "./data/bilingual/licoes-filosofia-da-historia.json",
       "sourcePath": "./data/sources/licoes-filosofia-da-historia.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O Progresso na Consciência da Liberdade",
@@ -7362,7 +7376,8 @@
       "originalTextUrl": "https://projekt-gutenberg.org/authors/georg-wilhelm-friedrich-hegel/books/vorlesungen-ueber-die-philosophie-der-geschichte",
       "originalTextLabel": "Original em alemão (Projekt Gutenberg-DE)",
       "channelSearchQuery": "Hegel Filosofia da História",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/licoes-filosofia-da-historia.json"
     }
   ]
 }

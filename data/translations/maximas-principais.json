@@ -1,0 +1,82 @@
+{
+  "slug": "maximas-principais",
+  "titlePt": "Máximas Principais",
+  "language": "pt-BR",
+  "method": "IA Generativa (Google Gemini)",
+  "model": "gemini-3.1-flash-lite-preview",
+  "sourceTranslator": "Wikisource EL (Grego Antigo · Diógenes Laércio X)",
+  "sourceUrl": "https://el.wikisource.org/wiki/%CE%9A%CF%8D%CF%81%CE%B9%CE%B1%CE%B9_%CE%94%CF%8C%CE%BE%CE%B1%CE%B9",
+  "updatedAt": "2026-12-31",
+  "sectionCount": 4,
+  "paragraphCount": 40,
+  "sections": [
+    {
+      "id": "maximas-1-10",
+      "title": "Máximas I–X — Tetrapharmakos e Medida do Prazer",
+      "subtitle": "",
+      "paragraphs": [
+        "1. O ser bem-aventurado e imortal não possui preocupações, nem as causa a outrem; por conseguinte, não é afetado por ira ou benevolência, pois tudo o que é assim é fraco. (Em outras obras, ele afirma que os deuses são compreensíveis pela razão, alguns existindo em número, outros por semelhança, formados pela contínua afluência de imagens semelhantes que se consolidam no mesmo ser, possuindo forma humana.)",
+        "2. A morte não é nada para nós; pois o que se dissolve não tem sensação, e o que não tem sensação não é nada para nós.",
+        "3. O limite da grandeza dos prazeres é a remoção de toda dor. Onde quer que o prazer esteja presente, durante o tempo em que perdura, não há dor, nem sofrimento, nem ambos simultaneamente.",
+        "4. A dor não perdura continuamente na carne; a dor extrema dura o tempo mínimo, e aquela que apenas supera o prazer na carne não ocorre por muitos dias; as enfermidades prolongadas, por sua vez, possuem um prazer na carne que supera a dor.",
+        "5. Não é possível viver prazerosamente sem viver com prudência, honradez e justiça, nem viver com prudência, honradez e justiça sem viver prazerosamente; aquele a quem isto falta, não lhe é possível viver prazerosamente.",
+        "6. Com o objetivo de obter confiança entre os homens, era um bem, segundo a natureza, o poder e a realeza, a partir dos quais alguém pudesse, de algum modo, preparar isso para si.",
+        "7. Alguns desejaram tornar-se ilustres e notáveis, acreditando que assim obteriam segurança entre os homens, de modo que, se a vida de tais pessoas fosse segura, teriam alcançado o bem natural; mas, se não fosse segura, não possuem aquilo pelo qual, desde o início, aspiraram segundo a inclinação da natureza.",
+        "8. Nenhum prazer é um mal em si mesmo; mas os agentes de certos prazeres trazem consigo perturbações muitas vezes maiores do que os próprios prazeres.",
+        "9. Se todo prazer fosse condensado no mesmo lugar e tempo, e estivesse presente em todo o conjunto ou nas partes principais da natureza, os prazeres nunca difeririam uns dos outros.",
+        "10. Se os agentes dos prazeres dos libertinos dissolvessem os medos da mente — aqueles relativos aos fenômenos celestes, à morte e às dores — e, além disso, ensinassem o limite dos desejos (e das dores), nunca teríamos motivo para censurá-los, pois estariam plenamente satisfeitos com prazeres de toda parte e não teriam em lugar algum nem dor nem sofrimento, o que é o mal."
+      ]
+    },
+    {
+      "id": "maximas-11-20",
+      "title": "Máximas XI–XX — Ciência da Natureza e Limites",
+      "subtitle": "",
+      "paragraphs": [
+        "11. Se as suspeitas sobre os fenômenos celestes e sobre a morte — de que ela pudesse significar algo para nós — não nos perturbassem, e se não fosse também o desconhecimento dos limites das dores e dos desejos, não teríamos necessidade da ciência da natureza.",
+        "12. Não era possível dissolver o temor sobre as coisas mais importantes sem compreender a natureza do universo, mas apenas suspeitando de algo conforme os mitos; de modo que não era possível desfrutar de prazeres puros sem a ciência da natureza.",
+        "13. De nada serviria preparar a segurança contra os homens se as coisas acima de nós, as que estão sob a terra e, simplesmente, as que estão no infinito, permanecessem como suspeitas.",
+        "14. Uma vez que a segurança advinda dos homens se torna, até certo ponto, possível pela força de resistência e pela abundância de recursos, a segurança mais pura é aquela que nasce da tranquilidade e do afastamento da multidão.",
+        "15. A riqueza da natureza é limitada e fácil de obter, enquanto a das vãs opiniões se estende ao infinito.",
+        "16. Pouco a sorte interfere no sábio; as coisas maiores e mais importantes foram, são e serão governadas pelo raciocínio ao longo de todo o tempo de sua vida.",
+        "17. O justo é o mais imperturbável, enquanto o injusto está repleto da maior perturbação.",
+        "18. O prazer na carne não aumenta, uma vez que a dor da carência seja removida, mas apenas se diversifica. O limite do prazer para a mente foi gerado pelo cálculo racional sobre esses mesmos prazeres e sobre os que lhes são congêneres, os quais preparavam os maiores temores para a mente.",
+        "19. O tempo infinito contém a mesma quantidade de prazer que o tempo finito, se alguém medir seus limites com o raciocínio.",
+        "20. A carne recebeu os limites do prazer como infinitos e o tempo infinito os proporcionou; mas a mente, ao compreender o fim e o limite da carne e ao dissipar os temores sobre a eternidade, preparou a vida plena e não necessitou mais do tempo infinito; contudo, ela não fugiu do prazer, nem mesmo quando as circunstâncias preparavam a saída da vida, ela terminou como se lhe faltasse algo da vida excelente."
+      ]
+    },
+    {
+      "id": "maximas-21-30",
+      "title": "Máximas XXI–XXX — Amizade e Classificação dos Desejos",
+      "subtitle": "",
+      "paragraphs": [
+        "21. Aquele que compreendeu os limites da vida sabe que é fácil obter o que remove a dor causada pela carência e torna a vida inteira completa; de modo que não há necessidade alguma de coisas que envolvam lutas e competições.",
+        "22. É necessário considerar o fim estabelecido e toda a evidência à qual reconduzimos nossas opiniões; caso contrário, tudo estará repleto de incerteza e perturbação.",
+        "23. Se combateres todas as percepções sensíveis, não terás sequer um critério para julgar aquelas que afirmas serem falsas, pois não terás a quem recorrer para realizar o julgamento.",
+        "24. Se rejeitares simplesmente qualquer percepção sensível e não distinguires entre o que é objeto de opinião, o que é esperado, o que está presente de imediato segundo a percepção, as afecções e toda a apreensão imaginativa do pensamento, confundirás também as demais percepções com a opinião vã, de modo que descartarás todo o critério. Se, por outro lado, confirmares como verdadeiras todas as noções opinativas, inclusive as que não possuem confirmação, não eliminarás o erro, de modo que terás mantido toda controvérsia sobre qualquer julgamento do que é correto ou incorreto.",
+        "25. Se não reconduzires cada uma de tuas ações ao fim da natureza em todas as ocasiões, mas, ao realizar uma fuga ou uma busca, te desviares para qualquer outra coisa, tuas ações não serão coerentes com teus princípios.",
+        "26. Das vontades, aquelas que não conduzem à dor caso não sejam satisfeitas não são necessárias, mas possuem um desejo facilmente dissipável quando parecem ser de difícil obtenção ou capazes de causar dano.",
+        "27. Dentre as coisas que a sabedoria provê para a felicidade da vida inteira, a maior de todas é a aquisição da amizade.",
+        "28. A mesma convicção nos faz ter confiança de que nenhum mal é eterno nem duradouro, e reconhece que a segurança, mesmo dentro dos limites da vida, é alcançada sobretudo pela amizade.",
+        "29. Das vontades, algumas são naturais e necessárias, outras são naturais e não necessárias, e outras não são nem naturais nem necessárias, mas surgem de uma opinião vã. (Epicuro considera naturais e necessárias aquelas que eliminam a dor, como a bebida para a sede; naturais, mas não necessárias, aquelas que apenas variam o prazer sem remover a dor, como alimentos luxuosos; e nem naturais nem necessárias, como coroas e a ereção de estátuas).",
+        "30. Naquelas vontades naturais que não conduzem à dor caso não sejam realizadas, quando o esforço é intenso, elas surgem de uma opinião vã, e não se dissipam não por causa de sua própria natureza, mas por causa da vaidade do homem."
+      ]
+    },
+    {
+      "id": "maximas-31-40",
+      "title": "Máximas XXXI–XL — Justiça Natural e Convívio Seguro",
+      "subtitle": "",
+      "paragraphs": [
+        "XXXI. A justiça natural é um símbolo do que é útil, para que os homens não causem dano uns aos outros nem sejam prejudicados.",
+        "XXXII. Para todos os animais que não puderam firmar pactos mútuos para não causar nem sofrer dano, não existe justiça nem injustiça; da mesma forma, isso se aplica aos povos que não puderam ou não quiseram firmar pactos para não causar nem sofrer dano.",
+        "XXXIII. A justiça não era algo por si mesma, mas sim, nas associações mútuas em quaisquer lugares, um pacto firmado para não causar nem sofrer dano.",
+        "XXXIV. A injustiça não é um mal em si mesma, mas reside no medo decorrente da suspeita de não escapar daqueles que foram designados para punir tais atos.",
+        "XXXV. Não é possível para aquele que age secretamente contra o que foi pactuado entre os homens para não causar nem sofrer dano, acreditar que permanecerá oculto, mesmo que escape milhares de vezes no presente; pois, até o fim da vida, é incerto se ele continuará oculto.",
+        "XXXVI. De modo geral, a justiça é a mesma para todos, pois é algo útil na convivência mútua; mas, no que diz respeito às particularidades de cada região e de outras causas, não se segue que a justiça seja a mesma para todos.",
+        "XXXVII. Aquilo que é reconhecido como útil nas necessidades da convivência mútua, desde que seja tido como justo, deve ter o caráter de justiça, quer resulte no mesmo para todos, quer não; mas, se alguém estabelece uma lei e ela não resulta no que é útil para a convivência mútua, então isso já não possui a natureza da justiça. E mesmo que o que é útil segundo a justiça mude, mas durante certo tempo se harmonize com a noção prévia, não deixa de ser justo durante aquele tempo para aqueles que não se confundem com palavras vazias, mas olham para os fatos.",
+        "XXXVIII. Onde, sem que as circunstâncias tenham mudado, os atos considerados justos revelaram-se, na prática, não condizentes com a noção prévia, ali eles não eram justos; mas onde, tendo as circunstâncias mudado, os mesmos atos justos estabelecidos deixaram de ser úteis, ali eles eram justos enquanto eram úteis para a convivência mútua dos cidadãos, mas depois deixaram de ser justos quando deixaram de ser úteis.",
+        "XXXIX. Aquele que melhor organizou a sua vida para não ter receio das coisas externas, esse tornou as coisas possíveis da mesma natureza que a sua, e as que não eram possíveis, pelo menos não as tornou de natureza alheia; e, naquilo em que nem mesmo isso era possível, ele se manteve isolado e afastou tudo o que não era vantajoso fazer para esse fim.",
+        "XL. Aqueles que tiveram o poder de garantir a maior segurança possível a partir de seus semelhantes, esses viveram uns com os outros da maneira mais agradável, possuindo a mais firme garantia, e, ao desfrutarem da mais plena intimidade, não lamentaram como digna de compaixão a morte prematura daquele que partiu."
+      ]
+    }
+  ]
+}

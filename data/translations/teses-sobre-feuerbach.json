@@ -1,0 +1,50 @@
+{
+  "slug": "teses-sobre-feuerbach",
+  "titlePt": "Teses sobre Feuerbach",
+  "language": "pt-BR",
+  "method": "IA Generativa (Google Gemini)",
+  "model": "gemini-3.1-flash-lite-preview",
+  "sourceTranslator": "Zeno.org (Original em Alemão)",
+  "sourceUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/Thesen+%C3%BCber+Feuerbach/Thesen+%C3%BCber+Feuerbach",
+  "updatedAt": "2026-12-31",
+  "sectionCount": 3,
+  "paragraphCount": 15,
+  "sections": [
+    {
+      "id": "teses-1-4",
+      "title": "Teses I–IV — Práxis e Crítica ao Materialismo Contemplativo",
+      "subtitle": "",
+      "paragraphs": [
+        "1. A principal falha de todo materialismo até hoje — inclusive o de Feuerbach — é que o objeto, a realidade, a sensibilidade, só são apreendidos sob a forma do objeto ou da contemplação; não, porém, como atividade sensível humana, como práxis, não de modo subjetivo. Daí decorre que o lado ativo, em oposição ao materialismo, foi desenvolvido pelo idealismo — mas apenas de forma abstrata, já que o idealismo, naturalmente, não conhece a atividade sensível real como tal. Feuerbach quer objetos sensíveis, realmente distintos dos objetos do pensamento; mas ele não concebe a própria atividade humana como atividade objetiva. Por isso, em 'A Essência do Cristianismo', ele considera apenas o comportamento teórico como o genuinamente humano, enquanto a práxis é concebida e fixada apenas em sua forma de manifestação sórdida e judaica. Ele não compreende, portanto, o significado da atividade 'revolucionária', da atividade 'prático-crítica'.",
+        "2. A questão de saber se ao pensamento humano cabe a verdade objetiva não é uma questão de teoria, mas uma questão prática. É na práxis que o homem deve provar a verdade, isto é, a realidade e o poder, o caráter terreno do seu pensamento. A disputa sobre a realidade ou não-realidade de um pensamento que se isola da práxis é uma questão puramente escolástica.",
+        "3. A doutrina materialista de que os homens são produtos das circunstâncias e da educação, e de que, portanto, homens transformados são produtos de outras circunstâncias e de uma educação alterada, esquece que as circunstâncias são transformadas justamente pelos homens e que o educador deve ser ele mesmo educado. Ela chega, portanto, necessariamente, a dividir a sociedade em duas partes, das quais uma é superior à sociedade. (Por exemplo, em Robert Owen.)",
+        "4. A coincidência entre a mudança das circunstâncias e a atividade humana só pode ser concebida e compreendida racionalmente como práxis revolucionária.",
+        "5. Feuerbach parte do fato da autoalienação religiosa, da duplicação do mundo em um mundo religioso, imaginado, e um mundo real. Seu trabalho consiste em dissolver o mundo religioso em sua base terrena. Ele não percebe que, após a conclusão desse trabalho, o principal ainda resta a ser feito. O fato, a saber, de que a base terrena se destaca de si mesma e se fixa, como um reino independente, nas nuvens, só pode ser explicado pela própria autodivisão e pela autocontradição dessa base terrena. Esta, portanto, deve primeiro ser compreendida em sua contradição e, em seguida, praticamente revolucionada pela eliminação da contradição. Assim, por exemplo, depois que a família terrena é descoberta como o segredo da família sagrada, a primeira deve ser, agora, teoricamente criticada e praticamente transformada."
+      ]
+    },
+    {
+      "id": "teses-5-8",
+      "title": "Teses V–VIII — Essência Humana e Relações Sociais",
+      "subtitle": "",
+      "paragraphs": [
+        "Feuerbach, não satisfeito com o pensamento abstrato, apela à percepção sensível; mas ele não concebe a sensibilidade como atividade humana sensível e prática.",
+        "Feuerbach dissolve a essência religiosa na essência humana. Mas a essência humana não é uma abstração inerente ao indivíduo singular. Em sua realidade, ela é o conjunto das relações sociais.",
+        "Feuerbach, que não se ocupa da crítica dessa essência real, é, portanto, forçado a:",
+        "1. abstrair do curso histórico, fixar o espírito religioso por si mesmo e pressupor um indivíduo humano abstrato e isolado;",
+        "2. por isso, a essência humana só pode ser concebida por ele como «gênero», como uma generalidade interna, muda, que liga naturalmente os muitos indivíduos."
+      ]
+    },
+    {
+      "id": "teses-9-11",
+      "title": "Teses IX–XI — Transformar o Mundo",
+      "subtitle": "",
+      "paragraphs": [
+        "Feuerbach não percebe, portanto, que o »ânimo religioso« é, ele próprio, um produto social e que o indivíduo abstrato que ele analisa pertence, na realidade, a uma determinada forma de sociedade.",
+        "A vida social é essencialmente prática. Todos os mistérios que levam a teoria ao misticismo encontram sua solução racional na práxis humana e na compreensão dessa práxis.",
+        "O ponto mais elevado a que chega o materialismo contemplativo, isto é, o materialismo que não concebe a sensibilidade como atividade prática, é a contemplação dos indivíduos singulares na »sociedade civil«.",
+        "O ponto de vista do antigo materialismo é a sociedade »civil«; o ponto de vista do novo é a sociedade humana, ou a humanidade socializada.",
+        "Os filósofos apenas interpretaram o mundo de maneiras diferentes; a questão, porém, é transformá-lo."
+      ]
+    }
+  ]
+}

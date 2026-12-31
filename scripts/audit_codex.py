@@ -238,7 +238,11 @@ def main() -> int:
                 elif len(orig) > 200 and len(pt) < 0.35 * len(orig):
                     q_issues.append(f"Tradução TRUNCATED: {slug}/{s['id']}[{i}] ({len(orig)}→{len(pt)}c)")
                     tr_defects += 1
-                elif len(orig) > 250 and orig.strip()[:60] == pt.strip()[:60]:
+                elif (
+                    len(orig) > 250
+                    and orig.strip()[:60] == pt.strip()[:60]
+                    and len(re.sub(r"[\d\s£sd.,/¼½¾\-–—*]|Total|Average", "", orig)) >= 12
+                ):
                     q_issues.append(f"Tradução ECHO: {slug}/{s['id']}[{i}] ({len(orig)}c)")
                     tr_defects += 1
                 elif w.get("philosopher") == "platao":
