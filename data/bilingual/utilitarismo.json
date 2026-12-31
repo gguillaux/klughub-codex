@@ -38,6 +38,21 @@
           "note": "Essa sentença sintetiza o [[utilitarismo-qualitativo|utilitarismo qualitativo]]: faculdades intelectuais, éticas e estéticas conferem valor superior ao prazer."
         }
       ]
+    },
+    {
+      "id": "sancao-moral",
+      "title": "Qual É a Sanção do Padrão Moral?",
+      "stephanus": "Cap. III",
+      "summary": "O problema da fonte de obrigação e dos motivos para obedecer à regra utilitarista.",
+      "pairs": [
+        {
+          "stephanus": "Cap. III",
+          "speaker": "John Stuart Mill",
+          "original": "The question is often asked, and properly so, in regard to any supposed moral standard--What is its sanction? what are the motives to obey it? or more specifically, what is the source of its obligation? whence does it derive its binding force?",
+          "pt": "Pergunta-se frequentemente, e com razão, a respeito de qualquer suposto padrão moral: qual é a sua sanção? Quais são os motivos para obedecer a ele? Ou, mais especificamente, qual é a fonte de sua obrigação? De onde deriva sua força vinculante?",
+          "note": "Mill distingue sanções externas (opinião, lei) e a sanção interna da consciência no [[utilitarismo-qualitativo|utilitarismo qualitativo]]."
+        }
+      ]
     }
   ]
 }

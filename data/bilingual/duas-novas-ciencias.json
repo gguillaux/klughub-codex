@@ -38,6 +38,21 @@
           "note": "A Jornada III estabelece matematicamente a lei dos espaços proporcionais ao quadrado dos tempos — pedra angular da mecânica moderna."
         }
       ]
+    },
+    {
+      "id": "trajetoria-parabolica",
+      "title": "A Trajetória Semiparabólica dos Projéteis",
+      "stephanus": "4ª Jornada",
+      "summary": "A composição geométrica entre movimento horizontal uniforme e queda acelerada.",
+      "pairs": [
+        {
+          "stephanus": "4ª Jornada",
+          "speaker": "Galileu Galilei",
+          "original": "Proiectum, dum fertur motu composito ex horizontali. aequabili e ex naturaliter accelerato deorsum, lineam semiparabolicam describit in sua latione.",
+          "pt": "O projétil, enquanto é levado por um movimento composto de um horizontal uniforme e de um naturalmente acelerado para baixo, descreve em seu trajeto uma linha semiparabólica.",
+          "note": "A matematização dos movimentos confirma o ideal galileano do [[livro-da-natureza|livro da natureza]] escrito em linguagem geométrica."
+        }
+      ]
     }
   ]
 }

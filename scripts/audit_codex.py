@@ -238,6 +238,9 @@ def main() -> int:
                 elif len(orig) > 200 and len(pt) < 0.35 * len(orig):
                     q_issues.append(f"Tradução TRUNCATED: {slug}/{s['id']}[{i}] ({len(orig)}→{len(pt)}c)")
                     tr_defects += 1
+                elif re.search(r"(\*\*|___|^\s*##\s)", pt):
+                    q_issues.append(f"Tradução MARKDOWN: {slug}/{s['id']}[{i}]")
+                    tr_defects += 1
                 elif (
                     len(orig) > 250
                     and orig.strip()[:60] == pt.strip()[:60]

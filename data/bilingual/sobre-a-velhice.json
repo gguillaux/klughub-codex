@@ -38,6 +38,21 @@
           "note": "A serenidade ciceroniana dialoga diretamente com a ética do tempo em Sêneca."
         }
       ]
+    },
+    {
+      "id": "prazeres-agricultura",
+      "title": "Os Prazeres da Agricultura na Velhice",
+      "stephanus": "§51",
+      "summary": "O cultivo da terra como imagem serena de vida conforme à natureza e à sabedoria.",
+      "pairs": [
+        {
+          "stephanus": "§51",
+          "speaker": "Cícero",
+          "original": "venio nunc ad voluptates agricolarum, quibus ego incredibiliter delector, quae nec ulla impediuntur senectute et mihi ad sapientis vitam proxime videntur accedere.",
+          "pt": "Passo agora aos prazeres dos agricultores, pelos quais me deleito incrivelmente, que por nenhuma velhice são impedidos e me parecem aproximar-se muitíssimo da vida do sábio.",
+          "note": "A harmonia com a terra coroa o ideal ciceroniano de [[humanitas|humanitas]] e serenidade no amadurecimento."
+        }
+      ]
     }
   ]
 }

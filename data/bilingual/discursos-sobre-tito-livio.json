@@ -38,6 +38,21 @@
           "note": "Sem reformas cívicas periódicas que reativem as virtudes originais, toda instituição humana degenera pela comodidade e pela corrupção."
         }
       ]
+    },
+    {
+      "id": "elogio-dos-antigos",
+      "title": "Por Que Sempre Elogiamos o Passado",
+      "stephanus": "Livro II, Pref.",
+      "summary": "A crítica realista de Maquiavel à idealização acrítica dos tempos antigos.",
+      "pairs": [
+        {
+          "stephanus": "Livro II, Pref.",
+          "speaker": "Nicolau Maquiavel",
+          "original": "Laudano sempre gli uomini, ma non sempre ragionevolmente, gli antichi tempi, e gli presenti accusano:",
+          "pt": "Os homens louvam sempre — mas nem sempre com razão — os tempos antigos, e acusam os tempos presentes:",
+          "note": "A análise lúcida das mudanças históricas sustenta o [[republicanismo-maquiavel|republicanismo maquiaveliano]]."
+        }
+      ]
     }
   ]
 }

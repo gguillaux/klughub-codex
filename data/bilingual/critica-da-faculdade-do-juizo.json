@@ -38,6 +38,21 @@
           "note": "Enquanto o belo encanta pela forma limitada, o sublime evoca inicialmente espanto diante do ilimitado da natureza para despertar a consciência de nossa grandeza racional."
         }
       ]
+    },
+    {
+      "id": "dialetica-do-gosto",
+      "title": "Antinomia e Pretensão Universal do Juízo",
+      "stephanus": "Dialética, §55",
+      "summary": "Por que o juízo estético exige universalidade a priori mesmo sem conceito determinado.",
+      "pairs": [
+        {
+          "stephanus": "Dialética, §55",
+          "speaker": "Immanuel Kant",
+          "original": "Eine Urteilskraft, die dialektisch sein soll, muß zuvörderst vernünftelnd sein; d.i. die Urteile derselben müssen auf Allgemeinheit, und zwar a priori, Anspruch machen",
+          "pt": "Uma faculdade de julgar que deva ser dialética precisa ser, antes de tudo, racionalizante; isto é, seus juízos precisam reivindicar universalidade, e precisamente a priori",
+          "note": "A tensão entre subjetividade do sentimento e pretensão universal marca o [[juizo-estetico-sublime|juízo estético e sublime]]."
+        }
+      ]
     }
   ]
 }

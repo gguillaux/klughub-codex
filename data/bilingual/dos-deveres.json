@@ -38,6 +38,21 @@
           "note": "Para Cícero, o conflito entre [[honestum-e-utile|honestum e utile]] é sempre apenas aparente: nada desonesto pode ser realmente útil."
         }
       ]
+    },
+    {
+      "id": "cipiao-ociosidade",
+      "title": "Nunca Menos Ocioso do Que no Ócio",
+      "stephanus": "III, §1",
+      "summary": "O exemplo de Cipião Africano como ideal romano de contemplação ativa.",
+      "pairs": [
+        {
+          "stephanus": "III, §1",
+          "speaker": "Cícero",
+          "original": "numquam se minus otiosum esse, quam cum otiosus, nec minus solum, quam cum solus esset.",
+          "pt": "nunca se sentia menos ocioso do que quando estava em ócio, nem menos sozinho do que quando estava só.",
+          "note": "O equilíbrio entre vida contemplativa e serviço cívico define a [[humanitas|humanitas]] romana e a síntese entre [[honestum-e-utile|honestum e utile]]."
+        }
+      ]
     }
   ]
 }
