@@ -1,0 +1,58 @@
+{
+  "slug": "principios-da-filosofia-do-direito",
+  "titlePt": "Princípios da Filosofia do Direito",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Hegel,+Georg+Wilhelm+Friedrich/Grundlinien+der+Philosophie+des+Rechts",
+  "originalSourceLabel": "Alemão (Zeno.org)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "racional-e-efetivo",
+      "title": "O Racional e o Efetivo",
+      "stephanus": "Prefácio",
+      "summary": "A célebre tese sobre a inteligibilidade histórica das instituições reais.",
+      "pairs": [
+        {
+          "stephanus": "Prefácio",
+          "speaker": "G. W. F. Hegel",
+          "original": "Was vernünftig ist, das ist wirklich; und was wirklich ist, das ist vernünftig.",
+          "pt": "Aquilo que é racional é efetivo; e aquilo que é efetivo é racional.",
+          "note": "Para Hegel, 'efetivo' (wirklich) não significa qualquer fato passageiro, mas o real que realiza a racionalidade e a [[eticidade-sittlichkeit|eticidade]]."
+        }
+      ]
+    },
+    {
+      "id": "coruja-de-minerva-trecho",
+      "title": "A Coruja de Minerva",
+      "stephanus": "Prefácio",
+      "summary": "Por que a filosofia chega sempre ao crepúsculo de uma época histórica.",
+      "pairs": [
+        {
+          "stephanus": "Prefácio",
+          "speaker": "G. W. F. Hegel",
+          "original": "Wenn die Philosophie ihr Grau in Grau malt, dann ist eine Gestalt des Lebens alt geworden, und mit Grau in Grau läßt sie sich nicht verjüngen, sondern nur erkennen; die Eule der Minerva beginnt erst mit der einbrechenden Dämmerung ihren Flug.",
+          "pt": "Quando a filosofia pinta seu cinza sobre cinza, uma forma de vida envelheceu, e com cinza sobre cinza ela não se deixa rejuvenescer, mas apenas conhecer; a coruja de Minerva só inicia o seu voo com o cair do crepúsculo.",
+          "note": "A imagem da [[coruja-de-minerva|coruja de Minerva]] mostra que compreender o próprio tempo difere de prescrever utopias abstratas."
+        }
+      ]
+    },
+    {
+      "id": "eticidade-ideia-liberdade",
+      "title": "A Eticidade como Liberdade Viva",
+      "stephanus": "§142",
+      "summary": "A definição de Sittlichkeit na abertura da Parte III.",
+      "pairs": [
+        {
+          "stephanus": "§142",
+          "speaker": "G. W. F. Hegel",
+          "original": "Die Sittlichkeit ist die Idee der Freiheit, als das lebendige Gute, das in dem Selbstbewußtsein sein Wissen, Wollen und durch dessen Handeln seine Wirklichkeit, so wie dieses an dem sittlichen Sein seine an und für sich seiende Grundlage und bewegenden Zweck hat, – der zur vorhandenen Welt und zur Natur des Selbstbewußtseins gewordene Begriff der Freiheit.",
+          "pt": "A eticidade é a ideia da liberdade como o bem vivo que tem na autoconsciência o seu saber, o seu querer e, por meio do agir desta, a sua efetividade, assim como a autoconsciência tem no ser ético o seu fundamento em si e para si e o seu fim movente — o conceito de liberdade tornado mundo existente e natureza da autoconsciência.",
+          "note": "A [[eticidade-sittlichkeit|eticidade]] articula família, [[sociedade-civil-hegel|sociedade civil]] e Estado em um único organismo institucional."
+        }
+      ]
+    }
+  ]
+}

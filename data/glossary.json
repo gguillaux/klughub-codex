@@ -2905,6 +2905,60 @@
       "works": [
         "ideias-fenomenologia"
       ]
+    },
+    {
+      "id": "eticidade-sittlichkeit",
+      "term": "Eticidade",
+      "greek": "Sittlichkeit",
+      "translit": "vida ética concreta",
+      "tradition": "G. W. F. Hegel",
+      "category": "Política",
+      "short": "Esfera institucional concreta (Família, Sociedade Civil e Estado) em que a liberdade subjetiva e as leis coletivas se realizam juntas.",
+      "definition": "Nos Princípios da Filosofia do Direito, Hegel distingue a Moralität abstrata e individual da Sittlichkeit: costumes, instituições e leis vivas que tornam a liberdade real e compartilhada.",
+      "works": [
+        "principios-da-filosofia-do-direito",
+        "fenomenologia-do-espirito"
+      ]
+    },
+    {
+      "id": "sociedade-civil-hegel",
+      "term": "Sociedade Civil",
+      "greek": "bürgerliche Gesellschaft",
+      "translit": "sistema das necessidades",
+      "tradition": "G. W. F. Hegel",
+      "category": "Política",
+      "short": "Esfera intermediária entre a família e o Estado marcada pelo trabalho, mercado, administração da justiça e corporações.",
+      "definition": "Em diálogo direto com Adam Smith, Hegel mostra que na sociedade civil cada indivíduo busca seu próprio interesse, mas depende de uma rede universal de trocas e proteção jurídica.",
+      "works": [
+        "principios-da-filosofia-do-direito"
+      ]
+    },
+    {
+      "id": "astucia-da-razao",
+      "term": "Astúcia da Razão",
+      "greek": "List der Vernunft",
+      "translit": "astúcia da razão",
+      "tradition": "G. W. F. Hegel",
+      "category": "História",
+      "short": "Mecanismo histórico pelo qual paixões e interesses particulares acabam realizando fins universais mais amplos que os agentes pretendiam.",
+      "definition": "Nas Lições sobre a Filosofia da História, Hegel sustenta que a razão deixa as paixões agirem em seu lugar, transformando conflitos particulares em instituições mais livres.",
+      "works": [
+        "licoes-filosofia-da-historia"
+      ]
+    },
+    {
+      "id": "coruja-de-minerva",
+      "term": "Coruja de Minerva",
+      "greek": "Eule der Minerva",
+      "translit": "coruja de Minerva",
+      "tradition": "G. W. F. Hegel",
+      "category": "Metafísica",
+      "short": "Metáfora hegeliana de que a filosofia só compreende plenamente uma época histórica depois que ela já atingiu maturidade.",
+      "definition": "No Prefácio dos Princípios da Filosofia do Direito, Hegel escreve que a coruja de Minerva só inicia seu voo ao cair do crepúsculo: pensar é apreender o próprio tempo em conceitos.",
+      "works": [
+        "principios-da-filosofia-do-direito",
+        "licoes-filosofia-da-historia"
+      ]
     }
   ]
 }

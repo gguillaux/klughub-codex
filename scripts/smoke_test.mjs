@@ -429,14 +429,14 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 12`, "12 trilhas");
     assert(true, "Rota #/trilhas renderiza as 12 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 49 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 50 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 49`, "49 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 50`, "50 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 49 && diagStats.svgs === 49, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 50 && diagStats.svgs === 50, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
     // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
     await cdp.eval(`location.hash = '#/filosofo/platao'`);
@@ -579,6 +579,14 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/fenomenologia-do-espirito/leitura'`);
     await waitFor(cdp, `document.querySelectorAll('#work-tab-panel .pair-row').length > 0 && document.querySelector('.bilingual-banner').innerText.includes('Alemão + PT-BR')`, "Hegel Bilíngue");
     assert(true, "Hegel (Fenomenologia do Espírito) bilíngue exibe Alemão + PT-BR", failures);
+
+    await cdp.eval(`location.hash = '#/obra/principios-da-filosofia-do-direito'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="hegel-right-history"] svg')`, "Hegel Filosofia do Direito");
+    assert(true, "Hegel (Princípios da Filosofia do Direito) renderiza artigo .prose e diagrama SVG hegel-right-history", failures);
+
+    await cdp.eval(`location.hash = '#/obra/licoes-filosofia-da-historia'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="hegel-right-history"] svg')`, "Hegel Filosofia da História");
+    assert(true, "Hegel (Lições sobre a Filosofia da História) renderiza artigo .prose e diagrama SVG hegel-right-history", failures);
 
     // 8b. Regressão dos 6 diálogos de Platão (ex.: Parmênides Estudo + Quiz + Print + Diagrama + Leitura Bilíngue)
     await cdp.eval(`location.hash = '#/obra/parmenides'`);

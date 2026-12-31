@@ -1,0 +1,58 @@
+{
+  "slug": "licoes-filosofia-da-historia",
+  "titlePt": "Lições sobre a Filosofia da História",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://projekt-gutenberg.org/authors/georg-wilhelm-friedrich-hegel/books/vorlesungen-ueber-die-philosophie-der-geschichte",
+  "originalSourceLabel": "Alemão (Projekt Gutenberg-DE)",
+  "originalLicense": "Domínio Público · Projekt Gutenberg-DE",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "progresso-liberdade",
+      "title": "O Progresso na Consciência da Liberdade",
+      "stephanus": "Introdução",
+      "summary": "A tese fundamental das Lições sobre o sentido da história universal.",
+      "pairs": [
+        {
+          "stephanus": "Introdução",
+          "speaker": "G. W. F. Hegel",
+          "original": "Die Weltgeschichte ist der Fortschritt im Bewußtsein der Freiheit, – ein Fortschritt, den wir in seiner Notwendigkeit zu erkennen haben.",
+          "pt": "A história universal é o progresso na consciência da liberdade — um progresso que temos de reconhecer em sua necessidade.",
+          "note": "Essa progressão articula os quatro grandes mundos (Oriental, Grego, Romano e Germânico) até a [[eticidade-sittlichkeit|eticidade]] moderna."
+        }
+      ]
+    },
+    {
+      "id": "nada-grande-sem-paixao",
+      "title": "Nada de Grande sem Paixão",
+      "stephanus": "Introdução",
+      "summary": "O papel indispensável das paixões e interesses humanos na história.",
+      "pairs": [
+        {
+          "stephanus": "Introdução",
+          "speaker": "G. W. F. Hegel",
+          "original": "So sagen wir also, daß überhaupt nichts ohne das Interesse derer, welche durch ihre Tätigkeit mitwirkten, zustande gekommen ist, und indem wir ein Interesse eine Leidenschaft nennen, insofern die ganze Individualität mit Hintenansetzung aller andern Interessen und Zwecke, die man auch hat und haben kann, mit allen ihr inwohnenden Adern von Wollen sich in einen Gegenstand legt, in diesen Zweck alle ihre Bedürfnisse und Kräfte konzentriert, so müssen wir überhaupt sagen, daß nichts Großes in der Welt ohne Leidenschaft vollbracht worden ist.",
+          "pt": "Dizemos, pois, que absolutamente nada se realizou sem o interesse daqueles que cooperaram por meio de sua atividade; e como chamamos paixão a um interesse na medida em que toda a individualidade, deixando de lado todos os outros interesses e fins que também pode ter, entrega-se com todas as fibras de seu querer a um objeto e concentra nesse fim todas as suas necessidades e forças, devemos dizer, em suma, que nada de grande no mundo foi realizado sem paixão.",
+          "note": "A energia da paixão é o combustível histórico mobilizado pela [[astucia-da-razao|astúcia da razão]]."
+        }
+      ]
+    },
+    {
+      "id": "astucia-da-razao-trecho",
+      "title": "A Astúcia da Razão (List der Vernunft)",
+      "stephanus": "Introdução",
+      "summary": "Como a razão histórica opera através dos conflitos particulares.",
+      "pairs": [
+        {
+          "stephanus": "Introdução",
+          "speaker": "G. W. F. Hegel",
+          "original": "Das ist die List der Vernunft zu nennen, daß sie die Leidenschaften für sich wirken läßt, wobei das, durch was sie sich in Existenz setzt, einbüßt und Schaden leidet.",
+          "pt": "A isso se pode chamar a astúcia da razão: que ela deixe as paixões agirem em seu proveito, enquanto aquilo por meio de que ela se põe em existência perde e sofre dano.",
+          "note": "A [[astucia-da-razao|astúcia da razão]] explica por que o resultado institucional da história frequentemente ultrapassa a intenção de seus protagonistas."
+        }
+      ]
+    }
+  ]
+}

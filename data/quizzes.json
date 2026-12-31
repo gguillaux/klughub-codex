@@ -3405,6 +3405,76 @@
         "correctIndex": 1,
         "explanation": "No par [[noese-e-noema|noese e noema]], noese é o ato e noema é o sentido correlato."
       }
+    ],
+    "principios-da-filosofia-do-direito": [
+      {
+        "question": "Quais são as três esferas que compõem a Eticidade (Sittlichkeit) nos Princípios da Filosofia do Direito?",
+        "options": [
+          "Certeza sensível, percepção e entendimento.",
+          "Família, Sociedade Civil e Estado.",
+          "Arte, religião e ciência natural.",
+          "Monarquia, aristocracia e democracia."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[eticidade-sittlichkeit|eticidade]] reconcilia afeto familiar, [[sociedade-civil-hegel|sociedade civil]] e leis do Estado."
+      },
+      {
+        "question": "O que significa a célebre imagem da 'coruja de Minerva' no Prefácio da obra?",
+        "options": [
+          "Que a filosofia deve prever exatamente o futuro econômico.",
+          "Que a filosofia só alça voo ao crepúsculo, compreendendo uma época quando ela já amadureceu.",
+          "Que o conhecimento humano é impossível.",
+          "Que a política deve ser substituída pela poesia."
+        ],
+        "correctIndex": 1,
+        "explanation": "A metáfora da [[coruja-de-minerva|coruja de Minerva]] recusa utopias desconectadas da história real."
+      },
+      {
+        "question": "Por que Hegel considera a Sociedade Civil (bürgerliche Gesellschaft) insuficiente sem o Estado?",
+        "options": [
+          "Porque não existe comércio na sociedade civil.",
+          "Porque o jogo puro de interesses privados gera desigualdades e conflitos que exigem mediação jurídica e ética universal.",
+          "Porque a sociedade civil proíbe a propriedade privada.",
+          "Porque apenas a família deve governar as leis penais."
+        ],
+        "correctIndex": 1,
+        "explanation": "Na [[sociedade-civil-hegel|sociedade civil]], a liberdade individual depende de instituições universais garantidas pelo Estado."
+      }
+    ],
+    "licoes-filosofia-da-historia": [
+      {
+        "question": "Como Hegel define a história universal nas Lições sobre a Filosofia da História?",
+        "options": [
+          "Como uma repetição circular eterna sem sentido.",
+          "Como o progresso na consciência da liberdade.",
+          "Como um mero catálogo cronológico de batalhas militares.",
+          "Como decadência inevitável desde a pré-história."
+        ],
+        "correctIndex": 1,
+        "explanation": "Do mundo oriental ao moderno, Hegel acompanha a passagem de 'um é livre' a 'todos são livres'."
+      },
+      {
+        "question": "O que Hegel entende por 'astúcia da razão' (List der Vernunft)?",
+        "options": [
+          "A manipulação eleitoral praticada por políticos antigos.",
+          "O processo pelo qual paixões e interesses particulares acabam realizando transformações racionais mais amplas.",
+          "O abandono completo da razão em favor do acaso.",
+          "A censura de livros filosóficos pelo Estado."
+        ],
+        "correctIndex": 1,
+        "explanation": "Pela [[astucia-da-razao|astúcia da razão]], a história avança usando a própria energia das paixões humanas."
+      },
+      {
+        "question": "Qual é a sequência dos quatro grandes mundos históricos analisados nas Lições?",
+        "options": [
+          "Americano, Africano, Europeu e Asiático.",
+          "Oriental, Grego, Romano e Germânico.",
+          "Pré-histórico, Feudal, Industrial e Digital.",
+          "Babilônico, Celta, Viking e Otomano."
+        ],
+        "correctIndex": 1,
+        "explanation": "Os 51 capítulos do livro percorrem essas quatro grandes etapas após a Introdução."
+      }
     ]
   }
 }

@@ -254,6 +254,8 @@ def translate_batch(
         if source_lang == "fr"
         else "italiano (texto original em domínio público)"
         if source_lang == "it"
+        else "dinamarquês (texto original em domínio público)"
+        if source_lang == "da"
         else "inglês (texto original em domínio público)"
     )
 

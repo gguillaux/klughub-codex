@@ -1,5 +1,5 @@
-// Registro unificado das 49 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
-// (36 filósofos · 97 obras · Platão a Max Weber, incluindo Marx, Kierkegaard & Husserl)
+// Registro unificado das 50 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
+// (36 filósofos · 99 obras · Platão a Max Weber, incluindo Hegel Direito & História)
 
 export const DIAGRAM_LOADERS = {
   trial: () => import("./trial.js").then((m) => m.mountTrialDiagram),
@@ -35,6 +35,7 @@ export const DIAGRAM_LOADERS = {
   "kant-critique": () => import("./kant-critique.js").then((m) => m.mountKantCritiqueDiagram),
   "kant-ethics-peace": () => import("./kant-ethics-peace.js").then((m) => m.mountKantEthicsPeaceDiagram),
   "hegel-phenomenology": () => import("./hegel-phenomenology.js").then((m) => m.mountHegelPhenomenologyDiagram),
+  "hegel-right-history": () => import("./hegel-right-history.js").then((m) => m.mountHegelRightHistoryDiagram),
   "stoic-dichotomy": () => import("./stoic-dichotomy.js").then((m) => m.mountStoicDichotomyDiagram),
   "seneca-time": () => import("./seneca-time.js").then((m) => m.mountSenecaTimeDiagram),
   "medieval-synthesis": () => import("./medieval-synthesis.js").then((m) => m.mountMedievalSynthesisDiagram),
@@ -285,6 +286,13 @@ export const DIAGRAM_CATALOG = [
     workSlug: "fenomenologia-do-espirito",
     workTitle: "Hegel · Fenomenologia do Espírito",
     description: "Espiral interativa das 6 grandes figuras da Fenomenologia (Aufhebung) e passo a passo da dialética do Senhor e do Escravo.",
+  },
+  {
+    id: "hegel-right-history",
+    title: "Eticidade (Sittlichkeit) & Progresso da Liberdade",
+    workSlug: "principios-da-filosofia-do-direito",
+    workTitle: "Hegel · Filosofia do Direito & Filosofia da História",
+    description: "As três esferas da eticidade (Família, Sociedade Civil, Estado) e o arco histórico da liberdade com a Astúcia da Razão.",
   },
   {
     id: "stoic-dichotomy",

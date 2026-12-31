@@ -483,8 +483,8 @@
       "languageLabel": "Alemão",
       "languageCode": "de",
       "summary": "Ápice do idealismo alemão. Na Fenomenologia do Espírito descreveu a jornada histórica e dialética da consciência humana da Certeza Sensível ao Saber Absoluto.",
-      "homeSummary": "Fenomenologia do Espírito, dialética do Senhor e do Escravo e Aufhebung em alemão original.",
-      "worksCount": 1,
+      "homeSummary": "Fenomenologia do Espírito, Princípios da Filosofia do Direito e Lições sobre a Filosofia da História em alemão original.",
+      "worksCount": 3,
       "contentPath": "./content/filosofos/hegel.md",
       "accent": "#6d3b47",
       "quote": "O verdadeiro é o todo. O todo, porém, é apenas a essência que se consuma mediante o seu desenvolvimento.",
@@ -7231,6 +7231,130 @@
       "originalTextUrl": "https://archive.org/details/ideenzueinerrein00unse",
       "originalTextLabel": "Edição 1913 (Archive.org)",
       "channelSearchQuery": "Husserl Ideias Fenomenologia",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "principios-da-filosofia-do-direito",
+      "philosopher": "hegel",
+      "order": 2,
+      "title": "Princípios da Filosofia do Direito",
+      "greekTitle": "Grundlinien der Philosophie des Rechts",
+      "englishTitle": "Elements of the Philosophy of Right",
+      "period": "Espírito Objetivo",
+      "date": "1821",
+      "structureLabel": "Prefácio + 3 Partes · 5 Seções (DE)",
+      "readTimeMinutes": 95,
+      "difficulty": "Avançado",
+      "summary": "Síntese madura de direito abstrato, moralidade e eticidade (Família, Sociedade Civil e Estado), coroada pela coruja de Minerva.",
+      "themes": [
+        "Direito",
+        "Estado",
+        "Eticidade"
+      ],
+      "keyConcepts": [
+        "eticidade-sittlichkeit",
+        "sociedade-civil-hegel",
+        "coruja-de-minerva"
+      ],
+      "diagrams": [
+        "hegel-right-history"
+      ],
+      "contentPath": "./content/obras/principios-da-filosofia-do-direito.md",
+      "bilingualPath": "./data/bilingual/principios-da-filosofia-do-direito.json",
+      "sourcePath": "./data/sources/principios-da-filosofia-do-direito.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O Racional e o Efetivo",
+          "stephanus": "Prefácio",
+          "tab": "leitura",
+          "snippet": "O que é racional é efetivo; e o que é efetivo é racional.",
+          "sectionId": "racional-e-efetivo"
+        },
+        {
+          "title": "A Coruja de Minerva",
+          "stephanus": "Prefácio",
+          "tab": "leitura",
+          "snippet": "Quando a filosofia pinta seu cinza sobre cinza, uma forma de vida envelheceu, e com…",
+          "sectionId": "coruja-de-minerva-trecho"
+        },
+        {
+          "title": "A Eticidade como Liberdade Viva",
+          "stephanus": "§142",
+          "tab": "leitura",
+          "snippet": "A eticidade é a ideia da liberdade como o bem vivo que tem na autoconsciência o seu…",
+          "sectionId": "eticidade-ideia-liberdade"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 81061,
+      "accent": "#294c60",
+      "authorName": "G. W. F. Hegel",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Hegel,+Georg+Wilhelm+Friedrich/Grundlinien+der+Philosophie+des+Rechts",
+      "originalTextLabel": "Original em alemão (Zeno.org)",
+      "channelSearchQuery": "Hegel Filosofia do Direito",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "licoes-filosofia-da-historia",
+      "philosopher": "hegel",
+      "order": 3,
+      "title": "Lições sobre a Filosofia da História",
+      "greekTitle": "Vorlesungen über die Philosophie der Geschichte",
+      "englishTitle": "Lectures on the Philosophy of History",
+      "period": "Filosofia da História",
+      "date": "1837 (póstumo)",
+      "structureLabel": "Introdução + 4 Mundos · 51 Capítulos (DE)",
+      "readTimeMinutes": 110,
+      "difficulty": "Intermediário",
+      "summary": "A história universal como progresso na consciência da liberdade, movida pelas paixões humanas e pela astúcia da razão.",
+      "themes": [
+        "História",
+        "Liberdade",
+        "Dialética"
+      ],
+      "keyConcepts": [
+        "astucia-da-razao",
+        "coruja-de-minerva",
+        "eticidade-sittlichkeit"
+      ],
+      "diagrams": [
+        "hegel-right-history"
+      ],
+      "contentPath": "./content/obras/licoes-filosofia-da-historia.md",
+      "bilingualPath": "./data/bilingual/licoes-filosofia-da-historia.json",
+      "sourcePath": "./data/sources/licoes-filosofia-da-historia.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O Progresso na Consciência da Liberdade",
+          "stephanus": "Introdução",
+          "tab": "leitura",
+          "snippet": "A história universal é o progresso na consciência da liberdade — um progresso que temos…",
+          "sectionId": "progresso-liberdade"
+        },
+        {
+          "title": "Nada de Grande sem Paixão",
+          "stephanus": "Introdução",
+          "tab": "leitura",
+          "snippet": "Dizemos, pois, que absolutamente nada se realizou sem o interesse daqueles que…",
+          "sectionId": "nada-grande-sem-paixao"
+        },
+        {
+          "title": "A Astúcia da Razão (List der Vernunft)",
+          "stephanus": "Introdução",
+          "tab": "leitura",
+          "snippet": "A isso se pode chamar a astúcia da razão: que ela deixe as paixões agirem em seu…",
+          "sectionId": "astucia-da-razao-trecho"
+        }
+      ],
+      "sourceBadge": "Projekt Gutenberg-DE",
+      "wordCountEn": 157886,
+      "accent": "#5b4b6e",
+      "authorName": "G. W. F. Hegel",
+      "originalTextUrl": "https://projekt-gutenberg.org/authors/georg-wilhelm-friedrich-hegel/books/vorlesungen-ueber-die-philosophie-der-geschichte",
+      "originalTextLabel": "Original em alemão (Projekt Gutenberg-DE)",
+      "channelSearchQuery": "Hegel Filosofia da História",
       "sourceLanguage": "de"
     }
   ]
