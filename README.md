@@ -110,7 +110,14 @@ klughub-codex/
 
 ## Backlog · Próximos Autores
 
-- **Em curadoria:** Sexto Empírico.
+- **Pendências imediatas de Platão (após reset de cota Gemini):**
+  - Concluir tradução PT-BR de *Fédon* (`86%` salvo em `.cache/fedon-partial.json`).
+  - Traduzir *Górgias* (`data/sources/gorgias.json` já pronto em grego politônico).
+  - Executar `v65` — reconstrução e retradução editorial dos 10 diálogos existentes via `scripts/upgrade_plato_existing.py`.
+- **Próximos autores & obras na fila (domínio público):**
+  - **Ludwig Wittgenstein** (1889–1951, austríaca/britânica) — *Tractatus Logico-Philosophicus* (1921/1922, original em alemão, Project Gutenberg / domínio público mundial).
+  - **Sexto Empírico** (c. 160–210 d.C., grega) — *Hipotiposes Pirrônicas* (*Outlines of Pyrrhonism* / grego antigo via Perseus / Loeb domínio público).
+  - **Friedrich Nietzsche** (reforço de obra) — *A Gaia Ciência* (*Die fröhliche Wissenschaft*, 1882/1887, alemão integral via Project Gutenberg / Projekt Gutenberg-DE).
 
 ## Como rodar localmente
 
