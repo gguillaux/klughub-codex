@@ -3685,6 +3685,41 @@
         "correctIndex": 1,
         "explanation": "O [[eterno-retorno|eterno retorno]] mede quão disposto você está a confirmar e querer reviver cada instante da existência."
       }
+    ],
+    "tractatus-logico-philosophicus": [
+      {
+        "question": "Segundo a proposição 1.1 do Tractatus, do que o mundo é composto?",
+        "options": [
+          "Da totalidade das coisas isoladas.",
+          "Da totalidade dos fatos, e não das coisas.",
+          "Apenas das ideias eternas fora do tempo.",
+          "De percepções subjetivas sem estrutura lógica."
+        ],
+        "correctIndex": 1,
+        "explanation": "O mundo se situa no [[espaco-logico|espaço lógico]] como rede articulada de fatos (*Tatsachen*)."
+      },
+      {
+        "question": "Como Wittgenstein define a filosofia na proposição 4.112?",
+        "options": [
+          "Uma ciência natural superior que descobre novos fatos físicos.",
+          "Uma atividade de esclarecimento lógico dos pensamentos, e não uma doutrina.",
+          "Uma técnica retórica para persuadir multidões.",
+          "Um catálogo enciclopédico da história da cultura."
+        ],
+        "correctIndex": 1,
+        "explanation": "A filosofia dissolve pseudoproblemas clarificando o que pode ser dito com sentido via [[teoria-pictorica|teoria pictórica]]."
+      },
+      {
+        "question": "O que significa a metáfora da 'escada' na proposição 6.54?",
+        "options": [
+          "Que o leitor deve memorizar cada fórmula para sempre.",
+          "Que as proposições do próprio Tractatus servem de degraus para alcançar clareza e depois devem ser superadas/descartadas.",
+          "Que a ética pode ser reduzida a um algoritmo matemático.",
+          "Que não existe diferença entre dizer e mostrar."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ao reconhecer os limites do [[dizer-e-mostrar|dizível]], o leitor chega ao silêncio lúcido da proposição 7."
+      }
     ]
   }
 }

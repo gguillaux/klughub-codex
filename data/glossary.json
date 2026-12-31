@@ -3059,6 +3059,45 @@
         "a-gaia-ciencia",
         "ecce-homo"
       ]
+    },
+    {
+      "id": "teoria-pictorica",
+      "term": "Teoria Pictórica (Afiguração)",
+      "greek": "Bildtheorie",
+      "translit": "teoria da figuração lógica",
+      "tradition": "Wittgenstein",
+      "category": "Linguagem & Lógica",
+      "short": "Tese do Tractatus segundo a qual uma proposição com sentido é uma figura (Bild) lógica de um estado de coisas possível no mundo.",
+      "definition": "Assim como uma maquete ou partitura espelha a estrutura de um acidente ou de uma melodia, a proposição só consegue ser verdadeira ou falsa porque compartilha com o fato a mesma forma lógica.",
+      "works": [
+        "tractatus-logico-philosophicus"
+      ]
+    },
+    {
+      "id": "espaco-logico",
+      "term": "Espaço Lógico",
+      "greek": "Logischer Raum",
+      "translit": "espaço de possibilidades factuais",
+      "tradition": "Wittgenstein",
+      "category": "Lógica & Metafísica",
+      "short": "Conjunto de todos os estados de coisas possíveis que constituem a moldura estrutural do mundo no Tractatus (1.13).",
+      "definition": "Para Wittgenstein, os fatos que existem efetivamente ocupam apenas uma parte do espaço lógico — a lógica mapeia previamente todas as combinações possíveis entre objetos simples.",
+      "works": [
+        "tractatus-logico-philosophicus"
+      ]
+    },
+    {
+      "id": "dizer-e-mostrar",
+      "term": "Dizer × Mostrar",
+      "greek": "Sagen / Zeigen",
+      "translit": "dizível vs. mostrável",
+      "tradition": "Wittgenstein",
+      "category": "Ética & Linguagem",
+      "short": "Distinção central do Tractatus entre o que pode ser afirmado factualmente (dizer) e o que apenas se exibe sem virar proposição (mostrar).",
+      "definition": "Podem-se dizer fatos contingentes (ciências naturais); já a forma lógica, os valores éticos, o belo e o sentido da vida ('o místico') não podem ser ditos com sentido proposicional — apenas se mostram.",
+      "works": [
+        "tractatus-logico-philosophicus"
+      ]
     }
   ]
 }

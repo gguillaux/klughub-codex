@@ -1,0 +1,101 @@
+{
+  "slug": "tractatus-logico-philosophicus",
+  "titlePt": "Tractatus Logico-Philosophicus",
+  "subtitle": "Edição Bilíngue Comentada — Alemão Original + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://people.umass.edu/klement/tlp/tlp.html",
+  "originalSourceLabel": "Alemão Original (Logisch-philosophische Abhandlung, 1921 · via Klement)",
+  "originalLicense": "Domínio Público",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original alemão.",
+  "sections": [
+    {
+      "id": "o-mundo-e-os-fatos",
+      "title": "O Mundo como Totalidade dos Fatos",
+      "stephanus": "1–1.1",
+      "summary": "A abertura célebre: o mundo não é um inventário de coisas, mas a rede dos fatos.",
+      "pairs": [
+        {
+          "stephanus": "1",
+          "speaker": "Wittgenstein",
+          "original": "1 — Die Welt ist alles, was der Fall ist.",
+          "pt": "1 — O mundo é tudo o que é o caso.",
+          "note": "Primeira proposição do livro: redefine a ontologia no [[espaco-logico|espaço lógico]]."
+        },
+        {
+          "stephanus": "1.1",
+          "speaker": "Wittgenstein",
+          "original": "1.1 — Die Welt ist die Gesamtheit der Tatsachen, nicht der Dinge.",
+          "pt": "1.1 — O mundo é a totalidade dos fatos, não das coisas.",
+          "note": "Fatos (*Tatsachen*) são articulações de objetos em relações — exatamente como proposições articulam nomes."
+        }
+      ]
+    },
+    {
+      "id": "figura-e-filosofia",
+      "title": "Teoria Pictórica e o Papel da Filosofia",
+      "stephanus": "4.01 · 4.112",
+      "summary": "A proposição como imagem lógica e a filosofia como atividade clarificadora.",
+      "pairs": [
+        {
+          "stephanus": "4.01",
+          "speaker": "Wittgenstein",
+          "original": "4.01 — Der Satz ist ein Bild der Wirklichkeit. Der Satz ist ein Modell der Wirklichkeit, so wie wir sie uns denken.",
+          "pt": "4.01 — A proposição é uma figura da realidade. A proposição é um modelo da realidade, tal como a pensamos.",
+          "note": "Núcleo da [[teoria-pictorica|teoria pictórica]]: dizer algo com sentido exige isomorfismo estrutural."
+        },
+        {
+          "stephanus": "4.112",
+          "speaker": "Wittgenstein",
+          "original": "4.112 — Der Zweck der Philosophie ist die logische Klärung der Gedanken. Die Philosophie ist keine Lehre, sondern eine Tätigkeit. Ein philosophisches Werk besteht wesentlich aus Erläuterungen. Das Resultat der Philosophie sind nicht „philosophische Sätze“, sondern das Klarwerden von Sätzen. Die Philosophie soll die Gedanken, die sonst, gleichsam, trübe und verschwommen sind, klar machen und scharf abgrenzen.",
+          "pt": "4.112 — O fim da filosofia é o esclarecimento lógico dos pensamentos. A filosofia não é uma doutrina, mas uma atividade. Uma obra filosófica consiste essencialmente em elucidações. O resultado da filosofia não são 'proposições filosóficas', mas o tornar-se claro de proposições. A filosofia deve tornar claros e delimitar com nitidez os pensamentos que, de outro modo, seriam como que turvos e borrados.",
+          "note": "Ruptura radical com a metafísica sistemática: a filosofia não compete com as ciências naturais por novos fatos."
+        }
+      ]
+    },
+    {
+      "id": "limites-da-linguagem",
+      "title": "Os Limites da Linguagem e do Mundo",
+      "stephanus": "5.6–5.61",
+      "summary": "Onde termina a linguagem articulável com sentido, termina o meu mundo.",
+      "pairs": [
+        {
+          "stephanus": "5.6",
+          "speaker": "Wittgenstein",
+          "original": "5.6 — Die Grenzen meiner Sprache bedeuten die Grenzen meiner Welt.",
+          "pt": "5.6 — Os limites da minha linguagem significam os limites do meu mundo.",
+          "note": "Eco contemporâneo da crítica kantiana: a linguagem ocupa o lugar das condições a priori da experiência."
+        },
+        {
+          "stephanus": "5.61",
+          "speaker": "Wittgenstein",
+          "original": "5.61 — Die Logik erfüllt die Welt; die Grenzen der Welt sind auch ihre Grenzen. Wir können also in der Logik nicht sagen: Das und das gibt es in der Welt, jenes nicht. Das würde nämlich scheinbar voraussetzen, dass wir gewisse Möglichkeiten ausschließen, und dies kann nicht der Fall sein, da sonst die Logik über die Grenzen der Welt hinaus müsste; wenn sie nämlich diese Grenzen auch von der anderen Seite betrachten könnte. Was wir nicht denken können, das können wir nicht denken; wir können also auch nicht sagen, was wir nicht denken können.",
+          "pt": "5.61 — A lógica preenche o mundo; os limites do mundo são também os seus limites. Não podemos, portanto, dizer na lógica: isto e isto há no mundo, aquilo não. Isso pareceria pressupor que excluímos certas possibilidades, e isso não pode ser o caso, pois de outro modo a lógica teria de ultrapassar os limites do mundo; isto é, se ela pudesse contemplar esses limites também pelo outro lado. O que não podemos pensar, não podemos pensar; portanto, também não podemos dizer o que não podemos pensar.",
+          "note": "Não se pode pensar fora da lógica — o limite se traça *por dentro*, distinguindo o [[dizer-e-mostrar|dizível do mostrável]]."
+        }
+      ]
+    },
+    {
+      "id": "a-escada-e-o-silencio",
+      "title": "A Escada e o Silêncio",
+      "stephanus": "6.54 · 7",
+      "summary": "O desfecho paradoxal e ético do Tractatus.",
+      "pairs": [
+        {
+          "stephanus": "6.54",
+          "speaker": "Wittgenstein",
+          "original": "6.54 — Meine Sätze erläutern dadurch, dass sie der, welcher mich versteht, am Ende als unsinnig erkennt, wenn er durch sie – auf ihnen – über sie hinausgestiegen ist. (Er muss sozusagen die Leiter wegwerfen, nachdem er auf ihr hinaufgestiegen ist.) Er muss diese Sätze überwinden, dann sieht er die Welt richtig.",
+          "pt": "6.54 — Minhas proposições elucidam do seguinte modo: quem me entende por fim as reconhece como contrassensos, depois de ter subido através delas — sobre elas — para além delas. (Deve, por assim dizer, jogar fora a escada depois de ter subido por ela.) Deve superar essas proposições, e então verá o mundo corretamente.",
+          "note": "A metáfora da escada resume o paradoxo entre rigor lógico e [[dizer-e-mostrar|mostrar]] o que não cabe em frases factuais."
+        },
+        {
+          "stephanus": "7",
+          "speaker": "Wittgenstein",
+          "original": "7 — Wovon man nicht sprechen kann, darüber muss man schweigen.",
+          "pt": "7 — Sobre aquilo de que não se pode falar, deve-se calar.",
+          "note": "Proposição final e única do capítulo 7: proteção ética e estética daquilo que ultrapassa a linguagem factual."
+        }
+      ]
+    }
+  ]
+}

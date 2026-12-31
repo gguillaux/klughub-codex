@@ -1032,6 +1032,35 @@
         "Conhecimento & Razão"
       ],
       "portraitPath": "./assets/portraits/husserl.webp"
+    },
+    {
+      "slug": "wittgenstein",
+      "name": "Ludwig Wittgenstein",
+      "greekName": "L. Wittgenstein",
+      "dates": "1889–1951",
+      "origin": "Viena, Áustria",
+      "status": "active",
+      "era": "Filosofia Contemporânea",
+      "summary": "Lógico e filósofo austríaco que redefiniu o século XX. O Tractatus Logico-Philosophicus traça os limites da linguagem, do mundo e do silêncio ético em 7 proposições.",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/wittgenstein.md",
+      "accent": "#3d5a80",
+      "quote": "Sobre aquilo de que não se pode falar, deve-se calar.",
+      "quoteSource": "Tractatus Logico-Philosophicus, 7",
+      "languageLabel": "Alemão",
+      "languageCode": "de",
+      "homeSummary": "Tractatus Logico-Philosophicus (1921) — original alemão, passagens bilíngues e diagrama das 7 proposições.",
+      "sortName": "Wittgenstein",
+      "nationality": "Austríaca",
+      "themes": [
+        "Linguagem & Lógica",
+        "Epistemologia & Ciência",
+        "Ética & Sabedoria"
+      ],
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 5,
+      "birthYear": 1889,
+      "portraitPath": "./assets/portraits/wittgenstein.webp"
     }
   ],
   "works": [
@@ -7672,7 +7701,7 @@
       "contentPath": "./content/obras/fedon.md",
       "bilingualPath": "./data/bilingual/fedon.json",
       "sourcePath": "./data/sources/fedon.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Filosofar É Preparar-se para Morrer",
@@ -7710,7 +7739,8 @@
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg004.perseus-grc2.xml",
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "channelSearchQuery": "Platão Fédon",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/fedon.json"
     },
     {
       "slug": "gorgias",
@@ -7852,6 +7882,77 @@
       "channelSearchQuery": "Platão Mênon",
       "sourceLanguage": "grc",
       "translationPath": "./data/translations/menon.json"
+    },
+    {
+      "slug": "tractatus-logico-philosophicus",
+      "philosopher": "wittgenstein",
+      "authorName": "Ludwig Wittgenstein",
+      "order": 1,
+      "title": "Tractatus Logico-Philosophicus",
+      "greekTitle": "Logisch-philosophische Abhandlung",
+      "englishTitle": "Tractatus Logico-Philosophicus",
+      "period": "Primeiro Wittgenstein (Atomismo Lógico)",
+      "date": "1921 / 1922",
+      "structureLabel": "Prefácio + 7 Proposições (1–7)",
+      "readTimeMinutes": 65,
+      "difficulty": "Avançado",
+      "summary": "Uma arquitetura decimal de 7 proposições que investiga a relação lógica entre mundo, pensamento e linguagem — culminando no limite ético do silêncio.",
+      "themes": [
+        "Lógica",
+        "Linguagem",
+        "Teoria Pictórica",
+        "Ética",
+        "O Místico"
+      ],
+      "keyConcepts": [
+        "teoria-pictorica",
+        "espaco-logico",
+        "dizer-e-mostrar"
+      ],
+      "diagrams": [
+        "wittgenstein-tractatus"
+      ],
+      "contentPath": "./content/obras/tractatus-logico-philosophicus.md",
+      "bilingualPath": "./data/bilingual/tractatus-logico-philosophicus.json",
+      "sourcePath": "./data/sources/tractatus-logico-philosophicus.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O Mundo é Tudo o Que é o Caso",
+          "stephanus": "1–1.1",
+          "tab": "leitura",
+          "snippet": "A totalidade dos fatos, não das coisas.",
+          "sectionId": "o-mundo-e-os-fatos"
+        },
+        {
+          "title": "Teoria Pictórica & Filosofia",
+          "stephanus": "4.01 · 4.112",
+          "tab": "leitura",
+          "snippet": "A filosofia não é uma doutrina, mas uma atividade.",
+          "sectionId": "figura-e-filosofia"
+        },
+        {
+          "title": "Limites da Linguagem",
+          "stephanus": "5.6–5.61",
+          "tab": "leitura",
+          "snippet": "Os limites da minha linguagem significam os limites do meu mundo.",
+          "sectionId": "limites-da-linguagem"
+        },
+        {
+          "title": "A Escada e o Silêncio",
+          "stephanus": "6.54 · 7",
+          "tab": "leitura",
+          "snippet": "Sobre aquilo de que não se pode falar, deve-se calar.",
+          "sectionId": "a-escada-e-o-silencio"
+        }
+      ],
+      "originalTextUrl": "https://people.umass.edu/klement/tlp/tlp.html",
+      "originalTextLabel": "Original em Alemão (via Klement)",
+      "wordCountEn": 19512,
+      "accent": "#3d5a80",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Wittgenstein Tractatus",
+      "sourceLanguage": "de"
     }
   ]
 }

@@ -429,14 +429,14 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 12`, "12 trilhas");
     assert(true, "Rota #/trilhas renderiza as 12 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 52 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 53 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 52`, "52 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 53`, "53 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 52 && diagStats.svgs === 52, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 53 && diagStats.svgs === 53, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
     // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
     await cdp.eval(`location.hash = '#/filosofo/platao'`);
@@ -626,6 +626,15 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/a-gaia-ciencia'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="nietzsche-gay-science"] svg')`, "A Gaia Ciência");
     assert(true, "Nietzsche (A Gaia Ciência) renderiza artigo .prose e diagrama SVG nietzsche-gay-science", failures);
+
+    // 8h. Ludwig Wittgenstein — Tractatus Logico-Philosophicus (v66)
+    await cdp.eval(`location.hash = '#/filosofo/wittgenstein'`);
+    await waitFor(cdp, `document.querySelector('.philosopher-hero-plate img')?.complete && document.querySelector('.philosopher-hero-plate img').naturalWidth > 0`, "Retrato Wittgenstein");
+    assert(true, "Visão Geral de Wittgenstein carrega retrato Art Nouveau 3:4 (naturalWidth > 0)", failures);
+
+    await cdp.eval(`location.hash = '#/obra/tractatus-logico-philosophicus'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="wittgenstein-tractatus"] svg')`, "Wittgenstein Tractatus");
+    assert(true, "Wittgenstein (Tractatus) renderiza artigo .prose e diagrama SVG wittgenstein-tractatus", failures);
 
     // 9. Busca global
     await cdp.eval(`document.querySelector('#search-open-btn').click()`);

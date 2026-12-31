@@ -3,7 +3,7 @@
 existentes de Platão com:
 - Extrator v2 (Stephanus INLINE, quebras apenas em <said>/<p>/sentenças!)
 - Diretriz editorial de Platão (tratamento único 'você', terminologia fixa, zero grego no PT-BR)
-- Modelo forte (gemini-4-helium → gemini-4-hydrogen → gemini-3.8-flash → gemini-3.7-flash em exit 42 — NUNCA flash-lite nem 2.5-flash!)
+- Modelo forte (gemini-3-flash-preview → gemini-4-helium → gemini-4-hydrogen → gemini-3.8-flash → gemini-3.7-flash em exit 42 — NUNCA flash-lite nem 2.5-flash!)
 
 Só promove para data/sources/ e data/translations/ quando o diálogo estiver 100% concluído
 e passar na verificação estrita de paridade 1:1 e proporção PT/GRC.
@@ -204,7 +204,7 @@ def main() -> None:
         print(f"\n=== [v2] {slug} ({src_data['wordCount']:,}w, {sum(len(s['paragraphs']) for s in src_data['sections'])}p) ===", flush=True)
 
         success = False
-        for model in ("gemini-4-helium", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.7-flash"):
+        for model in ("gemini-3-flash-preview", "gemini-4-helium", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini-3.7-flash"):
             cmd = [
                 sys.executable, "-B", str(ROOT / "scripts" / "translate_gemini.py"),
                 slug,
@@ -212,7 +212,7 @@ def main() -> None:
                 "--batch-size", "22",
                 "--max-batch-words", "1800",
                 "--workers", "2",
-                "--delay", "4.0",
+                "--delay", "3.0",
                 "--plato-editorial",
                 "--source-file", str(src_p),
                 "--output-file", str(tr_p),

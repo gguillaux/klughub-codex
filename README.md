@@ -111,12 +111,11 @@ klughub-codex/
 ## Backlog · Próximos Autores
 
 - **Pendências imediatas de tradução PT-BR (após reset de cota Gemini):**
-  - Concluir tradução PT-BR de *A Gaia Ciência* (estrutura completa publicada na `v65`; `+22p` salvos em `.cache/a-gaia-ciencia-partial.json`).
-  - Concluir tradução PT-BR de *Fédon* (`86%` salvo em `.cache/fedon-partial.json`).
-  - Traduzir *Górgias* (`data/sources/gorgias.json` já pronto em grego politônico).
+  - Concluir tradução PT-BR de *A Gaia Ciência* (`1/8` seções + `35p` salvos em `.cache/a-gaia-ciencia-partial.json`).
+  - Concluir tradução PT-BR de *Górgias* (`+13p` salvos em `.cache/gorgias-partial.json`).
+  - Traduzir *Tractatus Logico-Philosophicus* (estrutura completa + retrato + 53º diagrama SVG publicados na `v66`; ~10 reqs).
   - Executar `v67` — reconstrução e retradução editorial dos 10 diálogos existentes de Platão via `scripts/upgrade_plato_existing.py`.
-- **Próximos autores na fila (domínio público, aguardando reset de cota):**
-  - **Ludwig Wittgenstein** (1889–1951, austríaca/britânica) — *Tractatus Logico-Philosophicus* (1921/1922, original em alemão, Project Gutenberg / domínio público mundial).
+- **Próximo autor na fila (domínio público, aguardando reset de cota):**
   - **Sexto Empírico** (c. 160–210 d.C., grega) — *Hipotiposes Pirrônicas* (*Outlines of Pyrrhonism* / grego antigo via Perseus / Loeb domínio público).
 
 ## Como rodar localmente

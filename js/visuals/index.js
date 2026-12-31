@@ -1,5 +1,5 @@
-// Registro unificado das 52 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
-// (36 filósofos · 105 obras · Platão a Max Weber, incluindo A Gaia Ciência & Tetralogia Socrática)
+// Registro unificado das 53 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
+// (37 filósofos · 106 obras · Platão a Wittgenstein, incluindo A Gaia Ciência & Tetralogia Socrática)
 
 export const DIAGRAM_LOADERS = {
   trial: () => import("./trial.js").then((m) => m.mountTrialDiagram),
@@ -13,6 +13,8 @@ export const DIAGRAM_LOADERS = {
   "free-spirit": () => import("./free-spirit.js").then((m) => m.mountFreeSpiritDiagram),
   "nietzsche-gay-science": () =>
     import("./nietzsche-gay-science.js").then((m) => m.mountNietzscheGayScienceDiagram),
+  "wittgenstein-tractatus": () =>
+    import("./wittgenstein-tractatus.js").then((m) => m.mountWittgensteinTractatusDiagram),
   "memory-cone": () => import("./memory-cone.js").then((m) => m.mountMemoryConeDiagram),
   "comic-mechanism": () => import("./comic-mechanism.js").then((m) => m.mountComicMechanismDiagram),
   "duree-elan": () => import("./duree-elan.js").then((m) => m.mountDureeElanDiagram),
@@ -429,6 +431,13 @@ export const DIAGRAM_CATALOG = [
     workSlug: "a-gaia-ciencia",
     workTitle: "Nietzsche · A Gaia Ciência",
     description: "Os três núcleos da edição de 1887: sombras de Deus (§108/§125), teste do Eterno Retorno (§341) e Grande Saúde (§276/§382).",
+  },
+  {
+    id: "wittgenstein-tractatus",
+    title: "As 7 Proposições, Teoria Pictórica & o Silêncio",
+    workSlug: "tractatus-logico-philosophicus",
+    workTitle: "Wittgenstein · Tractatus Logico-Philosophicus",
+    description: "Árvore interativa das proposições 1–7, isomorfismo lógico Mundo ↔ Linguagem e fronteira entre Dizer e Mostrar.",
   },
 ];
 
