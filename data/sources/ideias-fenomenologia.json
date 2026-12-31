@@ -1,0 +1,30 @@
+{
+  "slug": "ideias-fenomenologia",
+  "titlePt": "Ideias para uma Fenomenologia Pura (Livro I)",
+  "titleOriginal": "Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie I",
+  "language": "de",
+  "translator": "Trechos canônicos (Niemeyer, 1913 · DE)",
+  "license": "Domínio Público (trechos canônicos · ed. 1913)",
+  "sourceUrl": "https://archive.org/details/ideenzueinerrein00unse",
+  "wordCount": 78,
+  "sectionCount": 2,
+  "sections": [
+    {
+      "id": "epoche",
+      "title": "§32 — A Epoché Fenomenológica",
+      "originalTitle": "§32 — Die phänomenologische ἐποχή",
+      "paragraphs": [
+        "Wir setzen die zum Wesen der natürlichen Einstellung gehörige Generalthesis außer Aktion, wir setzen alles und jedes, was sie in ontischer Hinsicht umspannt, in Klammern: also diese ganze natürliche Welt, die beständig »für uns da«, »vorhanden« ist, und die immerfort dableiben wird als bewußtseinsmäßige »Wirklichkeit«, wenn es uns auch beliebt, sie einzuklammern."
+      ]
+    },
+    {
+      "id": "noese-noema",
+      "title": "§84 — Intencionalidade, Noese e Noema",
+      "originalTitle": "§84 — Intentionalität als phänomenologisches Hauptthema",
+      "paragraphs": [
+        "Jedes Erlebnis ist Bewußtsein von etwas; Bewußtsein ist seinem Wesen nach intentional.",
+        "In jedem noetischen Momente liegt korrelativ ein noematisches Moment beschlossen: das Vermeinte als solches."
+      ]
+    }
+  ]
+}

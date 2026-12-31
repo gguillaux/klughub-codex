@@ -2765,6 +2765,146 @@
         "novum-organum",
         "ensaios-bacon"
       ]
+    },
+    {
+      "id": "alienacao-marx",
+      "term": "Alienação",
+      "greek": "Entfremdung",
+      "translit": "estranhamento",
+      "tradition": "Karl Marx",
+      "category": "Política",
+      "short": "Separação estrutural do trabalhador em relação ao produto, ao próprio ato de trabalhar, ao ser genérico e aos outros seres humanos.",
+      "definition": "Nos Manuscritos de 1844, Marx descreve como o trabalho sob a propriedade privada converte a atividade humana criativa em potência hostil que domina quem a produz.",
+      "works": [
+        "manuscritos-1844",
+        "teses-sobre-feuerbach"
+      ]
+    },
+    {
+      "id": "praxis-marx",
+      "term": "Práxis",
+      "greek": "Praxis",
+      "translit": "atividade sensível transformadora",
+      "tradition": "Karl Marx",
+      "category": "Política",
+      "short": "Unidade crítica entre teoria e ação humana concreta voltada à transformação histórica das relações sociais.",
+      "definition": "Contra o materialismo contemplativo e o idealismo abstrato, as Teses sobre Feuerbach definem a realidade como atividade humano-sensível (práxis) capaz de mudar o mundo.",
+      "works": [
+        "teses-sobre-feuerbach",
+        "manifesto-comunista"
+      ]
+    },
+    {
+      "id": "materialismo-historico",
+      "term": "Materialismo Histórico",
+      "greek": "historischer Materialismus",
+      "translit": "concepção materialista da história",
+      "tradition": "Karl Marx",
+      "category": "Política",
+      "short": "Método que explica as transformações políticas, jurídicas e culturais a partir das condições materiais de produção e da luta de classes.",
+      "definition": "Para Marx, as ideias não flutuam acima da economia: a essência humana é o conjunto histórico das relações sociais através das quais os indivíduos produzem sua vida.",
+      "works": [
+        "teses-sobre-feuerbach",
+        "manifesto-comunista",
+        "manuscritos-1844"
+      ]
+    },
+    {
+      "id": "mais-valia",
+      "term": "Mais-Valia",
+      "greek": "Mehrwert",
+      "translit": "mais-valor",
+      "tradition": "Karl Marx",
+      "category": "Política",
+      "short": "Excedente de valor produzido pelo trabalho assalariado além do custo de sua própria reprodução e apropriado pelo capital.",
+      "definition": "Desenvolvida plenamente na obra madura de Marx, a categoria formaliza economicamente o antagonismo entre trabalho e capital já esboçado nos Manuscritos de 1844 e no Manifesto.",
+      "works": [
+        "manifesto-comunista",
+        "manuscritos-1844"
+      ]
+    },
+    {
+      "id": "angustia-kierkegaard",
+      "term": "Angústia",
+      "greek": "Angest",
+      "translit": "vertigem da liberdade",
+      "tradition": "Søren Kierkegaard",
+      "category": "Existencialismo",
+      "short": "Inquietação diante da própria liberdade e da possibilidade aberta de escolher — diferente do medo de um objeto determinado.",
+      "definition": "Em Kierkegaard, a angústia acompanha a tomada de consciência de que somos responsáveis por nossos atos e que nenhuma garantia lógica externa escolhe em nosso lugar.",
+      "works": [
+        "temor-e-tremor",
+        "ou-ou"
+      ]
+    },
+    {
+      "id": "salto-de-fe",
+      "term": "Salto de Fé",
+      "greek": "Troens Spring",
+      "translit": "decisão diante do paradoxo",
+      "tradition": "Søren Kierkegaard",
+      "category": "Existencialismo",
+      "short": "Decisão existencial singular pela qual o indivíduo assume uma relação absoluta que nenhuma demonstração racional universal pode garantir.",
+      "definition": "Em Temor e Tremor, Abraão encarna o salto de fé: sustentado apenas no absurdo e no paradoxo, vai além do dever ético comunitário em silêncio e confiança.",
+      "works": [
+        "temor-e-tremor",
+        "ou-ou"
+      ]
+    },
+    {
+      "id": "estadios-da-existencia",
+      "term": "Estádios da Existência",
+      "greek": "Stadier paa Livets Vei",
+      "translit": "esferas da vida",
+      "tradition": "Søren Kierkegaard",
+      "category": "Existencialismo",
+      "short": "As três esferas existenciais descritas por Kierkegaard: estético (prazer/instante), ético (dever/universal) e religioso (fé/paradoxo).",
+      "definition": "A passagem entre os estádios nunca ocorre por necessidade lógica automática como em Hegel, mas mediante decisão apaixonada e ruptura subjetiva.",
+      "works": [
+        "ou-ou",
+        "temor-e-tremor"
+      ]
+    },
+    {
+      "id": "epoche-fenomenologica",
+      "term": "Epoché Fenomenológica",
+      "greek": "phänomenologische ἐποχή",
+      "translit": "suspensão da atitude natural",
+      "tradition": "Edmund Husserl",
+      "category": "Epistemologia",
+      "short": "Colocação entre parênteses da crença espontânea na existência externa do mundo para descrever com rigor como os fenômenos aparecem à consciência.",
+      "definition": "Diferente do ceticismo antigo (que visa à ataraxia), a epoché husserliana em Ideias I é um método positivo que revela o campo puro das vivências intencionais.",
+      "works": [
+        "ideias-fenomenologia",
+        "filosofia-como-ciencia-rigorosa"
+      ]
+    },
+    {
+      "id": "intencionalidade",
+      "term": "Intencionalidade",
+      "greek": "Intentionalität",
+      "translit": "consciência de algo",
+      "tradition": "Edmund Husserl",
+      "category": "Epistemologia",
+      "short": "Propriedade essencial de toda vivência consciente: a consciência nunca é uma caixa vazia, mas está sempre dirigida a um objeto.",
+      "definition": "Retomada de Brentano e radicalizada por Husserl, a intencionalidade supera o isolamento cartesiano do sujeito mostrando a correlação inseparável entre ato e mundo visado.",
+      "works": [
+        "ideias-fenomenologia",
+        "filosofia-como-ciencia-rigorosa"
+      ]
+    },
+    {
+      "id": "noese-e-noema",
+      "term": "Noese e Noema",
+      "greek": "νόησις · νόημα",
+      "translit": "ato visante e sentido visado",
+      "tradition": "Edmund Husserl",
+      "category": "Epistemologia",
+      "short": "Os dois polos correlativos da vivência intencional: noese é o ato de visar (perceber, imaginar, julgar) e noema é o objeto enquanto sentido percebido.",
+      "definition": "Em Ideias I, distinguir noese e noema permite descrever rigorosamente como o mesmo objeto pode ser visado de múltiplos modos sem confundir consciência com psicologia empírica.",
+      "works": [
+        "ideias-fenomenologia"
+      ]
     }
   ]
 }

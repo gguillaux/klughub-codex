@@ -1,0 +1,58 @@
+{
+  "slug": "teses-sobre-feuerbach",
+  "titlePt": "Teses sobre Feuerbach",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/Thesen+%C3%BCber+Feuerbach/Thesen+%C3%BCber+Feuerbach",
+  "originalSourceLabel": "Alemão (Zeno.org)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "tese-1",
+      "title": "Tese I — Práxis e Crítica ao Materialismo Passivo",
+      "stephanus": "Tese I",
+      "summary": "A realidade como atividade humana sensível, e não mera contemplação.",
+      "pairs": [
+        {
+          "stephanus": "Tese I",
+          "speaker": "Karl Marx",
+          "original": "Der Hauptmangel alles bisherigen Materialismus – den Feuerbachschen mit eingerechnet – ist, daß der Gegenstand, die Wirklichkeit, Sinnlichkeit, nur unter der Form des Objekts oder der Anschauung gefaßt wird; nicht aber als menschliche sinnliche Tätigkeit, Praxis, nicht subjektiv.",
+          "pt": "O principal defeito de todo o materialismo até aqui — incluído o de Feuerbach — é que o objeto, a realidade, a sensibilidade são concebidos apenas sob a forma de objeto ou de contemplação, e não como atividade humana sensível, práxis, não subjetivamente.",
+          "note": "A [[praxis-marx|práxis]] supera tanto a passividade contemplativa quanto o ativismo puramente mental do idealismo."
+        }
+      ]
+    },
+    {
+      "id": "tese-6",
+      "title": "Tese VI — A Essência Humana como Conjunto das Relações Sociais",
+      "stephanus": "Tese VI",
+      "summary": "Crítica à ideia de uma natureza humana isolada e a-histórica.",
+      "pairs": [
+        {
+          "stephanus": "Tese VI",
+          "speaker": "Karl Marx",
+          "original": "Feuerbach löst das religiöse Wesen in das menschliche Wesen auf. Aber das menschliche Wesen ist kein dem einzelnen Individuum innewohnendes Abstraktum. In seiner Wirklichkeit ist es das Ensemble der gesellschaftlichen Verhältnisse.",
+          "pt": "Feuerbach dissolve a essência religiosa na essência humana. Mas a essência humana não é uma abstração inerente ao indivíduo isolado. Em sua realidade efetiva, ela é o conjunto das relações sociais.",
+          "note": "Esta tese lança a base relacional e histórica do [[materialismo-historico|materialismo histórico]]."
+        }
+      ]
+    },
+    {
+      "id": "tese-11",
+      "title": "Tese XI — Interpretar e Transformar o Mundo",
+      "stephanus": "Tese XI",
+      "summary": "O célebre aforismo de encerramento das Teses sobre Feuerbach.",
+      "pairs": [
+        {
+          "stephanus": "Tese XI",
+          "speaker": "Karl Marx",
+          "original": "Die Philosophen haben die Welt nur verschieden interpretiert; es kommt aber darauf an, sie zu verändern.",
+          "pt": "Os filósofos apenas interpretaram o mundo de diferentes maneiras; trata-se, porém, de transformá-lo.",
+          "note": "A fórmula condensa a vocação crítica da [[praxis-marx|práxis]]: teoria unida à intervenção histórica concreta."
+        }
+      ]
+    }
+  ]
+}

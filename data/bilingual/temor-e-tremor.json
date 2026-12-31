@@ -1,0 +1,58 @@
+{
+  "slug": "temor-e-tremor",
+  "titlePt": "Temor e Tremor",
+  "subtitle": "Edição Bilíngue Comentada — Dinamarquês + PT-BR",
+  "originalLang": "da",
+  "originalLangName": "Dinamarquês",
+  "originalSourceUrl": "https://archive.org/details/frygtogbvendial00kiergoog",
+  "originalSourceLabel": "Dinamarquês (Archive.org · 1843)",
+  "originalLicense": "Domínio Público · Archive.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Dinamarquês (1843).",
+  "sections": [
+    {
+      "id": "liquidacao-ideias",
+      "title": "Prefácio — Liquidação no Mundo das Ideias",
+      "stephanus": "Prefácio",
+      "summary": "A ironia de Kierkegaard contra os que superam a fé sem esforço no sistema.",
+      "pairs": [
+        {
+          "stephanus": "Prefácio",
+          "speaker": "Johannes de Silentio",
+          "original": "Ikke blot i Handelens, men ogsaa i Ideernes Verden foranstalter vor Tid ein wirklicher Ausverkauf. Alt faaes for en saadan Spot-Priis, at det bliver et Spørgsmaal, om der tilsidst er Nogen, der vil byde.",
+          "pt": "Não apenas no mundo do comércio, mas também no mundo das ideias, nossa época promove uma verdadeira liquidação. Tudo se obtém por um preço tão irrisório que chega a ser duvidoso se, por fim, haverá alguém disposto a dar um lance.",
+          "note": "A sátira visa à facilidade especulativa do sistema frente à verdadeira [[angustia-kierkegaard|angústia]] da existência."
+        }
+      ]
+    },
+    {
+      "id": "suspensao-etico",
+      "title": "Problema I — Suspensão Teleológica do Ético",
+      "stephanus": "Problema I",
+      "summary": "A pergunta decisiva sobre Abraão diante da moral universal.",
+      "pairs": [
+        {
+          "stephanus": "Problema I",
+          "speaker": "Johannes de Silentio",
+          "original": "Gives der en teleologisk Suspension af det Ethiske?",
+          "pt": "Existe uma suspensão teleológica do ético?",
+          "note": "É o núcleo do [[salto-de-fe|salto de fé]] no estádio religioso dos [[estadios-da-existencia|estádios da existência]]."
+        }
+      ]
+    },
+    {
+      "id": "silencio-abraao",
+      "title": "Problema III — O Ético como o Aberto e o Silêncio",
+      "stephanus": "Problema III",
+      "summary": "Por que o universal exige transparência e o singular enfrenta o ocultamento.",
+      "pairs": [
+        {
+          "stephanus": "Problema III",
+          "speaker": "Johannes de Silentio",
+          "original": "Det Ethiske er som saadant det Almene. som det Almene er det igjen det Aabenbare. Den Enkelte er som umiddelbar sandselig og sjælelig bestemmet den Skjulte. Hans ethiske Opgave er da den, at vikle sig ud af sin Skjulthed og blive aabenbar i det Almene.",
+          "pt": "O ético é, enquanto tal, o universal; como universal, é por sua vez o manifesto. O indivíduo singular, determinado de modo sensível e anímico imediato, é o oculto. Sua tarefa ética consiste, pois, em sair de seu ocultamento e tornar-se manifesto no universal.",
+          "note": "Por não poder tornar seu ato compreensível ao universal, Abraão suporta o paradoxo em silêncio e [[angustia-kierkegaard|angústia]]."
+        }
+      ]
+    }
+  ]
+}

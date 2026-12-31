@@ -1,0 +1,31 @@
+{
+  "slug": "filosofia-como-ciencia-rigorosa",
+  "titlePt": "A Filosofia como Ciência Rigorosa",
+  "titleOriginal": "Philosophie als strenge Wissenschaft",
+  "language": "de",
+  "translator": "Trechos canônicos (Logos I, 1911 · DE)",
+  "license": "Domínio Público (trechos canônicos · ed. 1911)",
+  "sourceUrl": "https://archive.org/details/philosophiealsst00huss",
+  "wordCount": 91,
+  "sectionCount": 2,
+  "sections": [
+    {
+      "id": "naturalismo",
+      "title": "Crítica ao Naturalismo e ao Psicologismo",
+      "originalTitle": "Kritik des Naturalismus",
+      "paragraphs": [
+        "Seit ihren ersten Anfängen hat die Philosophie den Anspruch erhoben, strenge Wissenschaft zu sein, und zwar die Wissenschaft, die den höchsten theoretischen Bedürfnissen Genüge leiste und in ethisch-religiöser Hinsicht ein von reinen Vernunftnormen geregeltes Leben ermögliche.",
+        "Der Naturalismus ist eine Folgeerscheinung der Entdeckung der Natur, der Natur im Sinne einer Einheit des räumlich-zeitlichen Seins nach exakten Naturgesetzen."
+      ]
+    },
+    {
+      "id": "coisas-mesmas",
+      "title": "Retorno às Coisas Mesmas",
+      "originalTitle": "Zu den Sachen selbst",
+      "paragraphs": [
+        "Nicht von den Philosophien, sondern von den Sachen und Problemen muß der Antrieb zur Forschung ausgehen.",
+        "Philosophie aber ist ihrem Wesen nach Wissenschaft von den wahren Anfängen, von den Ursprüngen, von den ῥιζώματα πάντων."
+      ]
+    }
+  ]
+}

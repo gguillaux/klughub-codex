@@ -1,0 +1,58 @@
+{
+  "slug": "filosofia-como-ciencia-rigorosa",
+  "titlePt": "A Filosofia como Ciência Rigorosa",
+  "subtitle": "Trechos Canônicos Comentados — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://archive.org/details/philosophiealsst00huss",
+  "originalSourceLabel": "Alemão (Logos I, 1911 · trechos)",
+  "originalLicense": "Domínio Público · Trechos Canônicos",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir de trechos canônicos em Alemão.",
+  "sections": [
+    {
+      "id": "pretensao-ciencia",
+      "title": "A Filosofia como Ciência Estrita",
+      "stephanus": "Logos I, 1911",
+      "summary": "A vocação histórica originária da filosofia desde os gregos.",
+      "pairs": [
+        {
+          "stephanus": "Logos I, 1911",
+          "speaker": "Edmund Husserl",
+          "original": "Seit ihren ersten Anfängen hat die Philosophie den Anspruch erhoben, strenge Wissenschaft zu sein, und zwar die Wissenschaft, die den höchsten theoretischen Bedürfnissen Genüge leiste und in ethisch-religiöser Hinsicht ein von reinen Vernunftnormen geregeltes Leben ermögliche.",
+          "pt": "Desde seus primeiros começos, a filosofia reivindicou ser ciência rigorosa — aquela ciência capaz de satisfazer as mais altas necessidades teóricas e possibilitar, no plano ético-religioso, uma vida regulada por normas puras da razão.",
+          "note": "Para manter esse rigor sem cair no positivismo, Husserl desenvolverá a [[epoche-fenomenologica|epoché fenomenológica]]."
+        }
+      ]
+    },
+    {
+      "id": "critica-naturalismo",
+      "title": "Gênese do Naturalismo",
+      "stephanus": "Logos I, 1911",
+      "summary": "Como o êxito das ciências naturais gerou o reducionismo naturalista.",
+      "pairs": [
+        {
+          "stephanus": "Logos I, 1911",
+          "speaker": "Edmund Husserl",
+          "original": "Der Naturalismus ist eine Folgeerscheinung der Entdeckung der Natur, der Natur im Sinne einer Einheit des räumlich-zeitlichen Seins nach exakten Naturgesetzen.",
+          "pt": "O naturalismo é um fenômeno consequente da descoberta da natureza — da natureza no sentido de uma unidade do ser espaço-temporal regida por leis naturais exatas.",
+          "note": "Ao reduzir a consciência a fatos físicos, o naturalismo perde a estrutura da [[intencionalidade|intencionalidade]]."
+        }
+      ]
+    },
+    {
+      "id": "coisas-mesmas-trecho",
+      "title": "Retorno às Coisas Mesmas",
+      "stephanus": "Logos I, 1911",
+      "summary": "O lema metodológico fundador da fenomenologia.",
+      "pairs": [
+        {
+          "stephanus": "Logos I, 1911",
+          "speaker": "Edmund Husserl",
+          "original": "Nicht von den Philosophien, sondern von den Sachen und Problemen muß der Antrieb zur Forschung ausgehen.",
+          "pt": "Não das filosofias, mas das próprias coisas e problemas deve partir o impulso para a pesquisa.",
+          "note": "A descrição direta dos fenômenos culmina na análise correlativa de [[noese-e-noema|noese e noema]]."
+        }
+      ]
+    }
+  ]
+}

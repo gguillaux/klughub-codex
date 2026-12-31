@@ -1,0 +1,58 @@
+{
+  "slug": "manifesto-comunista",
+  "titlePt": "Manifesto Comunista",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/Manifest+der+kommunistischen+Partei",
+  "originalSourceLabel": "Alemão (Zeno.org)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "tudo-solido",
+      "title": "Tudo o Que É Sólido Desmancha no Ar",
+      "stephanus": "Cap. I",
+      "summary": "A aceleração incessante da sociedade burguesa moderna.",
+      "pairs": [
+        {
+          "stephanus": "Cap. I",
+          "speaker": "Karl Marx",
+          "original": "Alles Ständische und Stehende verdampft, alles Heilige wird entweiht, und die Menschen sind endlich gezwungen, ihre Lebensstellung, ihre gegenseitigen Beziehungen mit nüchternen Augen anzusehen.",
+          "pt": "Tudo o que era estamental e fixo se desmancha no ar, tudo o que era sagrado é profanado, e os seres humanos são finalmente obrigados a encarar com olhos sóbrios sua posição de vida e suas relações recíprocas.",
+          "note": "No [[materialismo-historico|materialismo histórico]], a revolução técnica desfaz continuamente as antigas certezas sociais."
+        }
+      ]
+    },
+    {
+      "id": "livre-associacao",
+      "title": "A Livre Associação",
+      "stephanus": "Cap. II",
+      "summary": "O horizonte de superação do antagonismo entre classes.",
+      "pairs": [
+        {
+          "stephanus": "Cap. II",
+          "speaker": "Karl Marx",
+          "original": "An die Stelle der alten bürgerlichen Gesellschaft mit ihren Klassen und Klassengegensätzen tritt eine Assoziation, worin die freie Entwicklung eines jeden die Bedingung für die freie Entwicklung aller ist.",
+          "pt": "Em lugar da antiga sociedade burguesa, com suas classes e antagonismos de classe, surge uma associação na qual o livre desenvolvimento de cada um é a condição para o livre desenvolvimento de todos.",
+          "note": "A superação da exploração ligada à [[mais-valia|mais-valia]] mira a reciprocidade efetiva da liberdade."
+        }
+      ]
+    },
+    {
+      "id": "proletarios-uni-vos",
+      "title": "O Apelo Final",
+      "stephanus": "Cap. IV",
+      "summary": "A célebre convocação internacionalista que encerra o Manifesto.",
+      "pairs": [
+        {
+          "stephanus": "Cap. IV",
+          "speaker": "Karl Marx",
+          "original": "Proletarier aller Länder, Vereinigt euch!",
+          "pt": "Proletários de todos os países, uni-vos!",
+          "note": "O fechamento do panfleto transforma análise histórica em chamado direto à [[praxis-marx|práxis]] política."
+        }
+      ]
+    }
+  ]
+}

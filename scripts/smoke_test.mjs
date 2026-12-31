@@ -426,17 +426,17 @@ async function main() {
       assert(true, `Rota ${route} renderiza sem erros (${needle})`, failures);
     }
     await cdp.eval(`location.hash = '#/trilhas'`);
-    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 10`, "10 trilhas");
-    assert(true, "Rota #/trilhas renderiza as 10 trilhas guiadas de estudo", failures);
+    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 12`, "12 trilhas");
+    assert(true, "Rota #/trilhas renderiza as 12 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 46 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 49 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 46`, "46 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 49`, "49 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 46 && diagStats.svgs === 46, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 49 && diagStats.svgs === 49, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
     // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
     await cdp.eval(`location.hash = '#/filosofo/platao'`);
@@ -545,6 +545,19 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/novum-organum'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="bacon-idols"] svg')`, "Bacon Novum Organum");
     assert(true, "Francis Bacon (Novum Organum) renderiza artigo .prose e diagrama SVG bacon-idols", failures);
+
+    // 8e. Lote B v59 (Karl Marx, Søren Kierkegaard, Edmund Husserl)
+    await cdp.eval(`location.hash = '#/obra/manuscritos-1844'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="marx-alienation-praxis"] svg')`, "Marx Manuscritos 1844");
+    assert(true, "Karl Marx (Manuscritos de 1844) renderiza artigo .prose e diagrama SVG marx-alienation-praxis", failures);
+
+    await cdp.eval(`location.hash = '#/obra/temor-e-tremor'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="kierkegaard-stages"] svg')`, "Kierkegaard Temor e Tremor");
+    assert(true, "Kierkegaard (Temor e Tremor) renderiza artigo .prose e diagrama SVG kierkegaard-stages", failures);
+
+    await cdp.eval(`location.hash = '#/obra/ideias-fenomenologia'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="husserl-epoche-noema"] svg')`, "Husserl Ideias I");
+    assert(true, "Edmund Husserl (Ideias I) renderiza artigo .prose e diagrama SVG husserl-epoche-noema", failures);
 
     // 8a2. Regressão Kant & Hegel
     await cdp.eval(`location.hash = '#/obra/o-que-e-esclarecimento'`);

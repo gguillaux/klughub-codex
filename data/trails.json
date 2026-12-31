@@ -379,6 +379,81 @@
           "why": "Tipos de dominação e o equilíbrio entre convicção e responsabilidade."
         }
       ]
+    },
+    {
+      "id": "jardim-a-razao-moderna",
+      "title": "Do Jardim à Razão Moderna",
+      "subtitle": "Ética serena em Epicuro, método experimental em Bacon, finura em Pascal e harmonia em Leibniz",
+      "level": "Intermediário",
+      "accent": "#2e5e4e",
+      "description": "Uma ponte fascinante entre a arte antiga de viver sem medo e as grandes respostas do século XVII ao problema da ciência, da fé e da ordem cósmica.",
+      "steps": [
+        {
+          "slug": "carta-a-meneceu",
+          "suggestedTab": "leitura",
+          "why": "A serenidade epicurista diante da morte, dos deuses e dos limites do desejo."
+        },
+        {
+          "slug": "novum-organum",
+          "suggestedTab": "leitura",
+          "why": "Bacon denuncia os quatro ídolos da mente e inaugura a indução experimental."
+        },
+        {
+          "slug": "pensamentos-pascal",
+          "suggestedTab": "leitura",
+          "why": "O caniço pensante, o espírito de finura e a Aposta diante do infinito."
+        },
+        {
+          "slug": "monadologia",
+          "suggestedTab": "leitura",
+          "why": "Substâncias simples sem janelas, razão suficiente e harmonia preestabelecida."
+        },
+        {
+          "slug": "etica-spinoza",
+          "suggestedTab": "leitura",
+          "why": "O contraponto imanentista de Spinoza ao teísmo racionalista de Leibniz."
+        }
+      ]
+    },
+    {
+      "id": "critica-existencia-fenomenologia",
+      "title": "Crítica, Existência e Fenomenologia (Sécs. XIX–XX)",
+      "subtitle": "Três grandes respostas à crise do sistema hegeliano: Marx, Kierkegaard e Husserl",
+      "level": "Avançado",
+      "accent": "#4f4678",
+      "description": "Da dialética do Espírito em Hegel à alienação e práxis em Marx, ao salto de fé solitário em Kierkegaard e ao retorno às coisas mesmas em Husserl.",
+      "steps": [
+        {
+          "slug": "fenomenologia-do-espirito",
+          "suggestedTab": "estudo",
+          "why": "O ponto de partida comum do século XIX: a dialética do Senhor e do Escravo."
+        },
+        {
+          "slug": "manuscritos-1844",
+          "suggestedTab": "leitura",
+          "why": "As quatro dimensões da alienação e o confronto de Marx com Hegel e Smith."
+        },
+        {
+          "slug": "teses-sobre-feuerbach",
+          "suggestedTab": "leitura",
+          "why": "A virada da interpretação abstrata para a práxis histórica."
+        },
+        {
+          "slug": "temor-e-tremor",
+          "suggestedTab": "leitura",
+          "why": "O indivíduo singular, a angústia e o salto de fé acima do sistema."
+        },
+        {
+          "slug": "genealogia-da-moral",
+          "suggestedTab": "integral",
+          "why": "A crítica nietzschiana da origem psicológica dos valores morais."
+        },
+        {
+          "slug": "ideias-fenomenologia",
+          "suggestedTab": "leitura",
+          "why": "Epoché, intencionalidade, noese e noema na fundação da fenomenologia."
+        }
+      ]
     }
   ]
 }

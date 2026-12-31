@@ -1,0 +1,58 @@
+{
+  "slug": "ideias-fenomenologia",
+  "titlePt": "Ideias para uma Fenomenologia Pura (Livro I)",
+  "subtitle": "Trechos Canônicos Comentados — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "https://archive.org/details/ideenzueinerrein00unse",
+  "originalSourceLabel": "Alemão (Niemeyer, 1913 · trechos)",
+  "originalLicense": "Domínio Público · Trechos Canônicos",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir de trechos canônicos em Alemão.",
+  "sections": [
+    {
+      "id": "epoche-trecho",
+      "title": "§32 — A Epoché Fenomenológica",
+      "stephanus": "§32",
+      "summary": "A colocação entre parênteses da tese geral da atitude natural.",
+      "pairs": [
+        {
+          "stephanus": "§32",
+          "speaker": "Edmund Husserl",
+          "original": "Wir setzen die zum Wesen der natürlichen Einstellung gehörige Generalthesis außer Aktion, wir setzen alles und jedes, was sie in ontischer Hinsicht umspannt, in Klammern: also diese ganze natürliche Welt, die beständig »für uns da«, »vorhanden« ist, und die immerfort dableiben wird als bewußtseinsmäßige »Wirklichkeit«, wenn es uns auch beliebt, sie einzuklammern.",
+          "pt": "Colocamos fora de ação a tese geral pertencente à essência da atitude natural, pomos entre parênteses tudo e cada coisa que ela abrange do ponto de vista ôntico: isto é, todo esse mundo natural que está constantemente 'aí para nós', 'presente', e que continuará permanecendo como 'realidade' consciente mesmo quando decidimos colocá-lo entre parênteses.",
+          "note": "A [[epoche-fenomenologica|epoché fenomenológica]] não nega o mundo; suspende a pressuposição ingênua para estudá-lo enquanto fenômeno."
+        }
+      ]
+    },
+    {
+      "id": "intencionalidade-trecho",
+      "title": "§84 — Consciência de Algo",
+      "stephanus": "§84",
+      "summary": "A estrutura intencional essencial de toda vivência.",
+      "pairs": [
+        {
+          "stephanus": "§84",
+          "speaker": "Edmund Husserl",
+          "original": "Jedes Erlebnis ist Bewußtsein von etwas; Bewußtsein ist seinem Wesen nach intentional.",
+          "pt": "Toda vivência é consciência de algo; a consciência é, por sua essência, intencional.",
+          "note": "A [[intencionalidade|intencionalidade]] vincula inseparavelmente sujeito e sentido do mundo."
+        }
+      ]
+    },
+    {
+      "id": "noese-noema-trecho",
+      "title": "Correlação Noese–Noema",
+      "stephanus": "§88",
+      "summary": "O sentido visado enquanto correlato exato do ato consciente.",
+      "pairs": [
+        {
+          "stephanus": "§88",
+          "speaker": "Edmund Husserl",
+          "original": "In jedem noetischen Momente liegt korrelativ ein noematisches Moment beschlossen: das Vermeinte als solches.",
+          "pt": "Em cada momento noético encontra-se correlativamente encerrado um momento noemático: o visado enquanto tal.",
+          "note": "O par [[noese-e-noema|noese e noema]] permite descrever a constituição do sentido sem cair no psicologismo."
+        }
+      ]
+    }
+  ]
+}

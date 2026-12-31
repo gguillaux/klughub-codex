@@ -1,0 +1,58 @@
+{
+  "slug": "ou-ou",
+  "titlePt": "Ou-Ou (Entweder-Oder)",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR (Tradução Histórica)",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Kierkegaard,+S%C3%B8ren/Entweder-Oder",
+  "originalSourceLabel": "Alemão (Zeno.org · DE)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir da edição histórica em Alemão (Zeno.org).",
+  "sections": [
+    {
+      "id": "o-que-e-um-poeta",
+      "title": "O Que É um Poeta?",
+      "stephanus": "Diapsalmata",
+      "summary": "A famosa abertura aforística sobre a dor transformada em música.",
+      "pairs": [
+        {
+          "stephanus": "Diapsalmata",
+          "speaker": "A (Victor Eremita)",
+          "original": "Was ist ein Dichter? Ein unglücklicher Mensch, der heiße Schmerzen in seinem Herzen trägt, dessen Lippen aber so geartet sind, daß, während Seufzer und Geschrei ihnen entströmen, diese dem fremden Ohr wie schöne Musik ertönen.",
+          "pt": "O que é um poeta? Um homem infeliz que carrega dores ardentes no coração, mas cujos lábios são feitos de tal modo que, enquanto suspiros e gritos lhe escapam, eles soam ao ouvido alheio como bela música.",
+          "note": "Retrato clássico do estádio estético nos [[estadios-da-existencia|estádios da existência]]."
+        }
+      ]
+    },
+    {
+      "id": "arrependimento-estetico",
+      "title": "Case ou Não Case, Você Vai Se Arrepender",
+      "stephanus": "Diapsalmata",
+      "summary": "O impasse irônico do esteta que recusa a escolha séria.",
+      "pairs": [
+        {
+          "stephanus": "Diapsalmata",
+          "speaker": "A (Victor Eremita)",
+          "original": "Verheirate dich, du wirst es bereuen; verheirate dich nicht, du wirst es auch bereuen. Heirate oder heirate nicht, du wirst beides bereuen. Verlache die Thorheiten der Welt, du wirst es bereuen; beweine sie, beides wirst du bereuen.",
+          "pt": "Case-se e você vai se arrepender; não se case e também vai se arrepender. Case ou não case, você vai se arrepender de ambos. Ria das loucuras do mundo e você vai se arrepender; chore por elas e vai se arrepender de ambos.",
+          "note": "A ironia paralisa o esteta, revelando a [[angustia-kierkegaard|angústia]] de quem evita comprometer-se no tempo."
+        }
+      ]
+    },
+    {
+      "id": "entweder-oder-etico",
+      "title": "O Verdadeiro Ou–Ou",
+      "stephanus": "Parte II",
+      "summary": "O chamado ético do Juiz Wilhelm à escolha decisiva de si mesmo.",
+      "pairs": [
+        {
+          "stephanus": "Parte II",
+          "speaker": "Juiz Wilhelm",
+          "original": "Was ich Dir so oft gesagt habe, das sage ich Dir noch einmal oder richtiger, das rufe ich Dir zu: entweder – oder; aut – aut; denn ein einzelnes aut, das berichtigend hinzutritt, macht die Sache nicht klar,",
+          "pt": "O que eu te disse tantas vezes, digo-te mais uma vez — ou melhor, grito-te: ou isto ou aquilo; aut–aut; pois um único 'ou' acrescentado depois para corrigir não esclarece a questão,",
+          "note": "A transição do estético para o ético prepara o horizonte ulterior do [[salto-de-fe|salto de fé]]."
+        }
+      ]
+    }
+  ]
+}

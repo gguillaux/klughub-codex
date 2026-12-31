@@ -944,6 +944,87 @@
         "Ciência & Epistemologia",
         "Conhecimento & Razão"
       ]
+    },
+    {
+      "slug": "karl-marx",
+      "name": "Karl Marx",
+      "greekName": "Karl Marx",
+      "dates": "1818–1883",
+      "origin": "Tréveris / Paris / Londres, Alemanha",
+      "status": "active",
+      "era": "Materialismo Histórico & Crítica da Economia · Séc. XIX",
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 5,
+      "birthYear": 1818,
+      "languageLabel": "Alemão",
+      "languageCode": "de",
+      "nationality": "Alemã",
+      "sortName": "Marx",
+      "summary": "Alienação do trabalho, materialismo histórico, luta de classes e unidade entre teoria crítica e práxis.",
+      "homeSummary": "Teses sobre Feuerbach, Manifesto Comunista e Manuscritos de 1844 no alemão original.",
+      "worksCount": 3,
+      "contentPath": "./content/filosofos/karl-marx.md",
+      "accent": "#944038",
+      "quote": "Os filósofos apenas interpretaram o mundo de diferentes maneiras; trata-se, porém, de transformá-lo.",
+      "quoteSource": "Teses sobre Feuerbach, Tese XI (1845)",
+      "themes": [
+        "Política & Sociedade",
+        "História & Sentido"
+      ]
+    },
+    {
+      "slug": "kierkegaard",
+      "name": "Søren Kierkegaard",
+      "greekName": "Søren Kierkegaard",
+      "dates": "1813–1855",
+      "origin": "Copenhague, Dinamarca",
+      "status": "active",
+      "era": "Existencialismo Cristão · Séc. XIX",
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 5,
+      "birthYear": 1813,
+      "languageLabel": "Dinamarquês",
+      "languageCode": "da",
+      "nationality": "Dinamarquesa",
+      "sortName": "Kierkegaard",
+      "summary": "Angústia, liberdade singular, estádios estético–ético–religioso e o salto de fé diante do paradoxo.",
+      "homeSummary": "Temor e Tremor no dinamarquês original (1843) e Ou-Ou em edição histórica alemã.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/kierkegaard.md",
+      "accent": "#4f4678",
+      "quote": "Existe uma suspensão teleológica do ético?",
+      "quoteSource": "Temor e Tremor, Problema I (1843)",
+      "themes": [
+        "Existencialismo & Vida",
+        "Ética & Liberdade"
+      ]
+    },
+    {
+      "slug": "husserl",
+      "name": "Edmund Husserl",
+      "greekName": "Edmund Husserl",
+      "dates": "1859–1938",
+      "origin": "Proßnitz / Göttingen / Friburgo, Alemanha",
+      "status": "active",
+      "era": "Fenomenologia · Séc. XX",
+      "historicalPeriod": "Filosofia Contemporânea",
+      "periodOrder": 5,
+      "birthYear": 1859,
+      "languageLabel": "Alemão",
+      "languageCode": "de",
+      "nationality": "Alemã",
+      "sortName": "Husserl",
+      "summary": "Retorno às coisas mesmas, epoché fenomenológica, intencionalidade e correlação entre noese e noema.",
+      "homeSummary": "Trechos canônicos verificados de A Filosofia como Ciência Rigorosa e Ideias I.",
+      "worksCount": 2,
+      "contentPath": "./content/filosofos/husserl.md",
+      "accent": "#35686b",
+      "quote": "Toda vivência é consciência de algo; a consciência é, por sua essência, intencional.",
+      "quoteSource": "Ideias I, §84 (1913)",
+      "themes": [
+        "Ciência & Epistemologia",
+        "Conhecimento & Razão"
+      ]
     }
   ],
   "works": [
@@ -6716,6 +6797,441 @@
       "originalTextLabel": "Texto em inglês (Project Gutenberg #575)",
       "channelSearchQuery": "Francis Bacon Ensaios",
       "sourceLanguage": "en"
+    },
+    {
+      "slug": "teses-sobre-feuerbach",
+      "philosopher": "karl-marx",
+      "order": 1,
+      "title": "Teses sobre Feuerbach",
+      "greekTitle": "Thesen über Feuerbach",
+      "englishTitle": "Theses on Feuerbach",
+      "period": "Materialismo & Práxis",
+      "date": "1845",
+      "structureLabel": "11 Teses · 3 Blocos (DE)",
+      "readTimeMinutes": 15,
+      "difficulty": "Intermediário",
+      "summary": "Onze aforismos decisivos que fundam a práxis histórica contra o materialismo contemplativo e o idealismo abstrato.",
+      "themes": [
+        "Práxis",
+        "História",
+        "Materialismo"
+      ],
+      "keyConcepts": [
+        "praxis-marx",
+        "materialismo-historico",
+        "alienacao-marx"
+      ],
+      "diagrams": [
+        "marx-alienation-praxis"
+      ],
+      "contentPath": "./content/obras/teses-sobre-feuerbach.md",
+      "bilingualPath": "./data/bilingual/teses-sobre-feuerbach.json",
+      "sourcePath": "./data/sources/teses-sobre-feuerbach.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Tese I — Práxis e Crítica ao Materialismo Passivo",
+          "stephanus": "Tese I",
+          "tab": "leitura",
+          "snippet": "O principal defeito de todo o materialismo até aqui — incluído o de Feuerbach — é que o…",
+          "sectionId": "tese-1"
+        },
+        {
+          "title": "Tese VI — A Essência Humana como Conjunto das Relações Sociais",
+          "stephanus": "Tese VI",
+          "tab": "leitura",
+          "snippet": "Feuerbach dissolve a essência religiosa na essência humana. Mas a essência humana não é…",
+          "sectionId": "tese-6"
+        },
+        {
+          "title": "Tese XI — Interpretar e Transformar o Mundo",
+          "stephanus": "Tese XI",
+          "tab": "leitura",
+          "snippet": "Os filósofos apenas interpretaram o mundo de diferentes maneiras; trata-se, porém, de…",
+          "sectionId": "tese-11"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 625,
+      "accent": "#7a4444",
+      "authorName": "Karl Marx",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/Thesen+%C3%BCber+Feuerbach/Thesen+%C3%BCber+Feuerbach",
+      "originalTextLabel": "Original em alemão (Zeno.org)",
+      "channelSearchQuery": "Karl Marx Teses sobre Feuerbach",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "manifesto-comunista",
+      "philosopher": "karl-marx",
+      "order": 2,
+      "title": "Manifesto Comunista",
+      "greekTitle": "Manifest der kommunistischen Partei",
+      "englishTitle": "The Communist Manifesto",
+      "period": "Política & História",
+      "date": "1848",
+      "structureLabel": "4 Capítulos (DE)",
+      "readTimeMinutes": 35,
+      "difficulty": "Introdutório",
+      "summary": "Diagnóstico histórico da ascensão revolucionária da burguesia, do mercado mundial e do antagonismo entre classes.",
+      "themes": [
+        "Política",
+        "História",
+        "Capitalismo"
+      ],
+      "keyConcepts": [
+        "materialismo-historico",
+        "praxis-marx",
+        "mais-valia"
+      ],
+      "diagrams": [
+        "marx-alienation-praxis"
+      ],
+      "contentPath": "./content/obras/manifesto-comunista.md",
+      "bilingualPath": "./data/bilingual/manifesto-comunista.json",
+      "sourcePath": "./data/sources/manifesto-comunista.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Tudo o Que É Sólido Desmancha no Ar",
+          "stephanus": "Cap. I",
+          "tab": "leitura",
+          "snippet": "Tudo o que era estamental e fixo se desmancha no ar, tudo o que era sagrado é profanado,…",
+          "sectionId": "tudo-solido"
+        },
+        {
+          "title": "A Livre Associação",
+          "stephanus": "Cap. II",
+          "tab": "leitura",
+          "snippet": "Em lugar da antiga sociedade burguesa, com suas classes e antagonismos de classe, surge…",
+          "sectionId": "livre-associacao"
+        },
+        {
+          "title": "O Apelo Final",
+          "stephanus": "Cap. IV",
+          "tab": "leitura",
+          "snippet": "Proletários de todos os países, uni-vos!",
+          "sectionId": "proletarios-uni-vos"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 9370,
+      "accent": "#8e5138",
+      "authorName": "Karl Marx",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/Manifest+der+kommunistischen+Partei",
+      "originalTextLabel": "Original em alemão (Zeno.org)",
+      "channelSearchQuery": "Karl Marx Manifesto Comunista",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "manuscritos-1844",
+      "philosopher": "karl-marx",
+      "order": 3,
+      "title": "Manuscritos Econômico-Filosóficos de 1844",
+      "greekTitle": "Ökonomisch-philosophische Manuskripte",
+      "englishTitle": "Economic and Philosophic Manuscripts of 1844",
+      "period": "Alienação & Economia",
+      "date": "1844",
+      "structureLabel": "3 Manuscritos · 7 Seções (DE)",
+      "readTimeMinutes": 70,
+      "difficulty": "Intermediário",
+      "summary": "A teoria das quatro dimensões da alienação do trabalho e o diálogo crítico do jovem Marx com Adam Smith e Hegel.",
+      "themes": [
+        "Alienação",
+        "Trabalho",
+        "Dialética"
+      ],
+      "keyConcepts": [
+        "alienacao-marx",
+        "praxis-marx",
+        "materialismo-historico"
+      ],
+      "diagrams": [
+        "marx-alienation-praxis"
+      ],
+      "contentPath": "./content/obras/manuscritos-1844.md",
+      "bilingualPath": "./data/bilingual/manuscritos-1844.json",
+      "sourcePath": "./data/sources/manuscritos-1844.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Alienação do Produto",
+          "stephanus": "I Man., §XXII",
+          "tab": "leitura",
+          "snippet": "O trabalhador torna-se tanto mais pobre quanto mais riqueza produz, quanto mais a sua…",
+          "sectionId": "alienacao-produto"
+        },
+        {
+          "title": "Fora de Si no Trabalho",
+          "stephanus": "I Man., §XXIII",
+          "tab": "leitura",
+          "snippet": "Por isso, o trabalhador só se sente em si fora do trabalho, e no trabalho sente-se fora…",
+          "sectionId": "alienacao-atividade"
+        },
+        {
+          "title": "O Homem como Ser Genérico",
+          "stephanus": "I Man., §XXIV",
+          "tab": "leitura",
+          "snippet": "O ser humano é um ser genérico não apenas porque transforma prática e teoricamente o…",
+          "sectionId": "ser-generico"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 26606,
+      "accent": "#6b3f5e",
+      "authorName": "Karl Marx",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/%C3%96konomisch-philosophische+Manuskripte+aus+dem+Jahre+1844",
+      "originalTextLabel": "Original em alemão (Zeno.org)",
+      "channelSearchQuery": "Karl Marx Manuscritos 1844",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "temor-e-tremor",
+      "philosopher": "kierkegaard",
+      "order": 1,
+      "title": "Temor e Tremor",
+      "greekTitle": "Frygt og Bæven",
+      "englishTitle": "Fear and Trembling",
+      "period": "Fase Pseudônima",
+      "date": "1843",
+      "structureLabel": "7 Seções · Original 1843 (DA)",
+      "readTimeMinutes": 55,
+      "difficulty": "Intermediário",
+      "summary": "Releitura do sacrifício de Isaque para pensar a suspensão teleológica do ético, o silêncio de Abraão e o salto de fé.",
+      "themes": [
+        "Fé & Razão",
+        "Angústia",
+        "Ética"
+      ],
+      "keyConcepts": [
+        "salto-de-fe",
+        "angustia-kierkegaard",
+        "estadios-da-existencia"
+      ],
+      "diagrams": [
+        "kierkegaard-stages"
+      ],
+      "contentPath": "./content/obras/temor-e-tremor.md",
+      "bilingualPath": "./data/bilingual/temor-e-tremor.json",
+      "sourcePath": "./data/sources/temor-e-tremor.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Prefácio — Liquidação no Mundo das Ideias",
+          "stephanus": "Prefácio",
+          "tab": "leitura",
+          "snippet": "Não apenas no mundo do comércio, mas também no mundo das ideias, nossa época promove uma…",
+          "sectionId": "liquidacao-ideias"
+        },
+        {
+          "title": "Problema I — Suspensão Teleológica do Ético",
+          "stephanus": "Problema I",
+          "tab": "leitura",
+          "snippet": "Existe uma suspensão teleológica do ético?",
+          "sectionId": "suspensao-etico"
+        },
+        {
+          "title": "Problema III — O Ético como o Aberto e o Silêncio",
+          "stephanus": "Problema III",
+          "tab": "leitura",
+          "snippet": "O ético é, enquanto tal, o universal; como universal, é por sua vez o manifesto. O…",
+          "sectionId": "silencio-abraao"
+        }
+      ],
+      "sourceBadge": "Archive.org (DA)",
+      "wordCountEn": 41096,
+      "accent": "#5c4d7d",
+      "authorName": "Søren Kierkegaard",
+      "originalTextUrl": "https://archive.org/details/frygtogbvendial00kiergoog",
+      "originalTextLabel": "Original em dinamarquês (Archive.org · 1843)",
+      "channelSearchQuery": "Kierkegaard Temor e Tremor",
+      "sourceLanguage": "da"
+    },
+    {
+      "slug": "ou-ou",
+      "philosopher": "kierkegaard",
+      "order": 2,
+      "title": "Ou-Ou (Entweder-Oder)",
+      "greekTitle": "Enten–Eller · Entweder-Oder",
+      "englishTitle": "Either/Or",
+      "period": "Fase Pseudônima",
+      "date": "1843",
+      "structureLabel": "2 Partes · 8 Seções (DE)",
+      "readTimeMinutes": 110,
+      "difficulty": "Intermediário",
+      "summary": "O confronto polifônico entre a dispersão estética ('A') e a responsabilidade ética do Juiz Wilhelm diante da escolha de si.",
+      "themes": [
+        "Existência",
+        "Estética",
+        "Ética"
+      ],
+      "keyConcepts": [
+        "estadios-da-existencia",
+        "angustia-kierkegaard",
+        "salto-de-fe"
+      ],
+      "diagrams": [
+        "kierkegaard-stages"
+      ],
+      "contentPath": "./content/obras/ou-ou.md",
+      "bilingualPath": "./data/bilingual/ou-ou.json",
+      "sourcePath": "./data/sources/ou-ou.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "O Que É um Poeta?",
+          "stephanus": "Diapsalmata",
+          "tab": "leitura",
+          "snippet": "O que é um poeta? Um homem infeliz que carrega dores ardentes no coração, mas cujos…",
+          "sectionId": "o-que-e-um-poeta"
+        },
+        {
+          "title": "Case ou Não Case, Você Vai Se Arrepender",
+          "stephanus": "Diapsalmata",
+          "tab": "leitura",
+          "snippet": "Case-se e você vai se arrepender; não se case e também vai se arrepender. Case ou não…",
+          "sectionId": "arrependimento-estetico"
+        },
+        {
+          "title": "O Verdadeiro Ou–Ou",
+          "stephanus": "Parte II",
+          "tab": "leitura",
+          "snippet": "O que eu te disse tantas vezes, digo-te mais uma vez — ou melhor, grito-te: ou isto ou…",
+          "sectionId": "entweder-oder-etico"
+        }
+      ],
+      "sourceBadge": "Zeno.org (DE)",
+      "wordCountEn": 194022,
+      "accent": "#694c7a",
+      "authorName": "Søren Kierkegaard",
+      "originalTextUrl": "http://www.zeno.org/Philosophie/M/Kierkegaard,+S%C3%B8ren/Entweder-Oder",
+      "originalTextLabel": "Tradução histórica em alemão (Zeno.org)",
+      "channelSearchQuery": "Kierkegaard Ou-Ou",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "filosofia-como-ciencia-rigorosa",
+      "philosopher": "husserl",
+      "order": 1,
+      "title": "A Filosofia como Ciência Rigorosa",
+      "greekTitle": "Philosophie als strenge Wissenschaft",
+      "englishTitle": "Philosophy as Rigorous Science",
+      "period": "Programa Fenomenológico",
+      "date": "1911",
+      "structureLabel": "Trechos Canônicos (Logos I, 1911)",
+      "readTimeMinutes": 25,
+      "difficulty": "Avançado",
+      "summary": "Manifesto contra o naturalismo e o historicismo radical, convocando o retorno às próprias coisas (zu den Sachen selbst).",
+      "themes": [
+        "Fenomenologia",
+        "Ciência",
+        "Método"
+      ],
+      "keyConcepts": [
+        "epoche-fenomenologica",
+        "intencionalidade"
+      ],
+      "diagrams": [
+        "husserl-epoche-noema"
+      ],
+      "contentPath": "./content/obras/filosofia-como-ciencia-rigorosa.md",
+      "bilingualPath": "./data/bilingual/filosofia-como-ciencia-rigorosa.json",
+      "sourcePath": "./data/sources/filosofia-como-ciencia-rigorosa.json",
+      "hasFullTranslation": false,
+      "isExcerptOnly": true,
+      "canonicalHighlights": [
+        {
+          "title": "A Filosofia como Ciência Estrita",
+          "stephanus": "Logos I, 1911",
+          "tab": "leitura",
+          "snippet": "Desde seus primeiros começos, a filosofia reivindicou ser ciência rigorosa — aquela…",
+          "sectionId": "pretensao-ciencia"
+        },
+        {
+          "title": "Gênese do Naturalismo",
+          "stephanus": "Logos I, 1911",
+          "tab": "leitura",
+          "snippet": "O naturalismo é um fenômeno consequente da descoberta da natureza — da natureza no…",
+          "sectionId": "critica-naturalismo"
+        },
+        {
+          "title": "Retorno às Coisas Mesmas",
+          "stephanus": "Logos I, 1911",
+          "tab": "leitura",
+          "snippet": "Não das filosofias, mas das próprias coisas e problemas deve partir o impulso para a…",
+          "sectionId": "coisas-mesmas-trecho"
+        }
+      ],
+      "sourceBadge": "Trechos Canônicos (DE · 1911)",
+      "wordCountEn": 91,
+      "accent": "#38667a",
+      "authorName": "Edmund Husserl",
+      "originalTextUrl": "https://archive.org/details/philosophiealsst00huss",
+      "originalTextLabel": "Edição 1911 (Archive.org)",
+      "channelSearchQuery": "Husserl Filosofia Ciência Rigorosa",
+      "sourceLanguage": "de"
+    },
+    {
+      "slug": "ideias-fenomenologia",
+      "philosopher": "husserl",
+      "order": 2,
+      "title": "Ideias para uma Fenomenologia Pura (Livro I)",
+      "greekTitle": "Ideen zu einer reinen Phänomenologie I",
+      "englishTitle": "Ideas I",
+      "period": "Fenomenologia Transcendental",
+      "date": "1913",
+      "structureLabel": "Trechos Canônicos (Niemeyer, 1913)",
+      "readTimeMinutes": 35,
+      "difficulty": "Avançado",
+      "summary": "A epoché fenomenológica, a suspensão da atitude natural, a intencionalidade e a correlação entre noese e noema.",
+      "themes": [
+        "Fenomenologia",
+        "Consciência",
+        "Epistemologia"
+      ],
+      "keyConcepts": [
+        "epoche-fenomenologica",
+        "intencionalidade",
+        "noese-e-noema"
+      ],
+      "diagrams": [
+        "husserl-epoche-noema"
+      ],
+      "contentPath": "./content/obras/ideias-fenomenologia.md",
+      "bilingualPath": "./data/bilingual/ideias-fenomenologia.json",
+      "sourcePath": "./data/sources/ideias-fenomenologia.json",
+      "hasFullTranslation": false,
+      "isExcerptOnly": true,
+      "canonicalHighlights": [
+        {
+          "title": "§32 — A Epoché Fenomenológica",
+          "stephanus": "§32",
+          "tab": "leitura",
+          "snippet": "Colocamos fora de ação a tese geral pertencente à essência da atitude natural, pomos…",
+          "sectionId": "epoche-trecho"
+        },
+        {
+          "title": "§84 — Consciência de Algo",
+          "stephanus": "§84",
+          "tab": "leitura",
+          "snippet": "Toda vivência é consciência de algo; a consciência é, por sua essência, intencional.",
+          "sectionId": "intencionalidade-trecho"
+        },
+        {
+          "title": "Correlação Noese–Noema",
+          "stephanus": "§88",
+          "tab": "leitura",
+          "snippet": "Em cada momento noético encontra-se correlativamente encerrado um momento noemático: o…",
+          "sectionId": "noese-noema-trecho"
+        }
+      ],
+      "sourceBadge": "Trechos Canônicos (DE · 1913)",
+      "wordCountEn": 78,
+      "accent": "#2d5a6b",
+      "authorName": "Edmund Husserl",
+      "originalTextUrl": "https://archive.org/details/ideenzueinerrein00unse",
+      "originalTextLabel": "Edição 1913 (Archive.org)",
+      "channelSearchQuery": "Husserl Ideias Fenomenologia",
+      "sourceLanguage": "de"
     }
   ]
 }

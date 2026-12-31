@@ -1,5 +1,5 @@
-// Registro unificado das 46 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
-// (33 filósofos · 90 obras · Platão a Max Weber, incluindo Epicuro, Pascal, Leibniz & Francis Bacon)
+// Registro unificado das 49 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
+// (36 filósofos · 97 obras · Platão a Max Weber, incluindo Marx, Kierkegaard & Husserl)
 
 export const DIAGRAM_LOADERS = {
   trial: () => import("./trial.js").then((m) => m.mountTrialDiagram),
@@ -54,6 +54,9 @@ export const DIAGRAM_LOADERS = {
     import("./pascal-wager-finesse.js").then((m) => m.mountPascalWagerFinesseDiagram),
   "leibniz-monads": () => import("./leibniz-monads.js").then((m) => m.mountLeibnizMonadsDiagram),
   "bacon-idols": () => import("./bacon-idols.js").then((m) => m.mountBaconIdolsDiagram),
+  "marx-alienation-praxis": () => import("./marx-alienation-praxis.js").then((m) => m.mountMarxAlienationPraxisDiagram),
+  "kierkegaard-stages": () => import("./kierkegaard-stages.js").then((m) => m.mountKierkegaardStagesDiagram),
+  "husserl-epoche-noema": () => import("./husserl-epoche-noema.js").then((m) => m.mountHusserlEpocheNoemaDiagram),
 };
 
 const mounterCache = new Map();
@@ -380,6 +383,27 @@ export const DIAGRAM_CATALOG = [
     workSlug: "novum-organum",
     workTitle: "Francis Bacon · Novum Organum & Ensaios",
     description: "Os quatro vieses cognitivos — Tribo, Caverna, Foro e Teatro — que bloqueiam a ciência.",
+  },
+  {
+    id: "marx-alienation-praxis",
+    title: "As 4 Dimensões da Alienação & Práxis",
+    workSlug: "manuscritos-1844",
+    workTitle: "Karl Marx · Manuscritos de 1844 & Teses sobre Feuerbach",
+    description: "Estranhamento do produto, da atividade, do ser genérico e do outro, mais a virada prática da Tese XI.",
+  },
+  {
+    id: "kierkegaard-stages",
+    title: "Os 3 Estádios da Existência",
+    workSlug: "temor-e-tremor",
+    workTitle: "Søren Kierkegaard · Ou-Ou & Temor e Tremor",
+    description: "A passagem não-lógica do estádio estético ao ético e ao salto de fé religioso.",
+  },
+  {
+    id: "husserl-epoche-noema",
+    title: "Epoché, Intencionalidade, Noese & Noema",
+    workSlug: "ideias-fenomenologia",
+    workTitle: "Edmund Husserl · Ciência Rigorosa & Ideias I",
+    description: "Suspensão da atitude natural, ato intencional e sentido visado na fenomenologia pura.",
   },
 ];
 

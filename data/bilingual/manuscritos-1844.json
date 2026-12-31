@@ -1,0 +1,58 @@
+{
+  "slug": "manuscritos-1844",
+  "titlePt": "Manuscritos Econômico-Filosóficos de 1844",
+  "subtitle": "Edição Bilíngue Comentada — Alemão + PT-BR",
+  "originalLang": "de",
+  "originalLangName": "Alemão",
+  "originalSourceUrl": "http://www.zeno.org/Philosophie/M/Marx,+Karl/%C3%96konomisch-philosophische+Manuskripte+aus+dem+Jahre+1844",
+  "originalSourceLabel": "Alemão (Zeno.org)",
+  "originalLicense": "Domínio Público · Zeno.org",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em Alemão.",
+  "sections": [
+    {
+      "id": "alienacao-produto",
+      "title": "Alienação do Produto",
+      "stephanus": "I Man., §XXII",
+      "summary": "Quanto mais riqueza produz, mais pobre e mercantilizado fica o trabalhador.",
+      "pairs": [
+        {
+          "stephanus": "I Man., §XXII",
+          "speaker": "Karl Marx",
+          "original": "Der Arbeiter wird um so ärmer, je mehr Reichtum er produziert, je mehr seine Produktion an Macht und Umfang zunimmt. Der Arbeiter wird eine um so wohlfeilere Ware, je mehr Waren er schafft. Mit der Verwertung der Sachenwelt nimmt die Entwertung der Menschenwelt in direktem Verhältnis zu.",
+          "pt": "O trabalhador torna-se tanto mais pobre quanto mais riqueza produz, quanto mais a sua produção aumenta em poder e extensão. O trabalhador torna-se uma mercadoria tanto mais barata quanto mais mercadorias cria. Com a valorização do mundo das coisas cresce em proporção direta a desvalorização do mundo dos homens.",
+          "note": "Primeira dimensão da [[alienacao-marx|alienação]]: o produto produzido volta-se contra quem o fabricou."
+        }
+      ]
+    },
+    {
+      "id": "alienacao-atividade",
+      "title": "Fora de Si no Trabalho",
+      "stephanus": "I Man., §XXIII",
+      "summary": "O estranhamento do próprio ato de trabalhar.",
+      "pairs": [
+        {
+          "stephanus": "I Man., §XXIII",
+          "speaker": "Karl Marx",
+          "original": "Der Arbeiter fühlt sich daher erst außer der Arbeit bei sich und in der Arbeit außer sich. Zu Hause ist er, wenn er nicht arbeitet, und wenn er arbeitet, ist er nicht zu Hause.",
+          "pt": "Por isso, o trabalhador só se sente em si fora do trabalho, e no trabalho sente-se fora de si. Está em casa quando não trabalha e, quando trabalha, não está em casa.",
+          "note": "Segunda dimensão da [[alienacao-marx|alienação]]: a atividade deixa de ser realização livre e vira obrigação externa."
+        }
+      ]
+    },
+    {
+      "id": "ser-generico",
+      "title": "O Homem como Ser Genérico",
+      "stephanus": "I Man., §XXIV",
+      "summary": "A concepção de Gattungswesen como atividade livre e universal.",
+      "pairs": [
+        {
+          "stephanus": "I Man., §XXIV",
+          "speaker": "Karl Marx",
+          "original": "Der Mensch ist ein Gattungswesen, nicht nur indem er praktisch und theoretisch die Gattung, sowohl seine eigne als die der übrigen Dinge, zu seinem Gegenstand macht, sondern – und dies ist nur ein andrer Ausdruck für dieselbe Sache –, sondern auch indem er sich zu sich selbst als der gegenwärtigen, lebendigen Gattung verhält, indem er sich zu sich als einem universellen, darum freien Wesen verhält.",
+          "pt": "O ser humano é um ser genérico, não apenas porque transforma prática e teoricamente o gênero — tanto o seu próprio quanto o das demais coisas — em seu objeto, mas — e isto é apenas outra expressão para a mesma coisa — também porque se relaciona consigo mesmo como o gênero presente e vivo, porque se relaciona consigo mesmo como um ser universal e, por isso, livre.",
+          "note": "O conceito antecipa a compreensão relacional da [[praxis-marx|práxis]] nas obras posteriores de Marx."
+        }
+      ]
+    }
+  ]
+}

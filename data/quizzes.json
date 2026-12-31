@@ -3160,6 +3160,251 @@
         "correctIndex": 0,
         "explanation": "Juntos, Montaigne e Bacon fundam as duas grandes tradições do ensaio moderno."
       }
+    ],
+    "teses-sobre-feuerbach": [
+      {
+        "question": "Qual é o principal defeito do materialismo anterior apontado por Marx na Tese I?",
+        "options": [
+          "Ser excessivamente religioso e místico.",
+          "Conceber a realidade apenas como objeto de contemplação passiva, e não como práxis humana sensível.",
+          "Rejeitar completamente o uso das matemáticas.",
+          "Negar a existência do mundo exterior."
+        ],
+        "correctIndex": 1,
+        "explanation": "A Tese I exige unir o lado ativo (desenvolvido abstratamente pelo idealismo) à [[praxis-marx|práxis]] material."
+      },
+      {
+        "question": "Como a Tese VI define a essência humana em sua realidade efetiva?",
+        "options": [
+          "Como uma ideia inata e imutável em cada indivíduo.",
+          "Como o conjunto histórico das relações sociais.",
+          "Como pura alma separada do corpo.",
+          "Como instinto biológico imutável."
+        ],
+        "correctIndex": 1,
+        "explanation": "Essa fórmula fundamenta o [[materialismo-historico|materialismo histórico]]."
+      },
+      {
+        "question": "Qual é a célebre conclusão da Tese XI sobre Feuerbach?",
+        "options": [
+          "Os filósofos devem retirar-se da política.",
+          "Os filósofos apenas interpretaram o mundo de diferentes maneiras; o que importa é transformá-lo.",
+          "A filosofia deve substituir a ciência experimental.",
+          "O pensamento puro já basta para mudar a história."
+        ],
+        "correctIndex": 1,
+        "explanation": "A Tese XI sintetiza o programa de unidade entre teoria e [[praxis-marx|práxis]]."
+      }
+    ],
+    "manifesto-comunista": [
+      {
+        "question": "Como o Manifesto Comunista descreve o papel histórico da burguesia na Parte I?",
+        "options": [
+          "Como uma classe estagnada que nunca mudou as técnicas.",
+          "Como altamente revolucionária ao transformar constantemente os instrumentos de produção e criar o mercado mundial.",
+          "Como contrária ao comércio internacional.",
+          "Como indiferente à ciência e à indústria."
+        ],
+        "correctIndex": 1,
+        "explanation": "No [[materialismo-historico|materialismo histórico]], Marx reconhece o dinamismo técnico da burguesia e suas contradições."
+      },
+      {
+        "question": "O que significa a célebre passagem 'Alles Ständische und Stehende verdampft'?",
+        "options": [
+          "As tradições feudais permanecem eternas.",
+          "Tudo o que é sólido e fixo se desmancha no ar diante da revolução constante das relações produtivas.",
+          "A economia moderna depende apenas da agricultura.",
+          "As cidades antigas nunca se transformam."
+        ],
+        "correctIndex": 1,
+        "explanation": "Marx diagnostica a aceleração moderna e a dissolução das antigas hierarquias."
+      },
+      {
+        "question": "Qual é o objetivo final da associação livre descrita no encerramento da Parte II?",
+        "options": [
+          "A eliminação de toda produção tecnológica.",
+          "Uma associação em que o livre desenvolvimento de cada um seja a condição para o livre desenvolvimento de todos.",
+          "O retorno às guildas medievais.",
+          "O controle absoluto do comércio por um único rei."
+        ],
+        "correctIndex": 1,
+        "explanation": "A crítica ao antagonismo de classes e à [[mais-valia|mais-valia]] mira a superação da dominação social."
+      }
+    ],
+    "manuscritos-1844": [
+      {
+        "question": "O que ocorre com o trabalhador quanto mais riqueza produz, segundo o 1º Manuscrito?",
+        "options": [
+          "Torna-se automaticamente dono das fábricas.",
+          "Torna-se mais pobre e desvalorizado em relação ao mundo das mercadorias que fabrica.",
+          "Fica completamente livre de qualquer necessidade.",
+          "Deixa de participar da divisão do trabalho."
+        ],
+        "correctIndex": 1,
+        "explanation": "Esta é a primeira dimensão da [[alienacao-marx|alienação]]: o estranhamento do produto do trabalho."
+      },
+      {
+        "question": "Quais são as quatro dimensões do trabalho estranhado analisadas nos Manuscritos de 1844?",
+        "options": [
+          "Terra, água, fogo e ar.",
+          "Produto, atividade produtiva, ser genérico (Gattungswesen) e relação com os outros seres humanos.",
+          "Capital, lucro, imposto e câmbio.",
+          "Arte, religião, direito e ciência."
+        ],
+        "correctIndex": 1,
+        "explanation": "O conceito de [[alienacao-marx|alienação]] atinge simultaneamente objeto, ato, espécie e comunidade."
+      },
+      {
+        "question": "Qual mérito e qual limite Marx reconhece em Hegel no 3º Manuscrito?",
+        "options": [
+          "Elogia o misticismo e critica a lógica.",
+          "Reconhece que Hegel vê o ser humano como autoprodução pelo trabalho, mas critica reduzi-lo a trabalho puramente espiritual/abstrato.",
+          "Afirma que Hegel nunca estudou história.",
+          "Rejeita totalmente o método dialético."
+        ],
+        "correctIndex": 1,
+        "explanation": "A inversão materialista da dialética prepara a noção de [[praxis-marx|práxis]]."
+      }
+    ],
+    "temor-e-tremor": [
+      {
+        "question": "Qual episódio bíblico serve de eixo para Kierkegaard em Temor e Tremor?",
+        "options": [
+          "A travessia do Mar Vermelho.",
+          "O sacrifício de Isaque por Abraão no Monte Moriá.",
+          "A construção da Torre de Babel.",
+          "O julgamento de Salomão."
+        ],
+        "correctIndex": 1,
+        "explanation": "Abraão encarna o paradoxo do [[salto-de-fe|salto de fé]] acima do dever moral comum."
+      },
+      {
+        "question": "O que significa a 'suspensão teleológica do ético'?",
+        "options": [
+          "Abolir todas as leis civis permanentemente.",
+          "A situação paradoxal em que o indivíduo singular, em relação absoluta com Deus, suspende a norma ética universal.",
+          "Seguir a moralidade apenas quando é lucrativo.",
+          "Substituir a fé pela lógica matemática."
+        ],
+        "correctIndex": 1,
+        "explanation": "Esse conceito marca a passagem do estádio ético ao religioso nos [[estadios-da-existencia|estádios da existência]]."
+      },
+      {
+        "question": "Por que Abraão difere do herói trágico clássico (como Agamêmnon)?",
+        "options": [
+          "Porque Abraão é sempre elogiado pela razão pública.",
+          "Porque o herói trágico permanece compreensível no dever universal, enquanto Abraão permanece em silêncio e angústia diante do absurdo.",
+          "Porque Abraão não amava seu filho.",
+          "Porque o herói trágico rejeita a comunidade."
+        ],
+        "correctIndex": 1,
+        "explanation": "A solidão de Abraão expõe o peso da [[angustia-kierkegaard|angústia]] e da decisão pessoal."
+      }
+    ],
+    "ou-ou": [
+      {
+        "question": "Qual oposição estrutura os dois volumes de Ou-Ou (1843)?",
+        "options": [
+          "Física moderna contra astronomia antiga.",
+          "O estádio estético (papéis de 'A') contra o estádio ético (cartas do Juiz Wilhelm).",
+          "Direito romano contra direito canônico.",
+          "Empirismo inglês contra racionalismo francês."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ou-Ou dramatiza os dois primeiros [[estadios-da-existencia|estádios da existência]]."
+      },
+      {
+        "question": "Qual é o objetivo da 'rotação de culturas' defendida pelo esteta na Parte I?",
+        "options": [
+          "Aumentar a produtividade agrícola na Dinamarca.",
+          "Fugir do tédio variando constantemente perspectivas e prazeres sem assumir compromissos definitivos.",
+          "Fundar uma escola moral baseada no dever.",
+          "Traduzir tragédias gregas para o alemão."
+        ],
+        "correctIndex": 1,
+        "explanation": "A recusa de escolher seriamente acaba conduzindo o esteta ao desespero e à [[angustia-kierkegaard|angústia]]."
+      },
+      {
+        "question": "O que o Juiz Wilhelm propõe como verdadeiro 'ou-ou' na Parte II?",
+        "options": [
+          "Riqueza ou pobreza material.",
+          "Escolher seriamente a si mesmo na responsabilidade ética ou deixar-se dissolver na dispersão estética.",
+          "Casar ou entrar em um exército.",
+          "Escrever poesia ou estudar matemática."
+        ],
+        "correctIndex": 1,
+        "explanation": "A escolha ética abre horizonte para o Ultimatum e para o [[salto-de-fe|salto de fé]] religioso."
+      }
+    ],
+    "filosofia-como-ciencia-rigorosa": [
+      {
+        "question": "Quais duas correntes Husserl critica frontalmente no ensaio de 1911?",
+        "options": [
+          "Platonismo e aristotelismo.",
+          "Naturalismo/psicologismo e historicismo radical.",
+          "Estoicismo e epicurismo.",
+          "Escolástica e humanismo renascentista."
+        ],
+        "correctIndex": 1,
+        "explanation": "Ambas ameaçam a autonomia e a validade rigorosa da investigação filosófica sobre a [[intencionalidade|intencionalidade]]."
+      },
+      {
+        "question": "O que expressa o lema fenomenológico 'Zu den Sachen selbst!'?",
+        "options": [
+          "Acumular opiniões de todos os sistemas passados.",
+          "Voltar às próprias coisas e problemas tal como se dão diretamente à consciência.",
+          "Reduzir toda filosofia à estatística.",
+          "Ignorar completamente a experiência vivida."
+        ],
+        "correctIndex": 1,
+        "explanation": "O retorno às coisas mesmas prepara o método da [[epoche-fenomenologica|epoché fenomenológica]]."
+      },
+      {
+        "question": "Por que o psicologismo cai em contradição segundo Husserl?",
+        "options": [
+          "Porque nunca estuda a memória humana.",
+          "Porque reduz leis lógicas ideais a meros fatos empíricos contingentes, minando a validade da própria ciência.",
+          "Porque rejeita experimentos de laboratório.",
+          "Porque confunde ética com arquitetura."
+        ],
+        "correctIndex": 1,
+        "explanation": "A fenomenologia preserva a objetividade das essências e do sentido visado."
+      }
+    ],
+    "ideias-fenomenologia": [
+      {
+        "question": "O que faz a epoché fenomenológica (§32) em relação ao mundo exterior?",
+        "options": [
+          "Nega que o mundo exista.",
+          "Coloca entre parênteses a tese geral da atitude natural para descrever rigorosamente como os fenômenos aparecem.",
+          "Substitui a percepção por cálculos geométricos.",
+          "Afirma que apenas a matéria física é real."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[epoche-fenomenologica|epoché fenomenológica]] suspende preconceitos metafísicos sem cair no solipsismo."
+      },
+      {
+        "question": "Como Husserl define a intencionalidade (§84)?",
+        "options": [
+          "Como planejamento moral de longo prazo.",
+          "Como o fato essencial de que toda consciência é sempre consciência de algo.",
+          "Como mero reflexo automático do cérebro.",
+          "Como desejo inconsciente de poder."
+        ],
+        "correctIndex": 1,
+        "explanation": "A [[intencionalidade|intencionalidade]] é o tema central da fenomenologia pura."
+      },
+      {
+        "question": "Na correlação noese–noema, o que corresponde ao noema?",
+        "options": [
+          "O órgão sensorial do olho.",
+          "O objeto exatamente tal como é visado e dotado de sentido na vivência consciente.",
+          "O ato subjetivo de duvidar ou imaginar.",
+          "Uma hipótese física não verificável."
+        ],
+        "correctIndex": 1,
+        "explanation": "No par [[noese-e-noema|noese e noema]], noese é o ato e noema é o sentido correlato."
+      }
     ]
   }
 }

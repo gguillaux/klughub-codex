@@ -198,6 +198,7 @@ export function renderHomeView(view, { state, renderToc, appendFooter }) {
     { key: "lang:fr", label: "Francês" },
     { key: "lang:en", label: "Inglês" },
     { key: "lang:it", label: "Italiano" },
+    { key: "lang:da", label: "Dinamarquês" },
   ];
 
   if (state.homeFilter && state.homeFilter.startsWith("phil:")) {
