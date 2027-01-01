@@ -111,8 +111,10 @@ klughub-codex/
 ## Backlog · Próximos Autores
 
 - **Obras integrais:** **103/103** obras de texto integral em PT-BR + original (`107` obras no total, `4` `isExcerptOnly`).
-- **Refinamento em andamento:**
-  - **Platão v2 (10 diálogos existentes):** reconstrução + retradução editorial atômica via `scripts/upgrade_plato_existing.py`.
+- **Platão v2 (reconstrução + retradução editorial via `scripts/upgrade_plato_existing.py`):**
+  - **Concluídos (4/10 + 5/5 Prioridade 1):** `eutifron`, `criton`, `menon`, `fedon`, `gorgias`, `critias`, `apologia-de-socrates`, `parmenides`, `o-banquete`.
+  - **Em checkpoint seguro:** `fedro` (`3/5` seções em `.cache/plato-v2/fedro-partial.json`).
+  - **Pendentes (5/10):** `protagoras`, `cratilo`, `teeteto`, `timeu`, `a-republica`.
 
 ## Como rodar localmente
 

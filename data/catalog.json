@@ -1238,7 +1238,7 @@
       "gutenbergId": 1600,
       "gutenbergUrl": "https://www.gutenberg.org/ebooks/1600",
       "greekRepoUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg011.perseus-grc2.html",
-      "wordCountEn": 17535,
+      "wordCountEn": 17542,
       "accent": "#8c3b5b",
       "authorName": "Platão",
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/tlg0059.tlg011.perseus-grc2.html",
@@ -1627,7 +1627,7 @@
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "youtubeVideos": [],
       "channelSearchQuery": "Platão Parmênides",
-      "wordCountEn": 15450,
+      "wordCountEn": 15454,
       "sourceLanguage": "grc",
       "translationPath": "./data/translations/parmenides.json"
     },
