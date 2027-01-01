@@ -32,6 +32,11 @@
           "slug": "o-riso",
           "suggestedTab": "integral",
           "why": "Por que rimos? A tese brilhante de Bergson sobre o mecânico enxertado sobre o vivo."
+        },
+        {
+          "slug": "fedon",
+          "suggestedTab": "leitura",
+          "why": "As últimas horas de Sócrates e o debate clássico sobre a alma e as Formas."
         }
       ]
     },
@@ -82,6 +87,11 @@
           "slug": "a-republica",
           "suggestedTab": "leitura",
           "why": "Justiça, alma tripartite e a Alegoria da Caverna no modelo clássico da pólis."
+        },
+        {
+          "slug": "gorgias",
+          "suggestedTab": "leitura",
+          "why": "O embate frontal entre retórica sofística e justiça filosófica (Sócrates × Cálicles)."
         },
         {
           "slug": "politica-aristoteles",
@@ -172,6 +182,11 @@
           "slug": "o-nascimento-da-tragedia",
           "suggestedTab": "integral",
           "why": "O diálogo de Nietzsche com Schopenhauer através de Apolo e Dioniso."
+        },
+        {
+          "slug": "a-gaia-ciencia",
+          "suggestedTab": "leitura",
+          "why": "O ponto de virada: Morte de Deus (§125), Amor Fati (§276) e Eterno Retorno (§341)."
         },
         {
           "slug": "assim-falou-zaratustra",
@@ -452,6 +467,51 @@
           "slug": "ideias-fenomenologia",
           "suggestedTab": "leitura",
           "why": "Epoché, intencionalidade, noese e noema na fundação da fenomenologia."
+        }
+      ]
+    },
+    {
+      "id": "ceticismo-linguagem-limites",
+      "title": "Ceticismo, Linguagem e Limites do Saber",
+      "subtitle": "Do pirronismo antigo à fronteira entre dizer e mostrar em Wittgenstein",
+      "level": "Avançado",
+      "accent": "#3d5a80",
+      "description": "Um percurso rigoroso pela dúvida filosófica e pela crítica dos limites do conhecimento e da linguagem — do Teeteto e Sexto Empírico até o Tractatus Logico-Philosophicus.",
+      "steps": [
+        {
+          "slug": "teeteto",
+          "suggestedTab": "leitura",
+          "why": "A primeira grande tentativa de definir o que é o conhecimento."
+        },
+        {
+          "slug": "hipotiposes-pirronicas",
+          "suggestedTab": "leitura",
+          "why": "Equipolência, epoché, ataraxia e os cinco tropos de Agripa contra todo dogmatismo."
+        },
+        {
+          "slug": "ensaios-livro-2",
+          "suggestedTab": "integral",
+          "why": "A Apologia de Raymond Sebond e a retomada renascentista do ceticismo antigo."
+        },
+        {
+          "slug": "meditacoes-metafisicas",
+          "suggestedTab": "leitura",
+          "why": "A dúvida hiperbólica levada ao limite para buscar um fundamento indubitável."
+        },
+        {
+          "slug": "investigacao-entendimento-humano",
+          "suggestedTab": "leitura",
+          "why": "A crítica empirista à causalidade necessária e ao problema da indução."
+        },
+        {
+          "slug": "critica-da-razao-pura",
+          "suggestedTab": "estudo",
+          "why": "O tribunal crítico da razão traçando as fronteiras do conhecimento possível."
+        },
+        {
+          "slug": "tractatus-logico-philosophicus",
+          "suggestedTab": "leitura",
+          "why": "O limite lógico da linguagem e o silêncio ético final ('sobre aquilo de que não se pode falar…')."
         }
       ]
     }

@@ -5,6 +5,7 @@ import { parseRoute, navigate } from "./router.js";
 import { openGlossaryModal, renderGlossaryPage } from "./glossary.js";
 import { initSearch } from "./search.js";
 import { renderBilingualReader, renderFullTextReader, restoreFontScale, restoreReadingFont } from "./reader.js";
+import { printStudyArticle } from "./pdf-export.js";
 import { DIAGRAM_CATALOG, mountAllDiagramSlots, mountDiagram } from "./visuals/index.js";
 import { getBookmarks, renderBookmarksPage } from "./bookmarks.js";
 import { renderWorkQuiz } from "./quiz.js";
@@ -635,7 +636,9 @@ async function renderWork(view, slug, tab, sectionId, seq, shareTarget = null) {
       const parsed = parseMarkdown(md);
       const cleanHtml = parsed.html.replace(/^\s*<h1[^>]*>.*?<\/h1>\s*/i, "");
       panel.innerHTML = `<div class="study-actions"><button type="button" class="print-btn" data-print-study title="Imprimir ou salvar este artigo em PDF">Imprimir / PDF</button></div><article class="prose">${cleanHtml}</article><div id="work-quiz-mount"></div>${buildKlughubVideosHtml(work)}${buildSeqNavHtml(work)}`;
-      panel.querySelector("[data-print-study]")?.addEventListener("click", () => window.print());
+      panel.querySelector("[data-print-study]")?.addEventListener("click", () => {
+        printStudyArticle(work, panel.querySelector("article.prose"));
+      });
       mountAllDiagramSlots(panel);
       attachDiagramTracking(panel, { dwellMs: 800, threshold: 0.35 });
       renderWorkQuiz(panel.querySelector("#work-quiz-mount"), work.slug, await ensureQuizzesLoaded());

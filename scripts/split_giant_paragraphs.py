@@ -20,6 +20,8 @@ TR_DIR = ROOT / "data" / "translations"
 THRESHOLD = 2600
 TARGET_CHUNK = 1400
 SENT_SPLIT_RE = re.compile(r"(?<=[.!?…»\"'])\s+(?=[A-ZÀ-ÖØ-Ý«\"'\[\(—–-])")
+GRC_SENT_SPLIT_RE = re.compile(r"(?<=[.;·!?])\s+(?=[α-ωἀ-ῷΑ-ΩἈ-ῼ\[\(—–-])")
+BEKKER_RE = re.compile(r"\s+(?=\[\d{3,4}[ab]\])")
 SEMI_SPLIT_RE = re.compile(r"(?<=[;:])\s+")
 
 
@@ -27,10 +29,15 @@ def boundary_positions(text: str, regex: re.Pattern[str]) -> list[int]:
     return [m.end() for m in regex.finditer(text) if 120 <= m.start() <= len(text) - 120]
 
 
-def pick_cuts(text: str, k: int) -> list[int] | None:
+def pick_cuts(text: str, k: int, is_greek: bool = False) -> list[int] | None:
     if k < 2:
         return None
-    pos = boundary_positions(text, SENT_SPLIT_RE)
+    primary_re = GRC_SENT_SPLIT_RE if is_greek else SENT_SPLIT_RE
+    pos = boundary_positions(text, primary_re)
+    if is_greek:
+        bekker = boundary_positions(text, BEKKER_RE)
+        if bekker:
+            pos = sorted(set(pos + bekker))
     if len(pos) < k - 1:
         pos = sorted(set(pos + boundary_positions(text, SEMI_SPLIT_RE)))
     if len(pos) < k - 1:
@@ -59,14 +66,14 @@ def slice_by_cuts(text: str, cuts: list[int]) -> list[str]:
     return out
 
 
-def try_split_pair(orig: str, pt: str) -> tuple[list[str], list[str]] | None:
+def try_split_pair(orig: str, pt: str, is_greek: bool = False) -> tuple[list[str], list[str]] | None:
     mx = max(len(orig), len(pt))
     if mx <= THRESHOLD:
         return None
     k_start = max(2, min(20, round(mx / TARGET_CHUNK)))
     for k in range(k_start, 1, -1):
-        oc = pick_cuts(orig, k)
-        pc = pick_cuts(pt, k)
+        oc = pick_cuts(orig, k, is_greek=is_greek)
+        pc = pick_cuts(pt, k, is_greek=False)
         if not oc or not pc:
             continue
         os_ = slice_by_cuts(orig, oc)
@@ -107,7 +114,7 @@ def main() -> None:
             new_s: list[str] = []
             new_t: list[str] = []
             for o, p in zip(ss["paragraphs"], ts["paragraphs"]):
-                res = try_split_pair(o, p)
+                res = try_split_pair(o, p, is_greek=(src.get("language") == "grc"))
                 if res:
                     os_, ps_ = res
                     new_s.extend(os_)

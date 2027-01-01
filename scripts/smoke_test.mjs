@@ -426,8 +426,8 @@ async function main() {
       assert(true, `Rota ${route} renderiza sem erros (${needle})`, failures);
     }
     await cdp.eval(`location.hash = '#/trilhas'`);
-    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 12`, "12 trilhas");
-    assert(true, "Rota #/trilhas renderiza as 12 trilhas guiadas de estudo", failures);
+    await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 13`, "13 trilhas");
+    assert(true, "Rota #/trilhas renderiza as 13 trilhas guiadas de estudo", failures);
 
     // 8a. Todos os 54 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);

@@ -394,6 +394,57 @@ export function executePdfPrint(ctx, opts) {
   });
 }
 
+export function printStudyArticle(work, proseEl) {
+  if (!proseEl) {
+    window.print();
+    return;
+  }
+  cleanupPrintSheet();
+
+  const pageStyle = document.createElement("style");
+  pageStyle.id = PRINT_PAGE_STYLE_ID;
+  pageStyle.textContent = `@media print { @page { size: A4 portrait; margin: 16mm 16mm 18mm 16mm; } }`;
+  document.head.appendChild(pageStyle);
+
+  const cloned = proseEl.cloneNode(true);
+  cloned.querySelectorAll(".diagram-tabs, .btn, button").forEach((b) => b.remove());
+
+  const author = stripFilenameChars(work?.authorName || "");
+  const title = stripFilenameChars(work?.title || "Estudo");
+  const dateStr = new Date().toLocaleDateString("pt-BR");
+  const pageUrl = `${window.location.origin}${window.location.pathname}#/obra/${work?.slug || ""}`;
+
+  const sheet = document.createElement("section");
+  sheet.id = PRINT_SHEET_ID;
+  sheet.className = "pdf-sheet pdf-font-book pdf-study-sheet";
+  sheet.setAttribute("aria-hidden", "true");
+  sheet.innerHTML = `
+    <header class="pdf-chapter-head pdf-study-head">
+      <div class="pdf-chapter-kicker">Klughub Codex · Estudo &amp; Análise · ${escapeHtml(work?.authorName || "")}</div>
+      <h1>${escapeHtml(work?.title || "")}</h1>
+      ${work?.greekTitle ? `<p class="pdf-chapter-sub">${escapeHtml(work.greekTitle)}${work?.date ? ` · ${escapeHtml(work.date)}` : ""}</p>` : ""}
+    </header>
+    <div class="pdf-study-prose"></div>
+    <footer class="pdf-colophon">
+      <div><strong>Klughub Codex</strong> · Wiki aberta de filosofia · Exportado em ${escapeHtml(dateStr)}</div>
+      <div>${escapeHtml(pageUrl)}</div>
+    </footer>
+  `;
+  sheet.querySelector(".pdf-study-prose").appendChild(cloned);
+  document.body.appendChild(sheet);
+
+  previousTitle = document.title;
+  document.title = `${[author, title].filter(Boolean).join(" - ")} (Estudo e Analise) - Klughub Codex`.slice(0, 120);
+  document.body.classList.add("codex-printing");
+
+  afterPrintCleanup = () => cleanupPrintSheet();
+  window.addEventListener("afterprint", afterPrintCleanup, { once: true });
+
+  requestAnimationFrame(() => {
+    window.print();
+  });
+}
+
 function bindDialogOnce(dialog) {
   if (dialogBound) return;
   dialogBound = true;

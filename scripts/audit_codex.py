@@ -338,6 +338,16 @@ def main() -> int:
         vtxt = vp.read_text(encoding="utf-8")
         refs = set(re.findall(r"url\(#([A-Za-z0-9_-]+)\)", vtxt))
         defs = set(re.findall(r'id=["\']([A-Za-z0-9_-]+)["\']', vtxt))
+
+    # Cache-busting sync check between index.html (?v=NN) and sw.js (CORE_CACHE ...-vNN)
+    idx_txt = (ROOT / "index.html").read_text(encoding="utf-8")
+    sw_txt = (ROOT / "sw.js").read_text(encoding="utf-8")
+    m_sw = re.search(r'CORE_CACHE\s*=\s*"klughub-codex-core-v(\d+)"', sw_txt)
+    idx_vs = set(re.findall(r'\?v=(\d+)', idx_txt))
+    if not m_sw:
+        q_issues.append("sw.js: CORE_CACHE não segue padrão klughub-codex-core-vNN")
+    elif not idx_vs or idx_vs != {m_sw.group(1)}:
+        q_issues.append(f"Cache-busting descompassado: index.html ?v={sorted(idx_vs)} != sw.js v{m_sw.group(1)}")
         missing_defs = sorted(refs - defs)
         if missing_defs:
             q_issues.append(f"SVG url(#id) sem definição em {vp.relative_to(ROOT)}: {missing_defs}")

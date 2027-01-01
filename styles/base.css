@@ -616,6 +616,68 @@ dialog::backdrop {
     display: none !important;
   }
 
+  /* Folha de impressão do artigo analítico (Estudo & Análise) */
+  .pdf-study-head h1 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 22pt;
+    line-height: 1.15;
+    margin: 0;
+    color: #141210;
+  }
+
+  .pdf-study-prose h2,
+  .pdf-study-prose h3,
+  .pdf-study-prose h4 {
+    break-after: avoid;
+    page-break-after: avoid;
+    color: #141210 !important;
+    margin-top: 5mm;
+    margin-bottom: 2mm;
+  }
+
+  .pdf-study-prose p,
+  .pdf-study-prose li {
+    color: #1a1917 !important;
+    orphans: 3;
+    widows: 3;
+  }
+
+  .pdf-study-prose table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 4mm 0;
+    font-size: 8.8pt;
+  }
+
+  .pdf-study-prose th,
+  .pdf-study-prose td {
+    border: 0.5pt solid #cfc8b9 !important;
+    padding: 1.8mm 2.5mm;
+    color: #1a1917 !important;
+    background: #ffffff !important;
+  }
+
+  .pdf-study-prose th {
+    background: #f5f1e8 !important;
+  }
+
+  .pdf-study-prose .diagram-card {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    background: #faf8f3 !important;
+    border: 0.7pt solid #d8d2c5 !important;
+    color: #1a1917 !important;
+    margin: 4mm 0;
+    padding: 3mm;
+  }
+
+  .pdf-study-prose .callout {
+    break-inside: avoid;
+    background: #f5f1e8 !important;
+    border-left: 2.5pt solid #8c7a52 !important;
+    color: #1a1917 !important;
+  }
+
   a {
     color: #1a1917 !important;
     text-decoration: none !important;

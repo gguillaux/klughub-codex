@@ -1,7 +1,7 @@
 // Service Worker leve com cache LRU para livros grandes (compatível com subpaths do GitHub Pages)
 
-const CORE_CACHE = "klughub-codex-core-v70";
-const DATA_CACHE = "klughub-codex-data-v70";
+const CORE_CACHE = "klughub-codex-core-v71";
+const DATA_CACHE = "klughub-codex-data-v71";
 const MAX_DATA_ENTRIES = 16;
 
 const CORE_ASSETS = [
@@ -97,7 +97,7 @@ self.addEventListener("fetch", (event) => {
 
   if (cacheFirst) {
     event.respondWith(
-      caches.match(req).then((cached) => {
+      caches.match(req, { ignoreSearch: true }).then((cached) => {
         if (cached) return cached;
         return fetch(req).then((res) => {
           if (res && res.ok && res.type === "basic") {
@@ -125,10 +125,10 @@ self.addEventListener("fetch", (event) => {
         return res;
       })
       .catch(async () => {
-        const cached = await caches.match(req);
+        const cached = await caches.match(req, { ignoreSearch: true });
         if (cached) return cached;
         if (req.mode === "navigate") {
-          return (await caches.match("./index.html")) || Response.error();
+          return (await caches.match("./index.html", { ignoreSearch: true })) || Response.error();
         }
         return Response.error();
       })
