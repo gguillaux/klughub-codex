@@ -3720,6 +3720,41 @@
         "correctIndex": 1,
         "explanation": "Ao reconhecer os limites do [[dizer-e-mostrar|dizível]], o leitor chega ao silêncio lúcido da proposição 7."
       }
+    ],
+    "hipotiposes-pirronicas": [
+      {
+        "question": "Como Sexto Empírico diferencia o cético (pirrônico) do acadêmico negativo na abertura do Livro I?",
+        "options": [
+          "O cético afirma com certeza que nada pode ser conhecido.",
+          "O acadêmico declara a verdade inapreensível, enquanto o cético continua investigando sem emitir dogma negativo.",
+          "Ambos defendem os dogmas dos estoicos.",
+          "O cético aceita apenas demonstrações geométricas eternas."
+        ],
+        "correctIndex": 1,
+        "explanation": "Em PH I.1–4, *sképsis* significa literalmente investigação contínua."
+      },
+      {
+        "question": "Qual é a sequência exata do método terapêutico pirrônico definido em PH I.8?",
+        "options": [
+          "Dogma → Dúvida → Negação.",
+          "Equipolência (isostheneia) → Suspensão do juízo (epoché) → Imperturbabilidade (ataraxia).",
+          "Certeza intuitiva → Silogismo → Poder político.",
+          "Hipótese → Regresso infinito → Fé cega."
+        ],
+        "correctIndex": 1,
+        "explanation": "Diante da [[isostheneia|isostheneia]], a [[epoche|epoché]] abre caminho para a [[ataraxia|ataraxia]]."
+      },
+      {
+        "question": "Qual dos cinco tropos de Agripa ocorre quando a premissa já pressupõe a conclusão que pretende provar?",
+        "options": [
+          "Divergência (diaphōnía).",
+          "Regresso ao infinito.",
+          "Circularidade (diállēlos).",
+          "Relatividade (prós ti)."
+        ],
+        "correctIndex": 2,
+        "explanation": "Os [[tropos-de-agripa|cinco tropos de Agripa]] mostram as armadilhas clássicas da justificação dogmática."
+      }
     ]
   }
 }

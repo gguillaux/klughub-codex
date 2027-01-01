@@ -3098,6 +3098,33 @@
       "works": [
         "tractatus-logico-philosophicus"
       ]
+    },
+    {
+      "id": "isostheneia",
+      "term": "Isostheneia (Equipolência)",
+      "greek": "ἰσοσθένεια",
+      "translit": "isosthéneia",
+      "tradition": "Ceticismo Pirrônico",
+      "category": "Epistemologia",
+      "short": "Igualdade de força persuasiva entre dois argumentos ou aparências opostos, impedindo decidir por qualquer um deles.",
+      "definition": "Em Sexto Empírico (PH I.8–10), a isostheneia não afirma que nenhuma tese seja verdadeira em si, mas constata que, no momento, as razões pró e contra têm o mesmo peso — conduzindo naturalmente à epoché.",
+      "works": [
+        "hipotiposes-pirronicas",
+        "ensaios-livro-2"
+      ]
+    },
+    {
+      "id": "tropos-de-agripa",
+      "term": "Cinco Tropos de Agripa",
+      "greek": "πέντε τρόποι",
+      "translit": "pénte trópoi",
+      "tradition": "Ceticismo Pirrônico",
+      "category": "Lógica & Método",
+      "short": "Cinco padrões argumentativos (divergência, regresso infinito, relatividade, hipótese e circularidade) usados para suspender o assentimento dogmático.",
+      "definition": "Registrados em PH I.164–177, antecipam o famoso Trilema de Münchhausen (regresso, círculo ou postulado arbitrário) na teoria moderna do conhecimento.",
+      "works": [
+        "hipotiposes-pirronicas"
+      ]
     }
   ]
 }

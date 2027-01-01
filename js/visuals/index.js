@@ -1,5 +1,5 @@
-// Registro unificado das 53 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
-// (37 filósofos · 106 obras · Platão a Wittgenstein, incluindo A Gaia Ciência & Tetralogia Socrática)
+// Registro unificado das 54 ilustrações interativas em JavaScript/SVG com carregamento sob demanda (lazy import)
+// (38 filósofos · 107 obras · Platão a Wittgenstein & Sexto Empírico)
 
 export const DIAGRAM_LOADERS = {
   trial: () => import("./trial.js").then((m) => m.mountTrialDiagram),
@@ -15,6 +15,8 @@ export const DIAGRAM_LOADERS = {
     import("./nietzsche-gay-science.js").then((m) => m.mountNietzscheGayScienceDiagram),
   "wittgenstein-tractatus": () =>
     import("./wittgenstein-tractatus.js").then((m) => m.mountWittgensteinTractatusDiagram),
+  "sextus-pyrrhonism": () =>
+    import("./sextus-pyrrhonism.js").then((m) => m.mountSextusPyrrhonismDiagram),
   "memory-cone": () => import("./memory-cone.js").then((m) => m.mountMemoryConeDiagram),
   "comic-mechanism": () => import("./comic-mechanism.js").then((m) => m.mountComicMechanismDiagram),
   "duree-elan": () => import("./duree-elan.js").then((m) => m.mountDureeElanDiagram),
@@ -438,6 +440,13 @@ export const DIAGRAM_CATALOG = [
     workSlug: "tractatus-logico-philosophicus",
     workTitle: "Wittgenstein · Tractatus Logico-Philosophicus",
     description: "Árvore interativa das proposições 1–7, isomorfismo lógico Mundo ↔ Linguagem e fronteira entre Dizer e Mostrar.",
+  },
+  {
+    id: "sextus-pyrrhonism",
+    title: "Equipolência, Epoché & os Cinco Tropos de Agripa",
+    workSlug: "hipotiposes-pirronicas",
+    workTitle: "Sexto Empírico · Hipotiposes Pirrônicas",
+    description: "Ciclo terapêutico Isostheneia → Epoché → Ataraxia, os 5 Tropos de Agripa e as três escolas filosóficas (PH I.1–4).",
   },
 ];
 

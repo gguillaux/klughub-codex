@@ -1,0 +1,73 @@
+{
+  "slug": "hipotiposes-pirronicas",
+  "titlePt": "Hipotiposes Pirrônicas",
+  "subtitle": "Edição Bilíngue Comentada — Grego Antigo + PT-BR",
+  "originalLang": "grc",
+  "originalLangName": "Grego Antigo",
+  "originalSourceUrl": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0544/tlg001/tlg0544.tlg001.1st1K-grc1.xml",
+  "originalSourceLabel": "Grego Antigo (Mutschmann / First1KGreek)",
+  "originalLicense": "Domínio Público · OpenGreekAndLatin (CC BY-SA 4.0)",
+  "translationMethod": "Tradução didática e comentada por IA (PT-BR) a partir do original em grego politônico.",
+  "sections": [
+    {
+      "id": "tres-tipos-filosofia",
+      "title": "Os Três Tipos de Filosofia",
+      "stephanus": "PH I.1–4",
+      "summary": "Dogmáticos, acadêmicos e céticos diante da busca pela verdade.",
+      "pairs": [
+        {
+          "stephanus": "PH I.1–4",
+          "speaker": "Sexto Empírico",
+          "original": "[1.1] Τοῖς ζητοῦσί τι πρᾶγμα ἢ εὕρεσιν ἐπακολουθεῖν εἰκὸς ἢ ἄρνησιν εὑρέσεως καὶ ἀκαταληψίας ὁμολογίαν ἢ ἐπιμονὴν ζητήσεως. [1.2] διόπερ ἴσως καὶ ἐπὶ τῶν κατὰ φιλοσοφίαν ζητουμένων οἱ μὲν εὑρηκέναι τὸ ἀληθὲς ἔφασαν, οἱ δ᾿ ἀπεφήναντο μὴ δυνατὸν εἶναι τοῦτο καταληφθῆναι, οἱ δὲ ἔτι ζητοῦσιν. [1.3] καὶ εὑρηκέναι μὲν δοκοῦσιν οἱ ἰδίως καλούμενοι δογματικοί, οἶον οἱ περὶ Ἀριστοτέλην καὶ Ἐπίκουρον καὶ τοὺς Στωικοὺς καὶ ἄλλοι τινές, ὡς δὲ περὶ ἀκαταλήπτων ἀπεφήναντο οἱ περὶ Κλειτόμαχον καὶ Καρνεάδην καὶ ἂλλοι Ἀκαδημαïκοί, ζητοῦσι δὲ οἱ σκεπτικοί. [1.4] ὅθεν εὐλόγως δοκοῦσιν αἱ ἀνωτάτω φιλοσοφίαι τρεῖς εἶναι, δογματικὴ Ἀκαδημαïκὴ σκεπτική.",
+          "pt": "[1.1] Aos que investigam algum assunto é natural que se siga ou a descoberta, ou a negação da descoberta e a confissão de inapreensibilidade, ou a persistência na investigação. [1.2] Por isso, talvez, também acerca dos problemas filosóficos, uns afirmaram ter encontrado a verdade, outros declararam não ser possível apreendê-la, e outros ainda investigam. [1.3] E julgam tê-la encontrado os propriamente chamados dogmáticos — como Aristóteles, Epicuro, os estoicos e alguns outros; declararam-na inapreensível Clitômaco, Carnéades e outros acadêmicos; investigam os céticos. [1.4] Donde com razão parecem ser três as filosofias supremas: a dogmática, a acadêmica e a cética.",
+          "note": "Abertura clássica que define *sképsis* como investigação aberta — nem dogmatismo positivo, nem dogmatismo negativo."
+        }
+      ]
+    },
+    {
+      "id": "definicao-ceticismo",
+      "title": "Definição de Ceticismo e Equipolência",
+      "stephanus": "PH I.8",
+      "summary": "A faculdade de contrapor aparências e pensamentos até atingir a suspensão do juízo.",
+      "pairs": [
+        {
+          "stephanus": "PH I.8",
+          "speaker": "Sexto Empírico",
+          "original": "[1.8] Ἒστι δὲ ἡ σκεπτικὴ δύναμις ἀντιθετικὴ φαινομένων τε καὶ νοουμένων καθ’ οἱονδήποτε τρόπον, ἀφ’ ἧς ἐρχόμεθα διὰ τὴν ἐν τοῖς ἀντικειμένοις πράγμασι καὶ λόγοις ἰσοσθένειαν τὸ μὲν πρῶατον εἰς ἐποχήν, τὸ δὲ μετὰ τοῦτο εἰς ἀταραξίαν.",
+          "pt": "[1.8] A capacidade cética é aquela que contrapõe fenômenos e coisas pensadas de qualquer modo que seja; a partir dela, por causa da equipolência (isostheneia) presente nas coisas e nos argumentos contrapostos, chegamos primeiro à suspensão do juízo (epoché) e, depois disso, à imperturbabilidade (ataraxia).",
+          "note": "Resume em uma única frase o método pirrônico: [[isostheneia|isostheneia]] → [[epoche|epoché]] → [[ataraxia|ataraxia]]."
+        }
+      ]
+    },
+    {
+      "id": "ataraxia-fim-cetico",
+      "title": "A Ataraxia como Fim do Cético",
+      "stephanus": "PH I.25–26",
+      "summary": "Como a serenidade nasce inesperadamente após suspender o juízo.",
+      "pairs": [
+        {
+          "stephanus": "PH I.25–26",
+          "speaker": "Sexto Empírico",
+          "original": "[1.25] Τούτοις ἀκόλουθον ἂν εἴη καὶ περὶ τοῦ τέλους τῆς σκεπτικῆς ἀγωγῆς διεξελθεῖν. ἔστι μὲν οὖν τέλος τὸ οὗ χάριν πάντα πράττεται ἢ θεωρεῖται, αὐτὸ δὲ οὐδενὸς ἓνεκα, ἢ τὸ ἔσχατον τῶν ὀρεκτῶν. φαμὲν δὲ ἄχρι νῦν τέλος εἶναι τοῦ σκεπτικοῦ τὴν ἐν τοῖς κατὰ δόξαν ἀταραξίαν καὶ ἐν τοῖς κατηναγκασμένοις μετριοπάθειαν. [1.26] ἀρξάμενος γὰρ φιλοσοφεῖν ὑπὲρ τοῦ τἀς φαντασίας ἐπικρῖναι καὶ καταλαβεῖν, τίνες μέν εἰσιν ἀληθεῖς τίνες δὲ ψευδεῖς, ὥστε ἀταρακτῆσαι, ἐνέπεσεν εἰς τὴν ἰσοσθενῆ διαφωνίαν, ἣν ἐπικρῖναι μὴ δυνάμενος ἐπέσχεν· ἐπισχόντι δὲ αὐτῷ τυχικῶς παρηκολούθησεν ἡ ἐν τοῖς δοξαστοῖς ἀταραξία.",
+          "pt": "[1.25] A seguir seria coerente tratar também do fim da via cética. Ora, fim é aquilo em vista do qual tudo é feito ou contemplado, sem que ele próprio o seja em vista de outra coisa, ou o limite extremo dos bens desejados. Dizemos até agora que o fim do cético é a imperturbabilidade (ataraxia) nas questões de opinião e a moderação nas afecções inevitáveis (metriopátheia). [1.26] Pois, tendo começado a filosofar para julgar as impressões e apreender quais são verdadeiras e quais falsas, a fim de alcançar a serenidade, o cético caiu na divergência equipolente; não podendo dirimi-la, suspendeu o juízo; e, a ele que suspendeu o juízo, seguiu-se fortuitamente a imperturbabilidade no tocante às opiniões.",
+          "note": "Sexto compara logo adiante (1.28) esse efeito ao pintor Apeles: ao atirar a esponja frustrado contra a tela, obteve exatamente a espuma do cavalo que buscava em vão."
+        }
+      ]
+    },
+    {
+      "id": "cinco-tropos-agripa",
+      "title": "Os Cinco Tropos de Agripa",
+      "stephanus": "PH I.164–166",
+      "summary": "A formulação antiga que antecipa o Trilema de Münchhausen.",
+      "pairs": [
+        {
+          "stephanus": "PH I.164–166",
+          "speaker": "Sexto Empírico",
+          "original": "[1.164] οἱ δὲ νεώτεροι σκεπτικοὶ παραδιδόασι τρόπους τῆς ἐποχῆς πέντε τούσδε, πρῶτον τὸν ἀπὸ τῆς διαφωνίας, δεύτερον τὸν εἰς ἄπειρον ἐκβάλλοντα, τρίτον τὸν ἀπὸ τοῦ πρός τι, τέταρτον τὸν ὑποθετικόν, πέμπτον τὸν διάλληλον. [1.165] καὶ ὁ μὲν ἀπὸ τῆς διαφωνίας ἐστὶ καθ’ ὃν περὶ τοῦ προτεθέντος πράγματος ἀνεπίκριτον στάσιν παρά τε τῷ βίῳ καὶ παρὰ τοῖς φιλοσόφοις εὑρίσκομεν γεγενημένην, δι’ ἣν οὐ δυνάμενοι αἱρεῖσθαί τι ἢ ἀποδοκιμάζειν καταλήγομεν εἰς ἐποχήν. [1.166] ὁ δὲ ἀπὸ τῆς εἰς ἄπειρον ἐκπτώσεως ἐστὶν ἐν ᾧ τὸ φερόμενον εἰς πίστιν τοῦ προτεθέντος πράγματος πίστεως ἑτέρας χρῄζειν λέγομεν, κἀκεῖνο ἄλλης, καὶ μέχρις ἀπείρου, ὡς μὴ ἐχόντων ἡμῶν πόθεν ἀρξόμεθα τῆς κατασκευῆς τὴν ἐποχὴν ἀκολουθεῖν.",
+          "pt": "[1.164] Os céticos mais jovens transmitem cinco modos para a suspensão do juízo: primeiro, o da divergência; segundo, o que lança ao infinito; terceiro, o da relatividade; quarto, o hipotético; quinto, o circular. [1.165] E o da divergência é aquele segundo o qual encontramos, acerca do assunto proposto, um conflito insolúvel tanto na vida comum quanto entre os filósofos, razão pela qual, incapazes de escolher ou rejeitar algo, desembocamos na suspensão do juízo. [1.166] O da queda ao infinito é aquele em que dizemos que aquilo que é aduzido para garantir o assunto proposto necessita de outra garantia, e esta de outra, e assim até o infinito.",
+          "note": "Os [[tropos-de-agripa|cinco tropos de Agripa]] foram retomados diretamente por Montaigne, Hume e pela epistemologia contemporânea."
+        }
+      ]
+    }
+  ]
+}

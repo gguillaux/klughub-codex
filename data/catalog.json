@@ -1061,6 +1061,35 @@
       "periodOrder": 5,
       "birthYear": 1889,
       "portraitPath": "./assets/portraits/wittgenstein.webp"
+    },
+    {
+      "slug": "sexto-empirico",
+      "name": "Sexto Empírico",
+      "greekName": "Σέξτος Ἐμπειρικός",
+      "dates": "c. 160–210 d.C.",
+      "origin": "Alexandria / Roma",
+      "status": "active",
+      "era": "Filosofia Antiga",
+      "summary": "Médico e principal sistematizador do ceticismo pirrônico. Suas Hipotiposes Pirrônicas unem rigor lógico, suspensão do juízo (epoché) e busca pela serenidade (ataraxia).",
+      "worksCount": 1,
+      "contentPath": "./content/filosofos/sexto-empirico.md",
+      "accent": "#5e6b4c",
+      "quote": "A capacidade cética contrapõe fenômenos e pensamentos até a suspensão do juízo e a imperturbabilidade.",
+      "quoteSource": "Hipotiposes Pirrônicas, I.8",
+      "languageLabel": "Grego Antigo",
+      "languageCode": "grc",
+      "homeSummary": "Hipotiposes Pirrônicas — original em grego antigo, passagens bilíngues e diagrama dos 5 Tropos de Agripa.",
+      "sortName": "Sexto Empírico",
+      "nationality": "Grega",
+      "themes": [
+        "Epistemologia & Ciência",
+        "Lógica & Método",
+        "Ética & Sabedoria"
+      ],
+      "historicalPeriod": "Filosofia Antiga",
+      "periodOrder": 1,
+      "birthYear": 160,
+      "portraitPath": "./assets/portraits/sexto-empirico.webp"
     }
   ],
   "works": [
@@ -7953,6 +7982,78 @@
       "youtubeVideos": [],
       "channelSearchQuery": "Wittgenstein Tractatus",
       "sourceLanguage": "de"
+    },
+    {
+      "slug": "hipotiposes-pirronicas",
+      "philosopher": "sexto-empirico",
+      "authorName": "Sexto Empírico",
+      "order": 1,
+      "title": "Hipotiposes Pirrônicas",
+      "greekTitle": "Πυρρώνειοι ὑποτυπώσεις",
+      "englishTitle": "Outlines of Pyrrhonism",
+      "period": "Ceticismo Antigo (Pirronismo)",
+      "date": "c. 190–210 d.C.",
+      "structureLabel": "3 Livros (PH I–III · 9 Seções)",
+      "readTimeMinutes": 110,
+      "difficulty": "Intermediário–Avançado",
+      "summary": "O grande manual do ceticismo antigo: equipolência (isostheneia), epoché, ataraxia, os 10 Tropos de Enesidemo e os 5 Tropos de Agripa contra o dogmatismo.",
+      "themes": [
+        "Ceticismo",
+        "Epistemologia",
+        "Epoché",
+        "Ataraxia",
+        "Lógica"
+      ],
+      "keyConcepts": [
+        "isostheneia",
+        "epoche",
+        "ataraxia",
+        "tropos-de-agripa"
+      ],
+      "diagrams": [
+        "sextus-pyrrhonism"
+      ],
+      "contentPath": "./content/obras/hipotiposes-pirronicas.md",
+      "bilingualPath": "./data/bilingual/hipotiposes-pirronicas.json",
+      "sourcePath": "./data/sources/hipotiposes-pirronicas.json",
+      "hasFullTranslation": false,
+      "canonicalHighlights": [
+        {
+          "title": "Três Tipos de Filosofia",
+          "stephanus": "PH I.1–4",
+          "tab": "leitura",
+          "snippet": "Dogmáticos, acadêmicos e céticos diante da verdade.",
+          "sectionId": "tres-tipos-filosofia"
+        },
+        {
+          "title": "Equipolência & Epoché",
+          "stephanus": "PH I.8",
+          "tab": "leitura",
+          "snippet": "A definição clássica da capacidade cética.",
+          "sectionId": "definicao-ceticismo"
+        },
+        {
+          "title": "A Ataraxia como Sombra",
+          "stephanus": "PH I.25–26",
+          "tab": "leitura",
+          "snippet": "Como a serenidade segue fortuitamente a suspensão do juízo.",
+          "sectionId": "ataraxia-fim-cetico"
+        },
+        {
+          "title": "Os Cinco Tropos de Agripa",
+          "stephanus": "PH I.164–166",
+          "tab": "leitura",
+          "snippet": "Divergência, regresso infinito, relatividade, hipótese e círculo.",
+          "sectionId": "cinco-tropos-agripa"
+        }
+      ],
+      "originalTextUrl": "https://raw.githubusercontent.com/OpenGreekAndLatin/First1KGreek/master/data/tlg0544/tlg001/tlg0544.tlg001.1st1K-grc1.xml",
+      "originalTextLabel": "Original em Grego Antigo (First1KGreek)",
+      "wordCountEn": 52423,
+      "accent": "#5e6b4c",
+      "youtubeVideos": [],
+      "channelSearchQuery": "Sexto Empírico Ceticismo Pirrônico",
+      "sourceLanguage": "grc"
     }
   ]
 }

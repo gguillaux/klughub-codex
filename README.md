@@ -110,13 +110,12 @@ klughub-codex/
 
 ## Backlog · Próximos Autores
 
-- **Pendências imediatas de tradução PT-BR (após reset de cota Gemini):**
-  - Concluir tradução PT-BR de *A Gaia Ciência* (`1/8` seções + `35p` salvos em `.cache/a-gaia-ciencia-partial.json`).
-  - Concluir tradução PT-BR de *Górgias* (`+13p` salvos em `.cache/gorgias-partial.json`).
-  - Traduzir *Tractatus Logico-Philosophicus* (estrutura completa + retrato + 53º diagrama SVG publicados na `v66`; ~10 reqs).
-  - Executar `v67` — reconstrução e retradução editorial dos 10 diálogos existentes de Platão via `scripts/upgrade_plato_existing.py`.
-- **Próximo autor na fila (domínio público, aguardando reset de cota):**
-  - **Sexto Empírico** (c. 160–210 d.C., grega) — *Hipotiposes Pirrônicas* (*Outlines of Pyrrhonism* / grego antigo via Perseus / Loeb domínio público).
+- **Pendências de tradução PT-BR (reset diário às 00h PT / 05h BRT):**
+  - *A Gaia Ciência* (`de`): `1/8` seções + `35p` em `.cache/a-gaia-ciencia-partial.json`.
+  - *Tractatus Logico-Philosophicus* (`de`): `1/8` seções (`prefacio`) em `.cache/tractatus-logico-philosophicus-partial.json`.
+  - *Górgias* (`grc`): `+13p` em `.cache/gorgias-partial.json` (modelo forte).
+  - *Hipotiposes Pirrônicas* (`grc`): estrutura completa publicada na `v68` (aguardando tradução integral PT-BR).
+  - **Platão v2 (10 diálogos existentes):** reconstrução + retradução editorial via `scripts/upgrade_plato_existing.py`.
 
 ## Como rodar localmente
 

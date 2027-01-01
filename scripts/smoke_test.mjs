@@ -429,14 +429,14 @@ async function main() {
     await waitFor(cdp, `document.querySelectorAll('.trail-card').length === 12`, "12 trilhas");
     assert(true, "Rota #/trilhas renderiza as 12 trilhas guiadas de estudo", failures);
 
-    // 8a. Todos os 53 diagramas em #/diagramas exibem SVG no estado inicial
+    // 8a. Todos os 54 diagramas em #/diagramas exibem SVG no estado inicial
     await cdp.eval(`location.hash = '#/diagramas'`);
-    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 53`, "53 diagramas");
+    await waitFor(cdp, `document.querySelectorAll('.diagram-card').length === 54`, "54 diagramas");
     const diagStats = await cdp.eval(`({
       cards: document.querySelectorAll('.diagram-card').length,
       svgs: document.querySelectorAll('.diagram-card svg').length
     })`);
-    assert(diagStats.cards === 53 && diagStats.svgs === 53, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
+    assert(diagStats.cards === 54 && diagStats.svgs === 54, `Laboratório exibe ${diagStats.cards} diagramas e ${diagStats.svgs} SVGs no estado inicial`, failures);
 
     // 8a0. Piloto Art Nouveau na Visão Geral de Platão + Botão de Curtida em obra
     await cdp.eval(`location.hash = '#/filosofo/platao'`);
@@ -635,6 +635,15 @@ async function main() {
     await cdp.eval(`location.hash = '#/obra/tractatus-logico-philosophicus'`);
     await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="wittgenstein-tractatus"] svg')`, "Wittgenstein Tractatus");
     assert(true, "Wittgenstein (Tractatus) renderiza artigo .prose e diagrama SVG wittgenstein-tractatus", failures);
+
+    // 8h2. Sexto Empírico — Hipotiposes Pirrônicas (v68)
+    await cdp.eval(`location.hash = '#/filosofo/sexto-empirico'`);
+    await waitFor(cdp, `document.querySelector('.philosopher-hero-plate img')?.complete && document.querySelector('.philosopher-hero-plate img').naturalWidth > 0`, "Retrato Sexto Empírico");
+    assert(true, "Visão Geral de Sexto Empírico carrega retrato Art Nouveau 3:4 (naturalWidth > 0)", failures);
+
+    await cdp.eval(`location.hash = '#/obra/hipotiposes-pirronicas'`);
+    await waitFor(cdp, `document.querySelector('#work-tab-panel .prose') && document.querySelector('.diagram-slot[data-diagram="sextus-pyrrhonism"] svg')`, "Sexto Empírico Hipotiposes");
+    assert(true, "Sexto Empírico (Hipotiposes) renderiza artigo .prose e diagrama SVG sextus-pyrrhonism", failures);
 
     // 8i. Motor editorial de exportação para PDF (v67): Integral sem truncar (>100p) + Bilíngue real Page.printToPDF
     await cdp.eval(`location.hash = '#/obra/ensaios-livro-2/integral/cap-12'`);
