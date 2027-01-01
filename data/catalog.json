@@ -2004,7 +2004,7 @@
       "contentPath": "./content/obras/a-gaia-ciencia.md",
       "bilingualPath": "./data/bilingual/a-gaia-ciencia.json",
       "sourcePath": "./data/sources/a-gaia-ciencia.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Sombras de Deus",
@@ -2041,7 +2041,8 @@
       "accent": "#2d6a6a",
       "youtubeVideos": [],
       "channelSearchQuery": "Nietzsche A Gaia Ciência",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/a-gaia-ciencia.json"
     },
     {
       "slug": "assim-falou-zaratustra",
@@ -7801,7 +7802,7 @@
       "contentPath": "./content/obras/gorgias.md",
       "bilingualPath": "./data/bilingual/gorgias.json",
       "sourcePath": "./data/sources/gorgias.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "A Retórica como Lisonja",
@@ -7839,7 +7840,8 @@
       "originalTextUrl": "https://github.com/classicaholic/Plato/blob/main/xml/tlg0059.tlg023.perseus-grc2.xml",
       "originalTextLabel": "Original em grego (Burnet / Perseus)",
       "channelSearchQuery": "Platão Górgias",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/gorgias.json"
     },
     {
       "slug": "menon",
@@ -7944,7 +7946,7 @@
       "contentPath": "./content/obras/tractatus-logico-philosophicus.md",
       "bilingualPath": "./data/bilingual/tractatus-logico-philosophicus.json",
       "sourcePath": "./data/sources/tractatus-logico-philosophicus.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "O Mundo é Tudo o Que é o Caso",
@@ -7981,7 +7983,8 @@
       "accent": "#3d5a80",
       "youtubeVideos": [],
       "channelSearchQuery": "Wittgenstein Tractatus",
-      "sourceLanguage": "de"
+      "sourceLanguage": "de",
+      "translationPath": "./data/translations/tractatus-logico-philosophicus.json"
     },
     {
       "slug": "hipotiposes-pirronicas",
@@ -8016,7 +8019,7 @@
       "contentPath": "./content/obras/hipotiposes-pirronicas.md",
       "bilingualPath": "./data/bilingual/hipotiposes-pirronicas.json",
       "sourcePath": "./data/sources/hipotiposes-pirronicas.json",
-      "hasFullTranslation": false,
+      "hasFullTranslation": true,
       "canonicalHighlights": [
         {
           "title": "Três Tipos de Filosofia",
@@ -8053,7 +8056,8 @@
       "accent": "#5e6b4c",
       "youtubeVideos": [],
       "channelSearchQuery": "Sexto Empírico Ceticismo Pirrônico",
-      "sourceLanguage": "grc"
+      "sourceLanguage": "grc",
+      "translationPath": "./data/translations/hipotiposes-pirronicas.json"
     }
   ]
 }

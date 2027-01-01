@@ -110,12 +110,9 @@ klughub-codex/
 
 ## Backlog · Próximos Autores
 
-- **Pendências de tradução PT-BR (reset diário às 00h PT / 05h BRT):**
-  - *A Gaia Ciência* (`de`): `1/8` seções + `35p` em `.cache/a-gaia-ciencia-partial.json`.
-  - *Tractatus Logico-Philosophicus* (`de`): `1/8` seções (`prefacio`) em `.cache/tractatus-logico-philosophicus-partial.json`.
-  - *Górgias* (`grc`): `+13p` em `.cache/gorgias-partial.json` (modelo forte).
-  - *Hipotiposes Pirrônicas* (`grc`): estrutura completa publicada na `v68` (aguardando tradução integral PT-BR).
-  - **Platão v2 (10 diálogos existentes):** reconstrução + retradução editorial via `scripts/upgrade_plato_existing.py`.
+- **Obras integrais:** **103/103** obras de texto integral em PT-BR + original (`107` obras no total, `4` `isExcerptOnly`).
+- **Refinamento em andamento:**
+  - **Platão v2 (10 diálogos existentes):** reconstrução + retradução editorial atômica via `scripts/upgrade_plato_existing.py`.
 
 ## Como rodar localmente
 
